@@ -13396,95 +13396,111 @@
   },
   "stress-strain-calculator": {
     "title": "Stress Strain Calculator",
-    "description": "Calculate engineering stress, strain, and Youngs modulus from load and deformation.",
-    "discipline": "Solid Mechanics, Fatigue & Pressure Vessel Analysis",
-    "standards": "ASME Boiler & Pressure Vessel Code (BPVC Section VIII Div. 1), EN 13906 (Cylindrical Helical Springs), ASTM E8 / ISO 6892-1, FKM Analytical Strength Guideline",
-    "cadContext": "Cross-validate analytical closed-form stress results against finite element analysis (FEA) mesh convergence studies, paying special attention to boundary constraint stiffness and local fillet singularities.",
-    "formula": "sigma=F/A, epsilon=dL/L, E=sigma/epsilon",
+    "description": "Calculate engineering stress, engineering strain, apparent Young's modulus, and axial stiffness from axial load and gauge deformation.",
+    "discipline": "Mechanics of Materials & Structural Analysis",
+    "standards": "SI Uniaxial Hooke's Law Mechanics (MPa = N/mm^2)",
+    "cadContext": "Verify axial stress utilization, gauge elongation, and member axial stiffness when sizing structural tension rods or tie bars.",
+    "formula": "sigma = F / A (MPa) ; epsilon = dL / L0 ; E = sigma / (epsilon * 1000) (GPa) ; k = F / dL (N/mm)",
     "inputs": [
       {
-        "label": "Force (N)",
-        "val": "5000"
+        "label": "Axial Force F (N)",
+        "val": "50000"
       },
       {
-        "label": "Area (mm2)",
-        "val": "50"
+        "label": "Cross-Sectional Area A (mm2)",
+        "val": "500"
       },
       {
-        "label": "Original Length (mm)",
-        "val": "100"
+        "label": "Original Gauge Length L0 (mm)",
+        "val": "1000"
       },
       {
-        "label": "Elongation (mm)",
+        "label": "Measured Elongation dL (mm)",
         "val": "0.5"
       }
     ],
     "outputs": [
       {
-        "label": "Stress",
+        "label": "Engineering Stress",
         "val": "100.00 MPa"
       },
       {
-        "label": "Strain",
-        "val": "0.005000"
+        "label": "Engineering Strain",
+        "val": "0.000500"
       },
       {
-        "label": "Youngs Modulus",
-        "val": "20.000 GPa"
+        "label": "Young's Modulus E",
+        "val": "200.00 GPa"
+      },
+      {
+        "label": "Axial Stiffness k",
+        "val": "100000.0 N/mm"
       }
     ]
   },
   "sump-pump-sizing-calculator": {
-    "title": "Sump Pump Sizing & Discharge Calculator",
-    "description": "Calculate sump pump capacity, pit dimensions, and discharge pipe size.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "Q_pump = Q_inflow × 1.5 • TDH = H_static + H_friction + H_valve (ASPE Data Book Chapter 5)",
+    "title": "Sump Pump Sizing & Hydraulic Power Calculator",
+    "description": "Calculate sump water inflow from drainage area, total dynamic head (TDH), hydraulic power, and required shaft power.",
+    "discipline": "Building Hydraulics & Dewatering",
+    "standards": "SI Pump Hydraulic & Shaft Power Equations",
+    "cadContext": "Evaluate drainage flow rate, static lift plus friction head loss, and pump shaft kW when specifying basement dewatering pumps.",
+    "formula": "Q_in = A*rate/60 ; TDH = H_static + H_loss ; P_hyd(kW) = 9.80665 * Q(m3/s) * TDH ; P_shaft = P_hyd / eta",
     "inputs": [
       {
-        "label": "Sub-Grade Drainage Area (m²)",
-        "val": "220"
+        "label": "Drainage Area (m2)",
+        "val": "200"
       },
       {
-        "label": "Static Discharge Lift Head (m)",
-        "val": "3.6"
+        "label": "Water Ingress Rate (mm/h)",
+        "val": "30"
       },
       {
-        "label": "Discharge Pipe Equivalent Length (m)",
-        "val": "18"
+        "label": "Safety Factor SF",
+        "val": "1.5"
       },
       {
-        "label": "Foundation Perimeter Water Ingress",
-        "val": "Clay / High Seasonal Water Table (60 L/min)"
+        "label": "Static Lift Head (m)",
+        "val": "6"
+      },
+      {
+        "label": "Friction & Valve Head Loss (m)",
+        "val": "1.5"
+      },
+      {
+        "label": "Pump Efficiency (%)",
+        "val": "65"
       }
     ],
     "outputs": [
       {
-        "label": "Recommended Pump Discharge Flow Rate",
-        "val": "90 L/min"
+        "label": "Estimated Inflow",
+        "val": "100.00 L/min"
       },
       {
-        "label": "Total Dynamic Head (TDH)",
-        "val": "5.0 m H₂O"
+        "label": "Design Flow",
+        "val": "150.00 L/min"
       },
       {
-        "label": "Minimum Submersible Motor Rating",
-        "val": "0.37 kW (0.00 HP)"
+        "label": "Total Dynamic Head",
+        "val": "7.50 m"
       },
       {
-        "label": "Minimum Recommended Basin Diameter",
-        "val": "450 mm (18 in)"
+        "label": "Hydraulic Power",
+        "val": "0.1839 kW"
+      },
+      {
+        "label": "Required Shaft Power",
+        "val": "0.283 kW"
       }
     ]
   },
   "superelevation-calculator": {
-    "title": "Superelevation Calculator (AASHTO)",
-    "description": "Calculate required superelevation rate for horizontal curves.",
-    "discipline": "Geotechnical, Foundation & Transportation Civil Engineering",
-    "standards": "Eurocode 7 (EN 1997-1 Geotechnical Design), FHWA Geotechnical Engineering Circulars, ASTM D1557 / D2487, AASHTO Green Book (Geometric Design of Highways)",
-    "cadContext": "Reconcile geotechnical borehole water table elevations, soil stratum boundaries, and digital terrain model (DTM) Tin surfaces in Civil 3D or MicroStation before finalizing grading and foundation profiles.",
-    "formula": "e + f = V² / (127 · R) • L_r = (w · e) / Δs (AASHTO Green Book Superelevation Design)",
+    "title": "Superelevation Calculator",
+    "description": "Calculate required horizontal curve cross-slope superelevation rate, outer edge elevation raise, and runoff length from centripetal equilibrium.",
+    "discipline": "Highway & Alignment Geometry",
+    "standards": "Centripetal Force & Pavement Equilibrium Relation",
+    "cadContext": "Balance design speed, horizontal curve radius, side friction demand, and lane transition slope along civil corridor alignments.",
+    "formula": "e + f = (V/3.6)^2 / (9.80665 * R) ; dH = W * max(0, e) ; L_r = dH / (Delta / 100)",
     "inputs": [
       {
         "label": "Design Speed V (km/h)",
@@ -13492,97 +13508,109 @@
       },
       {
         "label": "Horizontal Curve Radius R (m)",
-        "val": "350"
+        "val": "250"
       },
       {
-        "label": "Maximum Mandated Superelevation e_max (%)",
-        "val": "8.0% (Rural Highways Standard)"
+        "label": "Assumed Side Friction f",
+        "val": "0.12"
+      },
+      {
+        "label": "Rotating Pavement Width W (m)",
+        "val": "3.6"
+      },
+      {
+        "label": "Relative Edge Slope Delta (%)",
+        "val": "0.5"
       }
     ],
     "outputs": [
       {
-        "label": "Design Superelevation Rate (e)",
-        "val": "2.0 %"
+        "label": "Required Superelevation Rate (e)",
+        "val": "8.14 %"
       },
       {
-        "label": "Theoretical Equilibrium Cross-Slope",
-        "val": "0.4 %"
+        "label": "Lateral Ratio (e + f)",
+        "val": "0.2014"
       },
       {
-        "label": "Minimum Superelevation Runoff Length (Lr)",
-        "val": "15.0 m"
+        "label": "Outer Edge Raise (dH)",
+        "val": "0.293 m"
       },
       {
-        "label": "Side Friction Demand (f)",
-        "val": "0.14"
+        "label": "Runoff Length (Lr)",
+        "val": "58.63 m"
       }
     ]
   },
   "surface-finish-ra-calculator": {
     "title": "Surface Roughness Ra Calculator",
-    "description": "Calculate surface roughness Ra from feed rate and nose radius for turning.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Ra = f^2/(18*sqrt(3)*r) for turning",
+    "description": "Calculate theoretical turning peak-to-valley cusp height Rt, parabolic arithmetic average Ra, and exact circular arc cusp height from feed rate and nose radius.",
+    "discipline": "CNC Turning & Surface Metrology",
+    "standards": "Circular Tool-Nose Kinematic Profile Geometry",
+    "cadContext": "Select finish-turning feed rate and tool-nose radius combinations to stay below target theoretical Ra roughness limits.",
+    "formula": "Rt = (f^2 / (8*r)) * 1000 um ; Ra = Rt / 4 = (f^2 / (32*r)) * 1000 um ; h_exact = (r - sqrt(r^2 - (f/2)^2)) * 1000 um",
     "inputs": [
       {
-        "label": "Feed Rate (mm/rev)",
-        "val": "0.1"
+        "label": "Feed Rate f (mm/rev)",
+        "val": "0.2"
       },
       {
-        "label": "Nose Radius (mm)",
-        "val": "0.4"
+        "label": "Tool Nose Radius r (mm)",
+        "val": "0.8"
       }
     ],
     "outputs": [
       {
-        "label": "Ra",
-        "val": "0.801875 um"
+        "label": "Theoretical Ra",
+        "val": "1.5625 um"
       },
       {
-        "label": "Rt",
-        "val": "6.250 um"
+        "label": "Parabolic Rt (f^2 / 8r)",
+        "val": "6.2500 um"
       },
       {
-        "label": "Rz",
-        "val": "5.000 um"
+        "label": "Exact Circular Cusp Height",
+        "val": "6.2746 um"
       }
     ]
   },
   "surface-hardness-converter": {
     "title": "Surface Hardness Converter (HV/HRC/HRB/HB)",
-    "description": "Convert between Vickers, Rockwell, Brinell, and Knoop hardness scales.",
-    "discipline": "Solid Mechanics, Fatigue & Pressure Vessel Analysis",
-    "standards": "ASME Boiler & Pressure Vessel Code (BPVC Section VIII Div. 1), EN 13906 (Cylindrical Helical Springs), ASTM E8 / ISO 6892-1, FKM Analytical Strength Guideline",
-    "cadContext": "Cross-validate analytical closed-form stress results against finite element analysis (FEA) mesh convergence studies, paying special attention to boundary constraint stiffness and local fillet singularities.",
-    "formula": "Approximate cross-conversion using standard tables",
+    "description": "Convert between Rockwell C/B (HRC/HRB), Brinell (HB), Vickers (HV), and equivalent steel tensile strength via piecewise linear table interpolation.",
+    "discipline": "Metallurgy & Material Testing",
+    "standards": "Steel Hardness versus Strength Lookup Table Interpolation",
+    "cadContext": "Cross-check heat-treatment hardness specifications across HB, HV, HRC, and HRB scales within verified steel table bounds.",
+    "formula": "Piecewise linear interpolation across 51 paired HB / HV / HRB / HRC / Rm steel reference rows",
     "inputs": [
       {
-        "label": "Hardness Value",
-        "val": "600"
+        "label": "Input Hardness Scale",
+        "val": "HRC"
       },
       {
-        "label": "Input Scale",
-        "val": "Vickers Hardness (HV)"
+        "label": "Hardness Value",
+        "val": "40.5"
       }
     ],
     "outputs": [
       {
-        "label": "Vickers HV",
-        "val": "600.00"
+        "label": "Vickers (HV)",
+        "val": "396.0"
       },
       {
-        "label": "Rockwell C",
-        "val": "52.600"
+        "label": "Brinell (HB)",
+        "val": "375.0"
       },
       {
-        "label": "Brinell HB",
-        "val": "545.00"
+        "label": "Rockwell C (HRC)",
+        "val": "40.5"
       },
       {
-        "label": "Tensile Strength",
-        "val": "1800.00 MPa"
+        "label": "Rockwell B (HRB)",
+        "val": "112.0"
+      },
+      {
+        "label": "Equivalent Tensile Strength (Rm)",
+        "val": "1265.0 MPa"
       }
     ]
   },

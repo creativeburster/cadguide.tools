@@ -2473,8 +2473,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'surface-finish-ra-calculator',
     title: 'Surface Roughness Ra Calculator',
-    description: 'Calculate surface roughness Ra from feed rate and nose radius for turning.',
-    detailDesc: 'Ra = f^2/(18*sqrt(3)*r) for turning',
+    description: 'Calculate theoretical turning roughness Rt and Ra from feed rate and tool nose radius.',
+    detailDesc: 'Rt = (f^2/(8*r))*1000 um; Ra = Rt/4 = (f^2/(32*r))*1000 um; h_exact = (r - sqrt(r^2 - (f/2)^2))*1000 um.',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
@@ -3111,8 +3111,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'surface-hardness-converter',
     title: 'Surface Hardness Converter (HV/HRC/HRB/HB)',
-    description: 'Convert between Vickers, Rockwell, Brinell, and Knoop hardness scales.',
-    detailDesc: 'Approximate cross-conversion using standard tables',
+    description: 'Convert between Vickers (HV), Rockwell C/B (HRC/HRB), Brinell (HB), and equivalent steel tensile strength via table interpolation.',
+    detailDesc: 'Piecewise linear interpolation across verified 51-row HB/HV/HRB/HRC/Rm steel lookup table',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
@@ -4376,14 +4376,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'sump-pump-sizing-calculator',
-    title: "Sump Pump Sizing & Discharge Calculator",
-    description: "Calculate sump pump capacity, pit dimensions, and discharge pipe size.",
-    detailDesc: "Q_pump = inflow*safety_factor(1.5-2). Pit volume = cycle_time*Q/cycles_per_hr. Discharge pipe 1.5-2.5 m/s. Head = static+friction. Includes float switch and backup pump.",
+    title: "Sump Pump Sizing & Hydraulic Power Calculator",
+    description: "Calculate sump water inflow from drainage area, total dynamic head (TDH), hydraulic power, and required shaft power.",
+    detailDesc: "Q_in = A*rate/60; Q_design = Q_in*SF; TDH = H_static + H_loss; P_hyd = 9.80665*Q*TDH; P_shaft = P_hyd/eta.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["sump pump sizing","sump pump capacity","basement drainage","stormwater pump","sump pit design","pump discharge pipe","drainage pump calculator","submersible pump","pump head calculation","dewatering pump"]
+    keywords: ["sump pump sizing","sump pump power","basement drainage","hydraulic power","tdh calculator","drainage pump calculator","submersible pump","dewatering pump"]
   },
   {
     slug: 'grease-trap-sizing-calculator',
@@ -4431,14 +4431,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'superelevation-calculator',
-    title: "Superelevation Calculator (AASHTO)",
-    description: "Calculate required superelevation rate for horizontal curves.",
-    detailDesc: "e+f = V^2/(127*R). Max e=0.04-0.12. Includes e distribution, tangent-to-curve transition, spiral curve length.",
+    title: "Superelevation Calculator",
+    description: "Calculate required curve superelevation rate, outer pavement elevation raise, and transition runoff length.",
+    detailDesc: "e+f = (V/3.6)^2/(9.80665*R); dH = W*max(0,e); L_r = dH/(Delta/100) with adjustable side friction, lane width, and relative edge slope.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["superelevation calculator","aashto superelevation","horizontal curve","side friction","curve banking","road superelevation","superelevation rate","spiral curve","geometric design","highway curve"]
+    keywords: ["superelevation calculator","horizontal curve","side friction","curve banking","road superelevation","superelevation rate","geometric design","highway curve"]
   },
   {
     slug: 'horizontal-curve-calculator',

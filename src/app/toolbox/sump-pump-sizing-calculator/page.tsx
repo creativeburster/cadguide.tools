@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import CalculatorClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Sump Pump Sizing & Discharge Calculator",
-  description: "Calculate sump pump capacity, pit dimensions, and discharge pipe size.",
+  title: 'Sump Pump Sizing & Hydraulic Power Calculator',
+  description: 'Calculate design sump inflow rate from drainage area, total dynamic head (TDH), hydraulic power, and required pump shaft kW.',
   path: '/toolbox/sump-pump-sizing-calculator',
 });
 
@@ -13,7 +13,7 @@ export default function CalculatorPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: "Sump Pump Sizing & Discharge Calculator", path: '/toolbox/sump-pump-sizing-calculator' },
+    { name: 'Sump Pump Sizing Calculator', path: '/toolbox/sump-pump-sizing-calculator' },
   ]);
 
   return (
@@ -26,13 +26,13 @@ export default function CalculatorPage() {
           </div>
           <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-orange-500/10 text-orange-400 border border-orange-500/20 mb-6 uppercase tracking-[0.15em]">
-              Engineering Calculator
+              Hydraulics Calculator
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Sump Pump Sizing & Discharge Calculator
+              Sump Pump Sizing &amp; Power Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate sump pump capacity, pit dimensions, and discharge pipe size.
+              Compute catchment inflow discharge, total dynamic head (TDH), hydraulic power, and shaft power from drainage area and head losses.
             </p>
           </div>
         </section>

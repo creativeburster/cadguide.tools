@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import CalculatorClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Superelevation Calculator (AASHTO)",
-  description: "Calculate required superelevation rate for horizontal curves.",
+  title: 'Superelevation Calculator',
+  description: 'Calculate required roadway curve superelevation rate, outer edge elevation raise, and transition runoff length from centripetal force equilibrium.',
   path: '/toolbox/superelevation-calculator',
 });
 
@@ -13,7 +13,7 @@ export default function CalculatorPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: "Superelevation Calculator (AASHTO)", path: '/toolbox/superelevation-calculator' },
+    { name: 'Superelevation Calculator', path: '/toolbox/superelevation-calculator' },
   ]);
 
   return (
@@ -26,13 +26,13 @@ export default function CalculatorPage() {
           </div>
           <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-orange-500/10 text-orange-400 border border-orange-500/20 mb-6 uppercase tracking-[0.15em]">
-              Engineering Calculator
+              Curve Equilibrium Calculator
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Superelevation Calculator (AASHTO)
+              Superelevation Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate required superelevation rate for horizontal curves.
+              Compute required cross-slope superelevation rate, outer pavement raise, and runoff transition length for horizontal curves.
             </p>
           </div>
         </section>
