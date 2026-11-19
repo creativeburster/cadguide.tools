@@ -2,34 +2,19 @@
 
 import { useState, useMemo } from 'react';
 import { RelatedTools } from '@/components/related-tools';
-import { Settings, Zap, Info, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { Settings, Zap, Info, CheckCircle2, AlertTriangle, Download, RotateCcw, ExternalLink } from 'lucide-react';
 
-interface CalculationOutput {
-  primary: { label: string; val: string; unit: string };
-  secondary: Array<{ label: string; val: string; unit: string }>;
-  status?: { pass: boolean; text: string };
+interface SsdResult {
+  valid: boolean;
+  errorMsg?: string;
+  vMs?: number;
+  dReact?: number;
+  dBrake?: number;
+  totalSsd?: number;
+  effDecel?: number;
 }
 
-const computeFn: (vals: string[]) => CalculationOutput = (vals) => {
-      const v = parseFloat(vals[0]) || 80;
-      const t = parseFloat(vals[1]) || 2.5;
-      const g = parseFloat(vals[2]) || 0;
-      const dReact = 0.278 * v * t;
-      const a = 3.4; // AASHTO deceleration m/s2
-      const dBrake = Math.pow(v, 2) / (254 * (a / 9.81 + g / 100));
-      const totalSsd = dReact + dBrake;
-      return {
-        primary: { label: 'Total Stopping Sight Distance (SSD)', val: totalSsd.toFixed(1), unit: 'm' },
-        secondary: [
-          { label: 'Perception-Reaction Distance (d_r)', val: dReact.toFixed(1), unit: 'm' },
-          { label: 'Physical Braking Distance (d_b)', val: dBrake.toFixed(1), unit: 'm' },
-          { label: 'Normalized Deceleration Decel Rate', val: '3.4 m/s²', unit: '' }
-        ],
-        status: { pass: true, text: 'AASHTO GREEN BOOK MANDATORY MINIMUM' }
-      };
-    };
-
-const DEFAULT_INPUTS = ["80","2.5","0"];
+const DEFAULT_INPUTS = ['80', '2.5', '3.4', '0'];
 
 export default function CalculatorClient() {
   const [inputs, setInputs] = useState<string[]>(DEFAULT_INPUTS);
@@ -40,150 +25,203 @@ export default function CalculatorClient() {
     setInputs(next);
   };
 
-  const result = useMemo(() => {
-    try {
-      return computeFn(inputs);
-    } catch {
-      return {
-        primary: { label: 'Calculation Error', val: '—', unit: '' },
-        secondary: [],
-        status: { pass: false, text: 'Invalid Input Values' }
-      };
+  const result: SsdResult = useMemo(() => {
+    const vStr = inputs[0].trim();
+    const tStr = inputs[1].trim();
+    const aStr = inputs[2].trim();
+    const gStr = inputs[3].trim();
+    if (!vStr || !tStr || !aStr || !gStr) {
+      return { valid: false, errorMsg: 'Enter all required parameters.' };
     }
+    const v = Number(vStr);
+    const t = Number(tStr);
+    const a = Number(aStr);
+    const g = Number(gStr);
+    if (!Number.isFinite(v) || !Number.isFinite(t) || !Number.isFinite(a) || !Number.isFinite(g)) {
+      return { valid: false, errorMsg: 'Inputs must be valid finite numbers.' };
+    }
+    if (v <= 0 || t < 0 || a <= 0) {
+      return { valid: false, errorMsg: 'Speed V and deceleration a must be > 0; reaction time t >= 0.' };
+    }
+    const effDecel = a + 9.80665 * (g / 100);
+    if (effDecel <= 0) {
+      return { valid: false, errorMsg: 'Effective deceleration (a + g*G/100) must stay > 0.' };
+    }
+    const vMs = v / 3.6;
+    const dReact = vMs * t;
+    const dBrake = (vMs * vMs) / (2 * effDecel);
+    const totalSsd = dReact + dBrake;
+    return { valid: true, vMs, dReact, dBrake, totalSsd, effDecel };
   }, [inputs]);
+
+  const handleExportCsv = () => {
+    if (!result.valid || result.totalSsd === undefined) return;
+    const rows = [
+      ['Parameter', 'Value', 'Unit'],
+      ['Design Speed V', inputs[0], 'km/h'],
+      ['Speed (m/s)', result.vMs!.toFixed(4), 'm/s'],
+      ['Reaction Time t', inputs[1], 's'],
+      ['Deceleration Rate a', inputs[2], 'm/s2'],
+      ['Longitudinal Grade G', inputs[3], '%'],
+      ['Effective Deceleration', result.effDecel!.toFixed(4), 'm/s2'],
+      ['Reaction Distance', result.dReact!.toFixed(4), 'm'],
+      ['Braking Distance', result.dBrake!.toFixed(4), 'm'],
+      ['Total Stopping Sight Distance (SSD)', result.totalSsd.toFixed(4), 'm'],
+    ];
+    const csv = rows.map((r) => r.join(',')).join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'stopping-sight-distance.csv';
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const fields = [
+    { idx: 0, id: 'ssd-speed', label: 'Vehicle Design Speed V (km/h)' },
+    { idx: 1, id: 'ssd-reaction', label: 'Perception-Reaction Time t (s)' },
+    { idx: 2, id: 'ssd-decel', label: 'Deceleration Rate a (m/s²)' },
+    { idx: 3, id: 'ssd-grade', label: 'Longitudinal Grade G (%)' },
+  ];
 
   return (
     <div className="space-y-8">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Left Column: Parameter Inputs */}
         <div className="lg:col-span-1 bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600">
               <Settings className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs & Parameters</h2>
-              <p className="text-xs text-slate-500 font-medium">Adjust values to recalculate</p>
+              <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs &amp; Parameters</h2>
+              <p className="text-xs text-slate-500 font-medium">Positive grade = uphill (+%)</p>
             </div>
           </div>
 
           <div className="space-y-4">
-          <div key="0">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Vehicle Design Speed V (km/h)</label>
-            <input
-              type="number"
-              step="5"
-              value={inputs[0]}
-              onChange={(e) => updateInput(0, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
-            />
-          </div>
-          <div key="1">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Brake Reaction Time t (seconds)</label>
-            <input
-              type="number"
-              step="0.1"
-              value={inputs[1]}
-              onChange={(e) => updateInput(1, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
-            />
-          </div>
-          <div key="2">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Roadway Longitudinal Grade G (%)</label>
-            <input
-              type="number"
-              step="1"
-              value={inputs[2]}
-              onChange={(e) => updateInput(2, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
-            />
-          </div>
+            {fields.map((f) => (
+              <div key={f.idx}>
+                <label htmlFor={f.id} className="text-xs font-black text-slate-500 uppercase tracking-wider block mb-2">
+                  {f.label}
+                </label>
+                <input
+                  id={f.id}
+                  data-testid={f.id}
+                  type="text"
+                  inputMode="decimal"
+                  value={inputs[f.idx]}
+                  onChange={(e) => updateInput(f.idx, e.target.value)}
+                  className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
+                />
+              </div>
+            ))}
           </div>
 
-          <button
-            onClick={() => setInputs(DEFAULT_INPUTS)}
-            className="w-full py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all cursor-pointer"
-          >
-            Reset Defaults
-          </button>
+          <div className="flex gap-3">
+            <button
+              type="button"
+              data-testid="ssd-reset-btn"
+              onClick={() => setInputs(DEFAULT_INPUTS)}
+              className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all cursor-pointer"
+            >
+              <RotateCcw className="w-4 h-4" />
+              Reset
+            </button>
+            <button
+              type="button"
+              data-testid="ssd-export-csv-btn"
+              onClick={handleExportCsv}
+              disabled={!result.valid}
+              className="flex-1 inline-flex items-center justify-center gap-1.5 py-3 rounded-xl text-sm font-black bg-slate-900 text-white hover:bg-slate-800 disabled:opacity-40 transition-all cursor-pointer"
+            >
+              <Download className="w-4 h-4" />
+              CSV
+            </button>
+          </div>
         </div>
 
-        {/* Right Column: Results & Engineering Metrics */}
         <div className="lg:col-span-2 space-y-6">
           <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between flex-wrap gap-3">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
                   <Zap className="w-5 h-5" />
                 </div>
                 <h2 className="text-lg font-black text-slate-900 tracking-tight">Calculated Outputs</h2>
               </div>
-              {result.status && (
-                <div className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-black tracking-wide uppercase border ${
-                  result.status.pass
-                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                    : 'bg-amber-50 text-amber-700 border-amber-200'
-                }`}>
-                  {result.status.pass ? (
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  ) : (
-                    <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
-                  )}
-                  <span>{result.status.text}</span>
-                </div>
-              )}
+              <div className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-black tracking-wide uppercase border ${
+                result.valid
+                  ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                  : 'bg-amber-50 text-amber-700 border-amber-200'
+              }`}>
+                {result.valid ? <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" /> : <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />}
+                <span>{result.valid ? 'KINEMATIC SOLUTION VALID' : result.errorMsg}</span>
+              </div>
             </div>
 
-            {/* Primary Result Banner */}
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50/40 rounded-2xl p-6 border border-blue-100">
               <div className="text-xs font-black text-blue-500 uppercase tracking-wider mb-2">
-                {result.primary.label}
+                Total Stopping Sight Distance (SSD)
               </div>
               <div className="flex items-baseline gap-2">
-                <span className="text-4xl sm:text-5xl font-black text-blue-900 tracking-tight">
-                  {result.primary.val}
+                <span data-testid="ssd-total" className="text-4xl sm:text-5xl font-black text-blue-900 tracking-tight">
+                  {result.valid ? result.totalSsd!.toFixed(2) : '—'}
                 </span>
-                {result.primary.unit && (
-                  <span className="text-lg font-bold text-blue-600">
-                    {result.primary.unit}
-                  </span>
-                )}
+                <span className="text-lg font-bold text-blue-600">m</span>
               </div>
             </div>
 
-            {/* Secondary Metrics Grid */}
-            {result.secondary && result.secondary.length > 0 && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                {result.secondary.map((metric, idx) => (
-                  <div key={idx} className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-                    <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1 line-clamp-1">
-                      {metric.label}
-                    </div>
-                    <div className="text-xl font-black text-slate-900">
-                      {metric.val}
-                      {metric.unit && <span className="text-xs font-medium text-slate-500 ml-1.5">{metric.unit}</span>}
-                    </div>
-                  </div>
-                ))}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+              <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Reaction Distance</div>
+                <div data-testid="ssd-react" className="text-xl font-black text-slate-900">
+                  {result.valid ? `${result.dReact!.toFixed(2)} m` : '—'}
+                </div>
               </div>
-            )}
+              <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Braking Distance</div>
+                <div data-testid="ssd-brake" className="text-xl font-black text-slate-900">
+                  {result.valid ? `${result.dBrake!.toFixed(2)} m` : '—'}
+                </div>
+              </div>
+              <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Speed (m/s)</div>
+                <div className="text-xl font-black text-slate-900">
+                  {result.valid ? `${result.vMs!.toFixed(2)} m/s` : '—'}
+                </div>
+              </div>
+              <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
+                <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Effective Decel</div>
+                <div className="text-xl font-black text-slate-900">
+                  {result.valid ? `${result.effDecel!.toFixed(2)} m/s²` : '—'}
+                </div>
+              </div>
+            </div>
           </div>
 
-          {/* Engineering Methodology & Formula Card */}
           <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-slate-600">
                 <Info className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base font-black text-slate-900 tracking-tight">Governing Engineering Formula & Standards</h3>
-                <p className="text-xs text-slate-500 font-medium">Standardized calculation procedure</p>
+                <h3 className="text-base font-black text-slate-900 tracking-tight">Governing Kinematics Formula</h3>
+                <p className="text-xs text-slate-500 font-medium">SI velocity v = V / 3.6, g = 9.80665 m/s²</p>
               </div>
             </div>
-            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-              <p className="text-xs sm:text-sm text-slate-700 font-mono font-medium leading-relaxed block break-words">
-                {"SSD = 0.278·V·t + V² / [254 · (a/9.81 ± G/100)] (AASHTO A Policy on Geometric Design of Highways)"}
+            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 space-y-2">
+              <p className="text-xs sm:text-sm text-slate-700 font-mono font-medium leading-relaxed break-words">
+                SSD = v·t + v² / [2·(a + g·G/100)]
               </p>
+              <a
+                href="https://en.wikipedia.org/wiki/Stopping_sight_distance"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-bold text-blue-700 hover:underline"
+              >
+                Stopping Sight Distance Reference (2.5 s &amp; 3.4 m/s² assumption context) <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
         </div>

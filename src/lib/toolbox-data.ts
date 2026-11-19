@@ -4409,14 +4409,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'stopping-sight-distance-calculator',
-    title: "Stopping Sight Distance Calculator (AASHTO)",
-    description: "Calculate stopping sight distance for highway design per AASHTO Green Book.",
-    detailDesc: "SSD = 0.278*V*t + V^2/(254*(f+G)). V=speed km/h, t=2.5s, f=friction, G=grade. Includes decision and intersection sight distance comparisons.",
+    title: "Stopping Sight Distance Calculator",
+    description: "Calculate kinematic perception-reaction distance, braking distance, and total stopping sight distance across roadway grades.",
+    detailDesc: "SSD = (V/3.6)*t + (V/3.6)^2/(2*(a+9.80665*G/100)) with adjustable speed, reaction time, deceleration rate, and longitudinal grade.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["stopping sight distance","aashto ssd","sight distance calculator","highway design","reaction distance","braking distance","road safety","aashto green book","geometric design","traffic safety"]
+    keywords: ["stopping sight distance","ssd calculator","sight distance calculator","highway design","reaction distance","braking distance","road safety","geometric design","traffic safety"]
   },
   {
     slug: 'vertical-curve-calculator',
@@ -4498,13 +4498,13 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'stormwater-detention-calculator',
     title: "Stormwater Detention Volume Calculator (Rational Method)",
-    description: "Calculate required stormwater detention pond volume using modified rational method.",
-    detailDesc: "V = 0.5*(Q_in-Q_out)*t_d. Q_in = C*i*A. Q_out = C*i_allowable*A. Includes multi-stage outlet, orifice sizing, SCS TR-55 option.",
+    description: "Calculate required stormwater detention storage volume using pre- vs post-development rational runoff balance.",
+    detailDesc: "Q = C*i*A/360 (m3/s); V_det = k_s*(Q_post - Q_pre)*t*60 (m3) with adjustable hydrograph shape factor and runoff coefficient validation.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["stormwater detention","detention pond volume","rational method","stormwater management","detention basin","modified rational","scs tr-55","runoff calculation","drainage design","peak flow attenuation"]
+    keywords: ["stormwater detention","detention pond volume","rational method","stormwater management","detention basin","runoff calculation","drainage design","peak flow attenuation"]
   },
   {
     slug: 'sedimentation-tank-calculator',

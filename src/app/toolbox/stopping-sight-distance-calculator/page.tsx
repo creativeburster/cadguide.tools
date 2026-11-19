@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import CalculatorClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Stopping Sight Distance Calculator (AASHTO)",
-  description: "Calculate stopping sight distance for highway design per AASHTO Green Book.",
+  title: 'Stopping Sight Distance Calculator',
+  description: 'Calculate kinematic perception-reaction distance, braking distance, and total stopping sight distance with adjustable speed, reaction time, deceleration rate, and roadway grade.',
   path: '/toolbox/stopping-sight-distance-calculator',
 });
 
@@ -13,7 +13,7 @@ export default function CalculatorPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: "Stopping Sight Distance Calculator (AASHTO)", path: '/toolbox/stopping-sight-distance-calculator' },
+    { name: 'Stopping Sight Distance Calculator', path: '/toolbox/stopping-sight-distance-calculator' },
   ]);
 
   return (
@@ -26,13 +26,13 @@ export default function CalculatorPage() {
           </div>
           <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-orange-500/10 text-orange-400 border border-orange-500/20 mb-6 uppercase tracking-[0.15em]">
-              Engineering Calculator
+              Roadway Kinematics Calculator
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Stopping Sight Distance Calculator (AASHTO)
+              Stopping Sight Distance Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate stopping sight distance for highway design per AASHTO Green Book.
+              Compute perception-reaction distance, braking distance on longitudinal grades, and total stopping sight distance.
             </p>
           </div>
         </section>

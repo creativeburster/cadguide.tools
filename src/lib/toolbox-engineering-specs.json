@@ -13239,142 +13239,158 @@
     ]
   },
   "step-file-header-parser": {
-    "title": "STEP File Header Parser",
-    "description": "Drag and drop STEP (.stp/.step) files to extract header metadata: author, organization, CAD system, AP protocol, and units. 100% client-side.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "ISO-10303-21; HEADER; FILE_DESCRIPTION / FILE_NAME / FILE_SCHEMA ((AP203 / AP214 / AP242)) — STEP Physical File Structure",
+    "title": "STEP File Header Parser & Metadata Inspector",
+    "description": "Inspect STEP (.stp/.step) HEADER metadata fields including FILE_DESCRIPTION, FILE_NAME, FILE_SCHEMA, and DATA section entity count and length unit in your browser.",
+    "discipline": "CAD Data Exchange & File Inspection",
+    "standards": "ISO 10303-21 (STEP Physical File Encoding Structure)",
+    "cadContext": "Inspect HEADER metadata (FILE_DESCRIPTION, FILE_NAME, FILE_SCHEMA) and length unit definitions locally before archiving or transferring STEP assemblies.",
+    "formula": "ISO-10303-21; HEADER; FILE_DESCRIPTION(...); FILE_NAME(...); FILE_SCHEMA(...); ENDSEC;",
     "inputs": [],
     "outputs": []
   },
   "stl-mesh-checker": {
-    "title": "STL Mesh Inspector",
-    "description": "Drag and drop STL files to check triangle count, bounding box, volume, surface area, and mesh integrity. Fully client-side, no upload required.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Euler-Poincaré Characteristic: V - E + F = 2(1 - g) • Watertight Manifold Condition: Every Edge Shared by Exactly 2 Triangles",
+    "title": "STL Mesh Inspector & Watertightness Checker",
+    "description": "Inspect ASCII and Binary STL meshes locally for triangle count, bounding box, signed volume, surface area, open edges, and manifold watertightness.",
+    "discipline": "Additive Manufacturing & Surface Mesh Geometry",
+    "standards": "ASCII & Binary STL Format Specification",
+    "cadContext": "Verify signed tetrahedral volume, bounding box dimensions, and that every mesh edge is shared by exactly two triangles before slicing or 3D printing.",
+    "formula": "V = |(1/6) Sum(v1 . (v2 x v3))| ; A = (1/2) Sum(|(v2 - v1) x (v3 - v1)|)",
     "inputs": [],
     "outputs": []
   },
   "stopping-sight-distance-calculator": {
-    "title": "Stopping Sight Distance Calculator (AASHTO)",
-    "description": "Calculate stopping sight distance for highway design per AASHTO Green Book.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "SSD = 0.278·V·t + V² / [254 · (a/9.81 ± G/100)] (AASHTO A Policy on Geometric Design of Highways)",
+    "title": "Stopping Sight Distance Calculator",
+    "description": "Calculate perception-reaction distance, braking distance on longitudinal grades, and total stopping sight distance.",
+    "discipline": "Transportation & Roadway Geometric Kinematics",
+    "standards": "Kinematic Braking & Perception-Reaction Formulation",
+    "cadContext": "Evaluate sight-distance envelopes along horizontal and vertical roadway alignments using SI velocity conversion (v = V / 3.6) and user-specified deceleration.",
+    "formula": "SSD = (V/3.6)*t + (V/3.6)^2 / [2 * (a + 9.80665 * G/100)]",
     "inputs": [
       {
         "label": "Vehicle Design Speed V (km/h)",
         "val": "80"
       },
       {
-        "label": "Brake Reaction Time t (seconds)",
+        "label": "Perception-Reaction Time t (s)",
         "val": "2.5"
       },
       {
-        "label": "Roadway Longitudinal Grade G (%)",
+        "label": "Deceleration Rate a (m/s^2)",
+        "val": "3.4"
+      },
+      {
+        "label": "Longitudinal Grade G (%)",
         "val": "0"
       }
     ],
     "outputs": [
       {
         "label": "Total Stopping Sight Distance (SSD)",
-        "val": "128.3 m"
+        "val": "128.18 m"
       },
       {
-        "label": "Perception-Reaction Distance (d_r)",
-        "val": "55.6 m"
+        "label": "Reaction Distance",
+        "val": "55.56 m"
       },
       {
-        "label": "Physical Braking Distance (d_b)",
-        "val": "72.7 m"
+        "label": "Braking Distance",
+        "val": "72.62 m"
       },
       {
-        "label": "Normalized Deceleration Decel Rate",
-        "val": "3.4 m/s²"
+        "label": "Effective Deceleration",
+        "val": "3.40 m/s^2"
       }
     ]
   },
   "stormwater-detention-calculator": {
     "title": "Stormwater Detention Volume Calculator (Rational Method)",
-    "description": "Calculate required stormwater detention pond volume using modified rational method.",
-    "discipline": "Environmental Process, Hydrology & Open-Channel Hydraulics",
-    "standards": "WEF Manual of Practice No. 8 (MOP 8), Metcalf & Eddy Wastewater Engineering, ASCE/EWRI Urban Drainage Guidelines, International Plumbing Code (IPC)",
-    "cadContext": "Check hydraulic grade line (HGL), invert elevations, freeboard clearances, and peak diurnal flow peaking factors across all connected P&ID and civil site utility profiles.",
-    "formula": "V_detention = (Q_post - Q_pre) × t_d × 0.9 • Q = C·i·A / 360 (EPA SWMM / Rational Modified Hydrograph)",
+    "description": "Calculate required stormwater detention storage volume using pre/post rational runoff balance with an adjustable hydrograph shape factor.",
+    "discipline": "Civil Site Hydrology & Drainage",
+    "standards": "SI Rational Method (Q = C * i * A / 360)",
+    "cadContext": "Estimate site detention storage requirements before sizing basin geometry, weir/orifice controls, and storm sewer profiles in civil grading models.",
+    "formula": "Q = C * i * A / 360 (m3/s) ; V_det = k_s * (Q_post - Q_pre) * t * 60 (m3)",
     "inputs": [
       {
         "label": "Tributary Site Area A (hectares)",
-        "val": "3.5"
+        "val": "2.5"
       },
       {
-        "label": "Pre-Development Runoff Coeff C_pre",
-        "val": "0.35"
+        "label": "Pre-Development Coeff C_pre",
+        "val": "0.25"
       },
       {
-        "label": "Post-Development Runoff Coeff C_post",
-        "val": "0.80"
+        "label": "Post-Development Coeff C_post",
+        "val": "0.75"
       },
       {
-        "label": "10-Year Design Rain Intensity i (mm/h)",
-        "val": "65"
+        "label": "Design Rainfall Intensity i (mm/h)",
+        "val": "60"
       },
       {
-        "label": "Critical Storm Duration (minutes)",
-        "val": "45"
+        "label": "Storm Duration t (minutes)",
+        "val": "30"
+      },
+      {
+        "label": "Hydrograph Shape Factor k_s",
+        "val": "1.0"
       }
     ],
     "outputs": [
       {
-        "label": "Required Active Detention Storage Basin",
-        "val": "691 m³"
+        "label": "Required Detention Storage Volume",
+        "val": "375.00 m3"
       },
       {
-        "label": "Pre-Development Peak Discharge",
-        "val": "221.2 L/s"
+        "label": "Pre-Dev Peak (Q_pre)",
+        "val": "0.1042 m3/s"
       },
       {
-        "label": "Post-Development Undetained Peak",
-        "val": "505.6 L/s"
+        "label": "Post-Dev Peak (Q_post)",
+        "val": "0.3125 m3/s"
       },
       {
-        "label": "Mandated Flow Attenuation Delta",
-        "val": "284.4 L/s"
+        "label": "Delta Flow (dQ)",
+        "val": "0.2083 m3/s"
       }
     ]
   },
   "stormwater-runoff-calculator": {
     "title": "Stormwater Runoff Calculator (Rational Method)",
-    "description": "Calculate peak stormwater runoff using the rational method Q = C*i*A.",
-    "discipline": "Environmental Process, Hydrology & Open-Channel Hydraulics",
-    "standards": "WEF Manual of Practice No. 8 (MOP 8), Metcalf & Eddy Wastewater Engineering, ASCE/EWRI Urban Drainage Guidelines, International Plumbing Code (IPC)",
-    "cadContext": "Check hydraulic grade line (HGL), invert elevations, freeboard clearances, and peak diurnal flow peaking factors across all connected P&ID and civil site utility profiles.",
-    "formula": "Q = C * i * A / 360",
+    "description": "Calculate peak stormwater runoff rate and total storm runoff volume using Q = C * i * A / 360.",
+    "discipline": "Civil Site Hydrology & Drainage",
+    "standards": "SI Rational Method (Q = C * i * A / 360)",
+    "cadContext": "Size catch basins, culverts, and site drainage swales in civil CAD layouts using SI rational discharge and storm duration volume.",
+    "formula": "Q = C * i * A / 360 (m3/s) ; V = Q * t * 60 (m3)",
     "inputs": [
       {
-        "label": "Runoff Coeff C",
-        "val": "0.6"
+        "label": "Runoff Coefficient C",
+        "val": "0.65"
       },
       {
-        "label": "Rainfall Intensity (mm/h)",
+        "label": "Rainfall Intensity i (mm/h)",
         "val": "50"
       },
       {
-        "label": "Catchment Area (ha)",
+        "label": "Catchment Area A (hectares)",
         "val": "2"
+      },
+      {
+        "label": "Storm Duration t (minutes)",
+        "val": "60"
       }
     ],
     "outputs": [
       {
-        "label": "Peak Runoff",
-        "val": "0.166667 m3/s"
+        "label": "Peak Runoff (m3/s)",
+        "val": "0.1806 m3/s"
       },
       {
-        "label": "Runoff Volume 1h",
-        "val": "600.00 m3"
+        "label": "Peak Runoff (L/s)",
+        "val": "180.56 L/s"
+      },
+      {
+        "label": "Total Volume (m3)",
+        "val": "650.00 m3"
       }
     ]
   },
