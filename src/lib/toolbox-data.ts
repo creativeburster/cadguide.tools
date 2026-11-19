@@ -2286,8 +2286,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'transformer-calculator',
     title: 'Transformer Sizing Calculator',
-    description: 'Calculate transformer kVA rating, primary/secondary current, and efficiency.',
-    detailDesc: 'S = V*I*sqrt(3)/1000 for 3-phase',
+    description: 'Calculate transformer kVA rating, rated and load currents, turns ratio, and load-dependent efficiency.',
+    detailDesc: 'I_rated = S*1000/(factor*V), P_out = x*S*PF, P_loss = P0 + x^2*Pcu, eta = P_out/(P_out+P_loss)*100%.',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
@@ -3839,7 +3839,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     slug: 'torque-unit-converter',
     title: 'Torque Unit Converter',
     description: 'Convert between Nm, kNm, ft-lbf, in-lbf, kgf-m torque units. Free online engineering unit converter.',
-    detailDesc: '1 ft-lbf = 1.356 Nm',
+    detailDesc: '1 lbf·ft = 1.355818 N·m, 1 lbf·in = 0.112985 N·m, 1 kgf·m = 9.80665 N·m',
     category: 'converter',
     status: 'released',
     releasedDate: '2026-07-16',
@@ -4453,14 +4453,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'traffic-flow-calculator',
-    title: "Traffic Flow & Capacity Calculator (HCM)",
-    description: "Calculate traffic flow density, speed-flow relationship, and level of service per HCM.",
-    detailDesc: "q = k*v. FFS = BFFS - f_LW - f_R - f_FW. Capacity = 2200+10*(FFS-50) vphpl. LOS from density (A:<7, B:7-11, C:11-16, D:16-22, E:22-28 pc/km/ln).",
+    title: "Traffic Flow & Lane Capacity Calculator",
+    description: "Calculate equivalent passenger-car lane flow rate, traffic density, and volume-to-capacity ratio with user-adjustable heavy vehicle and capacity parameters.",
+    detailDesc: "v_p = V / (PHF * N * f_HV), k = v_p / FFS, v/c = v_p / c. All adjustment factors (PHF, f_HV, reference capacity) are transparent user-editable inputs.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["traffic flow calculator","hcm capacity","level of service","traffic density","speed flow relationship","highway capacity manual","free flow speed","traffic volume","road capacity","los calculation"]
+    keywords: ["traffic flow calculator","lane capacity","level of service","traffic density","speed flow relationship","free flow speed","traffic volume","road capacity","volume to capacity"]
   },
   {
     slug: 'roundabout-capacity-calculator',

@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import CalculatorClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Traffic Flow & Capacity Calculator (HCM)",
-  description: "Calculate traffic flow density, speed-flow relationship, and level of service per HCM.",
+  title: 'Traffic Flow & Lane Capacity Calculator',
+  description: 'Calculate equivalent passenger-car lane flow rate, traffic density, and volume-to-capacity ratio from directional volume, PHF, lanes, and user-adjustable heavy vehicle factors.',
   path: '/toolbox/traffic-flow-calculator',
 });
 
@@ -13,7 +13,7 @@ export default function CalculatorPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: "Traffic Flow & Capacity Calculator (HCM)", path: '/toolbox/traffic-flow-calculator' },
+    { name: 'Traffic Flow & Lane Capacity Calculator', path: '/toolbox/traffic-flow-calculator' },
   ]);
 
   return (
@@ -26,13 +26,13 @@ export default function CalculatorPage() {
           </div>
           <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-orange-500/10 text-orange-400 border border-orange-500/20 mb-6 uppercase tracking-[0.15em]">
-              Engineering Calculator
+              Transportation Flow Calculator
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Traffic Flow & Capacity Calculator (HCM)
+              Traffic Flow &amp; Lane Capacity Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate traffic flow density, speed-flow relationship, and level of service per HCM.
+              Calculate adjusted per-lane flow rate, traffic density, and volume-to-capacity ratio using transparent flow-density fundamentals.
             </p>
           </div>
         </section>

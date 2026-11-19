@@ -14248,170 +14248,203 @@
   },
   "torque-unit-converter": {
     "title": "Torque Unit Converter",
-    "description": "Convert between Nm, kNm, ft-lbf, in-lbf, kgf-m torque units.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "1 ft-lbf = 1.356 Nm",
+    "description": "Convert between N·m, kN·m, lbf·ft, lbf·in, and kgf·m torque units using exact SI and pound-force conversion definitions.",
+    "discipline": "Engineering Metrology & Mechanical Unit Conversion",
+    "standards": "Exact SI and Imperial mechanical conversion definitions (1 lbf·ft = 1.355818 N·m, 1 kgf·m = 9.80665 N·m).",
+    "cadContext": "Keep fastener torque callouts consistent between metric (N·m) and imperial (lbf·ft, lbf·in) assembly drawings and BOM notes.",
+    "formula": "1 lbf·ft = 1.355818 N·m • 1 lbf·in = 0.112985 N·m • 1 kgf·m = 9.80665 N·m • 1 kN·m = 1000 N·m",
     "inputs": [
       {
         "label": "Value",
         "val": "100"
+      },
+      {
+        "label": "From / To Unit",
+        "val": "N·m -> lbf·ft"
       }
     ],
     "outputs": [
       {
-        "label": "Result",
-        "val": "73.746"
+        "label": "Converted Torque",
+        "val": "73.7562 lbf·ft"
+      },
+      {
+        "label": "Kilonewton-meter (kN·m)",
+        "val": "0.100000 kN·m"
+      },
+      {
+        "label": "Pound-force inch (lbf·in)",
+        "val": "885.0746 lbf·in"
+      },
+      {
+        "label": "Kilogram-force meter (kgf·m)",
+        "val": "10.1972 kgf·m"
       }
     ]
   },
   "torsion-bar-calculator": {
     "title": "Torsion Bar Spring Calculator",
-    "description": "Calculate torsion bar spring rate, angle of twist, and shear stress.",
-    "discipline": "Machine Elements & Rotational Dynamics",
-    "standards": "ASME B106.1M (Design of Transmission Shafting), DIN 6885 / ISO 773 (Parallel Keys & Keyways), ISO 1940-1 (Balance Quality of Rigid Rotors)",
-    "cadContext": "Check fillet radii at shaft shoulders and keyway root corners in your 3D CAD model to mitigate geometric stress concentration factors (Kt) under combined bending and torsion.",
-    "formula": "theta=TL/(GJ), tau=T*r/J, J=pi*d^4/32",
+    "description": "Calculate polar moment of inertia, maximum shear stress, twist angle, and torsional spring rate for solid or hollow circular shafts.",
+    "discipline": "Solid Mechanics & Circular Shaft Torsion",
+    "standards": "Classical elastic torsion equations for circular cross-sections (Engineering ToolBox: Torsion of Circular Shafts).",
+    "cadContext": "Check shaft shoulder fillet transitions and keyway geometry in 3D CAD models to account for local stress concentration above nominal shaft τ_max.",
+    "formula": "J = π·(D⁴ − d⁴) / 32 • τ_max = T·(D/2) / J • θ = T·L / (G·J) • k = T / θ_deg",
     "inputs": [
       {
-        "label": "Torque (Nm)",
-        "val": "500"
+        "label": "Torque T (N·m)",
+        "val": "1000"
       },
       {
-        "label": "Length (mm)",
-        "val": "800"
+        "label": "Outer Dia D / Inner Dia d (mm)",
+        "val": "50 / 0"
       },
       {
-        "label": "Diameter (mm)",
-        "val": "20"
+        "label": "Length L (mm)",
+        "val": "1000"
       },
       {
-        "label": "Shear Mod G (GPa)",
-        "val": "79.3"
+        "label": "Shear Modulus G (GPa)",
+        "val": "79"
       }
     ],
     "outputs": [
       {
-        "label": "Twist Angle",
-        "val": "18.399 deg"
+        "label": "Max Shear Stress (τ_max)",
+        "val": "40.7437 MPa"
       },
       {
-        "label": "Shear Stress",
-        "val": "318.31 MPa"
+        "label": "Angle of Twist (θ)",
+        "val": "1.1820 deg (0.020630 rad)"
       },
       {
-        "label": "Spring Rate",
-        "val": "27.176 Nm/deg"
+        "label": "Polar Moment J",
+        "val": "613592.3 mm⁴"
+      },
+      {
+        "label": "Torsional Spring Rate",
+        "val": "846.027 N·m/deg"
       }
     ]
   },
   "traffic-flow-calculator": {
-    "title": "Traffic Flow & Capacity Calculator (HCM)",
-    "description": "Calculate traffic flow density, speed-flow relationship, and level of service per HCM.",
-    "discipline": "Geotechnical, Foundation & Transportation Civil Engineering",
-    "standards": "Eurocode 7 (EN 1997-1 Geotechnical Design), FHWA Geotechnical Engineering Circulars, ASTM D1557 / D2487, AASHTO Green Book (Geometric Design of Highways)",
-    "cadContext": "Reconcile geotechnical borehole water table elevations, soil stratum boundaries, and digital terrain model (DTM) Tin surfaces in Civil 3D or MicroStation before finalizing grading and foundation profiles.",
-    "formula": "v_p = V / (PHF · N · f_HV) • k = v_p / FFS (Highway Capacity Manual HCM 6th Edition)",
+    "title": "Traffic Flow & Lane Capacity Calculator",
+    "description": "Calculate equivalent passenger-car lane flow rate, traffic density, and volume-to-capacity ratio using user-editable adjustment factors.",
+    "discipline": "Transportation Flow-Density Fundamentals",
+    "standards": "Macroscopic flow-density identity v_p = k · FFS and user-editable peak-hour, heavy-vehicle, and lane-capacity parameters.",
+    "cadContext": "Use lane-group geometry and directional lane counts from civil corridor alignments together with site traffic survey counts.",
+    "formula": "v_p = V / (PHF · N · f_HV) • k = v_p / FFS • v/c = v_p / c",
     "inputs": [
       {
-        "label": "Hourly Directional Volume V (veh/h)",
+        "label": "Directional Volume V (veh/h)",
         "val": "3200"
       },
       {
-        "label": "Peak Hour Factor (PHF)",
-        "val": "0.92"
-      },
-      {
-        "label": "Number of Travel Lanes (N)",
-        "val": "2"
+        "label": "PHF / Lanes N",
+        "val": "0.92 / 2"
       },
       {
         "label": "Free-Flow Speed FFS (km/h)",
         "val": "100"
+      },
+      {
+        "label": "Heavy Vehicle f_HV / Ref Cap c",
+        "val": "0.95 / 2200 pc/h/ln"
       }
     ],
     "outputs": [
       {
-        "label": "Highway Level of Service (LOS)",
-        "val": "LOS D (High Density 16-22)"
-      },
-      {
-        "label": "Flow Rate per Lane (v_p)",
-        "val": "1831 pc/h/ln"
+        "label": "Per-Lane Flow Rate (v_p)",
+        "val": "1830.7 pc/h/ln"
       },
       {
         "label": "Traffic Density (k)",
-        "val": "18.3 pc/km/ln"
+        "val": "18.31 pc/km/ln"
       },
       {
-        "label": "Max Nominal Lane Capacity",
-        "val": "2200 pc/h/ln"
+        "label": "Volume-to-Capacity (v/c)",
+        "val": "0.8321"
       }
     ]
   },
   "transformer-calculator": {
     "title": "Transformer Sizing Calculator",
-    "description": "Calculate transformer kVA rating, primary/secondary current, and efficiency.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "S = V*I*sqrt(3)/1000 for 3-phase",
+    "description": "Calculate single-phase or three-phase transformer rated/load currents, turns ratio, losses, and load-dependent efficiency.",
+    "discipline": "Electrical Power Distribution & Transformer Circuits",
+    "standards": "Balanced AC transformer apparent power and core/copper loss efficiency equations (Engineering ToolBox: Three-Phase Electrical Systems).",
+    "cadContext": "Document transformer kVA rating, voltage ratio, core/winding losses, and rated terminal currents in electrical schematics and equipment schedules.",
+    "formula": "I_rated = S·1000 / (k·V) • P_out = x·S·PF • P_loss = P₀ + x²·P_cu • η = P_out / (P_out + P_loss)",
     "inputs": [
       {
-        "label": "Primary Voltage (V)",
-        "val": "11000"
+        "label": "Phase / Voltages V1 / V2",
+        "val": "3-Phase / 11000 V / 400 V"
       },
       {
-        "label": "Secondary Voltage (V)",
-        "val": "400"
-      },
-      {
-        "label": "Load kVA",
+        "label": "Rated Power S (kVA)",
         "val": "250"
       },
       {
-        "label": "Phase",
-        "val": "3-Phase Transformer"
+        "label": "Load (%) / Power Factor",
+        "val": "80% / 0.85"
+      },
+      {
+        "label": "No-Load P0 / Full-Load Pcu",
+        "val": "0.5 kW / 3.0 kW"
       }
     ],
     "outputs": [
       {
-        "label": "Primary Current",
+        "label": "Rated Primary Current (I1)",
         "val": "13.122 A"
       },
       {
-        "label": "Secondary Current",
+        "label": "Rated Secondary Current (I2)",
         "val": "360.84 A"
       },
       {
-        "label": "Efficiency at 80%",
-        "val": "98.500 %"
+        "label": "Efficiency at 80% Load",
+        "val": "98.5965%"
+      },
+      {
+        "label": "Active Output / Total Loss",
+        "val": "170.00 kW / 2.420 kW"
       }
     ]
   },
   "true-position-calculator": {
     "title": "True Position Calculator",
-    "description": "Calculate true position deviation and bonus tolerance for ASME Y14.5 position tolerances. Supports MMC and LMC material condition modifiers.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "True Position = 2 × √(Δx² + Δy²). Bonus tolerance (MMC) = Actual Size − MMC Size. As the feature departs from MMC, additional position tolerance is allowed.",
+    "description": "Calculate true position cylindrical zone deviation and MMC/LMC bonus tolerance for internal (hole) and external (pin) features.",
+    "discipline": "Geometric Dimensioning & Tolerancing (GD&T)",
+    "standards": "ASME Y14.5 Dimensioning and Tolerancing position and MMC/LMC bonus concepts (Wikipedia: Geometric dimensioning and tolerancing).",
+    "cadContext": "Verify feature type (internal hole vs. external pin) so bonus tolerance is computed away from the actual Maximum or Least Material Condition boundary.",
+    "formula": "TP = 2·√(Δx² + Δy²) • Hole MMC Bonus = max(0, Actual − MMC) • Pin MMC Bonus = max(0, MMC − Actual)",
     "inputs": [
       {
-        "label": "Position Tolerance Ø (mm)",
-        "val": "0.5"
+        "label": "Feature Type / Pos Tol Ø",
+        "val": "Internal (Hole) / 0.5 mm"
       },
       {
-        "label": "X Deviation (mm)",
-        "val": "0.15"
+        "label": "Measured Δx / Δy (mm)",
+        "val": "0.15 / 0.10"
       },
       {
-        "label": "Y Deviation (mm)",
-        "val": "0.1"
+        "label": "Bonus Tolerance",
+        "val": "Disabled (0.000 mm)"
       }
     ],
-    "outputs": []
+    "outputs": [
+      {
+        "label": "True Position Deviation",
+        "val": "0.3606 mm Ø"
+      },
+      {
+        "label": "Total Allowance",
+        "val": "Ø0.500 mm"
+      },
+      {
+        "label": "Tolerance Utilization",
+        "val": "72.1% (PASS)"
+      }
+    ]
   },
   "turning-speeds-feeds-calculator": {
     "title": "Turning Speeds & Feeds Calculator",
