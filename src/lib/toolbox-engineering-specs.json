@@ -14028,70 +14028,78 @@
   },
   "thread-milling-calculator": {
     "title": "Thread Milling Calculator",
-    "description": "Calculate thread milling feed rate, step-over, and cycle time from thread specs.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "f_center = f_periphery · (D - d_c) / D • Helical Pass Time = π·(D - d_c) / f_center",
+    "description": "Calculate CNC spindle speed, periphery and centerline helical feed rates, and 1-pitch cycle time for internal or external thread milling.",
+    "discipline": "CNC Machining & Helical Thread Milling",
+    "standards": "General helical CNC interpolation kinematics and 60-degree pitch thread geometry (Wikipedia: ISO metric screw thread); no proprietary toolmaker catalog coefficients assumed.",
+    "cadContext": "Verify cutter major diameter remains strictly smaller than internal thread nominal diameter (dc < D) to prevent radial collision and ensure CNC controller arc-center feed compensation.",
+    "formula": "RPM = 1000·Vc / (π·dc) • f_periphery = RPM·z·fz • f_center = f_periphery·(D ∓ dc)/D • t_pass = π·|D ∓ dc| / f_center × 60",
     "inputs": [
       {
-        "label": "Thread Dia (mm)",
-        "val": "20"
+        "label": "Thread Type",
+        "val": "Internal (Hole)"
       },
       {
-        "label": "Pitch (mm)",
-        "val": "2.5"
+        "label": "Nominal Thread Dia D (mm)",
+        "val": "16"
       },
       {
-        "label": "Cutter Dia (mm)",
-        "val": "12"
+        "label": "Pitch P (mm)",
+        "val": "2"
       },
       {
-        "label": "Spindle RPM",
-        "val": "3000"
+        "label": "Cutter Dia dc (mm)",
+        "val": "10"
       },
       {
-        "label": "Flutes",
-        "val": "3"
+        "label": "Cutting Speed Vc (m/min)",
+        "val": "100"
+      },
+      {
+        "label": "Flutes z / Chip Load fz",
+        "val": "3 / 0.05 mm/tooth"
       }
     ],
     "outputs": [
       {
-        "label": "CNC Center Feed Rate",
-        "val": "180.00 mm/min"
+        "label": "Spindle Speed",
+        "val": "3183.1 RPM"
       },
       {
-        "label": "Cycle Time (1 Pass)",
-        "val": "8.378 s"
+        "label": "Periphery Feed Rate",
+        "val": "477.46 mm/min"
       },
       {
-        "label": "Cutting Speed (Vc)",
-        "val": "113.10 m/min"
+        "label": "CNC Centerline Feed Rate",
+        "val": "179.05 mm/min"
       },
       {
-        "label": "Axial Pitch per Revolution",
-        "val": "2.5 mm/rev"
+        "label": "Helical Pass Time",
+        "val": "6.317 s"
       }
     ]
   },
   "three-phase-power-calculator": {
     "title": "Three-Phase Power Calculator",
-    "description": "Calculate three-phase electrical power: real power (kW), apparent power (kVA), reactive power (kVAR), power factor, line current, and motor current.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "{'I = P×1000 / (√3 × V × PF). kVA = kW / PF. kVAR = kVA × sin(φ). Motor current = line current / efficiency. For 3-phase 400V at PF=0.85, 15kW draws ~25.5A.'}",
+    "description": "Calculate balanced three-phase electrical input power (kW), apparent power (kVA), reactive power (kVAR), line current (A), and shaft output power.",
+    "discipline": "Electrical Power Systems & Three-Phase AC Circuits",
+    "standards": "Fundamental balanced three-phase AC power equations P = √3·V_LL·I_L·PF (Engineering ToolBox: Three-Phase Electrical Systems).",
+    "cadContext": "Distinguish between electrical real power input drawn at the motor terminals (P_in) and shaft mechanical output power (P_out = P_in × η) when sizing feeders and panels.",
+    "formula": "P_in = √3·V_LL·I_L·PF / 1000 • S = √3·V_LL·I_L / 1000 • Q = √(S² − P_in²) • P_out = P_in·(η / 100)",
     "inputs": [
       {
-        "label": "Solve For Power → Amps Amps → Power Line Voltage (V)",
+        "label": "Solve Mode",
+        "val": "Amps -> Power"
+      },
+      {
+        "label": "Line Voltage V_LL (V)",
         "val": "400"
       },
       {
-        "label": "Real Power (kW)",
-        "val": "15"
+        "label": "Line Current I_L (A)",
+        "val": "25"
       },
       {
-        "label": "Power Factor",
+        "label": "Power Factor (PF)",
         "val": "0.85"
       },
       {
@@ -14101,42 +14109,42 @@
     ],
     "outputs": [
       {
-        "label": "Real Power",
-        "val": "15.00 kW"
+        "label": "Electrical Input Power (P_in)",
+        "val": "14.7224 kW"
       },
       {
-        "label": "Line Current",
-        "val": "25.47 A"
+        "label": "Apparent Power (S)",
+        "val": "17.3205 kVA"
       },
       {
-        "label": "Apparent Power",
-        "val": "17.65 kVA"
+        "label": "Reactive Power (Q)",
+        "val": "9.1241 kVAR"
       },
       {
-        "label": "Reactive Power",
-        "val": "9.30 kVAR"
+        "label": "Shaft Output Power (P_out)",
+        "val": "13.2502 kW"
       }
     ]
   },
   "tile-quantity-calculator": {
     "title": "Tile Quantity Calculator",
-    "description": "Calculate number of tiles needed for a floor or wall area including waste.",
-    "discipline": "Civil, Concrete & Architectural Building Engineering",
-    "standards": "ACI 318-19 (Building Code Requirements for Structural Concrete), Eurocode 2 (EN 1992-1-1), IBC 2024 / ASCE 7-22, ADA 2010 Standards for Accessible Design",
-    "cadContext": "Verify clear concrete cover, rebar lap splice lengths, and dimensional construction tolerances directly on your BIM sheets and shop drawings before issuing for site fabrication.",
-    "formula": "N = ceil(A*(1+waste)/tile_area)",
+    "description": "Calculate total tile count needed for a floor or wall surface including optional grout joint spacing and cutting waste allowance.",
+    "discipline": "Architectural Surface & Material Take-Off Geometry",
+    "standards": "Direct modular area arithmetic dividing waste-adjusted surface area by effective tile+grout module footprint.",
+    "cadContext": "Account for grout joint width and layout cutting waste separately in BIM schedules and floor/wall take-off tables.",
+    "formula": "A_eff = (W/100 + g/1000)·(L/100 + g/1000) • N = ceil(Area·(1 + waste/100) / A_eff)",
     "inputs": [
       {
-        "label": "Room Area (m2)",
+        "label": "Surface Area (m²)",
         "val": "20"
       },
       {
-        "label": "Tile Width (cm)",
-        "val": "60"
+        "label": "Tile Width × Length (cm)",
+        "val": "60 × 60"
       },
       {
-        "label": "Tile Length (cm)",
-        "val": "60"
+        "label": "Grout Joint Width (mm)",
+        "val": "0"
       },
       {
         "label": "Waste Factor (%)",
@@ -14145,71 +14153,96 @@
     ],
     "outputs": [
       {
-        "label": "Tiles Needed",
-        "val": "62.000"
+        "label": "Tiles Needed (ceil)",
+        "val": "62 tiles"
       },
       {
-        "label": "Tile Area",
-        "val": "0.360000 m2"
+        "label": "Exact Tile Count",
+        "val": "61.111"
       },
       {
-        "label": "Total Coverage",
-        "val": "22.320 m2"
+        "label": "Effective Module Area",
+        "val": "0.3600 m²"
+      },
+      {
+        "label": "Total Module Coverage",
+        "val": "22.320 m²"
       }
     ]
   },
   "tolerance-stackup-calculator": {
     "title": "Tolerance Stack-Up Analyzer",
-    "description": "Analyze dimensional tolerance chains using Worst Case (arithmetic) and Root Sum Square (statistical) methods.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "T_wc = Σ |t_i| (Worst-Case) • T_rss = √(Σ t_i²) (Root Sum Square, 3σ) • T_mrss = C_f × √(Σ t_i²) (Bender / Gilson Modified RSS, ASME Y14.5)",
-    "inputs": [],
+    "description": "Analyze 1D dimensional tolerance chains using Worst-Case arithmetic summation, Root Sum Square (RSS), and user-scaled Modified RSS.",
+    "discipline": "Dimensional Metrology & Assembly Stack-Up Analysis",
+    "standards": "General linear tolerance accumulation and statistical RSS analysis (Wikipedia: Geometric dimensioning and tolerancing / ASME Y14.5 overview).",
+    "cadContext": "Document loop directions (+/-) and bilateral feature tolerances clearly on engineering assembly drawings before setting manufacturing process targets.",
+    "formula": "Nominal = Σ(sign_i·Nom_i) • T_wc = Σ|t_i| • T_rss = √(Σ t_i²) • T_mod = min(T_wc, Cf·T_rss)",
+    "inputs": [
+      {
+        "label": "Loop Dimensions",
+        "val": "+100 ±0.2, -25 ±0.1, -15 ±0.1 mm"
+      },
+      {
+        "label": "Modified RSS Factor Cf",
+        "val": "1.5"
+      }
+    ],
     "outputs": [
       {
-        "label": "Nominal Dimension",
+        "label": "Nominal Gap",
         "val": "60.000 mm"
+      },
+      {
+        "label": "Worst-Case (±T_wc)",
+        "val": "±0.4000 mm"
+      },
+      {
+        "label": "Statistical RSS (±T_rss)",
+        "val": "±0.2449 mm"
+      },
+      {
+        "label": "Modified RSS (±T_mod)",
+        "val": "±0.3674 mm"
       }
     ]
   },
   "tool-wear-calculator": {
     "title": "Tool Wear & Life Calculator",
-    "description": "Calculate tool wear rate and expected tool life from cutting parameters.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "VB = VB0 + k*t, T = (C/v)^(1/n) Taylor",
+    "description": "Estimate Taylor tool life from cutting speed and empirical constants, and project linear flank wear progression over cutting time.",
+    "discipline": "Metal Cutting Kinematics & Machinability Modeling",
+    "standards": "Taylor tool life relation V·T^n = C and linear flank wear model (Wikipedia: Machinability); C and n are user-supplied empirical constants.",
+    "cadContext": "Adjust Taylor C and n from measured workshop tool-life trials per tool/workpiece pairing before setting CAM tool-change intervals.",
+    "formula": "T = (C / v)^(1 / n) • VB(t) = VB₀ + k·t",
     "inputs": [
       {
-        "label": "Cutting Speed (m/min)",
+        "label": "Cutting Speed v (m/min)",
         "val": "200"
       },
       {
-        "label": "Taylor C",
-        "val": "300"
+        "label": "Taylor C / Exponent n",
+        "val": "300 / 0.25"
       },
       {
-        "label": "Taylor n",
-        "val": "0.25"
+        "label": "Initial Wear VB₀ / Rate k",
+        "val": "0.05 mm / 0.001 mm/min"
       },
       {
-        "label": "Initial Wear VB0 (mm)",
-        "val": "0.05"
-      },
-      {
-        "label": "Wear Rate k (mm/min)",
-        "val": "0.001"
+        "label": "Evaluation Time t (min)",
+        "val": "30"
       }
     ],
     "outputs": [
       {
-        "label": "Tool Life",
-        "val": "5.063 min"
+        "label": "Taylor Tool Life (T)",
+        "val": "5.0625 min"
       },
       {
-        "label": "Wear at 30min",
-        "val": "0.080000 mm"
+        "label": "Wear at t=30 min",
+        "val": "0.0800 mm"
+      },
+      {
+        "label": "Projected Wear at T",
+        "val": "0.0551 mm"
       }
     ]
   },

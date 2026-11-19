@@ -1594,7 +1594,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     slug: 'three-phase-power-calculator',
     title: 'Three-Phase Power Calculator (kW, kVA, PF, Amps)',
     description: 'Calculate real power, apparent power, reactive power, power factor, and line current for three-phase AC systems.',
-    detailDesc: 'Three-phase power calculator: I=P*1000/(sqrt(3)*V*PF), kVA=kW/PF, kVAR=kVA*sin(phi). Supports power-to-current and current-to-power modes. Motor efficiency for input current calculation.',
+    detailDesc: 'Three-phase power calculator: P_in=sqrt(3)*V*I*PF/1000, S=sqrt(3)*V*I/1000, Q=sqrt(S^2-P_in^2), P_out=P_in*efficiency. Supports Amps-to-Power and Power-to-Amps modes.',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-15',
