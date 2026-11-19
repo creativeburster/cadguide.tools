@@ -13808,33 +13808,41 @@
   },
   "thermal-expansion-calculator": {
     "title": "Thermal Expansion Calculator",
-    "description": "Calculate linear and volumetric thermal expansion for engineering materials.",
-    "discipline": "Thermodynamics, Heat Transfer & Thermal Management",
-    "standards": "TEMA Standards (Tubular Exchanger Manufacturers Association), ASME PTC 12.5, Incropera & DeWitt Fundamentals of Heat and Mass Transfer",
-    "cadContext": "Account for surface fouling resistances, contact interface thermal resistance, and temperature-dependent fluid thermophysical properties when translating baseline calculations into detailed thermal CAD designs.",
-    "formula": "dL = a*L*dT, stress if constrained = E*a*dT",
+    "description": "Calculate linear expansion, thermal strain, isotropic volumetric expansion, and constrained stress from member length, temperature change, CTE, and Young's modulus.",
+    "discipline": "Structural & Mechanical Thermal Mechanics",
+    "standards": "Linear & Isotropic Volumetric Thermal Expansion Relations",
+    "cadContext": "Size expansion joints, clearances, and thermal anchor allowances across steel, aluminum, stainless steel, copper, and brass assemblies.",
+    "formula": "dL = L * alpha * dT ; dV/V = 3 * alpha * dT ; sigma_fixed = E * alpha * dT",
     "inputs": [
       {
-        "label": "Material",
-        "val": "Structural Carbon Steel (12 µm/m·K)"
+        "label": "Member Length L (mm)",
+        "val": "1000"
       },
       {
-        "label": "Length (m)",
-        "val": "10"
-      },
-      {
-        "label": "Temp Change (C)",
+        "label": "Temperature Change dT (K)",
         "val": "50"
+      },
+      {
+        "label": "Linear CTE alpha (1e-6/K)",
+        "val": "12"
+      },
+      {
+        "label": "Young's Modulus E (GPa)",
+        "val": "200"
       }
     ],
     "outputs": [
       {
-        "label": "Linear Expansion",
-        "val": "6.000 mm"
+        "label": "Linear Expansion (dL)",
+        "val": "0.6000 mm"
       },
       {
-        "label": "Strain",
+        "label": "Linear Thermal Strain",
         "val": "0.000600"
+      },
+      {
+        "label": "Volumetric Expansion (dV/V)",
+        "val": "0.1800 %"
       },
       {
         "label": "Stress if Fixed",
@@ -13844,128 +13852,177 @@
   },
   "thermal-expansion-pipe-calculator": {
     "title": "Pipe Thermal Expansion Calculator",
-    "description": "Calculate thermal expansion and stress in pipes from temperature change.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "dL = a*L*dT, stress = E*a*dT",
+    "description": "Calculate axial pipe thermal expansion, constrained axial thermal stress, and anchor thrust using annular cross-sectional wall area.",
+    "discipline": "Process Piping & Mechanical Layout",
+    "standards": "Annular Pipe Thermal Expansion & Axial Thrust Mechanics",
+    "cadContext": "Evaluate expansion loop displacement and anchor thrust loads from actual pipe outer diameter OD, wall thickness t, CTE, and elastic modulus.",
+    "formula": "A = (pi/4)*(OD^2 - (OD-2t)^2) ; dL = alpha*L*dT ; sigma = E*alpha*dT ; F = sigma*A",
     "inputs": [
       {
-        "label": "Pipe Length (m)",
-        "val": "100"
+        "label": "Pipe Run Length L (m)",
+        "val": "30"
       },
       {
-        "label": "Temp Change (C)",
-        "val": "50"
+        "label": "Temp Change dT (C)",
+        "val": "80"
       },
       {
-        "label": "Material",
-        "val": "Carbon Steel Pipe (12 µm/m·K)"
+        "label": "Pipe Outer Diameter OD (mm)",
+        "val": "114.3"
       },
       {
-        "label": "Youngs E (GPa)",
+        "label": "Wall Thickness t (mm)",
+        "val": "6.02"
+      },
+      {
+        "label": "Linear CTE alpha (1e-6/K)",
+        "val": "12"
+      },
+      {
+        "label": "Young's Modulus E (GPa)",
         "val": "200"
       }
     ],
     "outputs": [
       {
-        "label": "Expansion",
-        "val": "60.000 mm"
+        "label": "Axial Expansion (dL)",
+        "val": "28.80 mm"
       },
       {
-        "label": "Thermal Stress",
-        "val": "120.00 MPa"
+        "label": "Constrained Stress",
+        "val": "192.00 MPa"
       },
       {
-        "label": "Force if Fixed",
-        "val": "942.48 kN"
+        "label": "Anchor Force if Fixed",
+        "val": "393.18 kN"
+      },
+      {
+        "label": "Annular Wall Area",
+        "val": "2047.82 mm2"
       }
     ]
   },
   "thermal-stress-calculator": {
     "title": "Thermal Stress Calculator",
-    "description": "Calculate thermal stress and expansion in constrained members.",
-    "discipline": "Solid Mechanics, Fatigue & Pressure Vessel Analysis",
-    "standards": "ASME Boiler & Pressure Vessel Code (BPVC Section VIII Div. 1), EN 13906 (Cylindrical Helical Springs), ASTM E8 / ISO 6892-1, FKM Analytical Strength Guideline",
-    "cadContext": "Cross-validate analytical closed-form stress results against finite element analysis (FEA) mesh convergence studies, paying special attention to boundary constraint stiffness and local fillet singularities.",
-    "formula": "sigma = E*alpha*dT, dL = alpha*L*dT",
+    "description": "Calculate constrained thermal stress, thermal strain, free expansion, and axial force from modulus, CTE, temperature change, length, and cross-sectional area.",
+    "discipline": "Structural & Thermoelastic Mechanics",
+    "standards": "Uniaxial Thermoelastic Hooke's Law",
+    "cadContext": "Check thermal load build-up in restrained beams, tie rods, and tooling plates when free thermal expansion is blocked.",
+    "formula": "epsilon = alpha * dT ; sigma = E * alpha * dT ; F = sigma * A ; dL = alpha * L * dT",
     "inputs": [
       {
-        "label": "Youngs E (GPa)",
+        "label": "Young's Modulus E (GPa)",
         "val": "200"
       },
       {
-        "label": "Thermal Exp a (1e-6/C)",
+        "label": "Thermal Expansion alpha (1e-6/C)",
         "val": "12"
       },
       {
-        "label": "Temp Change (C)",
-        "val": "50"
+        "label": "Temp Change dT (C)",
+        "val": "100"
       },
       {
-        "label": "Length (m)",
+        "label": "Member Length L (m)",
         "val": "10"
+      },
+      {
+        "label": "Cross-Sectional Area A (mm2)",
+        "val": "500"
       }
     ],
     "outputs": [
       {
-        "label": "Thermal Stress",
-        "val": "120.00 MPa"
+        "label": "Constrained Thermal Stress",
+        "val": "240.00 MPa"
       },
       {
-        "label": "Free Expansion",
-        "val": "6.000 mm"
+        "label": "Free Expansion (dL)",
+        "val": "12.00 mm"
+      },
+      {
+        "label": "Constrained Axial Force",
+        "val": "120.00 kN"
+      },
+      {
+        "label": "Thermal Strain",
+        "val": "0.001200"
       }
     ]
   },
   "thread-drill-size-calculator": {
-    "title": "Thread Tap & Drill Size Calculator",
-    "description": "Calculate the recommended tap drill size, clearance hole diameters, and thread engagement percentages for Metric, UNC, and UNF threads with a live SVG cross-section visualizer.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "Standardized parametric evaluation for Thread Tap & Drill Size Calculator",
+    "title": "Thread Tap & Drill Size Calculator (Metric, UNC, UNF)",
+    "description": "Select theoretical pilot drill bores and closest standard metric, number, letter, or fractional drill bits for Metric, UNC, and UNF threads.",
+    "discipline": "CNC Machining & Thread Geometry",
+    "standards": "60-Degree Screw Thread Engagement Geometry",
+    "cadContext": "Match pilot drill sizes and adjustable clearance hole multipliers in 3D hole wizard and CAM drilling toolpaths.",
+    "formula": "Drill(mm) = D - (Engagement% / 76.98) * P ; Clearance = Nominal * Multiplier",
     "inputs": [
       {
-        "label": "Thread Standard Metric Coarse Metric Fine Imperial UNC Imperial UNF Thread Size",
-        "val": "M10 × 1.5 (Coarse)"
-      }
-    ],
-    "outputs": []
-  },
-  "thread-lead-calculator": {
-    "title": "Thread Lead and Pitch Calculator",
-    "description": "Calculate thread lead, pitch, helix angle, and turns per inch.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "Lead = pitch * starts, helix = atan(lead/(pi*dm))",
-    "inputs": [
-      {
-        "label": "Pitch (mm)",
-        "val": "1.5"
+        "label": "Thread Size",
+        "val": "M10 x 1.5 (Coarse)"
       },
       {
-        "label": "Thread Starts",
-        "val": "1"
+        "label": "Target Engagement (%)",
+        "val": "75"
       },
       {
-        "label": "Major Dia (mm)",
-        "val": "10"
+        "label": "Close / Medium Clearance Multipliers",
+        "val": "1.04 / 1.08"
       }
     ],
     "outputs": [
       {
-        "label": "Lead",
-        "val": "1.500 mm"
+        "label": "Recommended Physical Drill Bit",
+        "val": "8.5 mm"
       },
       {
-        "label": "Helix Angle",
-        "val": "3.079 deg"
+        "label": "Calculated Pilot Bore",
+        "val": "8.5386 mm"
       },
       {
-        "label": "Turns per Inch",
-        "val": "16.933"
+        "label": "Close / Medium Clearance Holes",
+        "val": "10.40 mm / 10.80 mm"
+      }
+    ]
+  },
+  "thread-lead-calculator": {
+    "title": "Thread Lead and Pitch Calculator",
+    "description": "Calculate single- or multi-start thread lead, 60-degree effective pitch diameter d2, helix lead angle, and equivalent turns per inch.",
+    "discipline": "Power Screws & Mechanical Fasteners",
+    "standards": "ISO 60-Degree Screw Thread Pitch Diameter & Helix Kinematics",
+    "cadContext": "Check self-locking helix angles and axial feed per revolution on multi-start lead screws and threaded spindles.",
+    "formula": "Lead = P * n ; d2 = D - 0.649519 * P ; lambda = atan(Lead / (pi * d2)) ; TPI = 25.4 / P",
+    "inputs": [
+      {
+        "label": "Thread Pitch P (mm)",
+        "val": "1.75"
+      },
+      {
+        "label": "Thread Starts (n)",
+        "val": "1"
+      },
+      {
+        "label": "Major Diameter D (mm)",
+        "val": "12"
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Thread Lead (L)",
+        "val": "1.750 mm"
+      },
+      {
+        "label": "Lead / Helix Angle",
+        "val": "2.9354 deg"
+      },
+      {
+        "label": "Pitch Diameter (d2)",
+        "val": "10.8633 mm"
+      },
+      {
+        "label": "Turns per Inch (TPI)",
+        "val": "14.5143"
       }
     ]
   },

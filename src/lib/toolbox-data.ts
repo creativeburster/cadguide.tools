@@ -3309,8 +3309,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'thermal-expansion-pipe-calculator',
     title: 'Pipe Thermal Expansion Calculator',
-    description: 'Calculate thermal expansion and stress in pipes from temperature change.',
-    detailDesc: 'dL = a*L*dT, stress = E*a*dT',
+    description: 'Calculate axial pipe thermal expansion, constrained stress, and anchor thrust from annular OD/wall geometry.',
+    detailDesc: 'A = (pi/4)*(OD^2 - (OD-2*t)^2); dL = a*L*dT; stress = E*a*dT; F = stress*A',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
@@ -3629,8 +3629,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'thread-lead-calculator',
     title: 'Thread Lead and Pitch Calculator',
-    description: 'Calculate thread lead, pitch, helix angle, and turns per inch. Free browser-based engineering calculator.',
-    detailDesc: 'Lead = pitch * starts, helix = atan(lead/(pi*dm))',
+    description: 'Calculate thread lead, 60-degree effective pitch diameter d2, helix angle, and turns per inch.',
+    detailDesc: 'Lead = pitch * starts, d2 = D - 0.649519*P, helix = atan(lead/(pi*d2))',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',

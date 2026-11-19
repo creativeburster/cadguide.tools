@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { RelatedTools } from '@/components/related-tools';
-import { HelpCircle, Layers, FileText } from 'lucide-react';
+import { HelpCircle, Layers, FileText, RotateCcw, ExternalLink } from 'lucide-react';
 
 interface ThreadDef {
   id: string;
@@ -35,7 +35,7 @@ const THREAD_DATA: Record<string, ThreadDef[]> = {
     { id: 'M16x1.5', label: 'M16 × 1.5 (Fine)', nominalDiameter: 16.0, pitchOrTpi: 1.5, system: 'metric' },
     { id: 'M20x1.5', label: 'M20 × 1.5 (Fine)', nominalDiameter: 20.0, pitchOrTpi: 1.5, system: 'metric' },
   ],
-  'unc': [
+  unc: [
     { id: '4-40', label: '#4 - 40 UNC', nominalDiameter: 0.1120, pitchOrTpi: 40, system: 'imperial' },
     { id: '6-32', label: '#6 - 32 UNC', nominalDiameter: 0.1380, pitchOrTpi: 32, system: 'imperial' },
     { id: '8-32', label: '#8 - 32 UNC', nominalDiameter: 0.1640, pitchOrTpi: 32, system: 'imperial' },
@@ -48,7 +48,7 @@ const THREAD_DATA: Record<string, ThreadDef[]> = {
     { id: '5/8-11', label: '5/8" - 11 UNC', nominalDiameter: 0.6250, pitchOrTpi: 11, system: 'imperial' },
     { id: '3/4-10', label: '3/4" - 10 UNC', nominalDiameter: 0.7500, pitchOrTpi: 10, system: 'imperial' },
   ],
-  'unf': [
+  unf: [
     { id: '10-32', label: '#10 - 32 UNF', nominalDiameter: 0.1900, pitchOrTpi: 32, system: 'imperial' },
     { id: '1/4-28', label: '1/4" - 28 UNF', nominalDiameter: 0.2500, pitchOrTpi: 28, system: 'imperial' },
     { id: '5/16-24', label: '5/16" - 24 UNF', nominalDiameter: 0.3125, pitchOrTpi: 24, system: 'imperial' },
@@ -64,9 +64,7 @@ interface StandardDrill {
   diameterMm: number;
 }
 
-// A collection of standard drill bits (metric sizes, fractional imperial, number, letter)
 const STANDARD_DRILLS: StandardDrill[] = [
-  // Metric standards
   { name: '1.0 mm', diameterMm: 1.0 },
   { name: '1.5 mm', diameterMm: 1.5 },
   { name: '2.0 mm', diameterMm: 2.0 },
@@ -157,27 +155,37 @@ const STANDARD_DRILLS: StandardDrill[] = [
   { name: '20.0 mm', diameterMm: 20.0 },
 ];
 
+const FACTOR_7698 = 100 / (0.75 * Math.sqrt(3)); // ~76.980036
+
 export default function ThreadDrillCalculatorClient() {
   const [threadType, setThreadType] = useState<string>('metric-coarse');
   const [selectedThreadId, setSelectedThreadId] = useState<string>('M10x1.5');
-  const [engagement, setEngagement] = useState<number>(75); // Target thread engagement percentage
-  const [material, setMaterial] = useState<string>('Steel');
+  const [engagementStr, setEngagementStr] = useState<string>('75');
+  const [closeMultStr, setCloseMultStr] = useState<string>('1.04');
+  const [mediumMultStr, setMediumMultStr] = useState<string>('1.08');
+  const [material, setMaterial] = useState<string>('Aluminum');
 
-  // Trigger material guidelines
   const handleApplyMaterial = (mat: string) => {
     setMaterial(mat);
-    if (mat === 'Steel') setEngagement(65);
-    if (mat === 'Stainless Steel' || mat === 'Titanium') setEngagement(55);
-    if (mat === 'Aluminum' || mat === 'Copper/Brass') setEngagement(75);
+    if (mat === 'Steel') setEngagementStr('65');
+    if (mat === 'Stainless Steel') setEngagementStr('55');
+    if (mat === 'Aluminum') setEngagementStr('75');
   };
 
-  // Find active thread definition
+  const handleReset = () => {
+    setThreadType('metric-coarse');
+    setSelectedThreadId('M10x1.5');
+    setEngagementStr('75');
+    setCloseMultStr('1.04');
+    setMediumMultStr('1.08');
+    setMaterial('Aluminum');
+  };
+
   const activeThread = useMemo(() => {
     const list = THREAD_DATA[threadType] || [];
     return list.find((t) => t.id === selectedThreadId) || list[0] || THREAD_DATA['metric-coarse'][5];
   }, [threadType, selectedThreadId]);
 
-  // Adjust thread list if type changes
   const handleTypeChange = (type: string) => {
     setThreadType(type);
     const list = THREAD_DATA[type] || [];
@@ -186,42 +194,42 @@ export default function ThreadDrillCalculatorClient() {
     }
   };
 
-  // Thread Calculations
+  const stepEngagement = (delta: number) => {
+    const cur = Number(engagementStr);
+    const base = Number.isFinite(cur) ? cur : 75;
+    const clamped = Math.max(40, Math.min(85, Math.round(base + delta)));
+    setEngagementStr(String(clamped));
+  };
+
   const results = useMemo(() => {
-    if (!activeThread) return null;
-
-    const D = activeThread.nominalDiameter; // in mm or inches
-    const P = activeThread.pitchOrTpi;      // pitch (mm) or TPI
-
-    let nominalMm = D;
-    let pitchMm = P;
-    let pitchLabel = `${P} mm`;
-
-    if (activeThread.system === 'imperial') {
-      nominalMm = D * 25.4;
-      pitchMm = 25.4 / P; // pitch in mm is 25.4 / TPI
-      pitchLabel = `${P} TPI`;
+    if (!activeThread || !engagementStr.trim() || !closeMultStr.trim() || !mediumMultStr.trim()) {
+      return null;
+    }
+    const engagement = Number(engagementStr);
+    const closeMult = Number(closeMultStr);
+    const mediumMult = Number(mediumMultStr);
+    if (!Number.isFinite(engagement) || engagement < 40 || engagement > 85) {
+      return null;
+    }
+    if (!Number.isFinite(closeMult) || closeMult < 1 || !Number.isFinite(mediumMult) || mediumMult < 1) {
+      return null;
     }
 
-    // Standard Thread Tap Drill Size Formula:
-    // Metric: Tap Drill Size = Nominal Size - (Engagement % / 76.98) * Pitch
-    // Imperial: Tap Drill Size = Nominal Size - (Engagement % / (76.98 * TPI))
+    const D = activeThread.nominalDiameter;
+    const P = activeThread.pitchOrTpi;
+    const nominalMm = activeThread.system === 'imperial' ? D * 25.4 : D;
+    const pitchLabel = activeThread.system === 'imperial' ? `${P} TPI` : `${P} mm`;
+
     const calculatedDrillMm = activeThread.system === 'metric'
-      ? D - (engagement / 76.98) * P
-      : (D - (engagement / (76.98 * P))) * 25.4; // output always in mm for lookups
+      ? D - (engagement / FACTOR_7698) * P
+      : (D - engagement / (FACTOR_7698 * P)) * 25.4;
 
     const calculatedDrillIn = calculatedDrillMm / 25.4;
+    const closeClearanceMm = nominalMm * closeMult;
+    const mediumClearanceMm = nominalMm * mediumMult;
 
-    // Standard Clearance Hole classes:
-    // Medium clearance = Nominal diameter + 5% to 10%
-    // Close clearance = Nominal diameter + 2% to 4%
-    const closeClearanceMm = nominalMm * 1.04;
-    const mediumClearanceMm = nominalMm * 1.08;
-
-    // Find the closest standard drill bit from our database
     let closestDrill = STANDARD_DRILLS[0];
     let minDiff = Math.abs(STANDARD_DRILLS[0].diameterMm - calculatedDrillMm);
-
     for (let i = 1; i < STANDARD_DRILLS.length; i++) {
       const diff = Math.abs(STANDARD_DRILLS[i].diameterMm - calculatedDrillMm);
       if (diff < minDiff) {
@@ -230,17 +238,17 @@ export default function ThreadDrillCalculatorClient() {
       }
     }
 
-    // Actual thread height resulting from the closest standard drill bit
-    // Actual % = (D - Drill) / Pitch * 76.98
-    const closestDrillValue = activeThread.system === 'metric' ? closestDrill.diameterMm : closestDrill.diameterMm / 25.4;
+    const closestDrillValue = activeThread.system === 'metric'
+      ? closestDrill.diameterMm
+      : closestDrill.diameterMm / 25.4;
     const actualEngagement = activeThread.system === 'metric'
-      ? ((D - closestDrillValue) / P) * 76.98
-      : ((D - closestDrillValue) * P) * 76.98;
+      ? ((D - closestDrillValue) / P) * FACTOR_7698
+      : (D - closestDrillValue) * P * FACTOR_7698;
 
     return {
+      engagement,
       nominalMm,
       nominalIn: activeThread.system === 'imperial' ? D : D / 25.4,
-      pitchMm,
       pitchLabel,
       calculatedDrillMm,
       calculatedDrillIn,
@@ -249,24 +257,23 @@ export default function ThreadDrillCalculatorClient() {
       closeClearanceMm,
       mediumClearanceMm,
     };
-  }, [activeThread, engagement]);
+  }, [activeThread, engagementStr, closeMultStr, mediumMultStr]);
 
-  // Export report
   const downloadReport = () => {
     if (!results || !activeThread) return;
     const csvContent = [
-      ['Thread Tap & Drill Size Report', ''],
-      ['Date', new Date().toLocaleDateString()],
-      ['Thread Name', activeThread.label],
-      ['Nominal Diameter', `${activeThread.nominalDiameter} ${activeThread.system === 'metric' ? 'mm' : 'in'}`],
-      ['Pitch / TPI', results.pitchLabel],
-      ['Material context', material],
-      ['Target Thread Engagement %', `${engagement}%`],
+      ['Field', 'Value'],
+      ['Thread Designation', activeThread.id],
+      ['Nominal Diameter (mm)', results.nominalMm.toFixed(4)],
+      ['Nominal Diameter (in)', results.nominalIn.toFixed(4)],
+      ['Pitch / Density', results.pitchLabel],
+      ['Material Context', material],
+      ['Target Thread Engagement (%)', `${results.engagement}%`],
       ['Calculated Theoretical Drill Size (mm)', results.calculatedDrillMm.toFixed(4)],
       ['Calculated Theoretical Drill Size (in)', results.calculatedDrillIn.toFixed(4)],
-      ['Recommended Physical Drill Bit', results.closestDrill.name],
-      ['Recommended Drill Diameter (mm)', results.closestDrill.diameterMm],
-      ['Actual Thread Engagement with matching drill %', `${results.actualEngagement.toFixed(1)}%`],
+      ['Recommended Physical Drill Bit', results.closestDrill.name.replace(/[^\x20-\x7E]/g, '')],
+      ['Recommended Drill Diameter (mm)', String(results.closestDrill.diameterMm)],
+      ['Actual Engagement (%)', `${results.actualEngagement.toFixed(1)}%`],
       ['Close Clearance Hole (mm)', results.closeClearanceMm.toFixed(2)],
       ['Medium Clearance Hole (mm)', results.mediumClearanceMm.toFixed(2)],
     ]
@@ -277,83 +284,62 @@ export default function ThreadDrillCalculatorClient() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `tap-drill-report-${activeThread.id.toLowerCase()}.csv`;
+    link.download = `tap-drill-report-${activeThread.id.toLowerCase().replace(/[^a-z0-9-]/g, '-')}.csv`;
     link.click();
     URL.revokeObjectURL(url);
   };
 
-  // Bending coordinates calculation for dynamic SVG
   const svgCoords = useMemo(() => {
-    if (!results || !activeThread) return null;
+    if (!results) return null;
     const size = 300;
     const center = size / 2;
-
-    // Nominal outer radius scaled for visual clarity (e.g. 100px)
     const nominalR = 100;
-
-    // Pitch depth relative to radius (say standard 60 degree thread depth)
-    // The double depth is 1.08 * pitch. So single depth is 0.54 * pitch.
-    // Let's draw pitch depth as visual fraction.
-    const threadDepth = 25; // fixed visual depth
-
-    // Inner drill hole radius
-    // Engagement controls where the drill radius cuts relative to the thread crest and root.
-    // 100% engagement: drill hole radius is equal to the root radius (nominalR - threadDepth).
-    // 0% engagement: drill hole radius is equal to the crest radius (nominalR).
-    const drillR = nominalR - (engagement / 100) * threadDepth;
-
-    // Draw circular thread cuts
+    const threadDepth = 25;
+    const drillR = nominalR - (results.engagement / 100) * threadDepth;
     const teethCount = 36;
     const paths: string[] = [];
 
     for (let i = 0; i < teethCount; i++) {
-      const angle = (i * 360) / teethCount * (Math.PI / 180);
-      const nextAngle = ((i + 1) * 360) / teethCount * (Math.PI / 180);
+      const angle = ((i * 360) / teethCount) * (Math.PI / 180);
+      const nextAngle = (((i + 1) * 360) / teethCount) * (Math.PI / 180);
       const midAngle = (angle + nextAngle) / 2;
 
-      // Draw V-teeth profile pointing inward
-      const p1 = {
-        x: center + nominalR * Math.cos(angle),
-        y: center + nominalR * Math.sin(angle),
-      };
-      const p2 = {
-        x: center + (nominalR - threadDepth) * Math.cos(midAngle),
-        y: center + (nominalR - threadDepth) * Math.sin(midAngle),
-      };
-      const p3 = {
-        x: center + nominalR * Math.cos(nextAngle),
-        y: center + nominalR * Math.sin(nextAngle),
-      };
-
+      const p1 = { x: center + nominalR * Math.cos(angle), y: center + nominalR * Math.sin(angle) };
+      const p2 = { x: center + (nominalR - threadDepth) * Math.cos(midAngle), y: center + (nominalR - threadDepth) * Math.sin(midAngle) };
+      const p3 = { x: center + nominalR * Math.cos(nextAngle), y: center + nominalR * Math.sin(nextAngle) };
       paths.push(`M ${p1.x} ${p1.y} L ${p2.x} ${p2.y} L ${p3.x} ${p3.y}`);
     }
 
-    return {
-      center,
-      nominalR,
-      drillR,
-      threadDepth,
-      teethPath: paths.join(' '),
-    };
-  }, [results, activeThread, engagement]);
+    return { center, nominalR, drillR, teethPath: paths.join(' ') };
+  }, [results]);
 
   return (
     <div className="space-y-12">
-      {/* Material quick recommendations bar */}
       <div className="bg-white border border-slate-100 p-6 rounded-3xl shadow-sm space-y-4">
-        <h3 className="text-lg font-black text-slate-800 uppercase tracking-wider flex items-center gap-2">
-          <Layers className="w-4 h-4 text-blue-600" /> Material Specific Thread Height Targets
-        </h3>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h3 className="text-lg font-black text-slate-800 uppercase tracking-wider flex items-center gap-2">
+            <Layers className="w-4 h-4 text-blue-600" /> Material Engagement Presets
+          </h3>
+          <button
+            type="button"
+            data-testid="tds-reset-btn"
+            onClick={handleReset}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition cursor-pointer"
+          >
+            <RotateCcw className="w-3.5 h-3.5" /> Reset Defaults
+          </button>
+        </div>
         <div className="flex flex-wrap gap-2.5">
           {[
-            { mat: 'Steel', label: 'Mild Steel / Carbon Steel (65%)', desc: 'Optimum strength and tool life' },
-            { mat: 'Stainless Steel', label: 'Stainless Steel / Titanium (55%)', desc: 'Lower torque prevents tap seize & breakage' },
-            { mat: 'Aluminum', label: 'Aluminum / Brass / Soft Alloys (75%)', desc: 'Higher engagement prevents thread strip' },
+            { mat: 'Steel', label: 'Mild / Carbon Steel (65%)', desc: 'Common structural steel tapping target' },
+            { mat: 'Stainless Steel', label: 'Stainless Steel / Titanium (55%)', desc: 'Lower engagement reduces tapping load' },
+            { mat: 'Aluminum', label: 'Aluminum / Brass / Soft Alloys (75%)', desc: 'Standard 75% engagement target' },
           ].map((item) => (
             <button
               key={item.mat}
+              type="button"
               onClick={() => handleApplyMaterial(item.mat)}
-              className={`px-4 py-3 rounded-xl text-base font-bold border transition-all text-left max-w-sm ${
+              className={`px-4 py-3 rounded-xl text-base font-bold border transition-all text-left max-w-sm cursor-pointer ${
                 material === item.mat
                   ? 'bg-blue-50 border-blue-200 text-blue-700 font-extrabold shadow-sm'
                   : 'bg-slate-50 border-slate-100 text-slate-700 hover:bg-slate-100'
@@ -367,70 +353,47 @@ export default function ThreadDrillCalculatorClient() {
       </div>
 
       <div className="grid lg:grid-cols-12 gap-8 items-start">
-        {/* Left Side: Parameters Inputs */}
-        <div className="lg:col-span-5 bg-white border border-slate-100 rounded-3xl p-6 md:p-8 shadow-sm space-y-8">
-          <div className="space-y-2">
+        <div className="lg:col-span-5 bg-white border border-slate-100 rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
+          <div className="space-y-1">
             <h2 className="text-xl font-black text-slate-900">Thread Parameters</h2>
-            <p className="text-base text-slate-400 font-semibold">
-              Select standard thread size and fine-tune target engagement parameters.
-            </p>
+            <p className="text-base text-slate-400 font-semibold">Select thread family and target engagement (40%–85%).</p>
           </div>
 
-          <div className="space-y-6">
-            {/* Thread standard type selection */}
+          <div className="space-y-5">
             <div className="space-y-2">
-              <label className="text-base font-black text-slate-500 uppercase tracking-wider block">Thread Standard</label>
+              <label className="text-sm font-black text-slate-500 uppercase tracking-wider block">Thread Standard</label>
               <div className="grid grid-cols-2 gap-2">
-                <button
-                  onClick={() => handleTypeChange('metric-coarse')}
-                  className={`py-2 px-3 rounded-xl text-base font-black border transition-all ${
-                    threadType === 'metric-coarse'
-                      ? 'bg-blue-600 border-blue-600 text-white'
-                      : 'bg-slate-50 border-slate-100 text-slate-600 hover:bg-slate-100'
-                  }`}
-                >
-                  Metric Coarse
-                </button>
-                <button
-                  onClick={() => handleTypeChange('metric-fine')}
-                  className={`py-2 px-3 rounded-xl text-base font-black border transition-all ${
-                    threadType === 'metric-fine'
-                      ? 'bg-blue-600 border-blue-600 text-white'
-                      : 'bg-slate-50 border-slate-100 text-slate-600 hover:bg-slate-100'
-                  }`}
-                >
-                  Metric Fine
-                </button>
-                <button
-                  onClick={() => handleTypeChange('unc')}
-                  className={`py-2 px-3 rounded-xl text-base font-black border transition-all ${
-                    threadType === 'unc'
-                      ? 'bg-blue-600 border-blue-600 text-white'
-                      : 'bg-slate-50 border-slate-100 text-slate-600 hover:bg-slate-100'
-                  }`}
-                >
-                  Imperial UNC
-                </button>
-                <button
-                  onClick={() => handleTypeChange('unf')}
-                  className={`py-2 px-3 rounded-xl text-base font-black border transition-all ${
-                    threadType === 'unf'
-                      ? 'bg-blue-600 border-blue-600 text-white'
-                      : 'bg-slate-50 border-slate-100 text-slate-600 hover:bg-slate-100'
-                  }`}
-                >
-                  Imperial UNF
-                </button>
+                {[
+                  { id: 'metric-coarse', label: 'Metric Coarse' },
+                  { id: 'metric-fine', label: 'Metric Fine' },
+                  { id: 'unc', label: 'Imperial UNC' },
+                  { id: 'unf', label: 'Imperial UNF' },
+                ].map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    data-testid={`tds-type-${opt.id}`}
+                    onClick={() => handleTypeChange(opt.id)}
+                    className={`py-2 px-3 rounded-xl text-base font-black border transition-all cursor-pointer ${
+                      threadType === opt.id
+                        ? 'bg-blue-600 border-blue-600 text-white'
+                        : 'bg-slate-50 border-slate-100 text-slate-600 hover:bg-slate-100'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
               </div>
             </div>
 
-            {/* Specific Thread dropdown selector */}
             <div className="space-y-1">
-              <label className="text-base font-black text-slate-500 uppercase tracking-wider block">Thread Size</label>
+              <label htmlFor="tds-size" className="text-sm font-black text-slate-500 uppercase tracking-wider block">Thread Size</label>
               <select
+                id="tds-size"
+                data-testid="tds-size"
                 value={selectedThreadId}
                 onChange={(e) => setSelectedThreadId(e.target.value)}
-                className="w-full h-12 px-3 rounded-xl bg-slate-50 border border-slate-100 font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600/10 text-lg"
+                className="w-full h-12 px-3 rounded-xl bg-slate-50 border border-slate-100 font-bold text-slate-700 text-lg"
               >
                 {(THREAD_DATA[threadType] || []).map((t) => (
                   <option key={t.id} value={t.id}>{t.label}</option>
@@ -438,245 +401,182 @@ export default function ThreadDrillCalculatorClient() {
               </select>
             </div>
 
-            {/* Engagement Slider */}
-            <div className="space-y-3 pt-4 border-t border-slate-50">
+            <div className="space-y-2 pt-3 border-t border-slate-100">
               <div className="flex items-center justify-between text-base font-bold text-slate-700">
-                <span className="uppercase tracking-wider">Target Thread Engagement</span>
-                <div className="flex items-center gap-1">
+                <label htmlFor="tds-engagement" className="uppercase tracking-wider text-sm">Target Engagement (%)</label>
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    data-testid="tds-eng-minus"
+                    onClick={() => stepEngagement(-5)}
+                    className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-sm cursor-pointer"
+                  >
+                    −5%
+                  </button>
                   <input
-                    type="number"
-                    value={engagement}
-                    step={1}
-                    min={40}
-                    max={85}
-                    onChange={(e) => setEngagement(Math.max(40, Math.min(85, parseInt(e.target.value) || 75)))}
-                    className="w-16 h-8 text-center rounded bg-slate-50 border border-slate-100 focus:outline-none font-bold"
+                    id="tds-engagement"
+                    data-testid="tds-engagement"
+                    type="text"
+                    inputMode="numeric"
+                    value={engagementStr}
+                    onChange={(e) => setEngagementStr(e.target.value)}
+                    className="w-16 h-9 text-center rounded-lg bg-slate-50 border border-slate-200 font-bold"
                   />
-                  <span>%</span>
+                  <button
+                    type="button"
+                    data-testid="tds-eng-plus"
+                    onClick={() => stepEngagement(5)}
+                    className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-sm cursor-pointer"
+                  >
+                    +5%
+                  </button>
                 </div>
               </div>
-              <input
-                type="range"
-                min="40"
-                max="85"
-                step="1"
-                value={engagement}
-                onChange={(e) => setEngagement(parseInt(e.target.value))}
-                className="w-full h-1.5 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-blue-600"
-              />
-              <div className="flex justify-between text-[9px] text-slate-400 font-bold uppercase tracking-wider">
-                <span className="text-rose-500">Min: 40% (Weak threads)</span>
-                <span className="text-emerald-600">Standard: 60%-75%</span>
-                <span className="text-rose-500">Max: 85% (Tap break risk)</span>
+              <p className="text-xs text-slate-400 font-semibold">Allowed range: 40% to 85%.</p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3 pt-2 border-t border-slate-100">
+              <div>
+                <label htmlFor="tds-close-mult" className="text-xs font-black text-slate-500 uppercase tracking-wider block mb-1">
+                  Close Fit Mult.
+                </label>
+                <input
+                  id="tds-close-mult"
+                  data-testid="tds-close-mult"
+                  type="text"
+                  inputMode="decimal"
+                  value={closeMultStr}
+                  onChange={(e) => setCloseMultStr(e.target.value)}
+                  className="w-full h-10 px-3 rounded-xl bg-slate-50 border border-slate-100 font-bold text-sm"
+                />
+              </div>
+              <div>
+                <label htmlFor="tds-med-mult" className="text-xs font-black text-slate-500 uppercase tracking-wider block mb-1">
+                  Medium Fit Mult.
+                </label>
+                <input
+                  id="tds-med-mult"
+                  data-testid="tds-med-mult"
+                  type="text"
+                  inputMode="decimal"
+                  value={mediumMultStr}
+                  onChange={(e) => setMediumMultStr(e.target.value)}
+                  className="w-full h-10 px-3 rounded-xl bg-slate-50 border border-slate-100 font-bold text-sm"
+                />
               </div>
             </div>
           </div>
         </div>
 
-        {/* Right Panel: Interactive graphic & result cards */}
-        {results && svgCoords && (
-          <div className="lg:col-span-7 space-y-6">
-            {/* Visualizer graphic card */}
-            <div className="bg-white border border-slate-100 rounded-3xl p-6 shadow-sm flex flex-col items-center justify-center relative overflow-hidden">
-              <div className="w-full flex items-center justify-between border-b border-slate-50 pb-4 mb-4">
-                <h3 className="text-lg font-black text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                  <Layers className="w-4 h-4 text-blue-600" /> Tap Drill Cross-Section Visualizer
-                </h3>
-              </div>
-
-              {/* Dynamic SVG thread cross-section */}
-              <div className="w-full flex items-center justify-center bg-slate-900/2 rounded-2xl border border-slate-50 p-2 relative min-h-[300px]">
-                <svg
-                  viewBox="0 0 300 300"
-                  className="w-full max-w-[280px] h-auto drop-shadow-sm font-sans animate-fadeIn"
-                >
-                  {/* Bounding box grid */}
-                  <rect width="100%" height="100%" fill="#f8fafc" rx="16" />
-
-                  {/* Shaded Material Ring (Solid grey) */}
-                  <circle
-                    cx={svgCoords.center}
-                    cy={svgCoords.center}
-                    r={svgCoords.nominalR + 20}
-                    fill="#e2e8f0"
-                  />
-
-                  {/* Nominal outer diameter boundary */}
-                  <circle
-                    cx={svgCoords.center}
-                    cy={svgCoords.center}
-                    r={svgCoords.nominalR}
-                    fill="#cbd5e1"
-                    stroke="#64748b"
-                    strokeWidth="1"
-                    strokeDasharray="2,2"
-                  />
-
-                  {/* Cut thread profiles (Teeth boundaries) */}
-                  <path
-                    d={svgCoords.teethPath}
-                    fill="#94a3b8"
-                    stroke="#475569"
-                    strokeWidth="1.5"
-                  />
-
-                  {/* Inner Drilled pilot hole size (white center represents drilled bore) */}
-                  <circle
-                    cx={svgCoords.center}
-                    cy={svgCoords.center}
-                    r={svgCoords.drillR}
-                    fill="white"
-                    stroke="#3b82f6"
-                    strokeWidth="2.5"
-                  />
-
-                  {/* Dimension markers on diagram */}
-                  {/* Nominal Diameter dimension arrow */}
-                  <line
-                    x1={svgCoords.center - svgCoords.nominalR}
-                    y1={svgCoords.center}
-                    x2={svgCoords.center + svgCoords.nominalR}
-                    y2={svgCoords.center}
-                    stroke="#64748b"
-                    strokeWidth="1.2"
-                    strokeDasharray="3,3"
-                  />
-                  {/* Drill Diameter dimension arrow */}
-                  <line
-                    x1={svgCoords.center - svgCoords.drillR}
-                    y1={svgCoords.center + 30}
-                    x2={svgCoords.center + svgCoords.drillR}
-                    y2={svgCoords.center + 30}
-                    stroke="#3b82f6"
-                    strokeWidth="1.5"
-                  />
-                  <polygon points={`${svgCoords.center - svgCoords.drillR},210 ${svgCoords.center - svgCoords.drillR + 6},206 ${svgCoords.center - svgCoords.drillR + 6},214`} fill="#3b82f6" transform={`translate(0, -30)`} />
-                  <polygon points={`${svgCoords.center + svgCoords.drillR},210 ${svgCoords.center + svgCoords.drillR - 6},206 ${svgCoords.center + svgCoords.drillR - 6},214`} fill="#3b82f6" transform={`translate(0, -30)`} />
-
-                  {/* Inside Center Cross */}
-                  <line x1={svgCoords.center - 5} y1={svgCoords.center} x2={svgCoords.center + 5} y2={svgCoords.center} stroke="#64748b" strokeWidth="1" />
-                  <line x1={svgCoords.center} y1={svgCoords.center - 5} x2={svgCoords.center} y2={svgCoords.center + 5} stroke="#64748b" strokeWidth="1" />
-
-                  {/* Labels on SVG */}
-                  <text x={svgCoords.center} y={svgCoords.center - 10} fill="#64748b" textAnchor="middle" className="text-[8px] font-black tracking-wider uppercase">
-                    Nominal D = {activeThread.nominalDiameter} {activeThread.system === 'metric' ? 'mm' : 'in'}
-                  </text>
-                  <text x={svgCoords.center} y={svgCoords.center + 25} fill="#2563eb" textAnchor="middle" className="text-[8px] font-black tracking-wider uppercase">
-                    Drill Hole d = {results.calculatedDrillMm.toFixed(2)} mm
-                  </text>
-                </svg>
-              </div>
-            </div>
-
-            {/* Calculations results detail cards */}
-            <div className="bg-slate-900 text-white rounded-3xl p-6 md:p-8 shadow-xl space-y-6">
-              <div className="flex items-center justify-between border-b border-slate-800 pb-4">
-                <h3 className="text-lg font-black uppercase tracking-widest text-slate-400">Calculated Drill selection</h3>
-                <button
-                  onClick={downloadReport}
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-base font-bold bg-slate-800 text-slate-300 border border-slate-700 hover:bg-slate-700 hover:text-white transition-all"
-                >
-                  <FileText className="w-3.5 h-3.5" /> CSV Report
-                </button>
-              </div>
-
-              {/* Large Output Card: Recommended standard drill bit */}
-              <div className="bg-slate-800/50 p-6 rounded-2xl border border-slate-800 text-center space-y-2">
-                <div className="text-base font-bold text-slate-400 uppercase tracking-widest">
-                  Recommended Physical Drill Bit
+        <div className="lg:col-span-7 space-y-6">
+          {results && svgCoords ? (
+            <>
+              <div className="bg-white border border-slate-100 rounded-3xl p-6 shadow-sm flex flex-col items-center justify-center relative overflow-hidden">
+                <div className="w-full flex items-center justify-between border-b border-slate-50 pb-4 mb-4">
+                  <h3 className="text-lg font-black text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
+                    <Layers className="w-4 h-4 text-blue-600" /> Tap Drill Cross-Section Visualizer
+                  </h3>
                 </div>
-                <div className="text-4xl md:text-5xl font-black tracking-tight text-blue-400">
-                  {results.closestDrill.name}
+                <div className="w-full flex items-center justify-center bg-slate-900/2 rounded-2xl border border-slate-50 p-2 relative min-h-[300px]">
+                  <svg viewBox="0 0 300 300" className="w-full max-w-[280px] h-auto drop-shadow-sm font-sans">
+                    <rect width="100%" height="100%" fill="#f8fafc" rx="16" />
+                    <circle cx={svgCoords.center} cy={svgCoords.center} r={svgCoords.nominalR + 20} fill="#e2e8f0" />
+                    <circle cx={svgCoords.center} cy={svgCoords.center} r={svgCoords.nominalR} fill="#cbd5e1" stroke="#64748b" strokeWidth="1" strokeDasharray="2,2" />
+                    <path d={svgCoords.teethPath} fill="#94a3b8" stroke="#475569" strokeWidth="1.5" />
+                    <circle cx={svgCoords.center} cy={svgCoords.center} r={svgCoords.drillR} fill="white" stroke="#3b82f6" strokeWidth="2.5" />
+                    <text x={svgCoords.center} y={svgCoords.center - 10} fill="#64748b" textAnchor="middle" className="text-[8px] font-black tracking-wider uppercase">
+                      Nominal D = {activeThread.nominalDiameter} {activeThread.system === 'metric' ? 'mm' : 'in'}
+                    </text>
+                    <text x={svgCoords.center} y={svgCoords.center + 25} fill="#2563eb" textAnchor="middle" className="text-[8px] font-black tracking-wider uppercase">
+                      Drill Hole d = {results.calculatedDrillMm.toFixed(2)} mm
+                    </text>
+                  </svg>
                 </div>
-                <p className="text-sm text-slate-400 font-semibold leading-relaxed">
-                  Calculated pilot bore: {results.calculatedDrillMm.toFixed(3)} mm (Yields {results.actualEngagement.toFixed(1)}% thread height).
-                </p>
               </div>
 
-              {/* Technical Specifications list */}
-              <div className="bg-slate-800/40 p-5 rounded-2xl border border-slate-800/40 space-y-4 text-base font-semibold leading-relaxed">
-                <h4 className="text-base font-black text-slate-400 uppercase tracking-wider border-b border-slate-800/50 pb-2">Technical specs</h4>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
-                      <span className="text-slate-400">Nominal Diameter</span>
-                      <span>{results.nominalMm.toFixed(2)} mm ({results.nominalIn.toFixed(4)} in)</span>
-                    </div>
-                    <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
-                      <span className="text-slate-400">Thread Pitch / Density</span>
-                      <span>{results.pitchLabel}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Material Selection</span>
-                      <span>{material}</span>
-                    </div>
+              <div className="bg-slate-900 text-white rounded-3xl p-6 md:p-8 shadow-xl space-y-6">
+                <div className="flex items-center justify-between border-b border-slate-800 pb-4">
+                  <h3 className="text-lg font-black uppercase tracking-widest text-slate-400">Calculated Drill Selection</h3>
+                  <button
+                    type="button"
+                    data-testid="tds-export-csv-btn"
+                    onClick={downloadReport}
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-base font-bold bg-slate-800 text-slate-300 border border-slate-700 hover:bg-slate-700 hover:text-white transition-all cursor-pointer"
+                  >
+                    <FileText className="w-3.5 h-3.5" /> CSV Report
+                  </button>
+                </div>
+
+                <div className="bg-slate-800/50 p-6 rounded-2xl border border-slate-800 text-center space-y-2">
+                  <div className="text-base font-bold text-slate-400 uppercase tracking-widest">Recommended Physical Drill Bit</div>
+                  <div data-testid="tds-bit" className="text-4xl md:text-5xl font-black tracking-tight text-blue-400">
+                    {results.closestDrill.name}
                   </div>
-                  <div className="space-y-2">
-                    <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
-                      <span className="text-slate-400">Close Clearance Hole</span>
-                      <span>{results.closeClearanceMm.toFixed(2)} mm</span>
+                  <p data-testid="tds-pilot-mm" className="text-sm text-slate-300 font-semibold leading-relaxed">
+                    Theoretical pilot bore: {results.calculatedDrillMm.toFixed(4)} mm (Yields {results.actualEngagement.toFixed(1)}% thread engagement).
+                  </p>
+                </div>
+
+                <div className="bg-slate-800/40 p-5 rounded-2xl border border-slate-800/40 space-y-4 text-base font-semibold leading-relaxed">
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
+                        <span className="text-slate-400">Nominal Diameter</span>
+                        <span>{results.nominalMm.toFixed(2)} mm ({results.nominalIn.toFixed(4)} in)</span>
+                      </div>
+                      <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
+                        <span className="text-slate-400">Thread Pitch / Density</span>
+                        <span>{results.pitchLabel}</span>
+                      </div>
                     </div>
-                    <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
-                      <span className="text-slate-400">Medium Clearance Hole</span>
-                      <span>{results.mediumClearanceMm.toFixed(2)} mm</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Engagement Target</span>
-                      <span>{engagement}%</span>
+                    <div className="space-y-2">
+                      <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
+                        <span className="text-slate-400">Close Clearance Hole</span>
+                        <span data-testid="tds-close">{results.closeClearanceMm.toFixed(2)} mm</span>
+                      </div>
+                      <div className="flex justify-between border-b border-slate-800/50 pb-1.5">
+                        <span className="text-slate-400">Medium Clearance Hole</span>
+                        <span data-testid="tds-med">{results.mediumClearanceMm.toFixed(2)} mm</span>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
+            </>
+          ) : (
+            <div data-testid="tds-invalid-box" className="bg-amber-50 border border-amber-200 rounded-3xl p-8 text-amber-800 font-bold">
+              Invalid input values. Ensure engagement is between 40% and 85% and clearance multipliers are &gt;= 1.0 (computed diameter: —).
             </div>
-          </div>
-        )}
+          )}
+        </div>
       </div>
 
-      {/* Engineering Info Guide */}
       <div className="bg-white border border-slate-100 rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
         <h3 className="text-xl font-black text-slate-900 flex items-center gap-2">
-          <HelpCircle className="w-5 h-5 text-blue-600" /> Tap Drill Engineering Guide
+          <HelpCircle className="w-5 h-5 text-blue-600" /> Tap Drill Geometry Reference
         </h3>
-
-        <div className="grid md:grid-cols-2 gap-8 text-lg">
-          <div className="space-y-4">
-            <h4 className="font-bold text-slate-800 uppercase tracking-wide">1. Bending & Machining Torque Balance</h4>
-            <div className="space-y-3 text-base text-slate-500 font-semibold leading-relaxed">
-              <p>
-                <strong>The 75% Thread Myth</strong>: While many standard charts print sizes targeting 75% engagement, this is a legacy standard from when hand-threading was common. In CNC milling and modern assembly, 60% to 65% is preferred for steel and hard alloys.
-              </p>
-              <p>
-                <strong>Tool Breakage Risk</strong>: A 75% thread engagement requires double the tap cutting torque compared to a 60% thread. However, it only increases thread strength by less than 5%. In materials like Stainless Steel or Titanium, high torque causes rapid tool wear and binding.
-              </p>
-              <p>
-                <strong>Material Specific Recommendations</strong>:
-                <br />• <strong>Steel/Iron</strong>: 60% to 65% engagement.
-                <br />• <strong>Alu/Brass/Copper</strong>: 70% to 75% engagement (to compensate for softer thread shear strengths).
-                <br />• <strong>Hard Alloys/Titanium</strong>: 50% to 55% engagement.
-              </p>
+        <div className="grid md:grid-cols-2 gap-8 text-base text-slate-600">
+          <div className="space-y-3">
+            <p>
+              For a 60° V-thread profile, the fundamental triangle height is H = (√3/2)·P ≈ 0.8660·P. Subtracting the desired radial thread depth fraction from the major diameter yields the theoretical pilot bore before selecting the closest standard drill bit.
+            </p>
+            <div className="flex flex-wrap gap-4 text-xs font-bold text-blue-700">
+              <a href="https://en.wikipedia.org/wiki/ISO_metric_screw_thread" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                ISO Metric Thread Geometry (Wikipedia) <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+              <a href="https://en.wikipedia.org/wiki/Tap_and_die" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
+                Tap &amp; Die Reference (Wikipedia) <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
-
-          <div className="space-y-4">
-            <h4 className="font-bold text-slate-800 uppercase tracking-wide">2. Machinists Formulas</h4>
-            <div className="bg-slate-50 border border-slate-100 p-5 rounded-2xl space-y-3.5 text-base font-semibold text-slate-600 leading-relaxed font-mono">
-              <div>
-                <span className="text-slate-400">{'// Metric Thread Formula'}</span>
-                <div>Drill = D - (Engagement / 76.98) * P</div>
-                <div className="text-slate-400 pt-1">{'// Imperial UNC/UNF Formula'}</div>
-                <div>Drill = D - (Engagement / (76.98 * TPI))</div>
-              </div>
-              <div className="pt-2 border-t border-slate-200/50">
-                <span className="text-slate-400">{'// Clearance Hole Standard'}</span>
-                <div>Close clearance = Nominal * 1.04</div>
-                <div>Medium clearance = Nominal * 1.08</div>
-              </div>
-            </div>
+          <div className="bg-slate-50 border border-slate-100 p-5 rounded-2xl space-y-2 font-mono text-sm">
+            <div>Drill (mm) = D - (Engagement% / 76.98) * P</div>
+            <div>Drill (in) = D - Engagement% / (76.98 * TPI)</div>
+            <div>Close / Medium Clearance = Nominal × Multiplier (adjustable)</div>
           </div>
         </div>
       </div>
 
-      {/* Lead Capture Newsletter banner */}
       <RelatedTools />
     </div>
   );
