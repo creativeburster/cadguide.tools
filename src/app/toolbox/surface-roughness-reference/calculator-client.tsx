@@ -1,81 +1,169 @@
 'use client';
 
-import ShortcutCheatsheetClient from '@/components/shortcut-cheatsheet-client';
+import { useState, useMemo } from 'react';
+import { RelatedTools } from '@/components/related-tools';
+import { Search, Copy, Check, Download, ExternalLink, Info } from 'lucide-react';
 
-const CATEGORIES = [
-  { id: 'symbols', name: '🔣 ISO 1302 Symbols' },
-  { id: 'ra', name: '📏 Ra Values & Processes' },
-  { id: 'rz', name: '📏 Rz Values' },
-  { id: 'apps', name: '🏭 Typical Applications' },
-];
+interface RoughnessTableEntry {
+  grade: string;
+  raUm: string;
+  raUin: string;
+  rmsUin: string;
+  claUin: string;
+  rtUm: string;
+  note: string;
+}
 
-const SHORTCUTS = [
-  // ISO 1302 symbols
-  { keys: '✓', command: 'Material Removal Required', category: 'symbols', description: 'Basic symbol with check mark. Indicates material must be removed (machining) to achieve the surface. Most common symbol on engineering drawings.' },
-  { keys: '✓̅', command: 'Material Removal Prohibited', category: 'symbols', description: 'Circle inside the check mark. Indicates no material may be removed — surface is to remain as-is (cast, forged, etc.). Used on as-cast or as-forged surfaces.' },
-  { keys: '✓', command: 'Material Removal Permitted', category: 'symbols', description: 'Basic triangle symbol without check mark. Default — any manufacturing method is allowed to achieve the specified roughness.' },
-  { keys: '✓ =', command: 'Surface Lay Parallel', category: 'symbols', description: 'Equal sign added to symbol. Indicates surface lay (direction of predominant texture) is parallel to the plane of projection. Common for turned surfaces.' },
-  { keys: '✓ ⊥', command: 'Surface Lay Perpendicular', category: 'symbols', description: 'Perpendicular symbol added. Indicates lay is perpendicular to the plane of projection. Common for surfaces machined with a perpendicular pass.' },
-  { keys: '✓ ×', command: 'Surface Lay Crossed', category: 'symbols', description: 'X symbol added. Indicates lay is crossed in two directions. Common for lapped or super-finished surfaces with multidirectional marks.' },
-  { keys: '✓ M', command: 'Surface Lay Multidirectional', category: 'symbols', description: 'M symbol added. Indicates lay is multidirectional. Common for surfaces finished by processes that produce random or multi-directional marks.' },
-  { keys: '✓ C', command: 'Surface Lay Circular', category: 'symbols', description: 'C symbol added. Indicates lay is approximately circular relative to the center of the surface. Common for faced surfaces on a lathe.' },
-  { keys: '✓ R', command: 'Surface Lay Radial', category: 'symbols', description: 'R symbol added. Indicates lay is approximately radial relative to the center. Common for ground or turned radii.' },
-  { keys: '✓ P', command: 'Surface Lay Particulate', category: 'symbols', description: 'P symbol added. Indicates lay is particulate or non-directional. Common for EDM, shot-peened, or sandblasted surfaces.' },
-
-  // Ra values and manufacturing processes
-  { keys: 'Ra 0.012', command: 'Super Precision', category: 'ra', description: 'Achieved by: lapping, super-finishing. Used for gauge blocks, optical surfaces, precision measuring instruments. Most expensive surface finish.' },
-  { keys: 'Ra 0.025', command: 'Ultra Fine', category: 'ra', description: 'Achieved by: lapping, honing, super-finishing. Used for precision bearings, hydraulic valve spools, optical components.' },
-  { keys: 'Ra 0.05', command: 'Very Fine', category: 'ra', description: 'Achieved by: honing, fine lapping, polishing. Used for bearing surfaces, hydraulic cylinders, precision guides.' },
-  { keys: 'Ra 0.1', command: 'Fine Polished', category: 'ra', description: 'Achieved by: honing, fine grinding, polishing. Used for hydraulic cylinder bores, bearing journals, precision guides.' },
-  { keys: 'Ra 0.2', command: 'Fine Grind', category: 'ra', description: 'Achieved by: fine grinding, honing. Used for precision bearings, seal surfaces, gauge surfaces, sliding contacts.' },
-  { keys: 'Ra 0.4', command: 'Grinding', category: 'ra', description: 'Achieved by: grinding, fine turning, broaching. Used for bearing surfaces, shaft journals, precision sliding surfaces. Common for mating parts.' },
-  { keys: 'Ra 0.8', command: 'Standard Machined', category: 'ra', description: 'Achieved by: grinding, milling, turning, broaching. Most common specified finish for general machine parts. Used for mating surfaces, seal surfaces.' },
-  { keys: 'Ra 1.6', command: 'Standard', category: 'ra', description: 'Achieved by: milling, turning, reaming, broaching. Standard finish for most machined parts. Used for non-critical mating surfaces and general components.' },
-  { keys: 'Ra 3.2', command: 'Rough Machined', category: 'ra', description: 'Achieved by: milling, turning, drilling. Used for non-mating surfaces, bracket faces, general purpose surfaces. Most economical machined finish.' },
-  { keys: 'Ra 6.3', command: 'Coarse Machined', category: 'ra', description: 'Achieved by: rough milling, rough turning, sawing. Used for non-critical surfaces, internal bores, rough brackets. Very economical.' },
-  { keys: 'Ra 12.5', command: 'Very Rough', category: 'ra', description: 'Achieved by: rough turning, milling, planing. Used for rough non-functional surfaces. Common for first-operation machining.' },
-  { keys: 'Ra 25', command: 'As-Cast / Flame Cut', category: 'ra', description: 'Achieved by: flame cutting, rough casting, forging. Used for structural surfaces, weld preparations, non-machined surfaces.' },
-  { keys: 'Ra 50+', command: 'Raw Surface', category: 'ra', description: 'As-cast, as-forged, or flame-cut surfaces. No machining. Used for structural steel, castings, and forgings where surface finish is not critical.' },
-
-  // Rz values (10-point height)
-  { keys: 'Rz 0.16', command: 'Equivalent Ra 0.025', category: 'rz', description: 'Rz ≈ 5-10× Ra depending on process. Rz 0.16μm corresponds to ultra-fine lapping. Used in precision optics and gauge blocks.' },
-  { keys: 'Rz 0.8', command: 'Equivalent Ra 0.1-0.2', category: 'rz', description: 'Rz 0.8μm corresponds to fine grinding/honing. Used for bearing races and precision sliding surfaces.' },
-  { keys: 'Rz 3.2', command: 'Equivalent Ra 0.4-0.8', category: 'rz', description: 'Rz 3.2μm corresponds to ground or fine machined surfaces. Common for precision machine parts.' },
-  { keys: 'Rz 6.3', command: 'Equivalent Ra 1.6', category: 'rz', description: 'Rz 6.3μm corresponds to standard machined surfaces. Most commonly specified Rz value in European drawings.' },
-  { keys: 'Rz 16', command: 'Equivalent Ra 3.2', category: 'rz', description: 'Rz 16μm corresponds to rough machined surfaces. Used for non-critical machined parts.' },
-  { keys: 'Rz 25', command: 'Equivalent Ra 6.3', category: 'rz', description: 'Rz 25μm corresponds to coarse machined surfaces. Used for rough operations and non-functional surfaces.' },
-  { keys: 'Rz 100', command: 'Equivalent Ra 25', category: 'rz', description: 'Rz 100μm corresponds to as-cast or flame-cut surfaces. Used for structural and raw surfaces.' },
-
-  // Typical applications
-  { keys: 'Ra 0.4', command: 'Bearing Journals', category: 'apps', description: 'Bearing journals and shaft seats for rolling element bearings. Requires fine grinding. Tolerance grade IT5 or better.' },
-  { keys: 'Ra 0.8', command: 'Seal Surfaces', category: 'apps', description: 'O-ring grooves, hydraulic seal surfaces, and gasket faces. Requires ground or fine turned finish to prevent leakage.' },
-  { keys: 'Ra 0.8', command: 'Mating Surfaces', category: 'apps', description: 'Surface for precision mating parts — dowel pins, locating surfaces, precision fits. Requires grinding or fine milling.' },
-  { keys: 'Ra 1.6', command: 'General Machined', category: 'apps', description: 'Default surface finish for most machined parts. Non-critical mating surfaces, bracket faces, housing bores.' },
-  { keys: 'Ra 3.2', command: 'Non-Mating', category: 'apps', description: 'Non-mating machined surfaces. External surfaces, visible but non-functional faces. Most economical finish for general use.' },
-  { keys: 'Ra 6.3', command: 'Internal Bores', category: 'apps', description: 'Non-critical internal bores, rough drilled holes, and non-functional surfaces. Used where sealing or mating is not required.' },
-  { keys: 'Ra 12.5', command: 'Structural', category: 'apps', description: 'Structural and non-functional surfaces. Rough machined faces, bracket mounting surfaces, and first-operation surfaces.' },
-  { keys: 'Ra 25', command: 'As-Cast/Forged', category: 'apps', description: 'Unmachined surfaces on castings and forgings. Structural surfaces, weld prep areas, and non-functional external surfaces.' },
-];
-
-const TIPS = [
-  {
-    title: 'Ra vs Rz — which to specify?',
-    content: 'Ra (arithmetic mean) is the most common parameter in North America and Asia. Rz (10-point height) is preferred in Germany and parts of Europe. Rz is typically 5-10× Ra for the same surface. When converting: Ra 0.8 ≈ Rz 4-6, Ra 1.6 ≈ Rz 6-10, Ra 3.2 ≈ Rz 12-20. Always specify which parameter you are using on drawings.'
-  },
-  {
-    title: 'Cost impact of surface finish',
-    content: 'Surface finish cost increases exponentially with tighter Ra values. Ra 3.2 (rough machined) costs roughly 1×, Ra 0.8 (ground) costs 3-5×, and Ra 0.025 (lapped) costs 20-50×. Always specify the roughest acceptable finish — over-specifying is one of the most common and expensive mistakes in engineering drawings.'
-  },
+// Verbatim N1-N12 values verified from https://en.wikipedia.org/wiki/Surface_roughness
+const GRADE_ENTRIES: RoughnessTableEntry[] = [
+  { grade: 'N12', raUm: '50', raUin: '2000', rmsUin: '2200', claUin: '2000', rtUm: '200', note: 'Coarsest standardized N-grade reference' },
+  { grade: 'N11', raUm: '25', raUin: '1000', rmsUin: '1100', claUin: '1000', rtUm: '100', note: 'Heavy rough cut / raw stock reference' },
+  { grade: 'N10', raUm: '12.5', raUin: '500', rmsUin: '550', claUin: '500', rtUm: '50', note: 'Coarse machining pass reference' },
+  { grade: 'N9', raUm: '6.3', raUin: '250', rmsUin: '275', claUin: '250', rtUm: '25', note: 'Rough turning / shaping finish' },
+  { grade: 'N8', raUm: '3.2', raUin: '125', rmsUin: '137.5', claUin: '125', rtUm: '13', note: 'General machined non-critical surfaces' },
+  { grade: 'N7', raUm: '1.6', raUin: '63', rmsUin: '69.3', claUin: '63', rtUm: '8', note: 'Medium machined finish' },
+  { grade: 'N6', raUm: '0.8', raUin: '32', rmsUin: '35.2', claUin: '32', rtUm: '4', note: 'Fine turning / standard grinding' },
+  { grade: 'N5', raUm: '0.4', raUin: '16', rmsUin: '17.6', claUin: '16', rtUm: '2', note: 'Precision cylindrical / surface grinding' },
+  { grade: 'N4', raUm: '0.2', raUin: '8', rmsUin: '8.8', claUin: '8', rtUm: '1.2', note: 'Fine grinding / honing finish' },
+  { grade: 'N3', raUm: '0.1', raUin: '4', rmsUin: '4.4', claUin: '4', rtUm: '0.8', note: 'Honed / precision bearing surfaces' },
+  { grade: 'N2', raUm: '0.05', raUin: '2', rmsUin: '2.2', claUin: '2', rtUm: '0.5', note: 'Fine lapping / polishing' },
+  { grade: 'N1', raUm: '0.025', raUin: '1', rmsUin: '1.1', claUin: '1', rtUm: '0.3', note: 'Finest N-grade lapping reference' },
 ];
 
 export default function SurfaceRoughnessClient() {
+  const [query, setQuery] = useState<string>('');
+  const [copiedGrade, setCopiedGrade] = useState<string | null>(null);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return GRADE_ENTRIES;
+    return GRADE_ENTRIES.filter(
+      (r) =>
+        r.grade.toLowerCase().includes(q) ||
+        r.raUm.toLowerCase().includes(q) ||
+        r.raUin.toLowerCase().includes(q) ||
+        r.note.toLowerCase().includes(q)
+    );
+  }, [query]);
+
+  const handleCopyRow = (entry: RoughnessTableEntry) => {
+    if (typeof navigator === 'undefined' || !navigator.clipboard?.writeText) return;
+    const text = `${entry.grade} | Ra ${entry.raUm} um (${entry.raUin} uin) | RMS ${entry.rmsUin} uin | Rt ${entry.rtUm} um`;
+    navigator.clipboard
+      .writeText(text)
+      .then(() => {
+        setCopiedGrade(entry.grade);
+        setTimeout(() => setCopiedGrade(null), 1500);
+      })
+      .catch(() => {});
+  };
+
+  const handleExportCsv = () => {
+    const rows = [
+      ['Grade', 'Ra (um)', 'Ra (uin)', 'RMS (uin)', 'CLA (uin)', 'Rt (um)'],
+      ...filtered.map((r) => [r.grade, r.raUm, r.raUin, r.rmsUin, r.claUin, r.rtUm]),
+    ];
+    const csv = rows.map((r) => r.join(',')).join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'surface-roughness-grades-n1-n12.csv';
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
   return (
-    <ShortcutCheatsheetClient
-      title="Surface Roughness"
-      subtitle="ISO 1302 surface texture symbols, Ra/Rz standard values, manufacturing process capabilities, and typical applications."
-      categories={CATEGORIES}
-      shortcuts={SHORTCUTS}
-      tips={TIPS}
-    />
+    <div className="space-y-8">
+      <div className="bg-white rounded-3xl border border-slate-100 p-6 md:p-8 shadow-sm space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="relative flex-1 min-w-[240px]">
+            <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              data-testid="srref-search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search grade (e.g. N7, 1.6, 63, grinding)..."
+              className="w-full h-11 pl-10 pr-4 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            />
+          </div>
+          <button
+            type="button"
+            data-testid="srref-export-csv-btn"
+            onClick={handleExportCsv}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-black transition cursor-pointer"
+          >
+            <Download className="w-4 h-4" />
+            Export CSV
+          </button>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm text-left">
+            <thead>
+              <tr className="border-b-2 border-slate-200 text-xs font-black text-slate-500 uppercase tracking-wider">
+                <th className="py-3 pr-3">Roughness Grade</th>
+                <th className="py-3 px-3">Ra (μm)</th>
+                <th className="py-3 px-3">Ra (μin)</th>
+                <th className="py-3 px-3">RMS (μin)</th>
+                <th className="py-3 px-3">CLA (μin)</th>
+                <th className="py-3 px-3">Rt (μm)</th>
+                <th className="py-3 px-3">Shop Note</th>
+                <th className="py-3 pl-3 text-right">Copy</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.map((entry) => (
+                <tr key={entry.grade} data-testid={`srref-row-${entry.grade}`} className="border-b border-slate-100 hover:bg-slate-50">
+                  <td className="py-3 pr-3 font-black text-blue-700">{entry.grade}</td>
+                  <td className="py-3 px-3 font-bold text-slate-900">{entry.raUm}</td>
+                  <td className="py-3 px-3 font-semibold text-slate-700">{entry.raUin}</td>
+                  <td className="py-3 px-3 font-semibold text-slate-700">{entry.rmsUin}</td>
+                  <td className="py-3 px-3 font-semibold text-slate-700">{entry.claUin}</td>
+                  <td className="py-3 px-3 font-bold text-slate-900">{entry.rtUm}</td>
+                  <td className="py-3 px-3 text-slate-500">{entry.note}</td>
+                  <td className="py-3 pl-3 text-right">
+                    <button
+                      type="button"
+                      data-testid={`srref-copy-${entry.grade}`}
+                      onClick={() => handleCopyRow(entry)}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-700 transition cursor-pointer"
+                    >
+                      {copiedGrade === entry.grade ? (
+                        <>
+                          <Check className="w-3.5 h-3.5 text-emerald-600" /> Copied
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-3.5 h-3.5" /> Copy
+                        </>
+                      )}
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-center gap-2 text-xs text-slate-600 font-medium">
+            <Info className="w-4 h-4 text-slate-400 shrink-0" />
+            Values match the N1–N12 roughness conversion table (Ra in μm/μin, RMS, CLA, and Rt in μm).
+          </div>
+          <a
+            href="https://en.wikipedia.org/wiki/Surface_roughness"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-xs font-bold text-blue-700 hover:underline shrink-0"
+          >
+            Wikipedia Surface Roughness Table <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        </div>
+      </div>
+
+      <RelatedTools />
+    </div>
   );
 }

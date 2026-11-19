@@ -1056,14 +1056,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'surface-roughness-converter',
-    title: 'Surface Roughness Ra, Rz, Rt Converter & Comparator',
-    description: 'Convert between Ra, Rz, and Rt surface roughness values and compare with ISO grade numbers.',
-    detailDesc: 'Enter any roughness value (Ra, Rz, or Rt) to convert to the others. Includes ISO 1302 surface finish symbols, N-grade classification, and common manufacturing process capability ranges (grinding, milling, turning).',
+    title: 'Surface Roughness Ra, Rz, Rt Converter & N-Grade Comparator',
+    description: 'Convert between Ra, Rz, and Rt surface roughness values with adjustable profile ratios and N1-N12 grade numbers.',
+    detailDesc: 'Enter Ra, Rz, or Rt in micrometers with adjustable Rz/Ra and Rt/Rz ratios to convert roughness values and match N1-N12 grade numbers.',
     category: 'calculator',
     status: 'released',
     origin: 'native',
     releasedDate: '2026-07-09',
-    keywords: ['surface roughness converter', 'ra to rz conversion', 'rt roughness calculator', 'iso 1302 surface finish', 'n grade roughness', 'ra rz rt converter', 'surface finish comparator', 'grinding milling roughness range']
+    keywords: ['surface roughness converter', 'ra to rz conversion', 'rt roughness calculator', 'n grade roughness', 'ra rz rt converter', 'surface finish comparator']
   },
   {
     slug: 'pipe-thermal-expansion-calculator',
@@ -1350,14 +1350,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'surface-roughness-reference',
-    title: 'Surface Roughness (Ra/Rz) Symbols & Values Reference',
-    description: 'ISO 1302 surface texture symbols, Ra/Rz values, manufacturing process capabilities, and typical applications reference table.',
-    detailDesc: 'Searchable ISO 1302 surface roughness reference: surface texture symbols (material removal, prohibited, lay direction), Ra values from 0.012 to 50μm with corresponding manufacturing processes, Rz conversion data, and typical engineering applications.',
+    title: 'Surface Roughness N1-N12 Grades & Ra/Rt Values Reference',
+    description: 'Searchable surface roughness conversion table covering N1-N12 grade numbers, Ra (um/uin), RMS, CLA, and Rt values.',
+    detailDesc: 'Searchable surface roughness grade reference mapping N1-N12 roughness grades to Ra (um and uin), RMS (uin), CLA (uin), and Rt (um).',
     category: 'cheatsheet',
     status: 'released',
     releasedDate: '2026-07-15',
     origin: 'native',
-    keywords: ['surface roughness', 'ra value', 'rz value', 'iso 1302', 'surface finish symbol', 'surface texture', 'machining surface finish', 'ra rz conversion', 'surface lay', 'grinding polishing lapping']
+    keywords: ['surface roughness', 'ra value', 'rz value', 'n grade roughness', 'rt roughness', 'surface roughness table', 'ra uin conversion']
   },
   {
     slug: 'autolisp-function-reference',
@@ -3034,13 +3034,13 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'tap-drill-size-calculator',
     title: 'Tap Drill Size Calculator',
-    description: 'Calculate tap drill size for metric, UNF, and UNC threads including thread engagement.',
-    detailDesc: 'Drill = Major - (1/percentage * pitch)',
+    description: 'Calculate 60-degree internal thread tap drill diameter, pitch diameter, and minor diameter from major diameter, pitch, and engagement.',
+    detailDesc: 'D_drill = D - (pct/76.98)*P; Dp = D - 0.649519*P; Dmin = D - 1.082532*P',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
     origin: 'native',
-    keywords: ["tap","manufacturing","calculator"]
+    keywords: ["tap","tap drill","screw thread","manufacturing","calculator"]
   },
   {
     slug: 'spindle-power-calculator',
@@ -3508,13 +3508,13 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'survey-stakeout-calculator',
     title: 'Survey Stakeout Coordinate Calculator',
-    description: 'Calculate stakeout coordinates from benchmark bearing and distance. Free browser-based engineering calculator.',
-    detailDesc: 'Easting/Northing from bearing and distance',
+    description: 'Calculate 3D stakeout coordinates (E, N, Z) from benchmark station coordinates, azimuth, slope distance, and vertical angle.',
+    detailDesc: 'HD = S*cos(VA); E = E0 + HD*sin(Az); N = N0 + HD*cos(Az); Z = Z0 + S*sin(VA)',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-16',
     origin: 'native',
-    keywords: ["Calculate","stakeout","coordinates","from","benchmark","bearing","and","distance."]
+    keywords: ["survey","stakeout","coordinates","azimuth","total station","calculator"]
   },
   {
     slug: 'contour-interval-calculator',

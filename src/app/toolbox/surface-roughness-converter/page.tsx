@@ -4,9 +4,8 @@ import type { Metadata } from 'next';
 import SurfaceRoughnessClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Surface Roughness Ra, Rz, Rt Converter & ISO Comparator',
-  description:
-    'Convert between Ra, Rz, and Rt surface roughness values. Compare with ISO 1302 N-grade numbers and manufacturing process capabilities.',
+  title: 'Surface Roughness Ra, Rz, Rt Converter & N-Grade Comparator',
+  description: 'Convert between Ra, Rz, and Rt surface roughness values with adjustable profile ratios and compare against N1-N12 roughness grades.',
   path: '/toolbox/surface-roughness-converter',
 });
 
@@ -36,7 +35,7 @@ export default function SurfaceRoughnessPage() {
               Surface Roughness <span className="text-blue-400">Converter</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Convert between Ra, Rz, and Rt surface roughness values. Includes ISO 1302 N-grade classification and manufacturing process capability ranges.
+              Convert between Ra, Rz, and Rt surface roughness values with adjustable ratios and N1–N12 grade comparison.
             </p>
           </div>
         </section>
