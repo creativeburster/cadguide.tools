@@ -70,6 +70,7 @@ export const LOGO_MANIFEST: Record<string, string> = {
   "clo-3d": "clo-3d.png",
   "comsol-multiphysics": "comsol-multiphysics.png",
   "corelcad": "corelcad.png",
+  "corelinks": "corelinks.png",
   "corona-renderer": "corona-renderer.ico",
   "cr-8000": "cr-8000.png",
   "crowncad": "crowncad.png",

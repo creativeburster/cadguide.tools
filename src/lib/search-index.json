@@ -3926,6 +3926,27 @@
     "country": ""
   },
   {
+    "id": "t262",
+    "name": "Core Links Engineering Tools",
+    "slug": "corelinks",
+    "short_desc": "Free browser-based mechanical design suite with PDF/image to DXF conversion, kinematics visualizations, engineering calculators, materials database, and 2D/3D CAD viewer.",
+    "score": 4.65,
+    "logo_url": "/logos/corelinks.png",
+    "official_url": "https://tools.corelinks.co.jp/en/tools",
+    "category_id": "c7",
+    "category_name": "Specialized",
+    "aliases": [],
+    "industries": [
+      "Mechanical Machinery & Automation Design",
+      "Sheet Metal Fabrication & Laser Cutting",
+      "Precision Tooling & Fixture Engineering",
+      "Robotics & Mechatronics Prototyping",
+      "Academic Engineering & Technical Education"
+    ],
+    "features": [],
+    "country": "Japan"
+  },
+  {
     "id": "ext-infraworks",
     "name": "Autodesk InfraWorks",
     "slug": "infraworks",
