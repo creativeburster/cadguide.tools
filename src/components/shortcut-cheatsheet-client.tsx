@@ -181,7 +181,7 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Purge orphaned DGN linetypes, RegApps, and proxy graphics from heavy site DWGs'
     },
     {
-      label: '2026 CAD Workstation Hardware Spec Builder',
+      label: '2027 CAD Workstation Hardware Spec Builder',
       href: '/toolbox/cad-hardware-workstation-spec-builder',
       badge: 'Hardware Guide',
       desc: 'Optimal single-core GHz CPU, RAM, and NVMe specs for Civil 3D LiDAR surfaces'
@@ -229,7 +229,7 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
   ],
   progecad: [
     {
-      label: '2026 Perpetual CAD Migration Matrix',
+      label: '2027 Perpetual CAD Migration Matrix',
       href: '/toolbox/perpetual-cad-migration-compatibility-matrix',
       badge: 'Perpetual Buyout',
       desc: 'Compare progeCAD, ZWCAD, BricsCAD, and GStarCAD one-time buyout licensing & LISP support'

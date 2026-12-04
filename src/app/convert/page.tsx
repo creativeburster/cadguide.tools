@@ -18,7 +18,7 @@ import { ConvertHubClient } from './convert-hub-client';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'CAD & 3D Model Format Converters Matrix (2026) — Fast, Free & Secure',
+  title: 'CAD & 3D Model Format Converters Matrix (2027) — Fast, Free & Secure',
   description: 'Convert between STEP, STL, 3MF, SLDPRT, Parasolid X_T, CATPart, GLB, OBJ, and IFC. Compare offline open-source and cloud converter tools with zero IP leakage.',
   keywords: [
     '3d format converter',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     canonical: 'https://cadguide.tools/convert',
   },
   openGraph: {
-    title: 'CAD & 3D Format Converters Matrix (2026) — CADGuide.tools',
+    title: 'CAD & 3D Format Converters Matrix (2027) — CADGuide.tools',
     description: 'Free, high-fidelity CAD & 3D model conversion pipelines. Find the best offline and cloud tools for 3D printing, CNC machining, Web3D, and BIM.',
     url: 'https://cadguide.tools/convert',
     type: 'website',
@@ -53,7 +53,7 @@ export default function ConvertHubPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'CAD & 3D Model Format Converters Matrix (2026)',
+    name: 'CAD & 3D Model Format Converters Matrix (2027)',
     description: 'Universal directory and benchmark of CAD, 3D printing, and Web3D format conversion pipelines.',
     url: 'https://cadguide.tools/convert',
     mainEntity: {

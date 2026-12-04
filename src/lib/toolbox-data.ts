@@ -1538,8 +1538,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'turning-speeds-feeds-calculator',
     title: 'CNC Turning Speeds & Feeds Calculator (Lathe)',
-    description: 'Calculate spindle RPM, feed rate, cutting time, and MRR for CNC turning operations with material-specific speeds.',
-    detailDesc: 'CNC lathe turning calculator: RPM=Vc*1000/(pi*D), feed rate=RPM*fn, MRR=feed*DOC*D, cutting time. Material-specific cutting speeds for HSS and carbide tools across 7 materials.',
+    description: 'Calculate spindle RPM, feed rate, cutting time, and MRR for CNC turning operations with editable cutting speeds and feeds.',
+    detailDesc: 'CNC lathe turning calculator: RPM=Vc*1000/(pi*D), feed rate=RPM*fn, MRR=Vc*ap*fn, cutting time=L/feed*60. Editable cutting speed and feed per revolution.',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-15',
@@ -1570,14 +1570,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'valve-cv-calculator',
-    title: 'Valve Cv Flow Coefficient Calculator',
-    description: 'Calculate valve flow coefficient (Cv) for liquids and gases per ISA-75.01 standard.',
-    detailDesc: 'Valve Cv calculator: liquid Cv=Q*sqrt(SG/dP), gas Cv=Q/(22.67*sqrt(dP*P2/(SG*T))). Inputs: flow rate, specific gravity, inlet/outlet pressure. For control valve sizing per ISA-75.01.',
+    title: 'Valve Cv & Kv Flow Coefficient Calculator',
+    description: 'Calculate incompressible liquid valve flow coefficient (Cv) and metric flow factor (Kv) with US GPM, L/min, m3/h and bar, psi, kPa conversions.',
+    detailDesc: 'Liquid valve sizing calculator: Cv = Q_GPM * sqrt(SG / dP_psi) and Kv = Q_m3h * sqrt(SG / dP_bar) with automatic flow and pressure unit conversions.',
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-15',
     origin: 'native',
-    keywords: ['valve cv', 'flow coefficient', 'cv calculator', 'valve sizing', 'isa 75.01', 'control valve', 'liquid gas cv', 'pressure drop valve', 'gpm scfh']
+    keywords: ['valve cv', 'flow coefficient', 'cv calculator', 'valve sizing', 'kv factor', 'control valve', 'liquid cv', 'pressure drop valve', 'gpm lpm']
   },
   {
     slug: 'ohms-law-calculator',
@@ -4421,13 +4421,13 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     slug: 'vertical-curve-calculator',
     title: "Vertical Curve Calculator (Parabolic)",
-    description: "Calculate vertical curve length, K-value, and elevation for highway vertical alignment.",
-    detailDesc: "L = A*K. A = |g1-g2|%. Crest K = SSD^2/(200*(sqrt(h1)+sqrt(h2))^2). Sag K from headlight. Includes PVC, PVT, curve elevation by station.",
+    description: "Calculate parabolic vertical curve length, midpoint offset, and turning point stationing from grades and rate of curvature K.",
+    detailDesc: "L = A*K, A = |g1 - g2|%, E = A*L/800, x_turn = |g1|*L/A. User-editable rate of vertical curvature K for crest and sag curves.",
     category: 'calculator',
     status: 'released',
     releasedDate: '2026-07-20',
     origin: 'native',
-    keywords: ["vertical curve calculator","parabolic curve","highway vertical alignment","k value curve","crest curve","sag curve","pvc pvt","curve elevation","road profile design","aashto vertical curve"]
+    keywords: ["vertical curve calculator","parabolic curve","highway vertical alignment","k value curve","crest curve","sag curve","midpoint offset","curve elevation","road profile design"]
   },
   {
     slug: 'superelevation-calculator',
@@ -7583,7 +7583,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 },
   {
   "slug": "cad-hardware-workstation-spec-builder",
-  "title": "CAD & BIM Workstation Hardware Spec Recommender (2026 Matrix)",
+  "title": "CAD & BIM Workstation Hardware Spec Recommender (2027 Matrix)",
   "description": "Match your primary CAD/BIM software and assembly part count to optimal CPU single-core clock speeds, ECC RAM, and NVIDIA RTX workstation GPUs.",
   "detailDesc": "Stop wasting budget on 64-core processors for single-threaded parametric rebuilds. Provides verified hardware specifications across AutoCAD, SolidWorks, Revit, Siemens NX, Civil 3D, and CATIA—distinguishing between single-core GHz bottlenecks (modeling/drafting) and multi-core GPU/CPU scaling (FEA/CFD/Rendering).",
   "category": "comparator",
@@ -7592,7 +7592,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   "releasedDate": "2026-10-21",
   "keywords": [
     "cad workstation spec recommender",
-    "best cpu for solidworks revit 2026",
+    "best cpu for solidworks revit 2027",
     "single core vs multi core cad",
     "how much ram for large cad assemblies",
     "nvidia rtx workstation gpu cad matrix"
@@ -7753,7 +7753,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 },
   {
   "slug": "perpetual-cad-migration-compatibility-matrix",
-  "title": "2026 Perpetual License CAD Migration & Compatibility Matrix",
+  "title": "2027 Perpetual License CAD Migration & Compatibility Matrix",
   "description": "Side-by-side technical audit of perpetual buyout CAD software (ZWCAD, BricsCAD, GStarCAD, progeCAD) vs. AutoCAD & SolidWorks subscriptions.",
   "detailDesc": "Comprehensive procurement benchmark for engineering firms replacing annual subscriptions with one-time perpetual licenses. Compares native AC1032 DWG read/write fidelity, AutoLISP/VLX/ObjectARX plugin compatibility, Dynamic Block editing, 3D Parasolid/ACIS modeling kernels, and 5-year total cost of ownership.",
   "category": "comparator",

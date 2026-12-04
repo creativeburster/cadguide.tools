@@ -15,7 +15,7 @@ export function generateStaticParams() {
   return featureCategories.map((f) => ({ slug: f.slug }));
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 // Localized mapping for feature articles (English for target global audience, or matching user preferences)
 interface FeatureContent {
@@ -37,7 +37,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     description: `Explore the top highly-rated AI-assisted CAD tools for ${YEAR}. Discover key generative design, error validation, and smart-mate technologies.`,
     intro: `Artificial Intelligence has matured from experimental plugins to the core foundation of product design. Explore the top AI-assisted CAD tools ranked by expert review scores, verified public review volume, and robust feature depth.`,
     technologiesHeading: 'Key Technologies Driving AI-Assisted CAD',
-    technologiesIntro: 'AI integrations are no longer merely marketing buzzwords. In 2026, standard design automation leverages four primary pillars of artificial intelligence:',
+    technologiesIntro: 'AI integrations are no longer merely marketing buzzwords. In 2027, standard design automation leverages four primary pillars of artificial intelligence:',
     techTable: [
       {
         tech: 'Natural Language Modeling',
@@ -86,7 +86,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
   'cloud-collaboration': {
     title: `Best Cloud Collaboration CAD Software in ${YEAR}: Top Web & SaaS Tools`,
     description: `Compare the best cloud-collaborative CAD tools in ${YEAR}. Real-time multi-user editing, cloud versioning, and zero-install browser access.`,
-    intro: `In 2026, web-first and cloud-based environments have redefined engineering collaboration. Distributed teams can draft, model, and sign off assemblies simultaneously without complex server networks or versioning lockouts.`,
+    intro: `In 2027, web-first and cloud-based environments have redefined engineering collaboration. Distributed teams can draft, model, and sign off assemblies simultaneously without complex server networks or versioning lockouts.`,
     technologiesHeading: 'Essential Pillars of Cloud CAD Collaboration',
     technologiesIntro: 'True cloud-based CAD platforms offer robust, multi-user infrastructure beyond mere storage sync. Here are the core technologies:',
     techTable: [
@@ -180,7 +180,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
   'rendering': {
     title: `Best CAD Software with High-End Rendering in ${YEAR}: Real-Time Visualisation`,
     description: `Explore the top CAD software with advanced rendering capabilities in ${YEAR}. Real-time ray tracing, physical materials, and photo-real presentation.`,
-    intro: `In 2026, real-time rendering has successfully bridged the gap between CAD modeling and final architectural visualization. Designers can now present highly accurate, physically-based materials and lighting directly from their modeling workspace.`,
+    intro: `In 2027, real-time rendering has successfully bridged the gap between CAD modeling and final architectural visualization. Designers can now present highly accurate, physically-based materials and lighting directly from their modeling workspace.`,
     technologiesHeading: 'Advanced Rendering Technologies in CAD',
     technologiesIntro: 'Photorealistic presentation inside modeling suites relies on advanced GPU algorithms and physically-accurate material parameters:',
     techTable: [
@@ -215,7 +215,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     ],
     faqs: [
       {
-        q: 'Do I need a dedicated graphic card for CAD rendering in 2026?',
+        q: 'Do I need a dedicated graphic card for CAD rendering in 2027?',
         a: 'Yes. Modern real-time rendering suites leverage WebGPU, DirectX 12 Raytracing (DXR), or Vulkan to offload calculation to physical graphics hardware. Dedicated NVIDIA RTX or AMD Radeon GPUs are highly recommended.'
       },
       {

@@ -413,7 +413,7 @@ function PerpetualBreakEvenWidget() {
               href="/toolbox/perpetual-cad-migration-compatibility-matrix"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-indigo-200 border border-indigo-400/30 font-bold text-xs transition-all"
             >
-              <span>📊 2026 Perpetual CAD Migration Matrix →</span>
+              <span>📊 2027 Perpetual CAD Migration Matrix →</span>
             </Link>
             <Link
               href="/toolbox/cad-floating-license-seat-calculator"

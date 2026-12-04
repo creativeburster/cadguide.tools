@@ -7,7 +7,7 @@ import { ToolLogo } from '@/components/tool-logo';
 import { FoldingList } from '@/components/folding-list';
 import React from 'react';
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 const TITLE = `Best CAD Software for Beginners in ${YEAR}: Easy-to-Learn Tools`;
 const DESCRIPTION = `Starting CAD in ${YEAR}? These beginner-friendly tools have gentle learning curves, free tiers, and excellent tutorials — ranked by ease of use and community support.`;

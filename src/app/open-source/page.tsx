@@ -7,7 +7,7 @@ import { ToolLogo } from '@/components/tool-logo';
 import { FoldingList } from '@/components/folding-list';
 import React from 'react';
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 const TITLE = `Best Open-Source CAD Software in ${YEAR}`;
 const DESCRIPTION =
@@ -40,7 +40,7 @@ const FAQ = [
   },
   {
     q: 'Best open-source BIM?',
-    a: 'BlenderBIM (Blender + the BlenderBIM add-on) is the closest thing to open-source BIM in 2026. Native authoring is still dominated by commercial tools but BlenderBIM is rapidly closing the gap.',
+    a: 'BlenderBIM (Blender + the BlenderBIM add-on) is the closest thing to open-source BIM in 2027. Native authoring is still dominated by commercial tools but BlenderBIM is rapidly closing the gap.',
   },
 ];
 
@@ -240,7 +240,7 @@ export default function OpenSourceCadPage() {
             <p className="mt-4 text-lg text-slate-600 leading-relaxed">
               Open-source CAD has matured well beyond the &quot;research project&quot; stigma
               of the 2010s. FreeCAD, KiCad, Blender, Bonsai (BlenderBIM), LibreCAD, OpenSCAD, Dune 3D, Mayo, F3D, LibrePCB, MeshLab, OpenFOAM, and SolveSpace are all
-              production-grade tools running real commercial work in 2026. Below are
+              production-grade tools running real commercial work in 2027. Below are
               every open-source CAD, BIM, and EDA tool in our catalog (all under
               OSI-approved licences), ranked by expert score.
             </p>

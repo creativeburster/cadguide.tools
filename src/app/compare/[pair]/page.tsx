@@ -22,7 +22,7 @@ export function generateStaticParams() {
   return comparisonPairs().map(({ pairSlug }) => ({ pair: pairSlug }));
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 function pairTitle(a: Tool, b: Tool): string {
   return `${a.name} vs ${b.name}: ${YEAR} Comparison`;

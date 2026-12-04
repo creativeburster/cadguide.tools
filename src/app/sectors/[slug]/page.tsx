@@ -19,7 +19,7 @@ export function generateStaticParams() {
   return sectorPagePaths();
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 const SECTOR_LIMIT = 18;
 
 // --- Sector Archetypes & Advanced Layout Mapping ---
@@ -404,7 +404,7 @@ function BIMStandardsWidget() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
         <div className="bg-white p-4 rounded-2xl border border-slate-200">
           <span className="font-bold text-slate-900 block mb-1">IFC 4.3 Standard (buildingSMART)</span>
-          Standardized representation of alignment, track, bridge, road, and geotechnical assets. Mandatory for national public tenders in 2026.
+          Standardized representation of alignment, track, bridge, road, and geotechnical assets. Mandatory for national public tenders in 2027.
         </div>
         <div className="bg-white p-4 rounded-2xl border border-slate-200">
           <span className="font-bold text-slate-900 block mb-1">LandXML & CityGML Integrations</span>

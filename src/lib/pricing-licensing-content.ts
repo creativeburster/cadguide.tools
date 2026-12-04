@@ -16,7 +16,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "free": {
     slug: "free",
     displayName: "Free CAD",
-    seoTitle: "Best Free CAD Software (2026) — Personal & Non-Commercial Tools",
+    seoTitle: "Best Free CAD Software (2027) — Personal & Non-Commercial Tools",
     seoDesc: "Verified list of free CAD software for 2D drafting and 3D modeling. Professional comparison of watermarks, export limitations, and license boundaries.",
     intro: "Free computer-aided design software offers an entry point for makers, hobbyists, and early-stage creators. However, in the professional design office, the word 'free' almost always comes with significant legal boundaries, geometry limits, or file format handcuffs. Vendors typically use free editions as a gateway, restricting advanced parametric capabilities, multi-sheet layouts, or high-fidelity file exports like STEP and IGES. For engineering teams, utilizing personal-use free licenses for commercial work exposes the company to severe software audits and compliance penalties.",
     keyTakeaway: "Free tools are highly productive for personal fabrication and conceptual prototypes, but always check for hidden file export locks (like preventing STEP/DXF outputs) and strict non-commercial license clauses before introducing them to an office.",
@@ -72,7 +72,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "freemium": {
     slug: "freemium",
     displayName: "Freemium CAD",
-    seoTitle: "Best Freemium CAD Software (2026) — Free Drafts to Pro Upgrades",
+    seoTitle: "Best Freemium CAD Software (2027) — Free Drafts to Pro Upgrades",
     seoDesc: "Audit of freemium CAD platforms. Discover which design tools offer functional free tiers, where the paywalls sit, and when you must upgrade to Pro.",
     intro: "Freemium CAD serves as a modern software bridge, offering a functional free-tier alongside high-octane premium subscriptions. This model is exceptionally popular among cloud-native platforms, allowing independent designers to experiment, learn, and collaborate without upfront capital. The key to evaluating a freemium platform is identifying exactly where the paywall sits. Professional features—such as team administration, high-speed drawing generation, private file sharing, and automated FEA solvers—are almost always locked behind the premium gate.",
     keyTakeaway: "Freemium tools allow seamless collaboration with external clients who can view and edit drawings on the free tier, but keep a close eye on paywall limits (such as file storage caps or locked assembly sizes).",
@@ -100,7 +100,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "subscription": {
     slug: "subscription",
     displayName: "Subscription CAD",
-    seoTitle: "Professional Subscription CAD & BIM (2026) — Rental Design Tools",
+    seoTitle: "Professional Subscription CAD & BIM (2027) — Rental Design Tools",
     seoDesc: "Review of subscription-only CAD software. Analyze annual contract costs, multi-year lock-ins, cloud dependency risks, and seat-provisioning metrics.",
     intro: "Subscription-based licensing (Software as a Service) has become the dominant commercial model among tier-1 CAD and BIM vendors. Instead of purchasing an asset, teams rent the software on a monthly, annual, or three-year contract. For finance departments, this shifts software costs from capital expenditure (CapEx) to operating expenditure (OpEx). While subscriptions guarantee that design teams are always running the latest version with current security patches and cloud collaboration tools, they also introduce long-term compliance challenges, price hikes, and absolute dependency on the vendor's active licensing server.",
     keyTakeaway: "Subscriptions are highly flexible for scaling seats up and down to match project workloads, but they represent a permanent recurring operational cost—the moment you stop paying, you lose access to your design tools.",
@@ -128,7 +128,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "perpetual": {
     slug: "perpetual",
     displayName: "Perpetual CAD",
-    seoTitle: "Best Perpetual License CAD Software (2026) — One-Time Buyouts",
+    seoTitle: "Best Perpetual License CAD Software (2027) — One-Time Buyouts",
     seoDesc: "Verified list of CAD software offering perpetual licenses. Compare one-time buyout pricing, maintenance costs, offline stability, and AutoCAD alternatives.",
     intro: "Perpetual licensing—the classic 'buy-it-once, own-it-forever' software model—has become a highly sought-after alternative to dominant SaaS subscriptions. In a perpetual model, you purchase a specific software version with a one-time payment. This grants you a perpetual right to run that software version indefinitely with zero recurring fees. To secure updates and technical support, vendors typically offer optional annual maintenance contracts (known as Subscription Maintenance). For engineering firms, perpetual licenses represent a secure capital asset, providing long-term cost stability and absolute protection against forced license compliance audits or cloud server shutdowns.",
     keyTakeaway: "Perpetual licenses are the gold standard for long-term financial predictability and offline workstations. They often pay for themselves within 18 months compared to subscription equivalents.",
@@ -141,7 +141,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
     faqs: [
       {
         q: "Are perpetual licenses really 'forever'?",
-        a: "The license itself is legally perpetual, but its practical lifespan is governed by operating system compatibility. A perpetual CAD license purchased in 2026 will run indefinitely on Windows 11, but there is no guarantee it will run on Windows 13 ten years from now. Design offices managing old buyouts often freeze hardware updates to keep legacy machines running."
+        a: "The license itself is legally perpetual, but its practical lifespan is governed by operating system compatibility. A perpetual CAD license purchased in 2027 will run indefinitely on Windows 11, but there is no guarantee it will run on Windows 13 ten years from now. Design offices managing old buyouts often freeze hardware updates to keep legacy machines running."
       },
       {
         q: "What is the difference between perpetual and maintenance costs?",
@@ -156,7 +156,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "network": {
     slug: "network",
     displayName: "Network / Floating License",
-    seoTitle: "Network & Floating License CAD (2026) — Shared Server Seats",
+    seoTitle: "Network & Floating License CAD (2027) — Shared Server Seats",
     seoDesc: "Compare CAD systems offering floating network licensing. Learn how to set up local license servers (FLEXlm), manage seat pools, and minimize licensing costs.",
     intro: "Network licensing—also known as Floating or Concurrent licensing—is the gold standard for enterprise CAD management. In this model, your company purchases a 'pool' of licenses (e.g. 20 seats) and installs them on a central license server on your local network. When an engineer launches the CAD software, the program requests a license from the server. If a seat is available, the server 'checks out' the license, and the engineer can work. When they close the program, the license is instantly returned to the server pool. This floating mechanism optimizes software utilization, allowing a team of 100 designers to work smoothly with a pool of only 30 or 40 floating licenses.",
     keyTakeaway: "Network licensing is highly efficient for global engineering organizations with design offices in different time zones, allowing seats to float seamlessly across shifts.",
@@ -184,7 +184,7 @@ export const PRICING_PAGES: Record<string, PricingPageContent> = {
   "educational": {
     slug: "educational",
     displayName: "Educational License",
-    seoTitle: "Free CAD & BIM for Students (2026) — Educational Licenses",
+    seoTitle: "Free CAD & BIM for Students (2027) — Educational Licenses",
     seoDesc: "Verified list of CAD software offering free educational licenses for students, academic institutions, and educators. Compare terms, watermark rules, and verification.",
     intro: "Educational licensing provides students, teachers, and accredited academic institutions with free or heavily discounted access to professional-grade CAD and BIM software. To support the next generation of engineers and architects, major software vendors open their full design suites for learning purposes. While these educational licenses typically contain 100% of the features found in the expensive commercial editions, they carry strict non-commercial usage terms. Files created under an educational license are legally protected against commercial exploitation, and drawing sheets often carry prominent headers indicating their academic status.",
     keyTakeaway: "Educational licenses are an outstanding resource for learning professional engineering workflows, but never mix academic drawings with commercial directories, as the educational watermark can permanently infect commercial files.",

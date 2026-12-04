@@ -865,7 +865,7 @@ const REFERENCE_DATASETS: Record<string, {
     note: 'Calculated for 90° air bending on cold-rolled mild steel (V = 8×T rule): BA = (π/2)·(R + K·T), BD = 2·(R + T) - BA.'
   },
   'cad-hardware-workstation-spec-builder': {
-    headers: ['CAD / BIM Software & Workload', 'Primary Bottleneck', 'Recommended CPU (2026)', 'System RAM (ECC / DDR5)', 'Workstation GPU (ISV Certified)', 'NVMe Storage & Scratch Disk'],
+    headers: ['CAD / BIM Software & Workload', 'Primary Bottleneck', 'Recommended CPU (2027)', 'System RAM (ECC / DDR5)', 'Workstation GPU (ISV Certified)', 'NVMe Storage & Scratch Disk'],
     rows: [
       ['AutoCAD / BricsCAD / ZWCAD (2D Drafting)', 'Single-Core GHz & 2D Regen', 'Intel Core Ultra 7 / i7-14700K or Ryzen 7 9700X (5.5+ GHz)', '32 GB DDR5-6000', 'NVIDIA RTX A1000 / RTX 2000 Ada (8GB)', '1 TB PCIe 4.0 NVMe SSD'],
       ['SolidWorks / Inventor (< 1,000 Parts)', 'Single-Thread Parametric Rebuild', 'Intel Core Ultra 9 285K / i9-14900K (5.8+ GHz Turbo)', '64 GB DDR5', 'NVIDIA RTX 2000 Ada (16GB) or RTX A2000', '2 TB PCIe 4.0 NVMe (OS + PDM Local Cache)'],
@@ -894,7 +894,7 @@ const REFERENCE_DATASETS: Record<string, {
     note: 'Cross-ecosystem command and feature terminology mapping for engineers migrating between 2D/3D CAD platforms.'
   },
   'perpetual-cad-migration-compatibility-matrix': {
-    headers: ['Platform Name', 'License Model (2026)', 'One-Time Buyout Price (Est.)', '5-Year Total Cost (TCO)', 'Native File Kernel', 'LISP / VBA / API Support', 'Best Migration Target For'],
+    headers: ['Platform Name', 'License Model (2027)', 'One-Time Buyout Price (Est.)', '5-Year Total Cost (TCO)', 'Native File Kernel', 'LISP / VBA / API Support', 'Best Migration Target For'],
     rows: [
       ['AutoCAD (Subscription Ref)', 'Annual Rental Only', 'N/A ($2,030 / yr)', '~$10,150 / seat', 'TrustedDWG (AC1032)', 'AutoLISP, VBA, .NET, ObjectARX', 'Baseline reference (Zero ownership after cancel)'],
       ['ZWCAD Professional', 'Perpetual Buyout (Optional Maint.)', '~$899 – $1,199 one-time', '~$1,199 / seat (Saves 88%)', 'Native DWG (R14 to 2025+)', 'Full AutoLISP, VLISP, VBA, ZRX', 'Heavy 2D/3D AutoCAD drafting & LISP-dependent teams'],
@@ -3917,7 +3917,7 @@ EOF`;
           <span>← Back to All Engineering Tools</span>
         </Link>
         <span className="text-xs font-bold text-slate-400">
-          Updated: Continuous Industrial Integration 2026
+          Updated: Continuous Industrial Integration 2027
         </span>
       </div>
     </div>

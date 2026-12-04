@@ -14448,101 +14448,101 @@
   },
   "turning-speeds-feeds-calculator": {
     "title": "Turning Speeds & Feeds Calculator",
-    "description": "Calculate spindle RPM, feed rate, cutting time, and MRR for CNC turning operations. Supports material-specific cutting speeds and feed per revolution.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "RPM = Vc×1000/(π×D). Feed rate = RPM × feed/rev. MRR = feedRate × DOC × Ø. Cutting time = length / feedRate × 60. Values are starting points — adjust based on tool wear, surface finish, and rigidity.",
+    "description": "Calculate lathe spindle RPM, axial feed rate, material removal rate (MRR), and turning pass time from user-editable speeds and feeds.",
+    "discipline": "CNC Turning Kinematics & Metal Removal",
+    "standards": "Fundamental lathe speeds and feeds relations (Wikipedia: Speeds and feeds); adjust cutting speed and feed per tooling specifications.",
+    "cadContext": "Adjust cutting speed Vc and feed per revolution fn according to insert coating, part overhang rigidity, and coolant conditions.",
+    "formula": "RPM = Vc·1000 / (π·D) • Feed Rate = RPM·fn • MRR = Vc·ap·fn (cm³/min) • Time = L / Feed Rate × 60",
     "inputs": [
       {
-        "label": "Material",
-        "val": "Steel — Mild (AISI 1018)"
+        "label": "Cutting Speed Vc / Feed fn",
+        "val": "180 m/min / 0.15 mm/rev"
       },
       {
-        "label": "Tool Material HSS Carbide Custom Speeds Workpiece Ø (mm)",
-        "val": "50"
-      },
-      {
-        "label": "Depth of Cut (mm)",
-        "val": "2"
-      },
-      {
-        "label": "Cut Length (mm)",
-        "val": "100"
+        "label": "Workpiece Dia D / Depth ap / Length L",
+        "val": "50 mm / 2 mm / 100 mm"
       }
     ],
     "outputs": [
       {
         "label": "Spindle Speed",
-        "val": "1146 RPM"
+        "val": "1145.9 RPM"
       },
       {
         "label": "Feed Rate",
-        "val": "171.9 mm/min"
+        "val": "171.89 mm/min"
+      },
+      {
+        "label": "Material Removal Rate",
+        "val": "54.00 cm³/min"
+      },
+      {
+        "label": "Cutting Time",
+        "val": "34.91 s"
       }
     ]
   },
   "v-belt-length-calculator": {
     "title": "V-Belt Length Calculator",
-    "description": "Calculate V-belt length from pulley diameters and center distance.",
-    "discipline": "Mechanical Power Transmission & Kinematics",
-    "standards": "ISO 6336 / AGMA 2001-D04 (Gear Rating), ISO 4183 / RMA IP-20 (Belt Drives), ISO 606 / ASME B29.1 (Roller Chains), ISO 3408 (Ball Screws)",
-    "cadContext": "Maintain exact center-to-center distance tolerances, backlash allowances, and shaft parallelism in your parametric CAD assembly layout to prevent premature tooth or belt wear.",
-    "formula": "L = 2C + pi*(D+d)/2 + (D-d)^2/(4C)",
+    "description": "Calculate open-belt pitch length and pulley wrap angles from center distance and pitch diameters with geometric interference validation.",
+    "discipline": "Belt Drive Kinematics & Power Transmission",
+    "standards": "Standard open-belt tangent geometry approximation L ≈ 2C + π·(D+d)/2 + (D−d)²/(4C).",
+    "cadContext": "Check shaft center distance adjustability range for belt tensioning and confirm |D−d| < 2C with clearance between pulley rims.",
+    "formula": "L = 2C + π·(D + d)/2 + (D − d)² / (4C) • θ_small = 180° − 2·arcsin(|D − d| / (2C))",
     "inputs": [
       {
-        "label": "Center Distance (mm)",
+        "label": "Center Distance C (mm)",
         "val": "500"
       },
       {
-        "label": "Large Pulley (mm)",
-        "val": "200"
-      },
-      {
-        "label": "Small Pulley (mm)",
-        "val": "100"
+        "label": "Large / Small Pulley Dia (mm)",
+        "val": "200 / 100"
       }
     ],
     "outputs": [
       {
-        "label": "Belt Length",
+        "label": "Belt Pitch Length",
         "val": "1476.24 mm"
       },
       {
-        "label": "Wrap Angle",
+        "label": "Small Pulley Wrap Angle",
         "val": "168.52 deg"
+      },
+      {
+        "label": "Large Pulley Wrap Angle",
+        "val": "191.48 deg"
       }
     ]
   },
   "valve-cv-calculator": {
-    "title": "Valve Cv Calculator",
-    "description": "Calculate valve flow coefficient (Cv) for liquids and gases. Determine required Cv from flow rate, pressure drop, and specific gravity per ISA-75.01.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "{'Cv is the flow coefficient: gallons of water per minute through a valve with 1 psi pressure drop at 60°F. Select a valve with Cv ≥ calculated value. For choking flow (gas), use ISA-75.01 critical flow equations.'}",
+    "title": "Valve Cv & Kv Flow Coefficient Calculator",
+    "description": "Calculate incompressible liquid flow coefficient Cv and metric flow factor Kv with exact US GPM / L/min / m³/h and bar / psi / kPa conversions.",
+    "discipline": "Process Piping & Liquid Control Valve Sizing",
+    "standards": "Flow coefficient definition: US gallons per minute of water at 1 psi drop (Wikipedia: Flow coefficient); gas sizing requires absolute psia and expansion correction.",
+    "cadContext": "Match calculated Cv/Kv against manufacturer valve trim curves; verify downstream backpressure avoids flashing or cavitation.",
+    "formula": "Cv = Q_GPM · √(SG / ΔP_psi) • Kv = Q_m³/h · √(SG / ΔP_bar) (1 bar = 14.503774 psi)",
     "inputs": [
       {
-        "label": "Fluid Type Liquid Gas Flow Rate ( GPM )",
-        "val": "100"
+        "label": "Flow Rate Q",
+        "val": "100 US GPM"
       },
       {
-        "label": "Specific Gravity",
-        "val": "1"
+        "label": "Specific Gravity (SG)",
+        "val": "1.0"
       },
       {
-        "label": "Inlet Pressure P1 (bar)",
-        "val": "6"
-      },
-      {
-        "label": "Outlet Pressure P2 (bar)",
-        "val": "4"
+        "label": "Inlet P1 / Outlet P2 (bar)",
+        "val": "6 bar / 4 bar (ΔP = 29.008 psi)"
       }
     ],
     "outputs": [
       {
-        "label": "Required Cv",
-        "val": "70.71"
+        "label": "Required Flow Coefficient (Cv)",
+        "val": "18.5671"
+      },
+      {
+        "label": "Metric Flow Factor (Kv)",
+        "val": "16.0602"
       }
     ]
   },
@@ -14558,85 +14558,73 @@
   },
   "venturi-flow-calculator": {
     "title": "Venturi Flow Meter Calculator",
-    "description": "Calculate flow rate through a venturi meter from pressure differential.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "Q = Cd*A2*sqrt(2*dP/(rho*(1-beta^4)))",
+    "description": "Calculate volumetric flow rate, throat velocity, upstream velocity, and beta ratio from differential pressure across a venturi constriction.",
+    "discipline": "Differential Pressure Flow Metering & Bernoulli Continuity",
+    "standards": "Incompressible steady-flow Bernoulli and continuity relation with discharge coefficient (Wikipedia: Venturi effect).",
+    "cadContext": "Maintain D2 < D1 and confirm straight upstream/downstream pipe lengths in piping CAD layout before placing pressure taps.",
+    "formula": "Q = Cd·A₂·√(2·ΔP / (ρ·(1 − β⁴))) • β = D₂ / D₁",
     "inputs": [
       {
-        "label": "Pipe Dia D1 (mm)",
-        "val": "100"
+        "label": "Pipe D1 / Throat D2 (mm)",
+        "val": "100 / 50"
       },
       {
-        "label": "Throat Dia D2 (mm)",
-        "val": "50"
-      },
-      {
-        "label": "Pressure Diff (kPa)",
+        "label": "Differential Pressure ΔP (kPa)",
         "val": "20"
       },
       {
-        "label": "Density (kg/m3)",
-        "val": "1000"
-      },
-      {
-        "label": "Cd",
-        "val": "0.98"
+        "label": "Density ρ / Discharge Coeff Cd",
+        "val": "1000 kg/m³ / 0.98"
       }
     ],
     "outputs": [
       {
-        "label": "Flow Rate",
+        "label": "Volumetric Flow Rate (Q)",
         "val": "12.569 L/s"
       },
       {
-        "label": "Throat Velocity",
+        "label": "Throat Velocity (v2)",
         "val": "6.401 m/s"
       },
       {
-        "label": "Beta Ratio",
-        "val": "0.500000"
+        "label": "Beta Ratio (β)",
+        "val": "0.5000"
       }
     ]
   },
   "vertical-curve-calculator": {
     "title": "Vertical Curve Calculator (Parabolic)",
-    "description": "Calculate vertical curve length, K-value, and elevation for highway vertical alignment.",
-    "discipline": "Geotechnical, Foundation & Transportation Civil Engineering",
-    "standards": "Eurocode 7 (EN 1997-1 Geotechnical Design), FHWA Geotechnical Engineering Circulars, ASTM D1557 / D2487, AASHTO Green Book (Geometric Design of Highways)",
-    "cadContext": "Reconcile geotechnical borehole water table elevations, soil stratum boundaries, and digital terrain model (DTM) Tin surfaces in Civil 3D or MicroStation before finalizing grading and foundation profiles.",
-    "formula": "L = K · A • A = |g1 - g2| • K = SSD² / [200 · (√h1 + √h2)²] (AASHTO Highway Vertical Alignment)",
+    "description": "Calculate symmetric parabolic vertical curve length, midpoint vertical offset, and high/low turning point distance from grades and user-defined K.",
+    "discipline": "Civil & Highway Parabolic Alignment Geometry",
+    "standards": "Symmetric equal-tangent parabola stationing L = K·A, E = A·L/800 with user-editable rate of curvature K.",
+    "cadContext": "Verify sight distance, drainage slopes at crest/sag turning points, and grade break clearance in civil profile sheets.",
+    "formula": "A = |g₁ − g₂| • L = K·A • E = A·L / 800 • x_turn = |g₁|·L / A",
     "inputs": [
       {
-        "label": "Entry Tangent Grade g1 (%)",
-        "val": "3.0"
+        "label": "Entry g1 / Exit g2 (%)",
+        "val": "3.0% / -2.0%"
       },
       {
-        "label": "Exit Tangent Grade g2 (%)",
-        "val": "-2.0"
-      },
-      {
-        "label": "Design Speed V (km/h)",
-        "val": "80"
+        "label": "Rate of Curvature K (m/%)",
+        "val": "26"
       }
     ],
     "outputs": [
       {
-        "label": "Minimum Vertical Curve Length (L)",
-        "val": "130.0 m"
+        "label": "Parabolic Curve Length (L)",
+        "val": "130.00 m (Crest)"
       },
       {
-        "label": "Curve Topology Type",
-        "val": "Crest Vertical Curve"
+        "label": "Algebraic Grade Diff (A)",
+        "val": "5.00%"
       },
       {
-        "label": "Algebraic Grade Difference (A)",
-        "val": "5.0%"
+        "label": "Midpoint Offset (E)",
+        "val": "0.8125 m"
       },
       {
-        "label": "Governing Rate of Curvature (K)",
-        "val": "26 m/%"
+        "label": "Turning Point Distance",
+        "val": "78.00 m"
       }
     ]
   },
@@ -22049,7 +22037,7 @@
     ]
   },
   "cad-hardware-workstation-spec-builder": {
-    "title": "CAD & BIM Workstation Hardware Spec Recommender (2026 Matrix)",
+    "title": "CAD & BIM Workstation Hardware Spec Recommender (2027 Matrix)",
     "description": "Match your primary CAD/BIM software and assembly part count to optimal CPU single-core clock speeds, ECC RAM, and NVIDIA RTX workstation GPUs.",
     "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
@@ -22329,7 +22317,7 @@
     ]
   },
   "perpetual-cad-migration-compatibility-matrix": {
-    "title": "2026 Perpetual License CAD Migration & Compatibility Matrix",
+    "title": "2027 Perpetual License CAD Migration & Compatibility Matrix",
     "description": "Side-by-side technical audit of perpetual buyout CAD software (ZWCAD, BricsCAD, GStarCAD, progeCAD) vs. AutoCAD & SolidWorks subscriptions.",
     "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",

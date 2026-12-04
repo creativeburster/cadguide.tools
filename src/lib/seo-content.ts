@@ -542,11 +542,11 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "macOS",
     platformValue: "macOS",
     intro:
-      "macOS has gone from CAD afterthought to a credible primary platform in 2026. Apple Silicon's unified memory and on-die GPU make M-series Macs surprisingly competitive for 3D modeling and architectural visualisation, while native Cocoa CAD apps have matured well beyond the old AutoCAD-for-Mac days. Below are every macOS-compatible CAD, BIM, CAE, and EDA tool in our catalog — sorted by expert score and review weight, with a clear callout for tools that ship a true native Mac build versus those that require Crossover, Parallels, or a Windows VM.",
+      "macOS has gone from CAD afterthought to a credible primary platform in 2027. Apple Silicon's unified memory and on-die GPU make M-series Macs surprisingly competitive for 3D modeling and architectural visualisation, while native Cocoa CAD apps have matured well beyond the old AutoCAD-for-Mac days. Below are every macOS-compatible CAD, BIM, CAE, and EDA tool in our catalog — sorted by expert score and review weight, with a clear callout for tools that ship a true native Mac build versus those that require Crossover, Parallels, or a Windows VM.",
     faqs: [
       {
         q: "Is AutoCAD for Mac as full-featured as AutoCAD for Windows?",
-        a: "Close but not identical. AutoCAD for Mac has nearly full 2D and 3D feature parity in 2026, but plugins and LISP routines that ship Windows-only DLLs remain unsupported. Heavy Civil 3D / Plant 3D users should still keep a Windows seat.",
+        a: "Close but not identical. AutoCAD for Mac has nearly full 2D and 3D feature parity in 2027, but plugins and LISP routines that ship Windows-only DLLs remain unsupported. Heavy Civil 3D / Plant 3D users should still keep a Windows seat.",
       },
       {
         q: "Do native macOS CAD apps run on Apple Silicon (M1/M2/M3)?",
@@ -563,7 +563,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Linux",
     platformValue: "Linux",
     intro:
-      "Linux CAD remains a small but high-quality cohort in 2026. The list is dominated by open-source tooling (FreeCAD, LibreCAD, KiCad, Blender) and serious commercial EDA / CAM packages where engineering shops prefer Linux's stability and licensing model. Below are all CAD, BIM, CAE, and EDA tools in our catalog that publish a native Linux build or a fully-supported Wine layer — sorted by expert score.",
+      "Linux CAD remains a small but high-quality cohort in 2027. The list is dominated by open-source tooling (FreeCAD, LibreCAD, KiCad, Blender) and serious commercial EDA / CAM packages where engineering shops prefer Linux's stability and licensing model. Below are all CAD, BIM, CAE, and EDA tools in our catalog that publish a native Linux build or a fully-supported Wine layer — sorted by expert score.",
     faqs: [
       {
         q: "Which CAD tool is best on Linux?",
@@ -580,7 +580,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Web Browser",
     platformValue: "Web",
     intro:
-      "Browser-based CAD has graduated from novelty to viable production tool in 2026. WebGL/WebGPU and the maturity of TypeScript-based CAD kernels mean a serious modeling session can now happen entirely in Chrome or Safari — no install, no licence dongle, no OS lock-in. The trade-off is that complex assemblies and high-poly visualisation workflows still benefit from a native client. Below are every CAD, BIM, and visualisation tool in our catalog with a full-featured browser version.",
+      "Browser-based CAD has graduated from novelty to viable production tool in 2027. WebGL/WebGPU and the maturity of TypeScript-based CAD kernels mean a serious modeling session can now happen entirely in Chrome or Safari — no install, no licence dongle, no OS lock-in. The trade-off is that complex assemblies and high-poly visualisation workflows still benefit from a native client. Below are every CAD, BIM, and visualisation tool in our catalog with a full-featured browser version.",
     faqs: [
       {
         q: "Is browser-based CAD secure for proprietary IP?",
@@ -597,7 +597,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "iPad / iOS",
     platformValue: "iOS",
     intro:
-      "iPad CAD has been quietly revolutionised by Apple's M-series chips and the Apple Pencil. In 2026, sketching a parametric assembly on an iPad Pro is no longer a compromised experience — it's a primary workflow for industrial designers and architects who prefer touch-first interaction. Below are every CAD tool in our catalog with a real iPadOS / iOS app (not just a viewer).",
+      "iPad CAD has been quietly revolutionised by Apple's M-series chips and the Apple Pencil. In 2027, sketching a parametric assembly on an iPad Pro is no longer a compromised experience — it's a primary workflow for industrial designers and architects who prefer touch-first interaction. Below are every CAD tool in our catalog with a real iPadOS / iOS app (not just a viewer).",
     faqs: [
       {
         q: "Which is the best CAD app for iPad?",
@@ -610,7 +610,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Windows",
     platformValue: "Windows",
     intro:
-      "Windows remains the undisputed gold standard and primary development environment for the global CAD and engineering industry in 2026. Virtually 100% of advanced mechanical design, finite element analysis (FEA), computational fluid dynamics (CFD), and deep electronic design automation (EDA) suites are optimized natively for Windows architectures, taking full advantage of DirectX 12, Vulkan, and modern multi-threaded workstation CPUs. Below is the complete catalog of Windows-compatible CAD, BIM, CAE, and EDA software, sorted by expert score and review weight.",
+      "Windows remains the undisputed gold standard and primary development environment for the global CAD and engineering industry in 2027. Virtually 100% of advanced mechanical design, finite element analysis (FEA), computational fluid dynamics (CFD), and deep electronic design automation (EDA) suites are optimized natively for Windows architectures, taking full advantage of DirectX 12, Vulkan, and modern multi-threaded workstation CPUs. Below is the complete catalog of Windows-compatible CAD, BIM, CAE, and EDA software, sorted by expert score and review weight.",
     faqs: [
       {
         q: "Why is Windows still the preferred OS for heavy CAD and CAE workloads?",
@@ -622,7 +622,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
       },
       {
         q: "Can I run all Windows CAD tools on Windows on ARM?",
-        a: "Many major applications are releasing native ARM64 builds or run via the built-in Windows 11 emulation layer. However, legacy tools, complex LISP/DLL integrations, and specialized hardware drivers may still require native x64 Intel/AMD environments in 2026.",
+        a: "Many major applications are releasing native ARM64 builds or run via the built-in Windows 11 emulation layer. However, legacy tools, complex LISP/DLL integrations, and specialized hardware drivers may still require native x64 Intel/AMD environments in 2027.",
       },
     ],
   },
@@ -631,7 +631,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Android",
     platformValue: "Android",
     intro:
-      "Android is rapidly growing from a simple model-viewer platform into an agile, on-site collaboration and redlining environment in 2026. Equipped with powerful mobile chips and high-resolution stylus support, modern Android tablets and smartphones allow architects, field engineers, and project managers to edit 2D DWGs, inspect massive 3D BIM models, and sync modifications directly to cloud-based design databases from the field. Below are the CAD, BIM, and visualization tools in our database that provide fully functional, native Android apps.",
+      "Android is rapidly growing from a simple model-viewer platform into an agile, on-site collaboration and redlining environment in 2027. Equipped with powerful mobile chips and high-resolution stylus support, modern Android tablets and smartphones allow architects, field engineers, and project managers to edit 2D DWGs, inspect massive 3D BIM models, and sync modifications directly to cloud-based design databases from the field. Below are the CAD, BIM, and visualization tools in our database that provide fully functional, native Android apps.",
     faqs: [
       {
         q: "Can I do full 3D modeling and mechanical design on an Android tablet?",
@@ -828,7 +828,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     faqs: [
       {
         q: "Is FBX still being developed?",
-        a: "Yes — Autodesk continues to release SDK updates and the format is still the default for Unreal/Unity pipelines. The newer USD (Universal Scene Description) is the long-term successor but FBX remains dominant in 2026.",
+        a: "Yes — Autodesk continues to release SDK updates and the format is still the default for Unreal/Unity pipelines. The newer USD (Universal Scene Description) is the long-term successor but FBX remains dominant in 2027.",
       },
     ],
   },
@@ -1022,7 +1022,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     formatValues: ["USD", "USDZ", "USDC"],
     fullName: "Universal Scene Description",
     intro:
-      "Universal Scene Description (USD), developed by Pixar and standardized for web/mobile as USDZ by Apple, is an open, extensible, and high-performance 3D scene description format. While traditional CAD formats focus strictly on solid geometry, USD is designed for collaborative, multi-layered 3D scenes—packing meshes, materials, lighting, cameras, animations, and AR capabilities. In 2026, USD is rapidly becoming the standard for exporting architectural designs and industrial CAD assets into real-time rendering engines, VR/AR platforms, and spatial computing environments.",
+      "Universal Scene Description (USD), developed by Pixar and standardized for web/mobile as USDZ by Apple, is an open, extensible, and high-performance 3D scene description format. While traditional CAD formats focus strictly on solid geometry, USD is designed for collaborative, multi-layered 3D scenes—packing meshes, materials, lighting, cameras, animations, and AR capabilities. In 2027, USD is rapidly becoming the standard for exporting architectural designs and industrial CAD assets into real-time rendering engines, VR/AR platforms, and spatial computing environments.",
     faqs: [
       {
         q: "What is the difference between USD, USDC, and USDZ?",
@@ -1301,7 +1301,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "Construction",
       ]),
     intro:
-      "Architects in 2026 work across a spectrum that runs from 2D detailing all the way through full BIM coordination, real-time visualisation, and parametric facade design. A modern architectural toolchain rarely has just one CAD tool — most firms run a Revit/ArchiCAD/Vectorworks core for authoring, a SketchUp or Rhino layer for concept design, and a Lumion or Twinmotion seat for presentation. Below are every CAD, BIM, and visualisation tool in our catalog tagged for architecture, AEC, interior design, or construction — sorted by expert score and review weight.",
+      "Architects in 2027 work across a spectrum that runs from 2D detailing all the way through full BIM coordination, real-time visualisation, and parametric facade design. A modern architectural toolchain rarely has just one CAD tool — most firms run a Revit/ArchiCAD/Vectorworks core for authoring, a SketchUp or Rhino layer for concept design, and a Lumion or Twinmotion seat for presentation. Below are every CAD, BIM, and visualisation tool in our catalog tagged for architecture, AEC, interior design, or construction — sorted by expert score and review weight.",
     faqs: [
       {
         q: "Revit, ArchiCAD, or Vectorworks for a small architecture practice?",
@@ -1327,7 +1327,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "Product Design",
       ]),
     intro:
-      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2026 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Fusion 360, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — sorted by expert score.",
+      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2027 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Fusion 360, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — sorted by expert score.",
     faqs: [
       {
         q: "SolidWorks or Fusion 360 for mechanical design?",
@@ -1352,7 +1352,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "AEC",
       ]),
     intro:
-      "Civil engineering CAD has its own toolchain distinct from mechanical or architectural workflows. Surface modeling, alignment design, grading, drainage, and earthworks all require purpose-built tools — generic 3D modelers don't cut it. The 2026 landscape is anchored by Autodesk Civil 3D and Bentley OpenRoads, with strong support from MicroStation-based workflows in transportation and rail, and emerging BIM-for-infrastructure with IFC4.3. Below are every civil engineering and infrastructure tool in our catalog.",
+      "Civil engineering CAD has its own toolchain distinct from mechanical or architectural workflows. Surface modeling, alignment design, grading, drainage, and earthworks all require purpose-built tools — generic 3D modelers don't cut it. The 2027 landscape is anchored by Autodesk Civil 3D and Bentley OpenRoads, with strong support from MicroStation-based workflows in transportation and rail, and emerging BIM-for-infrastructure with IFC4.3. Below are every civil engineering and infrastructure tool in our catalog.",
     faqs: [
       {
         q: "Civil 3D or OpenRoads?",
@@ -1370,7 +1370,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       t.pricing_type === "Freemium" ||
       hasAny(t.industries, ["Education"]),
     intro:
-      "Every major CAD vendor offers free or heavily-discounted student licences in 2026, but not all educational programs are equal. Some give you the full commercial product (Autodesk, Onshape, SolidWorks); some are watermarked or feature-restricted; some require yearly re-verification. Below are the tools that are realistically available to students at zero or near-zero cost — including outright free / open-source options that have no expiration date and can follow you into your career.",
+      "Every major CAD vendor offers free or heavily-discounted student licences in 2027, but not all educational programs are equal. Some give you the full commercial product (Autodesk, Onshape, SolidWorks); some are watermarked or feature-restricted; some require yearly re-verification. Below are the tools that are realistically available to students at zero or near-zero cost — including outright free / open-source options that have no expiration date and can follow you into your career.",
     faqs: [
       {
         q: "Best free CAD for engineering students?",
@@ -1470,7 +1470,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       t.pricing_type === "Freemium" ||
       (!t.quote_only && t.starting_price > 0 && annualizedPrice(t) <= 1200),
     intro:
-      "Startups need CAD tools that scale with the team, run in the browser (no IT department), have flexible per-seat pricing, and integrate with modern dev workflows (version control, REST APIs, webhooks). The 2026 landscape rewards cloud-native CAD (Onshape, Fusion 360, Shapr3D) and free/open-source options that don't require capex approval. Below are every CAD tool in our catalog with founder-friendly pricing: free, freemium, open-source, or subscription under $100/month.",
+      "Startups need CAD tools that scale with the team, run in the browser (no IT department), have flexible per-seat pricing, and integrate with modern dev workflows (version control, REST APIs, webhooks). The 2027 landscape rewards cloud-native CAD (Onshape, Fusion 360, Shapr3D) and free/open-source options that don't require capex approval. Below are every CAD tool in our catalog with founder-friendly pricing: free, freemium, open-source, or subscription under $100/month.",
     faqs: [
       {
         q: "What CAD do hardware startups use?",
@@ -1489,10 +1489,10 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       (!t.quote_only && t.starting_price > 0 && annualizedPrice(t) <= 1800) ||
       (t.license_types ?? []).includes("Perpetual"),
     intro:
-      "Freelancers face two CAD problems enterprise users don't: perpetual licensing (because clients move on and you don't always want to keep paying), and file compatibility with whatever the client uses. The 2026 winning move is a primary tool with strong file format support (BricsCAD, Vectorworks, Rhino) plus a free/freemium backup (Fusion 360 Personal, Onshape Free) for the occasional outlier client. Below are every CAD tool in our catalog with a credible freelancer-friendly licensing path: free, perpetual, or low-cost subscription.",
+      "Freelancers face two CAD problems enterprise users don't: perpetual licensing (because clients move on and you don't always want to keep paying), and file compatibility with whatever the client uses. The 2027 winning move is a primary tool with strong file format support (BricsCAD, Vectorworks, Rhino) plus a free/freemium backup (Fusion 360 Personal, Onshape Free) for the occasional outlier client. Below are every CAD tool in our catalog with a credible freelancer-friendly licensing path: free, perpetual, or low-cost subscription.",
     faqs: [
       {
-        q: "Is there still perpetual-licence CAD in 2026?",
+        q: "Is there still perpetual-licence CAD in 2027?",
         a: "Yes — BricsCAD, Vectorworks, Rhino, NanoCAD, and ZWCAD all still offer perpetual licences. Avoid Autodesk's tools if perpetual is a hard requirement.",
       },
     ],
@@ -1511,7 +1511,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       ]) ||
       /landscape|garden|terrain|urban planning|gis|planting/i.test(t.name + " " + t.short_desc + " " + t.description),
     intro:
-      "Landscape architecture and urban design require CAD tools that blend 3D architectural modeling with precise site terrain grading, GIS data integration, stormwater runoff analysis, and comprehensive planting schedules. Unlike standard building architects, landscape designers deal with living materials, non-linear terrains, and large-scale geographic coordinates. The 2026 landscape ecosystem is led by Vectorworks Landmark, dedicated Rhino plugins (like Lands Design), and GIS-enabled civil platforms that automate site-specific workflows. Below are the premier landscape design and site grading tools.",
+      "Landscape architecture and urban design require CAD tools that blend 3D architectural modeling with precise site terrain grading, GIS data integration, stormwater runoff analysis, and comprehensive planting schedules. Unlike standard building architects, landscape designers deal with living materials, non-linear terrains, and large-scale geographic coordinates. The 2027 landscape ecosystem is led by Vectorworks Landmark, dedicated Rhino plugins (like Lands Design), and GIS-enabled civil platforms that automate site-specific workflows. Below are the premier landscape design and site grading tools.",
     faqs: [
       {
         q: "What is the best software for landscape architecture?",
@@ -1532,7 +1532,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       (hasAny(t.core_features, ["Piping", "Harness", "Wiring", "BIM Integration", "Simulation"]) ||
         /hvac|pipe|duct|mep|plumbing|ventilation|clash detection/i.test(t.name + " " + t.short_desc + " " + t.description)),
     intro:
-      "HVAC, electrical, and plumbing (MEP) engineers design the complex systems that make buildings function. In 2026, MEP CAD has moved entirely into 3D BIM integration, allowing engineers to route ductwork, calculate piping flows, and map electrical runs directly inside a virtual model. The primary focus is clash detection—preventing physical pipes and ducts from occupying the same space as structural beams before construction begins. Below are the top MEP, piping, and HVAC design tools in our database.",
+      "HVAC, electrical, and plumbing (MEP) engineers design the complex systems that make buildings function. In 2027, MEP CAD has moved entirely into 3D BIM integration, allowing engineers to route ductwork, calculate piping flows, and map electrical runs directly inside a virtual model. The primary focus is clash detection—preventing physical pipes and ducts from occupying the same space as structural beams before construction begins. Below are the top MEP, piping, and HVAC design tools in our database.",
     faqs: [
       {
         q: "Why is 3D BIM coordination critical for MEP engineers?",
@@ -1573,7 +1573,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       hasAny(t.industries, ["Construction", "AEC", "Project Management"]) ||
       /construction|takeoff|estimating|viewer|bluebeam|navisworks|redline|markup/i.test(t.name + " " + t.short_desc + " " + t.description),
     intro:
-      "Construction managers and general contractors rely on CAD/BIM tools not for designing, but for execution, coordination, cost estimation, and schedule validation. In 2026, the construction site uses digital models for quantity takeoff (extracting materials and dimensions), 4D simulation (linking the model to construction schedules), and real-time site inspection. These tools focus on PDF markup, multi-discipline model consolidation, and high-fidelity file viewing. Below are the top construction coordination and estimation tools.",
+      "Construction managers and general contractors rely on CAD/BIM tools not for designing, but for execution, coordination, cost estimation, and schedule validation. In 2027, the construction site uses digital models for quantity takeoff (extracting materials and dimensions), 4D simulation (linking the model to construction schedules), and real-time site inspection. These tools focus on PDF markup, multi-discipline model consolidation, and high-fidelity file viewing. Below are the top construction coordination and estimation tools.",
     faqs: [
       {
         q: "Why do construction managers use Navisworks or Bluebeam?",
@@ -1594,7 +1594,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       (hasAny(t.core_features, ["Surface Modeling", "Direct Modeling", "Subdivision Modeling", "Rendering"]) ||
         /industrial design|styling|ergonomic|nurbs|surface|concept model/i.test(t.name + " " + t.short_desc + " " + t.description)),
     intro:
-      "Industrial designers bridge the gap between aesthetics, human factors, and engineering feasibility. Their CAD workflows demand advanced freeform modeling tools (like NURBS and subdivision surfaces) to design complex ergonomic curves and organic shapes, combined with fast photorealistic rendering to present design concepts. In 2026, tools like Rhino 3D, Alias, and Shapr3D allow industrial designers to iterate concepts rapidly before exporting precise solid geometry to mechanical engineering teams. Below are the top product and industrial design tools.",
+      "Industrial designers bridge the gap between aesthetics, human factors, and engineering feasibility. Their CAD workflows demand advanced freeform modeling tools (like NURBS and subdivision surfaces) to design complex ergonomic curves and organic shapes, combined with fast photorealistic rendering to present design concepts. In 2027, tools like Rhino 3D, Alias, and Shapr3D allow industrial designers to iterate concepts rapidly before exporting precise solid geometry to mechanical engineering teams. Below are the top product and industrial design tools.",
     faqs: [
       {
         q: "What is the difference between industrial design CAD and mechanical CAD?",
@@ -1615,7 +1615,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       hasAny(t.core_features, ["CAM", "CNC", "Toolpath", "Milling", "Turning", "G-code"]) ||
       /machinist|cam |cnc |toolpath|milling|turning|g-code/i.test(t.name + " " + t.short_desc + " " + t.description),
     intro:
-      "CNC Machinists and Computer-Aided Manufacturing (CAM) engineers translate digital 3D designs into physical metal or plastic parts. In 2026, the machinist's toolchain uses CAM software to analyze 3D geometry, define cutting tool selections, calculate optimal toolpaths (cutting trajectories), and simulate the machining sequence to prevent collisions. Below are the premier CAM programming and machine toolpath simulation tools in our catalog.",
+      "CNC Machinists and Computer-Aided Manufacturing (CAM) engineers translate digital 3D designs into physical metal or plastic parts. In 2027, the machinist's toolchain uses CAM software to analyze 3D geometry, define cutting tool selections, calculate optimal toolpaths (cutting trajectories), and simulate the machining sequence to prevent collisions. Below are the premier CAM programming and machine toolpath simulation tools in our catalog.",
     faqs: [
       {
         q: "What is a post-processor in CAM software?",
@@ -1765,7 +1765,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.core_features ?? []).some(f => ["FEA", "Simulation", "CFD", "Thermal Analysis", "Structural Analysis"].includes(f)) ||
       /cae|fea|finite element|simulation|cfd|multiphysics/i.test(t.name + " " + t.short_desc + " " + t.description)
     ),
-    intro: "Computer-Aided Engineering (CAE) and Finite Element Analysis (FEA) are critical for validating designs before physical prototyping. In 2026, simulation is no longer a late-stage validation step; it is integrated directly into the design process with real-time solvers, generative design, and multiphysics capabilities. From structural mechanics to computational fluid dynamics (CFD) and electromagnetic analysis, these tools help engineers optimize performance, weight, and durability. Below are the top-rated CAE and simulation suites in our database, sorted by expert score and review depth.",
+    intro: "Computer-Aided Engineering (CAE) and Finite Element Analysis (FEA) are critical for validating designs before physical prototyping. In 2027, simulation is no longer a late-stage validation step; it is integrated directly into the design process with real-time solvers, generative design, and multiphysics capabilities. From structural mechanics to computational fluid dynamics (CFD) and electromagnetic analysis, these tools help engineers optimize performance, weight, and durability. Below are the top-rated CAE and simulation suites in our database, sorted by expert score and review depth.",
     faqs: [
       {
         q: "What is the difference between FEA and CFD?",
@@ -1790,7 +1790,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.core_features ?? []).some(f => ["CAM", "CNC", "Toolpath", "Milling", "Turning", "G-code"].includes(f)) ||
       /cam|cnc|toolpath|machin|milling|turning|g-code/i.test(t.name + " " + t.short_desc + " " + t.description)
     ),
-    intro: "Computer-Aided Manufacturing (CAM) bridges the gap between digital 3D design and physical production. Modern CAM tools translate complex 3D CAD geometry into precise G-code to drive CNC mills, lathes, EDM machines, and multi-axis machining centers. The 2026 manufacturing landscape demands seamless CAD/CAM integration to avoid translation errors, automated toolpath generation, dynamic collision avoidance, and specialized high-speed machining (HSM) cycles that reduce tool wear and cycle times. Below are the premier CAM software packages currently ranked.",
+    intro: "Computer-Aided Manufacturing (CAM) bridges the gap between digital 3D design and physical production. Modern CAM tools translate complex 3D CAD geometry into precise G-code to drive CNC mills, lathes, EDM machines, and multi-axis machining centers. The 2027 manufacturing landscape demands seamless CAD/CAM integration to avoid translation errors, automated toolpath generation, dynamic collision avoidance, and specialized high-speed machining (HSM) cycles that reduce tool wear and cycle times. Below are the premier CAM software packages currently ranked.",
     faqs: [
       {
         q: "What are the benefits of integrated CAD/CAM versus standalone CAM?",
@@ -1814,10 +1814,10 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.industries ?? []).some(i => ["Additive Manufacturing", "3D Printing", "Hobbyist", "Maker"].includes(i)) ||
       (t.core_features ?? []).some(f => ["Slicing", "Slicer", "3D Printing", "Mesh Repair"].includes(f)) ||
       /3d print|slicer|slicing|stl|additive/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "3D printing and additive manufacturing have transitioned from simple hobbyist prototyping to high-volume industrial production in 2026. Designing for additive manufacturing (DfAM) requires a unique toolchain, blending geometric modeling (NURBS or subdivision surfaces), mesh repair (STL/3MF optimization), topology optimization, lattice structure generation, and slicing. Below is a curated selection of CAD modellers, structural optimization suites, and precision slicing engines tailored for both industrial metal/polymer printers and desktop makers.",
+    intro: "3D printing and additive manufacturing have transitioned from simple hobbyist prototyping to high-volume industrial production in 2027. Designing for additive manufacturing (DfAM) requires a unique toolchain, blending geometric modeling (NURBS or subdivision surfaces), mesh repair (STL/3MF optimization), topology optimization, lattice structure generation, and slicing. Below is a curated selection of CAD modellers, structural optimization suites, and precision slicing engines tailored for both industrial metal/polymer printers and desktop makers.",
     faqs: [
       {
-        q: "Which file format is best for 3D printing in 2026?",
+        q: "Which file format is best for 3D printing in 2027?",
         a: "While STL remains the most common, 3MF is the modern standard. 3MF is XML-based, compact, stores exact units, colors, material specifications, and internal lattice structures, eliminating typical mesh repair issues associated with STL.",
       },
       {
@@ -1837,7 +1837,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Automotive", "Transportation", "Vehicle"].includes(i)) ||
       /automotive|vehicle|car |body-in-white/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "The automotive sector demands CAD/CAM software capable of handling massive assemblies, strict Class-A surface aesthetics, complex wiring harnesses, sheet metal press-forming, and rigorous safety simulation. From OEM-level vehicle layout to tier-1 auto parts engineering, automotive CAD tools integrate deeply with Product Lifecycle Management (PLM) systems. In 2026, the shift to electric vehicles and smart components requires multidisciplinary design platforms that unify mechanical, electronic, and software engineering.",
+    intro: "The automotive sector demands CAD/CAM software capable of handling massive assemblies, strict Class-A surface aesthetics, complex wiring harnesses, sheet metal press-forming, and rigorous safety simulation. From OEM-level vehicle layout to tier-1 auto parts engineering, automotive CAD tools integrate deeply with Product Lifecycle Management (PLM) systems. In 2027, the shift to electric vehicles and smart components requires multidisciplinary design platforms that unify mechanical, electronic, and software engineering.",
     faqs: [
       {
         q: "Which CAD systems do major automotive OEMs use?",
@@ -1861,7 +1861,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.industries ?? []).some(i => ["Hydraulic", "Geotechnical", "Civil Engineering", "Water", "Earthworks"].includes(i)) ||
       (t.core_features ?? []).some(f => ["Hydraulic", "Geotechnical", "Slope Stability", "Dam"].includes(f)) ||
       /hydraulic|geotechnical|soil|slope stability|geostudio|plaxis|earthwork/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Hydraulic and geotechnical engineering CAD deals with the design and analysis of earthworks, foundations, retaining structures, tunnels, dams, and water resource infrastructure. Unlike structural design, geotechnical workflows require modeling complex subsurface geology, soil mechanics, groundwater flow, and slope stability. In 2026, integrating geotechnical data with building information modeling (BIM) via open formats like IFC is key to mitigating risk, reducing construction cost, and ensuring long-term structural safety.",
+    intro: "Hydraulic and geotechnical engineering CAD deals with the design and analysis of earthworks, foundations, retaining structures, tunnels, dams, and water resource infrastructure. Unlike structural design, geotechnical workflows require modeling complex subsurface geology, soil mechanics, groundwater flow, and slope stability. In 2027, integrating geotechnical data with building information modeling (BIM) via open formats like IFC is key to mitigating risk, reducing construction cost, and ensuring long-term structural safety.",
     faqs: [
       {
         q: "Why do geotechnical engineers need specialized CAD software?",
@@ -1884,7 +1884,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Aerospace", "Aviation", "Defense"].includes(i)) ||
       /aerospace|aircraft|aviation|spacecraft|satellite/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Aerospace engineering CAD operates at the absolute cutting edge of precision, performance, and complexity. Developing aircraft, spacecraft, satellites, and propulsion systems requires tools that handle millions of parts, advanced composites, high-end aerodynamic surfaces, and extreme structural simulations (FEA/CFD). The 2026 aerospace ecosystem demands rigorous compliance tracking, model-based definition (MBD) to eliminate 2D drawings, and seamless collaboration throughout a global supply chain under strict defense security protocols.",
+    intro: "Aerospace engineering CAD operates at the absolute cutting edge of precision, performance, and complexity. Developing aircraft, spacecraft, satellites, and propulsion systems requires tools that handle millions of parts, advanced composites, high-end aerodynamic surfaces, and extreme structural simulations (FEA/CFD). The 2027 aerospace ecosystem demands rigorous compliance tracking, model-based definition (MBD) to eliminate 2D drawings, and seamless collaboration throughout a global supply chain under strict defense security protocols.",
     faqs: [
       {
         q: "Which CAD platforms dominate the aerospace industry?",
@@ -1907,7 +1907,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Transportation", "Rail", "Rail Transportation", "Infrastructure"].includes(i)) ||
       /railway|railroad|rail transit|metro |trackwork|locomotive/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Rail transit CAD focuses on the complex design of railway networks, high-speed rail lines, metro systems, and light rail corridors. This specialized infrastructure vertical involves alignment design (horizontal and vertical profiles), station and platform layout, structural bridge/tunnel integration, catenary systems, signaling schematics, and digital trackwork modeling. In 2026, the industry standard relies on specialized BIM-for-infrastructure workflows to maintain safety clearance envelopes and plan construction stages with minimal operational disruption.",
+    intro: "Rail transit CAD focuses on the complex design of railway networks, high-speed rail lines, metro systems, and light rail corridors. This specialized infrastructure vertical involves alignment design (horizontal and vertical profiles), station and platform layout, structural bridge/tunnel integration, catenary systems, signaling schematics, and digital trackwork modeling. In 2027, the industry standard relies on specialized BIM-for-infrastructure workflows to maintain safety clearance envelopes and plan construction stages with minimal operational disruption.",
     faqs: [
       {
         q: "What is alignment design in rail CAD?",
@@ -1930,7 +1930,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Medical", "Dental", "Healthcare", "Medical Devices", "Biomedical"].includes(i)) ||
       /medical device|dental|implant|prosthetic|surgical|orthopedic|anatomical/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Designing medical devices, surgical instrumentation, and custom anatomical implants requires CAD software that bridges the gap between organic human anatomy and high-precision engineering. Workflows often start with patient CT/MRI scans, translating voxels into 3D polygon meshes or mathematical surfaces. In 2026, medical CAD tools must support advanced organic surfacing, bio-compatible material specifications, additive manufacturing build prep, and rigid version control to comply with FDA, CE, and ISO 13485 regulations.",
+    intro: "Designing medical devices, surgical instrumentation, and custom anatomical implants requires CAD software that bridges the gap between organic human anatomy and high-precision engineering. Workflows often start with patient CT/MRI scans, translating voxels into 3D polygon meshes or mathematical surfaces. In 2027, medical CAD tools must support advanced organic surfacing, bio-compatible material specifications, additive manufacturing build prep, and rigid version control to comply with FDA, CE, and ISO 13485 regulations.",
     faqs: [
       {
         q: "How do medical CAD tools interface with CT or MRI scans?",
@@ -1953,7 +1953,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.core_features ?? []).some(f => ["Sheet Metal", "Unfolding", "Flat Pattern"].includes(f)) ||
       /sheet metal|sheet-metal|flat pattern|unfolding|bending|press brake/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Sheet metal CAD is a specialized mechanical engineering discipline focusing on parts manufactured by cutting, punching, bending, and forming flat sheet metal panels. Designing sheet metal parts requires deep knowledge of material deformation, bend allowances, and K-factors. In 2026, sheet metal CAD tools must offer dynamic unfolding engines that generate perfectly accurate flat patterns for laser/waterjet cutting and CNC press brakes, ensuring that the physical bent part matches the digital 3D model.",
+    intro: "Sheet metal CAD is a specialized mechanical engineering discipline focusing on parts manufactured by cutting, punching, bending, and forming flat sheet metal panels. Designing sheet metal parts requires deep knowledge of material deformation, bend allowances, and K-factors. In 2027, sheet metal CAD tools must offer dynamic unfolding engines that generate perfectly accurate flat patterns for laser/waterjet cutting and CNC press brakes, ensuring that the physical bent part matches the digital 3D model.",
     faqs: [
       {
         q: "What is a K-factor and why is it critical in sheet metal CAD?",
@@ -1977,7 +1977,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.industries ?? []).some(i => ["Structural Engineering", "Steel Structures", "Construction"].includes(i)) ||
       (t.core_features ?? []).some(f => ["Steel Detailing", "Connection Design", "Rebar"].includes(f)) ||
       /steel structure|steel frame|structural steel|tekla structures/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Steel structures CAD is the backbone of industrial plants, multi-story buildings, bridges, and infrastructure framing. Designing steel structures requires specialized BIM modeling tools that can place standard rolled shapes (beams, columns, trusses), model complex structural connections (bolts, welds, gusset plates), and automatically generate CNC shop drawings. In 2026, deep integration with structural analysis solvers and open structural BIM formats (like CIS/2 or IFC) is mandatory for modern workflows.",
+    intro: "Steel structures CAD is the backbone of industrial plants, multi-story buildings, bridges, and infrastructure framing. Designing steel structures requires specialized BIM modeling tools that can place standard rolled shapes (beams, columns, trusses), model complex structural connections (bolts, welds, gusset plates), and automatically generate CNC shop drawings. In 2027, deep integration with structural analysis solvers and open structural BIM formats (like CIS/2 or IFC) is mandatory for modern workflows.",
     faqs: [
       {
         q: "What is the difference between structural design and steel detailing?",
@@ -2000,7 +2000,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.core_features ?? []).some(f => ["Quantity Takeoff", "Estimation", "Cost Estimating", "Measurement"].includes(f)) ||
       /quantity takeoff|takeoff|cost estimation|take-off|measurement|estimating/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Quantity takeoff (QTO) and cost estimation are critical components of the pre-construction bidding phase. Estimators must extract precise material quantities—such as concrete volumes, sheet metal weight, drywall areas, and pipe lengths—from 2D CAD blueprints and 3D BIM models. In 2026, automated QTO tools dramatically reduce human error, link 3D geometry directly to dynamic cost databases, and facilitate instant recalculations when design modifications occur.",
+    intro: "Quantity takeoff (QTO) and cost estimation are critical components of the pre-construction bidding phase. Estimators must extract precise material quantities—such as concrete volumes, sheet metal weight, drywall areas, and pipe lengths—from 2D CAD blueprints and 3D BIM models. In 2027, automated QTO tools dramatically reduce human error, link 3D geometry directly to dynamic cost databases, and facilitate instant recalculations when design modifications occur.",
     faqs: [
       {
         q: "What is 5D BIM in cost estimation?",
@@ -2023,7 +2023,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.core_features ?? []).some(f => ["Piping", "Routing", "Cabling", "HVAC Routing", "Piping Design"].includes(f)) ||
       /piping|routing|wiring harness|cabling|conduit|pipeline/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Piping and pipeline CAD handles the routing of pipes, valves, fittings, and supports in chemical plants, oil refineries, power stations, HVAC systems, and cross-country networks. Piping layout is governed by complex spatial constraints, chemical compatibility, and safety codes. In 2026, piping CAD relies on smart 3D routing engines that link directly to 2D Piping & Instrumentation Diagrams (P&IDs), automate isometric drawing generation, and run stress analysis to prevent thermal expansion failures.",
+    intro: "Piping and pipeline CAD handles the routing of pipes, valves, fittings, and supports in chemical plants, oil refineries, power stations, HVAC systems, and cross-country networks. Piping layout is governed by complex spatial constraints, chemical compatibility, and safety codes. In 2027, piping CAD relies on smart 3D routing engines that link directly to 2D Piping & Instrumentation Diagrams (P&IDs), automate isometric drawing generation, and run stress analysis to prevent thermal expansion failures.",
     faqs: [
       {
         q: "What is a P&ID and how does it link to 3D piping?",
@@ -2047,7 +2047,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       ["geomagic-design-x", "rhino-3d", "solidworks", "fusion-360", "siemens-nx", "shapr3d"].includes(t.slug) ||
       (t.core_features ?? []).some(f => ["Reverse Engineering", "3D Scanning", "Point Cloud"].includes(f)) ||
       /reverse engineering|3d scan|point cloud|geomagic/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Reverse engineering is the process of digitizing a physical part to create a precise CAD model. This workflow is critical for replacing worn or broken machine components, modifying existing products, or capturing clay mockups. In 2026, reverse engineering CAD combines metrology-grade 3D scanning, point cloud registration, triangle mesh optimization, and advanced B-Rep surface reconstruction to convert raw scan data into fully parametric CAD models.",
+    intro: "Reverse engineering is the process of digitizing a physical part to create a precise CAD model. This workflow is critical for replacing worn or broken machine components, modifying existing products, or capturing clay mockups. In 2027, reverse engineering CAD combines metrology-grade 3D scanning, point cloud registration, triangle mesh optimization, and advanced B-Rep surface reconstruction to convert raw scan data into fully parametric CAD models.",
     faqs: [
       {
         q: "How does reverse engineering CAD differ from standard 3D CAD?",
@@ -2070,7 +2070,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Agriculture", "Agricultural Machinery", "Heavy Equipment"].includes(i)) ||
       /agriculture|agricultural|tractor|combine harvester|farm machinery/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Agricultural machinery CAD focuses on the engineering and manufacturing of tractors, combine harvesters, seeders, and smart farming attachments. Designing heavy agricultural equipment requires CAD platforms that can handle massive mechanical assemblies, model rugged sheet metal chassis, and simulate mechanical stress, fluid flow, and terrain interaction in harsh, dusty, and muddy environments. In 2026, tools must support rapid design loops and PDM databases to streamline supply chain coordination.",
+    intro: "Agricultural machinery CAD focuses on the engineering and manufacturing of tractors, combine harvesters, seeders, and smart farming attachments. Designing heavy agricultural equipment requires CAD platforms that can handle massive mechanical assemblies, model rugged sheet metal chassis, and simulate mechanical stress, fluid flow, and terrain interaction in harsh, dusty, and muddy environments. In 2027, tools must support rapid design loops and PDM databases to streamline supply chain coordination.",
     faqs: [
       {
         q: "What challenges face agricultural machinery CAD designers?",
@@ -2094,7 +2094,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.industries ?? []).some(i => ["Woodworking", "Furniture", "Timber Construction", "Interior Design", "Whole-House Customization"].includes(i)) ||
       (t.core_features ?? []).some(f => ["Timber CAD", "Cabinet Design", "Furniture Design"].includes(f)) ||
       /woodworking|furniture|cabinet|timber|customization|panel cutting|wood design/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "Woodworking, cabinet making, and whole-house customization require CAD software that can design custom cabinetry, timber structures, and interior joinery while automatically generating production data. In 2026, this sector demands smart parametric models where changing room dimensions instantly updates cabinet widths, generates nested panel-cutting layouts for CNC wood routers, calculates hardware counts (hinges, drawer slides), and renders high-quality visualisations for client approvals.",
+    intro: "Woodworking, cabinet making, and whole-house customization require CAD software that can design custom cabinetry, timber structures, and interior joinery while automatically generating production data. In 2027, this sector demands smart parametric models where changing room dimensions instantly updates cabinet widths, generates nested panel-cutting layouts for CNC wood routers, calculates hardware counts (hinges, drawer slides), and renders high-quality visualisations for client approvals.",
     faqs: [
       {
         q: "What is whole-house customization in modern CAD?",
@@ -2117,7 +2117,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     filter: (t) =>
       (t.industries ?? []).some(i => ["Oil & Gas", "Chemical", "Petrochemical", "Energy", "Process Industry"].includes(i)) ||
       /petrochemical|oil & gas|refinery|chemical plant|process piping|piping and instrumentation|p&id/i.test(t.name + " " + t.short_desc + " " + t.description),
-    intro: "The petrochemical and process plant industry is home to some of the largest, most complex 3D digital models on earth. Designing refineries, chemical processing units, offshore platforms, and storage terminals requires CAD software capable of organizing massive layouts with thousands of pipes, structural columns, instruments, and items of equipment. In 2026, plant design CAD relies on database-driven architectures that enforce strict process engineering rules, check spatial clearances, and generate piping isometrics automatically.",
+    intro: "The petrochemical and process plant industry is home to some of the largest, most complex 3D digital models on earth. Designing refineries, chemical processing units, offshore platforms, and storage terminals requires CAD software capable of organizing massive layouts with thousands of pipes, structural columns, instruments, and items of equipment. In 2027, plant design CAD relies on database-driven architectures that enforce strict process engineering rules, check spatial clearances, and generate piping isometrics automatically.",
     faqs: [
       {
         q: "What are the core components of a petrochemical plant design suite?",
@@ -2186,9 +2186,9 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "2d-cad",
     displayName: "2D CAD",
     categoryIds: ["c1"],
-    title: "Best Free 2D CAD Software in 2026",
+    title: "Best Free 2D CAD Software in 2027",
     description: "Free and open-source 2D drafting tools — LibreCAD, QCAD, NanoCAD, and more. No trials, no watermarks, no expiry.",
-    intro: "Free 2D CAD has come a long way from the days of buggy DXF importers and missing dimension styles. In 2026, tools like LibreCAD and QCAD handle production drafting with clean DWG/DXF compatibility, proper layer management, and print-ready sheet layouts. Below are every free and freemium 2D CAD tool in our catalog, ranked by expert score.",
+    intro: "Free 2D CAD has come a long way from the days of buggy DXF importers and missing dimension styles. In 2027, tools like LibreCAD and QCAD handle production drafting with clean DWG/DXF compatibility, proper layer management, and print-ready sheet layouts. Below are every free and freemium 2D CAD tool in our catalog, ranked by expert score.",
     faqs: [
       { q: "Is LibreCAD really free for commercial use?", a: "Yes. LibreCAD is GPL-licensed and has zero commercial restrictions. You can use it for paid drafting work with no license fees." },
       { q: "Can free 2D CAD open and edit DWG files?", a: "Most can. LibreCAD uses DXF natively but imports DWG via the libdxfrw library. NanoCAD Free and DWG FastView both handle DWG directly. Be aware that complex AutoCAD entities (dynamic blocks, annotative objects) may not survive the round-trip perfectly." },
@@ -2199,9 +2199,9 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "3d-cad",
     displayName: "3D CAD",
     categoryIds: ["c2"],
-    title: "Best Free 3D CAD Software in 2026",
+    title: "Best Free 3D CAD Software in 2027",
     description: "Free and open-source 3D modeling tools — FreeCAD, Blender, OpenSCAD, SolveSpace, and more. Parametric, mesh, and script-based options.",
-    intro: "Free 3D CAD in 2026 is genuinely production-capable. FreeCAD delivers parametric solid modeling with a growing assembly workbench. Blender handles organic mesh modeling, sculpting, and rendering. OpenSCAD lets you build geometry from code. Below are every free and freemium 3D modeling tool in our catalog, sorted by expert score.",
+    intro: "Free 3D CAD in 2027 is genuinely production-capable. FreeCAD delivers parametric solid modeling with a growing assembly workbench. Blender handles organic mesh modeling, sculpting, and rendering. OpenSCAD lets you build geometry from code. Below are every free and freemium 3D modeling tool in our catalog, sorted by expert score.",
     faqs: [
       { q: "Is FreeCAD good enough for professional mechanical design?", a: "FreeCAD has matured significantly and is now used in professional mechanical design, especially for small studios and startups that cannot justify SolidWorks or Fusion 360 subscriptions. The Part Design workbench is stable for parametric modeling, though the assembly workbench is still evolving." },
       { q: "Blender vs FreeCAD for 3D modeling?", a: "They serve different purposes. FreeCAD is a parametric solid modeler (good for engineering, dimensions, constraints). Blender is a polygon mesh modeler (good for organic shapes, animation, rendering). Many users run both." },
@@ -2212,9 +2212,9 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "bim",
     displayName: "BIM",
     categoryIds: ["c3"],
-    title: "Best Free BIM Software in 2026",
+    title: "Best Free BIM Software in 2027",
     description: "Free and open-source Building Information Modeling tools — Bonsai (BlenderBIM), FreeCAD BIM, and freemium BIM options for architects.",
-    intro: "Free BIM is the hardest category to fill in 2026. Native BIM authoring is still dominated by commercial tools (Revit, ArchiCAD, Vectorworks). However, Bonsai (BlenderBIM) (IFC-native BIM inside Blender) and FreeCAD's BIM workbench are closing the gap rapidly, and several vendors offer free educational or community tiers. Below are all free and freemium BIM-capable tools in our catalog.",
+    intro: "Free BIM is the hardest category to fill in 2027. Native BIM authoring is still dominated by commercial tools (Revit, ArchiCAD, Vectorworks). However, Bonsai (BlenderBIM) (IFC-native BIM inside Blender) and FreeCAD's BIM workbench are closing the gap rapidly, and several vendors offer free educational or community tiers. Below are all free and freemium BIM-capable tools in our catalog.",
     faqs: [
       { q: "Is Bonsai (BlenderBIM) production-ready?", a: "Bonsai (BlenderBIM) is the most mature open-source BIM authoring tool, with full IFC4 support and an active development community. It is usable for real projects, though it lacks the documentation automation and multi-discipline coordination features of Revit or ArchiCAD." },
       { q: "Can I get Revit for free?", a: "Revit is available free for students and educators through the Autodesk Education plan (1-year renewable). There is no free commercial tier. For commercial work, consider Bonsai (BlenderBIM) or FreeCAD BIM as open-source alternatives." },
@@ -2225,7 +2225,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "pcb",
     displayName: "PCB / EDA",
     categoryIds: ["c6"],
-    title: "Best Free PCB Design Software in 2026",
+    title: "Best Free PCB Design Software in 2027",
     description: "Free and open-source PCB / EDA tools — KiCad, EasyEDA, LTspice, CircuitMaker, and more. From schematic to Gerber output at zero cost.",
     intro: "Free PCB design software is arguably the most mature segment of free CAD. KiCad is a production-grade EDA suite used by professional hardware companies. EasyEDA offers one-click fabrication through JLCPCB. LTspice dominates analog simulation. Below are every free and freemium EDA tool in our catalog, ranked by expert score.",
     faqs: [
@@ -2238,7 +2238,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "cam",
     displayName: "CAM / CNC",
     categoryIds: ["c5"],
-    title: "Best Free CAM Software in 2026",
+    title: "Best Free CAM Software in 2027",
     description: "Free and open-source CAM / CNC programming tools — FreeCAD Path, Blender CAM, and freemium CAM options for makers and hobbyists.",
     intro: "Free CAM software has improved dramatically, though it still trails commercial packages like Mastercam and Fusion 360's CAM module in toolpath sophistication and post-processor coverage. FreeCAD's Path workbench and Blender CAM cover basic 2.5D and 3D routing. Below are all free and freemium CAM-capable tools in our catalog.",
     faqs: [
@@ -2251,7 +2251,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     slug: "rendering",
     displayName: "Rendering & Visualization",
     categoryIds: ["c7"],
-    title: "Best Free CAD Rendering Software in 2026",
+    title: "Best Free CAD Rendering Software in 2027",
     description: "Free rendering and visualization tools for CAD — Blender Cycles, D5 Render Community, and freemium visualization options.",
     intro: "Free rendering has been transformed by GPU ray tracing and denoising. Blender's Cycles engine delivers photorealistic results on consumer GPUs. D5 Render Community Edition offers real-time architectural visualization. Below are all free and freemium rendering and visualization tools in our catalog, ranked by expert score.",
     faqs: [

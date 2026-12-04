@@ -4,7 +4,7 @@ import { categories } from '@/lib/data/categories';
 import { featureCategories } from '@/lib/data/featureCategories';
 import { pageMetadata, siteBreadcrumbLd } from '@/lib/seo';
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 const THEMATIC_GROUPS = [
   {

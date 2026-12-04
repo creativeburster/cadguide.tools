@@ -59,7 +59,7 @@ const TOOL_POOL: WorkflowToolItem[] = [
     domain: 'general',
   },
   {
-    name: '2026 CAD Workstation Hardware Spec Matrix',
+    name: '2027 CAD Workstation Hardware Spec Matrix',
     desc: 'Match your CAD/BIM software and assembly size to optimal CPU single-core GHz, RAM & GPU.',
     link: '/toolbox/cad-hardware-workstation-spec-builder',
     icon: Cpu,
@@ -118,7 +118,7 @@ const TOOL_POOL: WorkflowToolItem[] = [
   },
   {
     name: 'SolidWorks vs Fusion 360',
-    desc: 'Deep side-by-side comparison of parametric modeling, cloud PDM, CAM, and pricing in 2026.',
+    desc: 'Deep side-by-side comparison of parametric modeling, cloud PDM, CAM, and pricing in 2027.',
     link: '/compare/fusion-360-vs-solidworks',
     icon: Scale,
     tag: 'Comparison',

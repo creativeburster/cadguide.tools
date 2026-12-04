@@ -7,7 +7,7 @@ import { ToolLogo } from '@/components/tool-logo';
 import { FoldingList } from '@/components/folding-list';
 import React from 'react';
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 const TITLE = `Best Free CAD Software in ${YEAR}: Truly Free Tools`;
 const DESCRIPTION =

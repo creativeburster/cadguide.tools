@@ -20,7 +20,7 @@ export function generateStaticParams() {
   return formatPagePaths();
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 interface FormatStyle {
   archetype: 'vector-drafting' | 'solid-mechanical' | 'tessellated-mesh' | 'bim-coordination' | 'machine-instruction';

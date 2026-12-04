@@ -20,7 +20,7 @@ export function generateStaticParams() {
   return personaPagePaths();
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 const PERSONA_LIMIT = 18;
 
 interface PersonaStyle {
@@ -324,7 +324,7 @@ function CreativeWorkflowWidget({ slug }: { slug: string }) {
 function LicensingGuideWidget({ slug }: { slug: string }) {
   const guide = {
     'students': {
-      title: "How to Access CAD Student Licensing in 2026",
+      title: "How to Access CAD Student Licensing in 2027",
       points: [
         "Autodesk Student Plan: Register with a valid school email address (.edu) to access a free 12-month renewable subscription of AutoCAD, Revit, Inventor, and Maya.",
         "Onshape Education Standard: Pure cloud CAD is completely free for K-12 and college students. No install required — runs instantly in Chrome/Safari.",

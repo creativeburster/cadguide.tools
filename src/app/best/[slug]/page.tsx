@@ -17,7 +17,7 @@ export function generateStaticParams() {
   return bestOfPaths().map(({ slug }) => ({ slug }));
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 function pageTitle(category: Category): string {

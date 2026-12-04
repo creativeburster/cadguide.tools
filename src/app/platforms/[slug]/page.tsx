@@ -20,7 +20,7 @@ export function generateStaticParams() {
   return platformPagePaths();
 }
 
-const YEAR = 2026;
+const YEAR = 2027;
 
 interface PlatformStyle {
   archetype: 'desktop-power' | 'mobile-flexible' | 'web-cloud';
@@ -198,7 +198,7 @@ function WorkstationOptimizationWidget({ slug }: { slug: string }) {
           href="/toolbox/cad-hardware-workstation-spec-builder"
           className="inline-flex items-center gap-1.5 text-xs font-extrabold text-indigo-600 hover:text-indigo-800 bg-indigo-50 px-3.5 py-2 rounded-xl border border-indigo-100 transition-all"
         >
-          <span>🖥️ Open 2026 CAD Workstation Hardware Spec Matrix →</span>
+          <span>🖥️ Open 2027 CAD Workstation Hardware Spec Matrix →</span>
         </Link>
         <Link
           href="/toolbox/cad-command-cross-translator"
