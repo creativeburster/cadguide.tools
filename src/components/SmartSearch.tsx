@@ -259,9 +259,11 @@ export function SmartSearch() {
                               {tool.short_desc}
                             </div>
                           </div>
-                          <div className="text-xs font-bold text-blue-600 shrink-0 bg-blue-50 px-2 py-1 rounded">
-                            ★ {tool.score.toFixed(1)}
-                          </div>
+                          {tool.score > 0 && (
+                            <div className="text-xs font-bold text-blue-600 shrink-0 bg-blue-50 px-2 py-1 rounded">
+                              ★ {tool.score.toFixed(1)}
+                            </div>
+                          )}
                         </Link>
                       ))}
                     </div>
@@ -306,9 +308,11 @@ export function SmartSearch() {
                               {tool.short_desc}
                             </div>
                           </div>
-                          <div className="text-xs font-bold text-blue-600 shrink-0 bg-blue-50 px-2 py-1 rounded">
-                            ★ {tool.score.toFixed(1)}
-                          </div>
+                          {tool.score > 0 && (
+                            <div className="text-xs font-bold text-blue-600 shrink-0 bg-blue-50 px-2 py-1 rounded">
+                              ★ {tool.score.toFixed(1)}
+                            </div>
+                          )}
                         </Link>
                       ))}
                     </div>

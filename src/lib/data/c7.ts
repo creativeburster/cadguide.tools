@@ -5540,7 +5540,7 @@ export const c7Tools: Tool[] = [
       "Engineering Students & Educators",
       "Hardware Prototyping Teams"
     ],
-    "score": 4.65,
+    "score": 0,
     "expert_verdict": "Core Links Engineering Tools delivers an exceptionally responsive, privacy-conscious suite of browser-based utilities. By keeping all calculations and CAD conversions strictly client-side, it solves immediate drafting and kinematics tasks with zero setup friction.",
     "pros": [
       "Runs completely inside the web browser with zero installation, zero plugins, and no mandatory user account or login required.",
