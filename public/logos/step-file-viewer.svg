@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="turn-title">
+  <title id="turn-title">STEP File Viewer — Turn S</title>
+  <defs>
+    <path id="turn-s" d="M182 759
+        C215.1 760.7 248 766.1 281 768
+        C296 768.8 311.2 767.9 326 767
+        C383.4 763.8 439.5 756 494.6 738.6
+        C510.7 733.6 561.5 718.4 571.6 707.6
+        C585.6 692.8 576.9 669.9 565.7 656.3
+        C542.5 628.2 501.9 615.8 468.4 605.6
+        C377.7 577.8 268.7 563.9 205.3 484.7
+        C150.6 416.3 176.4 332.8 226.7 270.7
+        C308.8 169.4 459.9 100.6 589 95
+        C676.8 91.2 771.5 113.1 806.1 203.9
+        C815.3 228 825.6 265.3 807.6 287.6
+        C794.1 304.2 721.7 335.6 702.3 329.7
+        C699.9 328.9 698.4 328 697.3 325.7
+        C695 321.3 697.2 296.1 694.6 286.4
+        C687.9 261.9 663.3 250.5 639.7 248.3
+        C612 245.6 584.4 249.7 557.4 256.4
+        C514.3 267.3 403 317.1 407.2 371.8
+        C410.5 415.8 519.5 436.9 554.4 444.6
+        C603.1 455.3 653.1 463.8 699.6 482.4
+        C806.7 525.2 889.1 620.3 839.6 740.6
+        C788.6 864.3 641.7 897.5 522.1 909.1
+        C485.2 912.6 448.1 914.1 411 912
+        C372.7 909.8 280.5 906.5 250 884
+        C234 872.2 189.2 780.5 182 759
+        Z"/>
+    <clipPath id="turn-outline"><use href="#turn-s"/></clipPath>
+    <path id="upper-face" d="M110 60H869V272H818
+      C798 235 749 217 705 222
+      C600 220 483 273 405 329
+      C345 369 280 416 256 463
+      C236 498 259 531 313 559L135 578Z"/>
+    <path id="lower-face" d="M684 473
+      C729 490 750 515 751 544
+      C754 597 675 669 581 705H115V969H907V468Z"/>
+
+    <radialGradient id="inside" gradientUnits="userSpaceOnUse" cx="503" cy="522" r="307" gradientTransform="matrix(1 0 0 .67 0 172)">
+      <stop stop-color="#1c2932"/>
+      <stop offset=".56" stop-color="#17232b"/>
+      <stop offset="1" stop-color="#121d23"/>
+    </radialGradient>
+    <radialGradient id="inside-fold" gradientUnits="userSpaceOnUse" cx="720" cy="662" r="146">
+      <stop stop-color="#0a1419" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#0a1419" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="upper-tone" gradientUnits="userSpaceOnUse" x1="295" y1="177" x2="770" y2="417">
+      <stop stop-color="#628375"/>
+      <stop offset=".45" stop-color="#4a6f60"/>
+      <stop offset=".76" stop-color="#365a4c"/>
+      <stop offset="1" stop-color="#1d3d34"/>
+    </linearGradient>
+    <radialGradient id="upper-light" gradientUnits="userSpaceOnUse" cx="367" cy="211" r="270" gradientTransform="matrix(1 0 0 .77 0 48.5)">
+      <stop stop-color="#739484" stop-opacity=".72"/>
+      <stop offset=".42" stop-color="#6c8e7f" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#6c8e7f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="upper-turn" gradientUnits="userSpaceOnUse" x1="382" y1="288" x2="298" y2="532">
+      <stop stop-color="#173a30" stop-opacity="0"/>
+      <stop offset=".37" stop-color="#173a30" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#12382c" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="lower-tone" gradientUnits="userSpaceOnUse" x1="774" y1="602" x2="638" y2="872">
+      <stop stop-color="#53796a"/>
+      <stop offset=".33" stop-color="#41685a"/>
+      <stop offset=".6" stop-color="#2c5144"/>
+      <stop offset="1" stop-color="#1e3d32"/>
+    </linearGradient>
+    <radialGradient id="lower-light" gradientUnits="userSpaceOnUse" cx="752" cy="608" r="154">
+      <stop stop-color="#719587" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#719587" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lower-edge" gradientUnits="userSpaceOnUse" cx="885" cy="790" r="182">
+      <stop stop-color="#0c3426" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#0c3426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <use href="#turn-s" fill="url(#inside)"/>
+  <use href="#turn-s" fill="url(#inside-fold)"/>
+  <g clip-path="url(#turn-outline)">
+    <use href="#upper-face" fill="url(#upper-tone)"/>
+    <use href="#upper-face" fill="url(#upper-light)"/>
+    <use href="#upper-face" fill="url(#upper-turn)"/>
+    <use href="#lower-face" fill="url(#lower-tone)"/>
+    <use href="#lower-face" fill="url(#lower-light)"/>
+    <use href="#lower-face" fill="url(#lower-edge)"/>
+  </g>
+</svg>

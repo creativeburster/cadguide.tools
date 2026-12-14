@@ -2298,25 +2298,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS",
       "Linux"
-    ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 145,
-        "url": "https://www.g2.com/products/prusaslicer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 82,
-        "url": "https://www.capterra.com/p/214578/PrusaSlicer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    ],
     "industries": [
       "Additive Prototyping & Digital Fabrication",
       "Product Design & Consumer Goods Modeling",

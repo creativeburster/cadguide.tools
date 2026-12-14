@@ -249,4 +249,5 @@ export const LOGO_MANIFEST: Record<string, string> = {
   "zbrush": "zbrush.ico",
   "zw3d": "zw3d.ico",
   "zwcad": "zwcad.ico",
+  "step-file-viewer": "step-file-viewer.svg",
 };

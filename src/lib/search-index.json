@@ -3820,8 +3820,8 @@
     "id": "t254",
     "name": "CADProps",
     "slug": "cadprops",
-    "short_desc": "Free browser-based multi-format CAD viewer and engineering measurement platform.",
-    "score": 4.4,
+    "short_desc": "Web and Windows desktop CAD viewer and measurement tool supporting STEP, IGES, STL, and native formats.",
+    "score": 0,
     "logo_url": "/logos/cadprops.svg",
     "official_url": "https://www.cadprops.com",
     "category_id": "c4",
@@ -3945,6 +3945,27 @@
     ],
     "features": [],
     "country": "Japan"
+  },
+  {
+    "id": "t263",
+    "name": "STEP File Viewer",
+    "slug": "step-file-viewer",
+    "short_desc": "Free, no-sign-up browser viewer for STEP and STP files that opens the model on your own device and reports its source unit and overall X × Y × Z dimensions.",
+    "score": 0,
+    "logo_url": "/logos/step-file-viewer.svg",
+    "official_url": "https://stepfileviewer.app/",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Mechanical Engineering & Product Design",
+      "Manufacturing & CNC Machining",
+      "3D Printing & Prototyping",
+      "Procurement & Supplier Quoting",
+      "Education & CAD Training"
+    ],
+    "features": [],
+    "country": ""
   },
   {
     "id": "ext-infraworks",

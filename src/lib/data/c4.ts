@@ -2004,14 +2004,20 @@ export const c4Tools: Tool[] = [
     "name": "CADProps",
     "slug": "cadprops",
     "logo_url": "/logos/cadprops.svg",
-    "short_desc": "Free browser-based multi-format CAD viewer and engineering measurement platform.",
-    "description": "CADProps is a free web-based CAD viewer and inspection platform based in Singapore that lets mechanical engineers, machinists, and manufacturing teams open, inspect, and analyze 3D models directly in the browser without account creation. It supports native formats including SolidWorks (SLDPRT/SLDASM), Siemens NX (PRT), Autodesk Inventor (IPT/IAM), and CATIA (CATPart/CATProduct), alongside standard CAD exchange formats (STEP, IGES, Parasolid X_T, SAT, JT) and mesh formats (STL, OBJ, 3MF, GLB/glTF). Processing is handled on CADProps servers in temporary guest workspaces with a default one-hour retention period, providing exact B-Rep measurements for solids, approximate values for meshes, and user-defined density weight calculations.",
+    "short_desc": "Web and Windows desktop CAD viewer and measurement tool supporting STEP, IGES, STL, and native formats.",
+    "description": "CADProps is a CAD viewing and measurement platform based in Singapore, available both as a web application (https://www.cadprops.com) and as a standalone Windows 10/11 (x64) desktop app (https://www.cadprops.com/desktop/). On the web, engineers and manufacturing teams can open, inspect, and measure 3D models in temporary guest sessions without creating an account (up to 50 MiB per file for guest/free accounts, or 200 MiB per file on Pro). On Windows, CADProps Desktop processes STEP, IGES, and STL files locally with no server upload required, offering free basic viewing and Desktop Pro for exact conversions.",
     "country": "Singapore",
     "category_id": "c4",
-    "pricing_type": "Free",
+    "pricing_type": "Freemium",
     "starting_price": 0,
+    "license_types": [
+      "Free",
+      "Subscription",
+      "Commercial"
+    ],
     "platforms": [
-      "Web"
+      "Web",
+      "Windows"
     ],
     "industries": [
       "Mechanical Engineering",
@@ -2022,12 +2028,12 @@ export const c4Tools: Tool[] = [
       "Procurement"
     ],
     "core_features": [
-      "Multi-Format 3D CAD In-Browser Viewing",
+      "Multi-Format 3D CAD Web & Windows Viewing",
       "Exact B-Rep Boundary Solid Measurement",
       "Weight Estimation via Material Density",
-      "Native SolidWorks, NX, CATIA & Inventor Support",
-      "Zero-Account Temporary Guest Workspaces",
-      "Password-Protected 3D Client Share Links"
+      "Local Windows 10/11 (x64) Desktop Processing",
+      "No-Account Guest Viewing (50 MiB Web Limit)",
+      "Pro Share Links with Password Protection"
     ],
     "user_scales": [
       "Individual",
@@ -2035,63 +2041,84 @@ export const c4Tools: Tool[] = [
       "Mid-Market"
     ],
     "official_url": "https://www.cadprops.com",
-    "trial_url": "https://www.cadprops.com",
-    "pricing_url": "https://www.cadprops.com",
+    "trial_url": "https://www.cadprops.com/desktop/",
+    "pricing_url": "https://www.cadprops.com/pricing/",
+    "release_notes_url": "https://www.cadprops.com/specifications/",
     "affiliate_url": null,
-    "score": 4.4,
-    "expert_verdict": "An agile, remarkably frictionless online CAD viewer that allows engineers, machinists, and procurement teams to inspect models and compute physical volume/mass properties without launching heavyweight desktop CAD packages.",
+    "score": 0,
+    "expert_verdict": "CADProps offers a practical split between zero-signup browser inspection (50 MiB guest limit, 200 MiB Pro limit) and local Windows 10/11 (x64) desktop viewing for STEP, IGES, and STL files without server uploads.",
     "pricing_tiers": [
       {
-        "name": "CADProps Free Web Plan",
+        "name": "Free (Web Guest & Desktop Basic)",
         "price": "Free",
-        "period": "free plan",
+        "period": "no sign-up for basic viewing",
         "features": [
-          "Multi-Format 3D CAD Viewing Directly in Modern Browsers",
-          "Exact B-Rep Solid Dimensions, Surface Area & Volume Analysis",
-          "Calculated Mass Estimates Based on Material Density",
-          "Encrypted Link Sharing with Password Protection",
-          "No Registration or Software Installation Required"
+          "Web Viewer: No account required for basic viewing & B-Rep measurement (50 MiB per file limit)",
+          "Windows Desktop (10/11 x64): Free local viewing of STEP, IGES, and STL with no upload",
+          "Calculated Mass Estimates Based on Material Density"
         ],
         "is_popular": true
+      },
+      {
+        "name": "CADProps Pro (Web)",
+        "price": "Official Store",
+        "period": "subscription",
+        "features": [
+          "Increased Web Upload Limit: 200 MiB per file",
+          "Account-Based Share Links with Password Protection",
+          "Extended Workspace & Sharing Controls (see cadprops.com/pricing/)"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "CADProps Desktop Pro (Windows)",
+        "price": "Official Store",
+        "period": "desktop license",
+        "features": [
+          "Local Windows 10/11 (x64) Processing with No Cloud Upload",
+          "Exact CAD Format Conversions (see cadprops.com/desktop/ and Microsoft Store)"
+        ],
+        "is_popular": false
       }
     ],
     "detailed_features": [
       {
-        "category": "In-Browser Inspection & B-Rep Measurement",
+        "category": "Web & Desktop Viewing",
         "items": [
           {
-            "name": "B-Rep Solid Measurement analyzing true mathematical boundaries for STEP and IGES files",
+            "name": "Web Viewer supporting STEP, IGES, Parasolid, SAT, JT, STL, OBJ, 3MF, glTF/GLB, and native CAD parts (50 MiB guest / 200 MiB Pro)",
             "status": true
           },
           {
-            "name": "Multi-Format Native Viewing opening SolidWorks, NX, CATIA, and Inventor parts without licenses",
+            "name": "Standalone Windows 10/11 (x64) Desktop App processing STEP, IGES, and STL locally with no upload",
             "status": true
           }
         ]
       },
       {
-        "category": "Physical Properties & Secure Sharing",
+        "category": "Measurement & Sharing",
         "items": [
           {
-            "name": "Mass & Weight Estimation computing part weights against aluminum, steel, and custom material densities",
+            "name": "Exact B-Rep solid dimensions, surface area, volume, and material-density weight estimates",
             "status": true
           },
           {
-            "name": "Temporary Workspace Sharing sharing password-protected 3D links with suppliers and clients",
+            "name": "Share links (requires sign-in; password protection available on Pro plans)",
             "status": true
           }
         ]
       }
     ],
     "tech_specs": {
-      "engine": "Server-side CAD engine with WebGL 3D visualization",
-      "multicore": "Server-threaded parallel processing",
+      "engine": "Server-side CAD engine with WebGL 3D visualization (Web) / Local Windows x64 engine (Desktop)",
+      "multicore": "Server-threaded processing (Web) / Local CPU processing (Windows Desktop)",
       "gpu_optimization": "WebGL 2.0 Client Rendering",
       "standards": [
         "STEP AP203/AP214/AP242",
         "Parasolid",
         "IGES",
-        "glTF 2.0"
+        "glTF 2.0",
+        "STL"
       ]
     },
     "file_formats_in": [
@@ -2113,53 +2140,35 @@ export const c4Tools: Tool[] = [
       "PDF"
     ],
     "pros": [
-      "Completely free to use with zero registration, login credentials, or software downloads required.",
-      "Impressive native CAD format support including SolidWorks, NX, CATIA, Inventor, and STEP.",
-      "Calculates exact B-Rep solid volume, surface area, and bounding boxes rather than rough mesh approximations.",
-      "Allows instant mass and weight estimation based on selectable industrial material densities.",
-      "Generates secure, password-protected temporary links for sharing models with clients and vendors."
+      "Basic web viewing and B-Rep measurement work without registration or installation.",
+      "Standalone Windows 10/11 (x64) desktop app processes STEP, IGES, and STL files locally with no server upload.",
+      "Calculates exact B-Rep solid volume, surface area, and bounding boxes for solid formats rather than mesh approximations.",
+      "Supports mass and weight estimation using selectable or custom material densities.",
+      "Clear separation between free viewing and Pro capabilities (200 MiB web limit, password-protected share links, Desktop Pro conversions)."
     ],
     "cons": [
-      "Strictly a read-only viewer with no capabilities to modify 3D geometry or alter parameters.",
-      "Temporary guest workspaces delete uploaded models and inspection results after roughly one hour.",
-      "Requires uploading CAD files to cloud servers, which may violate strict enterprise NDA policies.",
-      "Polygonal mesh formats (like STL and OBJ) yield approximate rather than exact mathematical measurements.",
-      "Very large multi-gigabyte assembly models can experience upload latency on slower broadband connections."
-    ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/210941/CADProps/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.g2.com/products/cadprops/reviews",
-        "verified_date": "Nov 2026"
-      }
+      "Web uploads are capped at 50 MiB per file for guest/free accounts and 200 MiB per file for Pro accounts.",
+      "Creating share links requires signing in, and password protection is a Pro sharing option rather than a free guest feature.",
+      "Web guest workspaces require uploading files to CADProps servers (retained temporarily), whereas local-only processing requires the Windows desktop app.",
+      "Read-only viewer: geometry cannot be edited or parametrically modified.",
+      "Polygonal mesh formats (such as STL and OBJ) yield approximate rather than exact B-Rep measurements."
     ],
     "faqs": [
       {
-        "q": "What is CADProps used for?",
-        "a": "CADProps is a free browser-based CAD viewer and inspection platform that allows users to view, inspect, and analyze 3D CAD models directly in web browsers without installing software."
+        "q": "What are the file size limits on CADProps Web?",
+        "a": "According to CADProps specifications (https://www.cadprops.com/specifications/), web uploads are limited to 50 MiB per file for guest and free accounts, and 200 MiB per file for Pro accounts."
       },
       {
-        "q": "Which CAD file formats does CADProps support?",
-        "a": "CADProps supports STEP, IGES, Parasolid, SAT, JT, STL, OBJ, 3MF, and GLTF/GLB, alongside native SolidWorks, NX, Inventor, and CATIA parts."
+        "q": "Does CADProps have a desktop app for local-only files?",
+        "a": "Yes. CADProps offers a standalone Windows 10/11 (x64) desktop application (https://www.cadprops.com/desktop/ and Microsoft Store: https://apps.microsoft.com/detail/9nkn2kk3fjfn) that processes STEP, IGES, and STL files locally without uploading them. Basic viewing is free, while Desktop Pro adds exact conversions."
+      },
+      {
+        "q": "Do I need an account to view, measure, or share models?",
+        "a": "Basic viewing and measurement do not require an account. However, creating share links requires signing in, and password protection is a Pro sharing option (see https://www.cadprops.com/pricing/ and https://www.cadprops.com/share/)."
       },
       {
         "q": "How does CADProps calculate model weight and volume?",
-        "a": "For solid formats like STEP and IGES, CADProps calculates exact B-Rep volume and surface area. Weight estimates are computed when the user selects a material density."
-      },
-      {
-        "q": "How does CADProps handle uploaded CAD files and privacy?",
-        "a": "Uploaded files are processed in temporary guest workspaces and automatically deleted after about one hour by default, or immediately when the session is cleared."
+        "a": "For solid formats like STEP and IGES, CADProps calculates exact B-Rep volume and surface area, and estimates mass when a material density is selected."
       }
     ],
     "related_links": [
@@ -2768,6 +2777,222 @@ export const c4Tools: Tool[] = [
     "file_formats_out": [
       "PNG",
       "JPG"
+    ]
+  },
+  {
+    "id": "t263",
+    "name": "STEP File Viewer",
+    "slug": "step-file-viewer",
+    "logo_url": "/logos/step-file-viewer.svg",
+    "short_desc": "Free, no-sign-up browser viewer for STEP and STP files that opens the model on your own device and reports its source unit and overall X × Y × Z dimensions.",
+    "description": "STEP File Viewer is a free browser-based tool for opening STEP (.step) and STP (.stp) files without installing CAD software. Per the official site, you open a file, rotate the 3D model, and read its source unit and overall X × Y × Z dimensions in millimeters or inches. Files are opened on the user's device rather than uploaded, and the site also publishes downloadable sample STEP files and guides on STEP units and dimensions. It is a viewer for checking a model, not a CAD editor, a format converter or a precision measurement tool.",
+    "pricing_tiers": [
+      {
+        "name": "STEP File Viewer (Free)",
+        "price": "Free",
+        "period": "no sign-up",
+        "features": [
+          "Open .step and .stp files in the browser with no CAD software installed",
+          "Files are opened on your device (the site states: \"Your file stays on your device.\")",
+          "Rotate, zoom, pan and Fit to View in a 3D viewport",
+          "Source unit and overall X × Y × Z size with mm / in display switch",
+          "Free downloadable sample STEP files for testing imports"
+        ],
+        "is_popular": true
+      }
+    ],
+    "category_id": "c4",
+    "pricing_type": "Free",
+    "starting_price": 0,
+    "license_types": [
+      "Free"
+    ],
+    "official_url": "https://stepfileviewer.app/",
+    "trial_url": "https://stepfileviewer.app/",
+    "pricing_url": "https://stepfileviewer.app/",
+    "release_notes_url": "https://stepfileviewer.app/guides/how-to-open-step-file",
+    "support_channels": [
+      "Email",
+      "Documentation"
+    ],
+    "core_features": [
+      "Open STEP & STP Files in the Browser",
+      "No Sign-Up, No CAD Software to Install",
+      "Files Stay on Your Device",
+      "Source Unit Detection",
+      "Overall X × Y × Z Dimensions (mm / in)",
+      "Free Downloadable STEP Sample Files"
+    ],
+    "detailed_features": [
+      {
+        "category": "Opening & Viewing STEP Models",
+        "items": [
+          {
+            "name": "Open .step and .stp files by choosing a file or dragging it into the viewer",
+            "status": true
+          },
+          {
+            "name": "Drag to rotate, scroll to zoom, right-drag to pan, Fit to View to restore the full model",
+            "status": true
+          },
+          {
+            "name": "Open files up to 100 MB on your device",
+            "status": true
+          },
+          {
+            "name": "Assemblies reported with loaded part instances; a \"Loaded geometry size\" reading is shown when an assembly cannot be verified as complete",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Units & Dimensions",
+        "items": [
+          {
+            "name": "Source unit read from the STEP file",
+            "status": true
+          },
+          {
+            "name": "Overall size shown as X × Y × Z span of the bounding box along each axis",
+            "status": true
+          },
+          {
+            "name": "Display unit switch between millimeters and inches without editing the file",
+            "status": true
+          },
+          {
+            "name": "Precision measurement of individual edges, holes or tolerances",
+            "status": false
+          }
+        ]
+      },
+      {
+        "category": "Samples & Learning Resources",
+        "items": [
+          {
+            "name": "Three downloadable STEP AP214 sample files (mm block, inch block, two-part assembly)",
+            "status": true
+          },
+          {
+            "name": "Guide: how to open a STEP or STP file on Windows and Mac",
+            "status": true
+          },
+          {
+            "name": "Guide: how to check STEP file units and dimensions",
+            "status": true
+          },
+          {
+            "name": "Editing geometry, converting formats or exporting to other CAD formats",
+            "status": false
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "In-browser CAD engine downloaded on first file open (per official site); geometry is processed on the user's device",
+      "multicore": "Runs client-side in the browser tab; complex models may take longer or show missing faces (per official site)",
+      "gpu_optimization": "Browser 3D viewport",
+      "standards": [
+        "STEP (.step)",
+        "STP (.stp)",
+        "STEP AP214 (sample files)"
+      ]
+    },
+    "file_formats_in": [
+      "STEP",
+      "STP"
+    ],
+    "file_formats_out": [],
+    "platforms": [
+      "Web"
+    ],
+    "industries": [
+      "Mechanical Engineering & Product Design",
+      "Manufacturing & CNC Machining",
+      "3D Printing & Prototyping",
+      "Procurement & Supplier Quoting",
+      "Education & CAD Training"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB"
+    ],
+    "score": 0,
+    "expert_verdict": "STEP File Viewer is a narrow, single-purpose utility: it opens a STEP or STP file in the browser so you can rotate the model and confirm its source unit and overall X × Y × Z size before sending it to a colleague, supplier or CAD package. The publisher states it is not a CAD editor, a format converter or a precision measurement tool.",
+    "pros": [
+      "Opens .step and .stp files directly in the browser, so a supplier, buyer or colleague can inspect a model without installing or licensing CAD software.",
+      "The official site states files stay on the user's device, which suits drawings and models that should not be uploaded to a third-party server.",
+      "Shows the source unit declared in the STEP file and the overall X × Y × Z size with a mm / in switch, which helps catch the common 25.4× unit mix-up between inch and millimeter exports.",
+      "No sign-up is required and the tool is free to use, so a quick check does not involve accounts or payment.",
+      "Publishes three downloadable CC BY 4.0 STEP sample files with expected dimensions (a mm block, an inch block and a two-part assembly), which can be used to test other CAD importers as well."
+    ],
+    "cons": [
+      "It is a viewer only: the publisher states it is not a CAD editor, so geometry cannot be modified, and it is not a format converter, so there is no export to STL, IGES or native CAD formats.",
+      "Dimensions are overall bounding-box spans, not precision measurements of individual edges, holes or tolerances, so it cannot replace measuring in a full CAD package.",
+      "The official site notes that complex models may take longer to load or show missing faces, and the supported file size is capped at 100 MB.",
+      "For assemblies that reference components stored in separate STEP files, only the geometry that opened is measured; a single STEP file with all components included is needed to measure the full assembly.",
+      "The in-browser CAD engine is downloaded on first use, so the first file opened in a session takes longer than later ones."
+    ],
+    "faqs": [
+      {
+        "q": "How do I open a STEP or STP file online?",
+        "a": "Per the official guide, choose a .step or .stp file or drag it into the viewer; no CAD software is needed. Drag to rotate the model and select Fit to View to bring the whole model into view. See https://stepfileviewer.app/guides/how-to-open-step-file."
+      },
+      {
+        "q": "Is my STEP file uploaded to a server?",
+        "a": "The viewer states \"Your file stays on your device.\" and describes opening files on the user's device. Details are on https://stepfileviewer.app/."
+      },
+      {
+        "q": "What does X × Y × Z mean in Model details?",
+        "a": "According to the official site, overall size is the size of the box that encloses the model along its X, Y and Z axes; each value is the span from the smallest to the largest coordinate on that axis. For an assembly, the measurement uses the parts in their assembled positions."
+      },
+      {
+        "q": "Where does the source unit come from?",
+        "a": "The official guide states that the source unit comes from the STEP file, and changing the display unit converts the readings without editing the file. See https://stepfileviewer.app/guides/step-file-units-and-dimensions."
+      },
+      {
+        "q": "What if an assembly is missing parts?",
+        "a": "The official site explains that some assemblies reference components stored in separate STEP files. If the viewer opens only part of an assembly or cannot verify it is complete, \"Loaded geometry size\" measures the geometry that opened. To measure the full assembly, export one STEP file with all components included."
+      },
+      {
+        "q": "Why does the first file take longer to open?",
+        "a": "The official site states the viewer downloads the CAD engine when you first open a file; files opened afterward in the same tab reuse the engine."
+      },
+      {
+        "q": "Are there sample STEP files to test with?",
+        "a": "Yes. The official sample page offers three STEP AP214 models (mm-block.step, inch-block.stp, two-part-assembly.step), licensed under CC BY 4.0 with credit to STEP File Viewer. See https://stepfileviewer.app/step-file-samples."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "STEP File Format Guide",
+        "href": "/file-formats/step"
+      },
+      {
+        "label": "STEP to STL Conversion",
+        "href": "/convert/step-to-stl"
+      },
+      {
+        "label": "STEP File Header Parser",
+        "href": "/toolbox/step-file-header-parser"
+      },
+      {
+        "label": "STL Mesh Checker",
+        "href": "/toolbox/stl-mesh-checker"
+      }
+    ],
+    "affiliate_url": null,
+    "alternatives": [
+      "cad-exchanger",
+      "freecad",
+      "meshlab"
+    ],
+    "screenshots": [
+      {
+        "url": "/screenshots/step-file-viewer-loaded-sample.png",
+        "alt": "STEP File Viewer with the inch-block.stp sample loaded, showing a 3D box and Model details with source unit in and overall size 1 x 2 x 3 in",
+        "caption": "Viewer with the inch-block.stp sample loaded: source unit in, overall size 1 × 2 × 3 in."
+      }
     ]
   }
 ];
