@@ -5327,7 +5327,7 @@ export const c7Tools: Tool[] = [
       {
     "id": "t262",
     "name": "Core Links Engineering Tools",
-    "slug": "corelinks",
+    "slug": "core-links-engineering-tools",
     "logo_url": "/logos/corelinks.png",
     "short_desc": "Free browser-based mechanical design suite with PDF/image to DXF conversion, kinematics visualizations, engineering calculators, materials database, and 2D/3D CAD viewer.",
     "description": "Core Links Engineering Tools is a comprehensive suite of free, browser-based mechanical engineering utilities published by Core Links LLC in Kanagawa, Japan. Operating completely client-side without requiring software installation or user registration, the platform delivers high-precision PDF and raster image to vector DXF conversion (preserving drawing scale, hole spacing, and color boundaries), interactive mechanism kinematics (such as planetary gear trains and pulley transmissions), standard mechanical engineering calculators, a 206-grade industrial materials database, drawing revision comparison, and a 2D/3D CAD viewer supporting STEP, IGES, STL, and DXF files.",
