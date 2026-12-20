@@ -3968,6 +3968,27 @@
     "country": ""
   },
   {
+    "id": "t264",
+    "name": "Pocket CAD",
+    "slug": "pocket-cad",
+    "short_desc": "Open, measure, and section STEP, IGES, STL, and 3MF files on iPhone, iPad, Android, and Web — processed on-device with no account or ads.",
+    "score": 0,
+    "logo_url": "/logos/pocket-cad.png",
+    "official_url": "https://getpocketcad.com/",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Mechanical Engineering & Product Design",
+      "Manufacturing & CNC Machining",
+      "3D Printing & Prototyping",
+      "Procurement & Supplier Quoting",
+      "Field Inspection & Architecture"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
     "id": "ext-infraworks",
     "name": "Autodesk InfraWorks",
     "slug": "infraworks",

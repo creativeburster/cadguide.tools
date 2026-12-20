@@ -2994,5 +2994,294 @@ export const c4Tools: Tool[] = [
         "caption": "Viewer with the inch-block.stp sample loaded: source unit in, overall size 1 × 2 × 3 in."
       }
     ]
+  },
+  {
+    "id": "t264",
+    "name": "Pocket CAD",
+    "slug": "pocket-cad",
+    "logo_url": "/logos/pocket-cad.png",
+    "short_desc": "Open, measure, and section STEP, IGES, STL, and 3MF files on iPhone, iPad, Android, and Web — processed on-device with no account or ads.",
+    "description": "Pocket CAD (listed on the App Store as \"STEP File Viewer: Pocket CAD\") is a mobile and web CAD viewer for opening, inspecting, sectioning, and measuring 3D models on iPhone, iPad (iOS/iPadOS 17+), Android phones and tablets, Apple Silicon Macs (via the Mac App Store iPad version), and the web. According to the official site, files are opened directly on the user's device without being uploaded unless the user chooses to share a model via QR code or link. Viewing, section views, exploded views, parts management, and point-to-point distance measurement are free with no ads and no account, while an optional Pocket CAD Pro subscription adds hole and shaft diameter measurement, angles, dimensioned PDF drawings, STEP conversion/export, real-size AR (iPhone and iPad), 3D print checks, and watermark-free 360° video.",
+    "pricing_tiers": [
+      {
+        "name": "Pocket CAD Free",
+        "price": "Free",
+        "period": "no ads, no account",
+        "features": [
+          "Open and view STEP, IGES, STL, 3MF, OBJ, glTF/GLB, Rhino 3DM, IFC, DXF, and supported 2D DWG files",
+          "On-device offline opening and viewing (files are not uploaded unless explicitly shared)",
+          "Section views along the X, Y, or Z axis with color-filled cut faces",
+          "Parts list to hide or isolate components and exploded assembly views",
+          "Point-to-point distance measurement and sample models for trying hole diameters"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "Pocket CAD Pro",
+        "price": "Official Store",
+        "period": "optional subscription",
+        "features": [
+          "Hole and shaft diameter (Ø), center-to-center distance, and angle measurement on your own files",
+          "Dimensioned PDF drawings export",
+          "On-device conversion and export: STEP to STL, OBJ, GLB, and PLY",
+          "AR viewing at real-world scale (iPhone and iPad)",
+          "Print check (volume, weight, watertight check) and watermark-free 360° video"
+        ],
+        "is_popular": false
+      }
+    ],
+    "category_id": "c4",
+    "pricing_type": "Freemium",
+    "starting_price": 0,
+    "license_types": [
+      "Free",
+      "Subscription"
+    ],
+    "official_url": "https://getpocketcad.com/",
+    "trial_url": "https://getpocketcad.com/try-step-measurement",
+    "pricing_url": "https://apps.apple.com/app/id6839851050",
+    "release_notes_url": "https://getpocketcad.com/",
+    "support_channels": [
+      "Email",
+      "Documentation"
+    ],
+    "core_features": [
+      "On-Device Offline STEP, IGES & STL Viewing",
+      "X / Y / Z Axis Section Views",
+      "Exploded Views & Parts List Control",
+      "Point-to-Point Distance & Hole Diameter Measurement",
+      "STEP to STL / OBJ / GLB / PLY Conversion (Pro)",
+      "Real-Size AR & Dimensioned PDF Drawings (Pro)"
+    ],
+    "detailed_features": [
+      {
+        "category": "Viewing & Assembly Inspection",
+        "items": [
+          {
+            "name": "Open STEP (.step, .stp), IGES (.iges, .igs), BREP, FreeCAD (.FCStd), STL, OBJ, 3MF, glTF/GLB, PLY, FBX, OFF, 3DS, DAE, AMF, VRML (.wrl), Rhino 3DM, IFC, DXF, and 2D DWG (1.0.9+)",
+            "status": true
+          },
+          {
+            "name": "Section cut planes along X, Y, or Z axes with color-filled cut faces",
+            "status": true
+          },
+          {
+            "name": "Parts list to hide or isolate individual components",
+            "status": true
+          },
+          {
+            "name": "Exploded assembly view for inspecting multi-part models",
+            "status": true
+          },
+          {
+            "name": "Browser-based web viewer for STEP files up to 10 MB with no upload",
+            "status": true
+          },
+          {
+            "name": "Native SolidWorks (.sldprt/.sldasm) or Inventor (.ipt) files (export STEP copy instead)",
+            "status": false
+          }
+        ]
+      },
+      {
+        "category": "Measurement & Verification",
+        "items": [
+          {
+            "name": "Point-to-point distance measurement (Free)",
+            "status": true
+          },
+          {
+            "name": "Hole and shaft diameter (Ø) and center-to-center distance on your own files (Pro)",
+            "status": true
+          },
+          {
+            "name": "Angle measurement (Pro)",
+            "status": true
+          },
+          {
+            "name": "3D print check for volume, weight, and watertightness (Pro)",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Conversion, Sharing & AR",
+        "items": [
+          {
+            "name": "On-device conversion from STEP to STL, OBJ, GLB, and PLY (Pro)",
+            "status": true
+          },
+          {
+            "name": "Dimensioned PDF drawings export (Pro)",
+            "status": true
+          },
+          {
+            "name": "Real-size AR preview on iPhone and iPad (Pro)",
+            "status": true
+          },
+          {
+            "name": "QR code or link sharing (uploaded only on request; auto-deleted after 48 hours)",
+            "status": true
+          },
+          {
+            "name": "Watermark-free 360° video export (Pro)",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "On-device mobile CAD & mesh rendering engine (iOS/iPadOS 17+, Android, Mac Apple silicon via iPad app, and Web)",
+      "multicore": "Local on-device processing with offline file viewing and conversion",
+      "gpu_optimization": "Mobile GPU 3D viewport & ARKit real-size AR on iPhone/iPad",
+      "standards": [
+        "STEP (ISO 10303 .step / .stp)",
+        "IGES (.iges / .igs)",
+        "BREP",
+        "STL",
+        "3MF",
+        "glTF / GLB",
+        "IFC",
+        "DWG (2D, 1.0.9+) & DXF"
+      ]
+    },
+    "file_formats_in": [
+      "STEP",
+      "STP",
+      "IGES",
+      "IGS",
+      "BREP",
+      "FCStd",
+      "STL",
+      "OBJ",
+      "3MF",
+      "GLTF",
+      "GLB",
+      "PLY",
+      "FBX",
+      "OFF",
+      "3DS",
+      "DAE",
+      "AMF",
+      "WRL",
+      "3DM",
+      "IFC",
+      "DWG",
+      "DXF"
+    ],
+    "file_formats_out": [
+      "STL",
+      "OBJ",
+      "GLB",
+      "PLY",
+      "PDF"
+    ],
+    "platforms": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "industries": [
+      "Mechanical Engineering & Product Design",
+      "Manufacturing & CNC Machining",
+      "3D Printing & Prototyping",
+      "Procurement & Supplier Quoting",
+      "Field Inspection & Architecture"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB"
+    ],
+    "score": 0,
+    "expert_verdict": "Pocket CAD focuses on mobile and quick-check CAD inspection: opening STEP, IGES, STL, and other common formats locally on iPhone, iPad, Android, or in the browser without requiring a desktop CAD license. Core viewing, sectioning, exploded views, and point-to-point distance measurement are free with no ads or sign-up, while Pro unlocks manufacturing-oriented checks like hole diameters, angles, dimensioned PDF drawings, STEP-to-STL conversion, and AR.",
+    "pros": [
+      "Opens a wide range of 3D CAD, mesh, and 2D drawing formats (STEP, IGES, STL, 3MF, OBJ, glTF/GLB, Rhino 3DM, IFC, DXF, and supported 2D DWG) directly on iPhone, iPad, and Android.",
+      "Files are processed locally on the device and can be viewed offline; models are only uploaded if the user chooses to share via QR code or link (auto-deleted after 48 hours).",
+      "Core viewing features—including X/Y/Z section views with color-filled cut faces, parts hiding/isolation, exploded views, and point-to-point distance measurement—are free with no ads and no account.",
+      "Pro adds on-device STEP conversion (to STL, OBJ, GLB, PLY), hole and shaft diameter measurement, angles, dimensioned PDF drawings, and 3D print checks.",
+      "Includes a browser-based web trial and viewer for opening STEP files up to 10 MB without uploading them to a server, plus Apple Silicon Mac compatibility via the iPad app."
+    ],
+    "cons": [
+      "Cannot open native proprietary CAD files such as SolidWorks (.sldprt, .sldasm) or Autodesk Inventor (.ipt) directly; users must export a STEP copy first.",
+      "Hole diameter measurement on personal files, angle measurement, dimensioned PDF drawings, and STEP-to-STL/OBJ/GLB/PLY conversion require a Pocket CAD Pro subscription.",
+      "The browser-based web viewer limits STEP files to 10 MB, whereas larger models require the mobile app.",
+      "AR preview at real-world scale is currently available on iPhone and iPad only, not on Android.",
+      "2D DWG support (1.0.9+) covers supported 2D drawings only; the official site recommends DXF if a DWG appears incomplete and STEP for 3D solids."
+    ],
+    "faqs": [
+      {
+        "q": "Is Pocket CAD free?",
+        "a": "Yes. Opening files, viewing, section views, exploded views, the parts list, and point-to-point distances are free, with no ads and no account. Pocket CAD Pro adds hole diameters, angles, PDF drawings, conversion, and AR. Download on the App Store (https://apps.apple.com/app/id6839851050) or Google Play (https://play.google.com/store/apps/details?id=com.izbaris.partview)."
+      },
+      {
+        "q": "Is my file uploaded?",
+        "a": "Per the official site, you can open and measure files offline. Pocket CAD uploads a model and its preview only when you choose to share it via a QR code or link, and shared files are automatically deleted after 48 hours."
+      },
+      {
+        "q": "Which file formats can Pocket CAD open?",
+        "a": "Supported formats include STEP (.step, .stp), IGES (.iges, .igs), BREP (.brep, .brp), FreeCAD (.FCStd · BREP), STL, OBJ, 3MF, glTF/GLB, PLY, FBX, OFF, 3DS, DAE, AMF, VRML (.wrl), Rhino 3DM, IFC, DWG (2D, 1.0.9+), and DXF drawings."
+      },
+      {
+        "q": "Can I open SolidWorks or Inventor files?",
+        "a": "No. Pocket CAD does not open native .sldprt, .sldasm, or .ipt files. Export a STEP (.step or .stp) copy from your CAD software and open that copy."
+      },
+      {
+        "q": "Can I convert STEP to STL on my phone?",
+        "a": "Yes. Open the STEP file in Pocket CAD, tap Share or convert, and choose STL under Convert to (OBJ, GLB, and PLY are also available). Conversion runs on the device and requires Pocket CAD Pro."
+      },
+      {
+        "q": "Can a phone open STEP files without an app?",
+        "a": "Per the official FAQ on https://getpocketcad.com/, you can open STEP files up to 10 MB in your browser without uploading them to a server."
+      },
+      {
+        "q": "Does it work on iPad, Android, and Mac?",
+        "a": "Yes. Pocket CAD runs on iPhone and iPad with iOS or iPadOS 17 or later, on Android phones and tablets, and on Macs with Apple silicon (by installing the iPad version from the Mac App Store). AR is available on iPhone and iPad."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "STEP File Format Guide",
+        "href": "/file-formats/step"
+      },
+      {
+        "label": "STEP to STL Conversion",
+        "href": "/convert/step-to-stl"
+      },
+      {
+        "label": "IGES File Format Guide",
+        "href": "/file-formats/iges"
+      },
+      {
+        "label": "STL Mesh Checker",
+        "href": "/toolbox/stl-mesh-checker"
+      },
+      {
+        "label": "STEP File Header Parser",
+        "href": "/toolbox/step-file-header-parser"
+      }
+    ],
+    "affiliate_url": null,
+    "alternatives": [
+      "step-file-viewer",
+      "cadprops",
+      "cad-reader"
+    ],
+    "screenshots": [
+      {
+        "url": "/screenshots/pocket-cad-iphone-1.jpg",
+        "alt": "Pocket CAD on iPhone displaying a planetary gearbox STEP model with Views, Section, Measure, Parts, and Info controls",
+        "caption": "Planetary gearbox STEP model loaded on iPhone with on-device viewing and AR access."
+      },
+      {
+        "url": "/screenshots/pocket-cad-iphone-2.jpg",
+        "alt": "Pocket CAD section view cutting through the planetary gearbox along the X axis with color-filled cut faces",
+        "caption": "Interactive X-axis section plane showing internal geometry and color-filled cut faces."
+      },
+      {
+        "url": "/screenshots/pocket-cad-iphone-3.jpg",
+        "alt": "Pocket CAD measuring a 40.00 mm hole diameter on a machined bracket STEP model",
+        "caption": "Tap a circular edge to read its hole diameter (Pro) or measure point-to-point distances (Free)."
+      }
+    ]
   }
 ];
