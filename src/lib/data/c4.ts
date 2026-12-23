@@ -3001,7 +3001,7 @@ export const c4Tools: Tool[] = [
     "slug": "pocket-cad",
     "logo_url": "/logos/pocket-cad.png",
     "short_desc": "Open, measure, and section STEP, IGES, STL, and 3MF files on iPhone, iPad, Android, and Web — processed on-device with no account or ads.",
-    "description": "Pocket CAD (listed on the App Store as \"STEP File Viewer: Pocket CAD\") is a mobile and web CAD viewer for opening, inspecting, sectioning, and measuring 3D models on iPhone, iPad (iOS/iPadOS 17+), Android phones and tablets, Apple Silicon Macs (via the Mac App Store iPad version), and the web. According to the official site, files are opened directly on the user's device without being uploaded unless the user chooses to share a model via QR code or link. Viewing, section views, exploded views, parts management, and point-to-point distance measurement are free with no ads and no account, while an optional Pocket CAD Pro subscription adds hole and shaft diameter measurement, angles, dimensioned PDF drawings, STEP conversion/export, real-size AR (iPhone and iPad), 3D print checks, and watermark-free 360° video.",
+    "description": "Pocket CAD (listed on the App Store as \"STEP File Viewer: Pocket CAD\") is a mobile and web CAD viewer for opening, inspecting, sectioning, and measuring 3D models on iPhone, iPad (iOS/iPadOS 17+), Android phones and tablets, Apple Silicon Macs (via the Mac App Store iPad version), and the web. According to the official site, files are opened directly on the user's device without being uploaded unless the user chooses to share a model via QR code or link. Viewing, section views, exploded views, parts management, and point-to-point distance measurement are free with no ads and no account, while an optional Pocket CAD Pro subscription adds hole and shaft diameter measurement, angles, dimensioned PDF drawings, STEP conversion/export, real-size AR (iPhone and iPad), 3D print checks, and watermark-free 360° video. The free web viewer also supports read-only, client-side opening (up to 20 MB, no drawings, no upload) for SolidWorks (.sldprt/.sldasm), Autodesk Inventor (.ipt/.iam), CATIA V5 (.CATPart, early support — some surfaces may be missing), and Siemens NX (.prt); the mobile apps do not open these native formats yet.",
     "pricing_tiers": [
       {
         "name": "Pocket CAD Free",
@@ -3078,7 +3078,15 @@ export const c4Tools: Tool[] = [
             "status": true
           },
           {
-            "name": "Native SolidWorks (.sldprt/.sldasm) or Inventor (.ipt) files (export STEP copy instead)",
+            "name": "Web-only read-only viewer for SolidWorks (.sldprt, .sldasm), Inventor (.ipt, .iam), and Siemens NX (.prt) — local in browser, up to 20 MB, no drawings",
+            "status": true
+          },
+          {
+            "name": "Web-only read-only viewer for CATIA V5 (.CATPart) — early support, some surfaces may be missing, up to 20 MB",
+            "status": true
+          },
+          {
+            "name": "Mobile app native support for SolidWorks, Inventor, CATIA V5, or Siemens NX (not yet supported; export STEP copy for mobile)",
             "status": false
           }
         ]
@@ -3167,7 +3175,13 @@ export const c4Tools: Tool[] = [
       "3DM",
       "IFC",
       "DWG",
-      "DXF"
+      "DXF",
+      "SLDPRT",
+      "SLDASM",
+      "IPT",
+      "IAM",
+      "CATPART",
+      "NXPRT"
     ],
     "file_formats_out": [
       "STL",
@@ -3199,10 +3213,11 @@ export const c4Tools: Tool[] = [
       "Files are processed locally on the device and can be viewed offline; models are only uploaded if the user chooses to share via QR code or link (auto-deleted after 48 hours).",
       "Core viewing features—including X/Y/Z section views with color-filled cut faces, parts hiding/isolation, exploded views, and point-to-point distance measurement—are free with no ads and no account.",
       "Pro adds on-device STEP conversion (to STL, OBJ, GLB, PLY), hole and shaft diameter measurement, angles, dimensioned PDF drawings, and 3D print checks.",
-      "Includes a browser-based web trial and viewer for opening STEP files up to 10 MB without uploading them to a server, plus Apple Silicon Mac compatibility via the iPad app."
+      "Includes a browser-based web trial and viewer for opening STEP files up to 10 MB without uploading them to a server, plus Apple Silicon Mac compatibility via the iPad app.",
+      "Free browser-based web viewer adds read-only, local opening (up to 20 MB, no account or upload) for native SolidWorks (.sldprt/.sldasm), Inventor (.ipt/.iam), CATIA V5 (.CATPart), and Siemens NX (.prt) files."
     ],
     "cons": [
-      "Cannot open native proprietary CAD files such as SolidWorks (.sldprt, .sldasm) or Autodesk Inventor (.ipt) directly; users must export a STEP copy first.",
+      "Mobile apps (iOS/Android) do not open native SolidWorks (.sldprt/.sldasm), Inventor (.ipt/.iam), CATIA V5 (.CATPart), or Siemens NX (.prt) files yet; these are supported read-only in the browser web viewer only (up to 20 MB, no drawings).",
       "Hole diameter measurement on personal files, angle measurement, dimensioned PDF drawings, and STEP-to-STL/OBJ/GLB/PLY conversion require a Pocket CAD Pro subscription.",
       "The browser-based web viewer limits STEP files to 10 MB, whereas larger models require the mobile app.",
       "AR preview at real-world scale is currently available on iPhone and iPad only, not on Android.",
@@ -3223,7 +3238,7 @@ export const c4Tools: Tool[] = [
       },
       {
         "q": "Can I open SolidWorks or Inventor files?",
-        "a": "No. Pocket CAD does not open native .sldprt, .sldasm, or .ipt files. Export a STEP (.step or .stp) copy from your CAD software and open that copy."
+        "a": "The iOS and Android mobile apps do not open native SolidWorks (.sldprt/.sldasm), Autodesk Inventor (.ipt/.iam), CATIA V5 (.CATPart), or Siemens NX (.prt) files yet — export a STEP (.step or .stp) copy for mobile. However, the free Pocket CAD web viewer supports read-only, local opening in the browser (no account or upload, up to 20 MB, drawings not supported) at https://getpocketcad.com/sldprt-viewer-online (SLDPRT/SLDASM), https://getpocketcad.com/ipt-viewer-online (IPT/IAM), https://getpocketcad.com/catpart-viewer-online (CATPart — early support, some surfaces may be missing), and https://getpocketcad.com/nx-prt-viewer-online (Siemens NX PRT)."
       },
       {
         "q": "Can I convert STEP to STL on my phone?",
@@ -3258,6 +3273,22 @@ export const c4Tools: Tool[] = [
       {
         "label": "STEP File Header Parser",
         "href": "/toolbox/step-file-header-parser"
+      },
+      {
+        "label": "SLDPRT Format Guide",
+        "href": "/file-formats/sldprt"
+      },
+      {
+        "label": "IPT Format Guide",
+        "href": "/file-formats/ipt"
+      },
+      {
+        "label": "CATPart Format Guide",
+        "href": "/file-formats/catpart"
+      },
+      {
+        "label": "NX PRT Format Guide",
+        "href": "/file-formats/nxprt"
       }
     ],
     "affiliate_url": null,

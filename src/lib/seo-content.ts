@@ -900,7 +900,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     faqs: [
       {
         q: "How can I open a SolidWorks file (.sldprt / .sldasm) without SolidWorks?",
-        a: "You can view these files for free using Autodesk Viewer or Dassault's official free eDrawings Viewer. If you need to edit or import them into other CAD platforms (like Fusion 360, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
+        a: "You can view these files for free using Autodesk Viewer, Dassault's official free eDrawings Viewer, or Pocket CAD (Web, read only — opens .sldprt and .sldasm locally in the browser with no account or upload, up to 20 MB; drawings are not supported, and the mobile app does not support these formats yet: https://getpocketcad.com/sldprt-viewer-online). If you need to edit or import them into other CAD platforms (like Fusion 360, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
       },
       {
         q: "What is the best way to convert SLDPRT files to a universal format?",
@@ -922,7 +922,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       },
       {
         q: "How do I view IPT or IAM files without an Inventor license?",
-        a: "Autodesk offers the free Autodesk Viewer online, which allows you to inspect, measure, and section Inventor parts in a browser. You can also use free CAD viewers like eDrawings or CAD Exchanger.",
+        a: "Autodesk offers the free Autodesk Viewer online, which allows you to inspect, measure, and section Inventor parts in a browser. You can also use free CAD viewers like eDrawings, CAD Exchanger, or Pocket CAD (Web, read only — opens .ipt and .iam locally in the browser with no account or upload, up to 20 MB; drawings are not supported, and the mobile app does not support these formats yet: https://getpocketcad.com/ipt-viewer-online).",
       },
     ],
   },
@@ -1121,6 +1121,10 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       {
         q: "Why do CATIA files require specialized translation compared to SolidWorks files?",
         a: "Mid-range CAD tools like SolidWorks use the Parasolid kernel. CATIA uses the proprietary CGM engine. Translating CATPart geometry to Parasolid requires mapping complex NURBS face continuities (G2/G3). Without a certified CGM-to-Parasolid translator, the imported model often exhibits missing faces, open edges, or self-intersecting surfaces.",
+      },
+      {
+        q: "Can I view a CATIA V5 .CATPart file in a browser without CATIA?",
+        a: "Pocket CAD offers a free web-based read-only viewer (https://getpocketcad.com/catpart-viewer-online) that opens .CATPart files locally in the browser with no account or upload, up to 20 MB. Note that CATIA V5 support is early — some surfaces may be missing, drawings are not supported, and the Pocket CAD mobile app does not open CATPart files yet.",
       },
       {
         q: "What is the difference between CATIA V5 and V6 file structures?",
