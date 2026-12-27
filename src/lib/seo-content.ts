@@ -900,7 +900,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     faqs: [
       {
         q: "How can I open a SolidWorks file (.sldprt / .sldasm) without SolidWorks?",
-        a: "You can view these files for free using Autodesk Viewer, Dassault's official free eDrawings Viewer, or Pocket CAD (Web, read only — opens .sldprt and .sldasm locally in the browser with no account or upload, up to 20 MB; drawings are not supported, and the mobile app does not support these formats yet: https://getpocketcad.com/sldprt-viewer-online). If you need to edit or import them into other CAD platforms (like Fusion 360, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
+        a: "You can view these files for free using Autodesk Viewer, Dassault's official free eDrawings Viewer, or Pocket CAD (Web, read only — opens .sldprt and .sldasm locally in the browser with no account or upload, up to 20 MB; drawings are not supported, Android app 1.4+ also opens .sldprt parts directly, while iPhone/iPad 1.3 does not support these native formats yet: https://getpocketcad.com/sldprt-viewer-online). If you need to edit or import them into other CAD platforms (like Fusion 360, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
       },
       {
         q: "What is the best way to convert SLDPRT files to a universal format?",
@@ -922,7 +922,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       },
       {
         q: "How do I view IPT or IAM files without an Inventor license?",
-        a: "Autodesk offers the free Autodesk Viewer online, which allows you to inspect, measure, and section Inventor parts in a browser. You can also use free CAD viewers like eDrawings, CAD Exchanger, or Pocket CAD (Web, read only — opens .ipt and .iam locally in the browser with no account or upload, up to 20 MB; drawings are not supported, and the mobile app does not support these formats yet: https://getpocketcad.com/ipt-viewer-online).",
+        a: "Autodesk offers the free Autodesk Viewer online, which allows you to inspect, measure, and section Inventor parts in a browser. You can also use free CAD viewers like eDrawings, CAD Exchanger, or Pocket CAD (Web, read only — opens .ipt and .iam locally in the browser with no account or upload, up to 20 MB; drawings are not supported, Android app 1.4+ also opens .ipt parts directly, while iPhone/iPad 1.3 does not support these native formats yet: https://getpocketcad.com/ipt-viewer-online).",
       },
     ],
   },
@@ -1124,7 +1124,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       },
       {
         q: "Can I view a CATIA V5 .CATPart file in a browser without CATIA?",
-        a: "Pocket CAD offers a free web-based read-only viewer (https://getpocketcad.com/catpart-viewer-online) that opens .CATPart files locally in the browser with no account or upload, up to 20 MB. Note that CATIA V5 support is early — some surfaces may be missing, drawings are not supported, and the Pocket CAD mobile app does not open CATPart files yet.",
+        a: "Pocket CAD offers a free web-based read-only viewer (https://getpocketcad.com/catpart-viewer-online) that opens .CATPart files locally in the browser with no account or upload, up to 20 MB. Note that CATIA V5 support is early — some surfaces may be missing, drawings are not supported, Pocket CAD Android app 1.4+ also opens .CATPart files (early support, some surfaces may be missing; free viewing is unlimited, while distance measurement and section views have free usage limits). The iPhone/iPad app (version 1.3) does not open CATPart files yet.",
       },
       {
         q: "What is the difference between CATIA V5 and V6 file structures?",
