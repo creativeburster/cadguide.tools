@@ -216,48 +216,7 @@ export const c1Tools: Tool[] = [
     "system_reqs_url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-AutoCAD.html",
     "affiliate_url": null,
     "score": 4.8,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 1420,
-        "url": "https://www.g2.com/products/autocad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 3050,
-        "url": "https://www.capterra.com/p/61547/AutoCAD/reviews/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.8,
-        "max": 10,
-        "count": 560,
-        "url": "https://www.trustradius.com/products/autocad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/autodesk/product/autocad",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 3400,
-        "url": "https://www.getapp.com/operations-management-software/a/autocad/reviews/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD Shortcuts Sheet",
@@ -446,7 +405,8 @@ export const c1Tools: Tool[] = [
         "JavaScript"
       ],
       "docs_url": "https://aps.autodesk.com/developer/overview/autocad"
-    }
+    },
+    "verified": false
   },
   {
     "id": "t2",
@@ -650,40 +610,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.zwsoft.com/product/zwcad/download",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/zwcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 58,
-        "url": "https://www.capterra.com/p/158737/ZWCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.6,
-        "max": 5,
-        "count": 58,
-        "url": "https://www.softwareadvice.com/cad/zwcad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 58,
-        "url": "https://www.getapp.com/engineering-software/a/zwcad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ZWCAD Shortcuts Sheet",
@@ -823,7 +750,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t3",
@@ -1017,40 +945,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.bricsys.com/bricscad/download",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 125,
-        "url": "https://www.g2.com/products/bricscad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 145,
-        "url": "https://www.capterra.com/p/146059/BricsCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 48,
-        "url": "https://www.trustradius.com/products/bricscad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 145,
-        "url": "https://www.getapp.com/engineering-software/a/bricscad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "BricsCAD Shortcuts Sheet",
@@ -1182,7 +1077,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t4",
@@ -1355,40 +1251,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.bentley.com/software/microstation/free-trial/",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4,
-        "max": 5,
-        "count": 315,
-        "url": "https://www.g2.com/products/microstation/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 88,
-        "url": "https://www.capterra.com/p/132517/MicroStation/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.1,
-        "max": 10,
-        "count": 62,
-        "url": "https://www.trustradius.com/products/microstation/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.3,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/bentley-systems/product/microstation",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "MicroStation Shortcuts Sheet",
@@ -1522,7 +1385,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t5",
@@ -1711,40 +1575,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.draftsight.com/freetrial",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.1,
-        "max": 5,
-        "count": 175,
-        "url": "https://www.g2.com/products/draftsight/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 385,
-        "url": "https://www.capterra.com/p/134444/DraftSight/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 7.9,
-        "max": 10,
-        "count": 68,
-        "url": "https://www.trustradius.com/products/draftsight/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 385,
-        "url": "https://www.getapp.com/engineering-software/a/draftsight/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "DraftSight Shortcuts Sheet",
@@ -1877,7 +1708,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t6",
@@ -2065,40 +1897,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.gstarcad.net/download/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/gstarcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.capterra.com/p/175895/GstarCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.6,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.softwareadvice.com/cad/gstarcad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.getapp.com/engineering-software/a/gstarcad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "GstarCAD Shortcuts Chart",
@@ -2237,7 +2036,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t7",
@@ -2426,32 +2226,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.qcad.org/en/qcad-downloads-trial",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.1,
-        "max": 5,
-        "count": 26,
-        "url": "https://www.g2.com/products/qcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/164741/QCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "SourceForge",
-        "score": 4.4,
-        "max": 5,
-        "count": 82,
-        "url": "https://sourceforge.net/projects/qcad/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online DWG to DXF Batch Converter",
@@ -2575,7 +2350,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Email"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t8",
@@ -2763,40 +2539,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://nanocad.com/download/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 52,
-        "url": "https://www.g2.com/products/nanocad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 64,
-        "url": "https://www.capterra.com/p/161247/nanoCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.5,
-        "max": 5,
-        "count": 64,
-        "url": "https://www.softwareadvice.com/cad/nanocad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 64,
-        "url": "https://www.getapp.com/engineering-software/a/nanocad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "nanoCAD Shortcuts Sheet",
@@ -2918,7 +2661,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t9",
@@ -3106,40 +2850,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.progesoft.com/downloads/free-trial-download",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.g2.com/products/progecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.capterra.com/p/158742/progeCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.5,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.softwareadvice.com/cad/progecad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.getapp.com/engineering-software/a/progecad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online PDF to DWG Converter",
@@ -3275,7 +2986,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t10",
@@ -3436,40 +3148,7 @@ export const c1Tools: Tool[] = [
     "donate_url": "https://librecad.org/#donate",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 3.9,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.g2.com/products/librecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.1,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.capterra.com/p/146061/LibreCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "SourceForge",
-        "score": 4.6,
-        "max": 5,
-        "count": 445,
-        "url": "https://sourceforge.net/projects/librecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8,
-        "max": 10,
-        "count": 16,
-        "url": "https://www.trustradius.com/products/librecad/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online DWG to DXF Batch Converter",
@@ -3608,7 +3287,8 @@ export const c1Tools: Tool[] = [
     "support_channels": [
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t11",
@@ -3792,40 +3472,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.turbocad.com/free-trial/",
     "affiliate_url": null,
     "score": 4.1,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.1,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.g2.com/products/turbocad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/132515/TurboCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.softwareadvice.com/cad/turbocad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.getapp.com/engineering-software/a/turbocad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD DWG Version Checker",
@@ -3952,7 +3599,8 @@ export const c1Tools: Tool[] = [
       "Phone",
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t12",
@@ -4084,40 +3732,7 @@ export const c1Tools: Tool[] = [
     "score": 4.2,
     "discontinued": true,
     "discontinued_note": "Corel officially retired CorelCAD in December 2023, ceasing commercial sales. Existing license holders retain access, while active users are advised to transition to ARES Commander or DraftSight.",
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/corelcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.capterra.com/p/146058/CorelCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.4,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.softwareadvice.com/cad/corelcad-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.getapp.com/engineering-software/a/corelcad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD DWG Version Checker",
@@ -4233,7 +3848,8 @@ export const c1Tools: Tool[] = [
     "support_channels": [
       "Documentation",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t13",
@@ -4380,32 +3996,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.caxa.com/",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 20,
-        "url": "https://www.g2.com/products/caxa-cad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.capterra.com/p/231245/CAXA-CAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.5,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.softwareadvice.com/cad/caxa-profile/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD DWG Version Checker",
@@ -4515,7 +4106,8 @@ export const c1Tools: Tool[] = [
       "Email",
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t14",
@@ -4678,40 +4270,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.graebert.com/cad-software/download/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.g2.com/products/ares-commander/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/161244/ARES-Commander/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.softwareadvice.com/cad/ares-commander-profile/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.getapp.com/engineering-software/a/ares-commander/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "DraftSight Shortcuts Sheet",
@@ -4847,7 +4406,8 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t15",
@@ -5012,40 +4572,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/autocad-lt/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 580,
-        "url": "https://www.g2.com/products/autocad-lt/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 1150,
-        "url": "https://www.capterra.com/p/146056/AutoCAD-LT/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 190,
-        "url": "https://www.trustradius.com/products/autocad-lt/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 1150,
-        "url": "https://www.getapp.com/engineering-software/a/autocad-lt/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD Shortcuts Sheet",
@@ -5171,7 +4698,8 @@ export const c1Tools: Tool[] = [
       "Email",
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t16",
@@ -5313,32 +4841,7 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.mcadonline.com/trial",
     "affiliate_url": null,
     "score": 4.1,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.g2.com/products/mcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.2,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/210344/MCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Software Advice",
-        "score": 4.2,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.softwareadvice.com/cad/mcad-profile/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD DWG Version Checker",
@@ -5445,6 +4948,7 @@ export const c1Tools: Tool[] = [
     "support_channels": [
       "Email",
       "Documentation"
-    ]
+    ],
+    "verified": false
   }
 ];

@@ -121,24 +121,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.g2.com/products/matrixgold/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 14,
-        "url": "https://www.capterra.com/p/214580/MatrixGold/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Custom Fine Jewelry Manufacturing",
       "Bridal & Engagement Ring Design",
@@ -185,10 +168,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Jewelry & Specialty CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -198,7 +177,8 @@ export const c7Tools: Tool[] = [
       "zbrush",
       "blender",
       "3design"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t68",
@@ -320,24 +300,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.g2.com/products/aveva/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.capterra.com/p/178901/AVEVA-Marine/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Commercial Shipbuilding & Naval Yards",
       "Offshore Oil & Gas Floating Units (FPSO)",
@@ -384,10 +347,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Shipbuilding & Marine CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -397,7 +356,8 @@ export const c7Tools: Tool[] = [
       "rhino-3d",
       "autodesk-inventor",
       "siemens-nx"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t69",
@@ -518,24 +478,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/clo/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 28,
-        "url": "https://www.capterra.com/p/178912/CLO-3D/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Fashion Apparel & Luxury Brands",
       "Sportswear & Performance Outerwear",
@@ -583,10 +526,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Apparel & Pattern CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -596,7 +535,8 @@ export const c7Tools: Tool[] = [
       "optitex",
       "browzwear",
       "blender"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-infraworks",
@@ -719,24 +659,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 72,
-        "url": "https://www.g2.com/products/autodesk-infraworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/178925/Autodesk-InfraWorks/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Transportation & Highway Engineering",
       "Urban Planning & Municipal Public Works",
@@ -783,10 +706,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Civil & Infrastructure CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -796,7 +715,8 @@ export const c7Tools: Tool[] = [
       "bentley-openroads",
       "microstation",
       "lumion"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-3ds-max",
@@ -921,24 +841,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 280,
-        "url": "https://www.g2.com/products/3ds-max/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 125,
-        "url": "https://www.capterra.com/p/178930/Autodesk-3ds-Max/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architectural Visualization & Real Estate Marketing",
       "Video Game Development Studios",
@@ -986,10 +889,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -999,7 +898,8 @@ export const c7Tools: Tool[] = [
       "maya",
       "cinema-4d",
       "sketchup"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-zbrush",
@@ -1123,24 +1023,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.g2.com/products/zbrush/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 92,
-        "url": "https://www.capterra.com/p/178935/ZBrush/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Film VFX & Creature Concept Design",
       "Video Game Character & Prop Production",
@@ -1188,10 +1071,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Digital Sculpting & Organic CAD Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1201,7 +1080,8 @@ export const c7Tools: Tool[] = [
       "mudbox",
       "rhino-3d",
       "3ds-max"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-keyshot",
@@ -1209,7 +1089,7 @@ export const c7Tools: Tool[] = [
     "slug": "keyshot",
     "logo_url": "/logos/keyshot.png",
     "short_desc": "Luxion’s real-time ray-tracing and 3D rendering software engineered specifically for industrial designers and product marketing.",
-    "description": "Luxion KeyShot is the leading standalone 3D rendering and animation software application engineered specifically for industrial designers, mechanical engineers, and product marketing professionals. Built upon Luxion's scientifically accurate CPU and GPU ray-tracing engine, KeyShot turns CAD solid models into photorealistic product images, interactive web configurators, and packaging visuals within minutes. Featuring drag-and-drop physically based materials (PBR), scientifically calibrated HDRI lighting presets, and real-time live linking with SolidWorks, PTC Creo, Rhino, and Fusion 360, KeyShot simplifies high-end visualization without complex technical setups.",
+    "description": "Luxion KeyShot is the leading standalone 3D rendering and animation software application engineered specifically for industrial designers, mechanical engineers, and product marketing professionals. Built upon Luxion's scientifically accurate CPU and GPU ray-tracing engine, KeyShot turns CAD solid models into photorealistic product images, interactive web configurators, and packaging visuals within minutes. Featuring drag-and-drop physically based materials (PBR), scientifically calibrated HDRI lighting presets, and real-time live linking with SolidWorks, PTC Creo, Rhino, and Autodesk Fusion, KeyShot simplifies high-end visualization without complex technical setups.",
     "pricing_tiers": [
       {
         "name": "KeyShot Studio Standard",
@@ -1329,24 +1209,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 165,
-        "url": "https://www.g2.com/products/keyshot/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 78,
-        "url": "https://www.capterra.com/p/178938/KeyShot/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Industrial & Consumer Product Design",
       "Automotive Staging & Wheel/Trim Visualization",
@@ -1394,10 +1257,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Product Design & Rendering Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1407,7 +1266,8 @@ export const c7Tools: Tool[] = [
       "blender",
       "twinmotion",
       "d5-render"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-lumion",
@@ -1529,24 +1389,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 185,
-        "url": "https://www.g2.com/products/lumion/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 98,
-        "url": "https://www.capterra.com/p/178941/Lumion/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architectural Design & Planning Firms",
       "Landscape Architecture & Urban Parks",
@@ -1594,10 +1437,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1607,7 +1446,8 @@ export const c7Tools: Tool[] = [
       "twinmotion",
       "d5-render",
       "v-ray"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-enscape",
@@ -1727,24 +1567,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 240,
-        "url": "https://www.g2.com/products/enscape/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 135,
-        "url": "https://www.capterra.com/p/178943/Enscape/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Commercial & Residential Architecture",
       "Interior Design & Space Planning",
@@ -1792,10 +1615,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1805,7 +1624,8 @@ export const c7Tools: Tool[] = [
       "twinmotion",
       "d5-render",
       "v-ray"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "ext-twinmotion",
@@ -1927,24 +1747,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 160,
-        "url": "https://www.g2.com/products/twinmotion/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.capterra.com/p/178946/Twinmotion/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architectural Visualization & Design",
       "Urban Landscape & Master Planning",
@@ -1992,10 +1795,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2005,7 +1804,8 @@ export const c7Tools: Tool[] = [
       "enscape",
       "d5-render",
       "blender"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t213",
@@ -2071,7 +1871,7 @@ export const c7Tools: Tool[] = [
         "category": "Marketplace & CAD Plugins",
         "items": [
           {
-            "name": "UltiMaker Marketplace providing community plugins for direct SolidWorks, Siemens NX, and Autodesk Fusion 360 integration",
+            "name": "UltiMaker Marketplace providing community plugins for direct SolidWorks, Siemens NX, and Autodesk Fusion integration",
             "status": true
           },
           {
@@ -2113,24 +1913,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.g2.com/products/ultimaker-cura/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 115,
-        "url": "https://www.capterra.com/p/178948/Ultimaker-Cura/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Additive Manufacturing & 3D Printing Service Bureaus",
       "Rapid Prototyping & Product Design",
@@ -2149,7 +1932,7 @@ export const c7Tools: Tool[] = [
       "Completely free and open-source under LGPL v3 with zero feature artificial restrictions or subscription fees.",
       "The Arachne perimeter engine dynamically adjusts line widths, dramatically improving surface detail on thin walls and texts.",
       "Pre-configured profiles for hundreds of third-party FDM 3D printers ensure reliable out-of-the-box printing.",
-      "Extensive UltiMaker Marketplace provides direct CAD integration plugins for SolidWorks, Fusion 360, and Siemens NX.",
+      "Extensive UltiMaker Marketplace provides direct CAD integration plugins for SolidWorks, Autodesk Fusion, and Siemens NX.",
       "Native cross-platform availability operating reliably across Windows, macOS, and Linux."
     ],
     "cons": [
@@ -2169,7 +1952,7 @@ export const c7Tools: Tool[] = [
       },
       {
         "q": "Can Cura import CAD files directly?",
-        "a": "Yes. In addition to standard STL and 3MF files, Cura can import native CAD formats including STEP, OBJ, and Autodesk Fusion 360 models via free Marketplace plugins."
+        "a": "Yes. In addition to standard STL and 3MF files, Cura can import native CAD formats including STEP, OBJ, and Autodesk Fusion models via free Marketplace plugins."
       },
       {
         "q": "What operating systems are supported by UltiMaker Cura?",
@@ -2177,10 +1960,6 @@ export const c7Tools: Tool[] = [
       }
     ],
     "related_links": [
-      {
-        "label": "3D Printing & Additive Manufacturing Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
       {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
@@ -2191,7 +1970,8 @@ export const c7Tools: Tool[] = [
       "bambu-studio",
       "simplify3d",
       "autodesk-netfabb"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t214",
@@ -2298,7 +2078,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS",
       "Linux"
-    ],
+    ],
     "industries": [
       "Additive Prototyping & Digital Fabrication",
       "Product Design & Consumer Goods Modeling",
@@ -2346,10 +2126,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "3D Printing & Additive Manufacturing Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2359,7 +2135,9 @@ export const c7Tools: Tool[] = [
       "ultimaker-cura",
       "simplify3d",
       "autodesk-netfabb"
-    ]
+    ],
+    "verified": false,
+    "external_ratings": []
   },
   {
     "id": "t215",
@@ -2466,24 +2244,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.8,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/bambu-studio/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.9,
-        "max": 5,
-        "count": 52,
-        "url": "https://www.capterra.com/p/214579/Bambu-Studio/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "High-Speed Rapid Prototyping",
       "Consumer Hardware Product Development",
@@ -2531,10 +2292,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "3D Printing & Additive Manufacturing Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2544,7 +2301,8 @@ export const c7Tools: Tool[] = [
       "ultimaker-cura",
       "simplify3d",
       "autodesk-netfabb"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t216",
@@ -2660,24 +2418,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 78,
-        "url": "https://www.g2.com/products/simplify3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.capterra.com/p/178952/Simplify3D/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Commercial Additive Manufacturing Service Bureaus",
       "Industrial Rapid Tooling & Jigs",
@@ -2725,10 +2466,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "3D Printing & Additive Manufacturing Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2738,7 +2475,8 @@ export const c7Tools: Tool[] = [
       "bambu-studio",
       "ultimaker-cura",
       "autodesk-netfabb"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t217",
@@ -2861,24 +2599,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.g2.com/products/netfabb/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 21,
-        "url": "https://www.capterra.com/p/178955/Autodesk-Netfabb/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Aerospace Additive Manufacturing & Turbomachinery",
       "Medical Implants & Orthopedic Devices",
@@ -2925,10 +2646,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "3D Printing & Additive Manufacturing Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2938,7 +2655,8 @@ export const c7Tools: Tool[] = [
       "ansys-discovery",
       "bambu-studio",
       "prusaslicer"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t222",
@@ -3057,24 +2775,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/marvelous-designer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 34,
-        "url": "https://www.capterra.com/p/178958/Marvelous-Designer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "AAA Video Game Character Production",
       "Feature Film & Television VFX Studios",
@@ -3122,10 +2823,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Apparel & Pattern CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3135,7 +2832,8 @@ export const c7Tools: Tool[] = [
       "zbrush",
       "blender",
       "maya"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t225",
@@ -3255,24 +2953,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/d5-render/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.capterra.com/p/214582/D5-Render/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architectural Design & Visual Presentation",
       "Commercial Interior Design & Staging",
@@ -3320,10 +3001,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3333,7 +3010,8 @@ export const c7Tools: Tool[] = [
       "twinmotion",
       "enscape",
       "v-ray"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t226",
@@ -3455,24 +3133,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 290,
-        "url": "https://www.g2.com/products/v-ray/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.capterra.com/p/178962/V-Ray/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "High-End Architectural Visualization (ArchViz)",
       "Hollywood Feature Film Visual Effects",
@@ -3520,10 +3181,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3533,7 +3190,8 @@ export const c7Tools: Tool[] = [
       "lumion",
       "keyshot",
       "d5-render"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t227",
@@ -3653,24 +3311,7 @@ export const c7Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 130,
-        "url": "https://www.g2.com/products/corona-renderer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 62,
-        "url": "https://www.capterra.com/p/178965/Chaos-Corona/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architectural Visualization & Interior Design",
       "Commercial Furniture Staging & Catalog Renders",
@@ -3718,10 +3359,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3731,7 +3368,8 @@ export const c7Tools: Tool[] = [
       "lumion",
       "d5-render",
       "keyshot"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t228",
@@ -3855,24 +3493,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 220,
-        "url": "https://www.g2.com/products/substance-painter/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 105,
-        "url": "https://www.capterra.com/p/178972/Substance-Painter/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Video Game Development (AAA & Indie)",
       "Film, Television & Animation Visual Effects",
@@ -3920,10 +3541,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3933,7 +3550,8 @@ export const c7Tools: Tool[] = [
       "zbrush",
       "keyshot",
       "3ds-max"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t239",
@@ -4056,24 +3674,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.g2.com/products/carlson-survey/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/178978/Carlson-Survey/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Professional Land Surveying & Boundary Mapping",
       "ALTA/NSPS Land Title Surveys",
@@ -4121,10 +3722,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Civil & Infrastructure CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -4134,7 +3731,8 @@ export const c7Tools: Tool[] = [
       "civil-3d",
       "microstation",
       "global-mapper"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t240",
@@ -4261,24 +3859,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/trimble-business-center/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/214585/Trimble-Business-Center/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Heavy Civil Construction & Earthmoving",
       "Geodetic & Land Surveying Consultancies",
@@ -4326,10 +3907,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Civil & Infrastructure CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -4339,7 +3916,8 @@ export const c7Tools: Tool[] = [
       "civil-3d",
       "microstation",
       "bentley-openroads"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t121",
@@ -4462,24 +4040,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 68,
-        "url": "https://www.g2.com/products/aveva-e3d-design/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 34,
-        "url": "https://www.capterra.com/p/214584/AVEVA-E3D-Design/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Oil, Gas & LNG Processing Facilities",
       "Chemical, Petrochemical & Plastics Refineries",
@@ -4526,10 +4087,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Process & Chemical Plant CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -4539,7 +4096,8 @@ export const c7Tools: Tool[] = [
       "autocad-plant-3d",
       "cadworx",
       "bentley-openplant"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t133",
@@ -4660,24 +4218,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.g2.com/products/maptek-vulcan/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.capterra.com/p/214586/Maptek-Vulcan/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Precious & Base Metal Mining (Gold, Copper, Iron Ore)",
       "Coal & Energy Mineral Extraction",
@@ -4724,10 +4265,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Civil & Infrastructure CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -4737,7 +4274,8 @@ export const c7Tools: Tool[] = [
       "deswik",
       "surpac",
       "carlson-survey"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t142",
@@ -4858,24 +4396,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 52,
-        "url": "https://www.g2.com/products/cet-commercial-interiors/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 28,
-        "url": "https://www.capterra.com/p/178985/CET-Designer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Contract Office Furniture Dealerships",
       "Commercial Interior Design & Architecture",
@@ -4923,10 +4444,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Architectural Visualization Guide",
-        "href": "/guides/architectural-rendering-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -4936,7 +4453,8 @@ export const c7Tools: Tool[] = [
       "autocad",
       "revit",
       "2020-design"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t248",
@@ -5059,16 +4577,7 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "SourceForge",
-        "score": 4.6,
-        "max": 5,
-        "count": 12,
-        "url": "https://sourceforge.net/projects/accelygen/reviews/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Biotechnology & Drug Discovery R&D",
       "Nanotechnology & Synthetic Biology",
@@ -5115,10 +4624,6 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -5127,7 +4632,8 @@ export const c7Tools: Tool[] = [
       "comsol-multiphysics",
       "quantcad-hybrid",
       "openfoam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t251",
@@ -5135,7 +4641,7 @@ export const c7Tools: Tool[] = [
     "slug": "pic2cad",
     "logo_url": "/logos/pic2cad.svg",
     "short_desc": "AI-powered image, blueprint, and hand-drawn sketch to precision 2D and 3D CAD vector conversion software.",
-    "description": "pic2CAD is an AI-powered vectorization and automated drafting tool designed to convert raster images, scanned engineering blueprints, architectural sketches, and hand-drawn concepts into clean, editable 2D and 3D CAD vectors. Utilizing computer vision neural networks, pic2CAD automatically detects architectural walls, mechanical dimensions, centerlines, and geometric primitives, exporting clean, layered DXF, DWG, and STEP files ready for downstream editing in AutoCAD, SolidWorks, or Fusion 360.",
+    "description": "pic2CAD is an AI-powered vectorization and automated drafting tool designed to convert raster images, scanned engineering blueprints, architectural sketches, and hand-drawn concepts into clean, editable 2D and 3D CAD vectors. Utilizing computer vision neural networks, pic2CAD automatically detects architectural walls, mechanical dimensions, centerlines, and geometric primitives, exporting clean, layered DXF, DWG, and STEP files ready for downstream editing in AutoCAD, SolidWorks, or Autodesk Fusion.",
     "pricing_tiers": [
       {
         "name": "pic2CAD Free Tier",
@@ -5244,24 +4750,7 @@ export const c7Tools: Tool[] = [
     "platforms": [
       "Web"
     ],
-    "external_ratings": [
-      {
-        "source": "SourceForge",
-        "score": 4.6,
-        "max": 5,
-        "count": 16,
-        "url": "https://sourceforge.net/projects/pic2cad/reviews/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 8,
-        "url": "https://www.capterra.com/p/219845/pic2CAD/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Architecture Renovation & As-Built Drafting",
       "Mechanical Reverse Engineering & Prototyping",
@@ -5300,7 +4789,7 @@ export const c7Tools: Tool[] = [
       },
       {
         "q": "What CAD formats does pic2CAD export?",
-        "a": "pic2CAD exports standard layered DXF, DWG, SVG vector graphics, and 3D STEP models compatible with AutoCAD, SolidWorks, Fusion 360, and Illustrator."
+        "a": "pic2CAD exports standard layered DXF, DWG, SVG vector graphics, and 3D STEP models compatible with AutoCAD, SolidWorks, Autodesk Fusion, and Illustrator."
       },
       {
         "q": "What operating systems are supported by pic2CAD?",
@@ -5311,10 +4800,6 @@ export const c7Tools: Tool[] = [
       {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
-      },
-      {
-        "label": "CNC Machining & CAM Guide",
-        "href": "/guides/cam-toolpath-optimization"
       }
     ],
     "alternatives": [
@@ -5322,9 +4807,10 @@ export const c7Tools: Tool[] = [
       "illustrator",
       "inkscape",
       "draftsight"
-    ]
+    ],
+    "verified": false
   },
-      {
+  {
     "id": "t262",
     "name": "Core Links Engineering Tools",
     "slug": "core-links-engineering-tools",
@@ -5509,24 +4995,7 @@ export const c7Tools: Tool[] = [
         "caption": "Interactive kinematics calculation for planetary gear sets, simulating sun/planet/ring rotations and output RPM in real time."
       }
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 12,
-        "url": "https://tools.corelinks.co.jp/en/tools",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 10,
-        "url": "https://tools.corelinks.co.jp/en/tools",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Mechanical Machinery & Automation Design",
       "Sheet Metal Fabrication & Laser Cutting",
@@ -5601,6 +5070,7 @@ export const c7Tools: Tool[] = [
       "engineering-on-web",
       "cad-exchanger",
       "bricscad"
-    ]
+    ],
+    "verified": false
   }
 ];

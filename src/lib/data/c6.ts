@@ -126,24 +126,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 230,
-        "url": "https://www.g2.com/products/altium-designer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.capterra.com/p/171243/Altium-Designer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Consumer Electronics",
       "Automotive Systems & Electric Vehicles",
@@ -191,10 +174,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -204,23 +183,26 @@ export const c6Tools: Tool[] = [
       "kicad",
       "orcad",
       "pads-professional"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t42",
     "name": "Autodesk EAGLE",
     "slug": "eagle",
     "logo_url": "/logos/eagle.png",
-    "short_desc": "Autodesk’s accessible PCB design and schematic software integrated directly within the Fusion 360 manufacturing ecosystem.",
-    "description": "Autodesk EAGLE (Easily Applicable Graphical Layout Editor, now fully embedded into Autodesk Fusion 360 Electronics) is an established Electronic Design Automation (EDA) software suite. Built for electrical engineers, IoT inventors, and hardware makers, EAGLE combines intuitive schematic diagramming, multi-layer PCB layout routing, extensive modular component libraries, and custom User Language Programs (ULP) scripting. Integrated natively inside the Fusion 360 CAD/CAM environment, EAGLE enables mechanical and electrical engineers to coordinate PCB enclosures and board layouts with zero file conversions.",
+    "discontinued": true,
+    "discontinued_note": "Autodesk officially retired standalone EAGLE on June 7, 2026. New subscriptions and support have ended; PCB schematic and layout workflows continue inside Autodesk Fusion Electronics.",
+    "short_desc": "Autodesk’s accessible PCB design and schematic software integrated directly within the Autodesk Fusion manufacturing ecosystem.",
+    "description": "Autodesk EAGLE (Easily Applicable Graphical Layout Editor, now fully embedded into Autodesk Fusion Electronics) is an established Electronic Design Automation (EDA) software suite. Built for electrical engineers, IoT inventors, and hardware makers, EAGLE combines intuitive schematic diagramming, multi-layer PCB layout routing, extensive modular component libraries, and custom User Language Programs (ULP) scripting. Integrated natively inside the Autodesk Fusion CAD/CAM environment, EAGLE enables mechanical and electrical engineers to coordinate PCB enclosures and board layouts with zero file conversions.",
     "pricing_tiers": [
       {
-        "name": "Fusion 360 Electronics Standard",
+        "name": "Autodesk Fusion Electronics Standard",
         "price": "Official Store",
         "period": "annual term subscription",
         "features": [
           "Integrated Schematic Capture & PCB Routing",
-          "Bi-Directional Synchronized 3D PCB Modeling in Fusion 360",
+          "Bi-Directional Synchronized 3D PCB Modeling in Autodesk Fusion",
           "Full Electronic Component & Footprint Library Access",
           "User Language Programs (ULP) Custom Script Automation"
         ],
@@ -247,9 +229,9 @@ export const c6Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.autodesk.com/products/fusion-360/overview",
+    "official_url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html",
     "trial_url": "https://www.autodesk.com/products/fusion-360/overview",
-    "pricing_url": "https://www.autodesk.com/products/fusion-360/overview",
+    "pricing_url": "https://www.autodesk.com/products/fusion-360/subscribe",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -280,10 +262,10 @@ export const c6Tools: Tool[] = [
         ]
       },
       {
-        "category": "Fusion 360 Co-Design & ULP",
+        "category": "Autodesk Fusion Co-Design & ULP",
         "items": [
           {
-            "name": "Native Fusion 360 Integration turning 2D PCB layers instantly into 3D parametric CAD bodies inside enclosures",
+            "name": "Native Autodesk Fusion Integration turning 2D PCB layers instantly into 3D parametric CAD bodies inside enclosures",
             "status": true
           },
           {
@@ -327,24 +309,7 @@ export const c6Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.g2.com/products/autodesk-eagle/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.capterra.com/p/172345/Autodesk-EAGLE/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Makers & Hardware Startups",
       "Consumer IoT Products",
@@ -357,28 +322,28 @@ export const c6Tools: Tool[] = [
       "SMB Hardware Teams"
     ],
     "score": 4.4,
-    "expert_verdict": "Autodesk EAGLE (now integrated in Fusion 360) remains a beloved, accessible EDA tool that bridges simple schematics with complete 3D mechanical enclosure assembly.",
+    "expert_verdict": "Autodesk EAGLE (now integrated in Autodesk Fusion) remains a beloved, accessible EDA tool that bridges simple schematics with complete 3D mechanical enclosure assembly.",
     "pros": [
-      "Tight native integration with Autodesk Fusion 360 allows instant 3D model generation of PCBs directly inside mechanical housings.",
+      "Tight native integration with Autodesk Fusion allows instant 3D model generation of PCBs directly inside mechanical housings.",
       "Vast global community library with thousands of verified open-source component footprints (Adafruit, SparkFun, etc.).",
       "User Language Programs (ULPs) allow extensive custom automation and community-developed script extensions.",
       "Cross-platform capability operating smoothly across Windows, macOS, and Linux.",
-      "Accessible price point bundled within the cost-effective Fusion 360 subscription tier."
+      "Accessible price point bundled within the cost-effective Autodesk Fusion subscription tier."
     ],
     "cons": [
-      "Transition from standalone EAGLE desktop into Fusion 360 cloud workspace caused friction for traditional offline users.",
+      "Transition from standalone EAGLE desktop into Autodesk Fusion cloud workspace caused friction for traditional offline users.",
       "High-speed multi-gigabit routing and constraint management are less mature than specialized enterprise tools like Allegro.",
       "Complex rigid-flex and dense high-layer count boards can strain the routing engine.",
-      "Cloud dependency in Fusion 360 requires periodic online licensing verification."
+      "Cloud dependency in Autodesk Fusion requires periodic online licensing verification."
     ],
     "faqs": [
       {
         "q": "Is Autodesk EAGLE still available as a standalone software?",
-        "a": "Autodesk has integrated EAGLE's capabilities directly into Autodesk Fusion 360 Electronics as a unified electrical and mechanical design platform."
+        "a": "Autodesk has integrated EAGLE's capabilities directly into Autodesk Fusion Electronics as a unified electrical and mechanical design platform."
       },
       {
         "q": "How does EAGLE transfer boards into 3D CAD?",
-        "a": "In Fusion 360 Electronics, clicking 3D PCB converts copper traces, vias, and package models into a native parametric 3D CAD assembly that can be checked against mechanical enclosures."
+        "a": "In Autodesk Fusion Electronics, clicking 3D PCB converts copper traces, vias, and package models into a native parametric 3D CAD assembly that can be checked against mechanical enclosures."
       },
       {
         "q": "What export formats are available for PCB manufacturing in EAGLE?",
@@ -386,14 +351,10 @@ export const c6Tools: Tool[] = [
       },
       {
         "q": "Which operating systems support Autodesk EAGLE?",
-        "a": "Autodesk EAGLE / Fusion 360 Electronics runs across 64-bit Windows, macOS, and Linux."
+        "a": "Autodesk EAGLE / Autodesk Fusion Electronics runs across 64-bit Windows, macOS, and Linux."
       }
     ],
     "related_links": [
-      {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
       {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
@@ -404,7 +365,8 @@ export const c6Tools: Tool[] = [
       "easyeda",
       "altium-designer",
       "diptrace"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t63",
@@ -447,9 +409,9 @@ export const c6Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.eplan.com/",
-    "trial_url": "https://www.eplan.com/",
-    "pricing_url": "https://www.eplan.com/",
+    "official_url": "https://www.eplan.com/gb-en/products/eplan-electric-p8/",
+    "trial_url": "https://www.eplan.com/gb-en/products/eplan-electric-p8/",
+    "pricing_url": "https://www.eplan.com/gb-en/products/eplan-electric-p8/",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -524,24 +486,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.g2.com/products/eplan-electric-p8/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.capterra.com/p/175643/EPLAN-Electric-P8/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Industrial Automation & Machine Building",
       "Automotive Plant Engineering",
@@ -588,10 +533,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Electrical CAD & Control Systems Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -601,7 +542,8 @@ export const c6Tools: Tool[] = [
       "autocad-electrical",
       "solidworks-electrical",
       "see-electrical"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t103",
@@ -722,24 +664,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 92,
-        "url": "https://www.g2.com/products/eplan/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.capterra.com/p/175640/EPLAN/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Control Panel Manufacturing & Switchgear",
       "Automotive Production Facilities",
@@ -786,10 +711,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Electrical CAD & Control Systems Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -799,7 +720,8 @@ export const c6Tools: Tool[] = [
       "autocad-electrical",
       "solidworks-electrical",
       "see-electrical"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t160",
@@ -923,24 +845,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 115,
-        "url": "https://www.g2.com/products/cadence-allegro-pcb-designer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 32,
-        "url": "https://www.trustradius.com/products/cadence-allegro-pcb-designer/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "High-Performance Computing & AI Hardware",
       "Aerospace, Avionics & Defense Electronics",
@@ -987,10 +892,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1000,7 +901,8 @@ export const c6Tools: Tool[] = [
       "xpedition",
       "orcad",
       "pads-professional"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t161",
@@ -1123,24 +1025,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 88,
-        "url": "https://www.g2.com/products/cadence-orcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/179832/Cadence-OrCAD/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Industrial Instrumentation & Automation",
       "Consumer Hardware & IoT Devices",
@@ -1187,10 +1072,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1200,7 +1081,8 @@ export const c6Tools: Tool[] = [
       "allegro-pcb",
       "pads-professional",
       "kicad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t162",
@@ -1323,24 +1205,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 52,
-        "url": "https://www.g2.com/products/pads/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 26,
-        "url": "https://www.capterra.com/p/179835/PADS-Professional/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Industrial Machinery & Robotics",
       "Aerospace & Defense Subsystems",
@@ -1387,10 +1252,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1400,7 +1261,8 @@ export const c6Tools: Tool[] = [
       "allegro-pcb",
       "orcad",
       "xpedition"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t163",
@@ -1523,24 +1385,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/xpedition-enterprise/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 16,
-        "url": "https://www.trustradius.com/products/xpedition-enterprise/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Aerospace, Defense & Avionics",
       "Automotive Autonomous Driving Platforms",
@@ -1587,10 +1432,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1600,7 +1441,8 @@ export const c6Tools: Tool[] = [
       "altium-designer",
       "pads-professional",
       "orcad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t198",
@@ -1713,24 +1555,7 @@ export const c6Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 185,
-        "url": "https://www.g2.com/products/kicad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.capterra.com/p/178923/KiCad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Open-Source Hardware & Research Labs",
       "Consumer Hardware Startups",
@@ -1778,10 +1603,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1791,7 +1612,8 @@ export const c6Tools: Tool[] = [
       "eagle",
       "easyeda",
       "diptrace"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t199",
@@ -1914,24 +1736,7 @@ export const c6Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 76,
-        "url": "https://www.g2.com/products/easyeda/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.capterra.com/p/178940/EasyEDA/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Hardware Startups & IoT Devices",
       "Rapid Electronics Prototyping Labs",
@@ -1978,10 +1783,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -1991,7 +1792,8 @@ export const c6Tools: Tool[] = [
       "eagle",
       "altium-designer",
       "diptrace"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t200",
@@ -2115,24 +1917,7 @@ export const c6Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 58,
-        "url": "https://www.g2.com/products/diptrace/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 31,
-        "url": "https://www.capterra.com/p/178950/DipTrace/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Independent Hardware Consultants",
       "Industrial Control Boards",
@@ -2166,7 +1951,7 @@ export const c6Tools: Tool[] = [
       },
       {
         "q": "Can DipTrace export 3D models for mechanical CAD?",
-        "a": "Yes. DipTrace can export the entire routed circuit board and its placed components as a standardized 3D STEP file for enclosure checking in SolidWorks, Inventor, or Fusion 360."
+        "a": "Yes. DipTrace can export the entire routed circuit board and its placed components as a standardized 3D STEP file for enclosure checking in SolidWorks, Inventor, or Autodesk Fusion."
       },
       {
         "q": "Can DipTrace import Eagle or Altium designs?",
@@ -2179,10 +1964,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2192,7 +1973,8 @@ export const c6Tools: Tool[] = [
       "altium-designer",
       "easyeda",
       "eagle"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t201",
@@ -2311,24 +2093,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/ni-multisim/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 54,
-        "url": "https://www.capterra.com/p/178960/NI-Multisim/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Higher Education & University Engineering",
       "Power Electronics Design",
@@ -2376,10 +2141,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2389,7 +2150,8 @@ export const c6Tools: Tool[] = [
       "proteus-design-suite",
       "orcad",
       "kicad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t202",
@@ -2495,24 +2257,7 @@ export const c6Tools: Tool[] = [
       "Windows",
       "macOS"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 135,
-        "url": "https://www.g2.com/products/ltspice/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 68,
-        "url": "https://www.capterra.com/p/178970/LTspice/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Power Supply & Switch-Mode Converter Design",
       "Analog & Mixed-Signal Circuit Engineering",
@@ -2560,10 +2305,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2573,7 +2314,8 @@ export const c6Tools: Tool[] = [
       "proteus-design-suite",
       "orcad",
       "kicad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t203",
@@ -2694,24 +2436,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/proteus-design-suite/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.capterra.com/p/178980/Proteus-Design-Suite/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Embedded Systems & Firmware Development",
       "Automotive Mechatronics & Sensor Nodes",
@@ -2759,10 +2484,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2772,7 +2493,8 @@ export const c6Tools: Tool[] = [
       "altium-designer",
       "kicad",
       "ltspice"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t204",
@@ -2894,24 +2616,7 @@ export const c6Tools: Tool[] = [
       "Windows",
       "Web"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 82,
-        "url": "https://www.g2.com/products/altium-365/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 36,
-        "url": "https://www.capterra.com/p/210456/Altium-365/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Electronics Manufacturing Services (EMS)",
       "Automotive Tier-1 & EV Startups",
@@ -2958,10 +2663,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -2971,7 +2672,8 @@ export const c6Tools: Tool[] = [
       "upverter",
       "autodesk-fusion-360",
       "kicad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t205",
@@ -3076,24 +2778,7 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/circuitmaker/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/178990/CircuitMaker/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Open-Source Hardware Community",
       "Maker & DIY Electronics",
@@ -3140,10 +2825,6 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "PCB & EDA Design Guide",
-        "href": "/guides/pcb-design-rules"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -3153,7 +2834,8 @@ export const c6Tools: Tool[] = [
       "easyeda",
       "eagle",
       "altium-designer"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t_os_librepcb",
@@ -3196,24 +2878,7 @@ export const c6Tools: Tool[] = [
     "donate_url": "https://librepcb.org/donate/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "GitHub",
-        "score": 4.8,
-        "max": 5,
-        "count": 2150,
-        "url": "https://github.com/LibrePCB/LibrePCB",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "AlternativeTo",
-        "score": 4.6,
-        "max": 5,
-        "count": 31,
-        "url": "https://alternativeto.net/software/librepcb/about/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online 3D CAD & STEP Viewer",
@@ -3333,6 +2998,7 @@ export const c6Tools: Tool[] = [
       "SVG",
       "CSV",
       "IPC-D-356A"
-    ]
+    ],
+    "verified": false
   }
 ];

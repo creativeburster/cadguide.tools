@@ -160,48 +160,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://my.solidworks.com/try-solidworks",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 2550,
-        "url": "https://www.g2.com/products/solidworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 3180,
-        "url": "https://www.capterra.com/p/132514/SolidWorks/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 890,
-        "url": "https://www.trustradius.com/products/solidworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 410,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/dassault-systemes/product/solidworks",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 3180,
-        "url": "https://www.getapp.com/engineering-software/a/solidworks/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "SolidWorks Shortcuts Sheet",
@@ -350,7 +309,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t18",
@@ -514,40 +474,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.sketchup.com/try-sketchup",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 1020,
-        "url": "https://www.g2.com/products/sketchup/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 1240,
-        "url": "https://www.capterra.com/p/132516/SketchUp/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 460,
-        "url": "https://www.trustradius.com/products/sketchup/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 1240,
-        "url": "https://www.getapp.com/engineering-software/a/sketchup/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "SketchUp Shortcuts Sheet",
@@ -683,7 +610,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Email",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t19",
@@ -691,7 +619,7 @@ export const c2Tools: Tool[] = [
     "slug": "fusion-360",
     "logo_url": "/logos/fusion-360.svg",
     "short_desc": "Autodesk’s unified cloud 3D CAD, CAM, CAE, and PCB software for integrated product development and multi-axis CNC manufacturing.",
-    "description": "Autodesk Fusion (formerly Fusion 360) is an all-in-one, cloud-connected 3D computer-aided design (CAD), manufacturing (CAM), engineering (CAE), and printed circuit board (PCB) software platform developed by Autodesk. Unifying the entire product development lifecycle from initial conceptual sketching to multi-axis CNC machining, Fusion combines parametric, direct, surface, freeform T-Spline, and generative design modeling. Built on cloud data architecture, Fusion provides real-time team collaboration, automated version control, cloud FEA simulation, ECAD/MCAD co-design, and additive manufacturing slicing across Windows, macOS, and web browsers.",
+    "description": "Autodesk Fusion (formerly Autodesk Fusion) is an all-in-one, cloud-connected 3D computer-aided design (CAD), manufacturing (CAM), engineering (CAE), and printed circuit board (PCB) software platform developed by Autodesk. Unifying the entire product development lifecycle from initial conceptual sketching to multi-axis CNC machining, Fusion combines parametric, direct, surface, freeform T-Spline, and generative design modeling. Built on cloud data architecture, Fusion provides real-time team collaboration, automated version control, cloud FEA simulation, ECAD/MCAD co-design, and additive manufacturing slicing across Windows, macOS, and web browsers.",
     "pricing_tiers": [
       {
         "name": "Autodesk Fusion (Commercial)",
@@ -870,40 +798,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/fusion-360/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 490,
-        "url": "https://www.g2.com/products/fusion-360/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 260,
-        "url": "https://www.capterra.com/p/158739/Fusion-360/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 140,
-        "url": "https://www.trustradius.com/products/fusion-360/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 260,
-        "url": "https://www.getapp.com/engineering-software/a/fusion-360/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Fusion 360 Shortcuts Sheet",
@@ -1039,7 +934,8 @@ export const c2Tools: Tool[] = [
       "Email",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t20",
@@ -1200,40 +1096,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.rhino3d.com/download/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.g2.com/products/rhino-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 370,
-        "url": "https://www.capterra.com/p/146060/Rhino-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.9,
-        "max": 10,
-        "count": 110,
-        "url": "https://www.trustradius.com/products/rhino-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 370,
-        "url": "https://www.getapp.com/engineering-software/a/rhino-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Rhino 3D Shortcuts Sheet",
@@ -1375,7 +1238,8 @@ export const c2Tools: Tool[] = [
       "Email",
       "Phone",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t21",
@@ -1535,48 +1399,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.3ds.com/products/catia/cloud",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 380,
-        "url": "https://www.g2.com/products/catia/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.capterra.com/p/132478/CATIA/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 120,
-        "url": "https://www.trustradius.com/products/catia/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 165,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/dassault-systemes/product/catia",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.getapp.com/engineering-software/a/catia/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "CATIA Shortcuts Sheet",
@@ -1701,7 +1524,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t22",
@@ -1836,40 +1660,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.freecad.org/downloads.php",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.1,
-        "max": 5,
-        "count": 165,
-        "url": "https://www.g2.com/products/freecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.capterra.com/p/162817/FreeCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 7.9,
-        "max": 10,
-        "count": 55,
-        "url": "https://www.trustradius.com/products/freecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.3,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.getapp.com/engineering-software/a/freecad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "FreeCAD Shortcuts Sheet",
@@ -1997,7 +1788,8 @@ export const c2Tools: Tool[] = [
     "support_channels": [
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t23",
@@ -2159,48 +1951,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.onshape.com/en/try-onshape-free",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 680,
-        "url": "https://www.g2.com/products/ptc-onshape/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 320,
-        "url": "https://www.capterra.com/p/148425/Onshape/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 115,
-        "url": "https://www.trustradius.com/products/onshape/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/ptc/product/onshape",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 320,
-        "url": "https://www.getapp.com/engineering-software/a/onshape/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Onshape Shortcuts Sheet",
@@ -2329,7 +2080,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Knowledge Base",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t24",
@@ -2485,48 +2237,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://solidedge.siemens.com/en/free-software/free-trial/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 410,
-        "url": "https://www.g2.com/products/solid-edge/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.capterra.com/p/132474/Solid-Edge/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 95,
-        "url": "https://www.trustradius.com/products/solid-edge/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.3,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/siemens/product/solid-edge",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.getapp.com/engineering-software/a/solid-edge/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Solid Edge Shortcuts Sheet",
@@ -2659,7 +2370,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t25",
@@ -2815,48 +2527,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/inventor/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 1920,
-        "url": "https://www.g2.com/products/autodesk-inventor/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 2150,
-        "url": "https://www.capterra.com/p/132475/Autodesk-Inventor/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 520,
-        "url": "https://www.trustradius.com/products/autodesk-inventor/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 260,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/autodesk/product/inventor",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 2150,
-        "url": "https://www.getapp.com/engineering-software/a/autodesk-inventor/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Inventor Shortcuts Sheet",
@@ -2992,7 +2663,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t26",
@@ -3148,48 +2820,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.ptc.com/en/products/creo/trial",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 780,
-        "url": "https://www.g2.com/products/creo/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 380,
-        "url": "https://www.capterra.com/p/132479/Creo/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 190,
-        "url": "https://www.trustradius.com/products/ptc-creo/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.3,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/ptc/product/creo",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 380,
-        "url": "https://www.getapp.com/engineering-software/a/creo/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Creo Shortcuts Sheet",
@@ -3328,7 +2959,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t27",
@@ -3463,40 +3095,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://openscad.org/downloads.html",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/openscad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.capterra.com/p/162822/OpenSCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 15,
-        "url": "https://www.trustradius.com/products/openscad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.getapp.com/engineering-software/a/openscad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -3612,7 +3211,8 @@ export const c2Tools: Tool[] = [
     "support_channels": [
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t28",
@@ -3769,40 +3369,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.shapr3d.com/download",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 185,
-        "url": "https://www.g2.com/products/shapr3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 98,
-        "url": "https://www.capterra.com/p/186591/Shapr3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.9,
-        "max": 10,
-        "count": 35,
-        "url": "https://www.trustradius.com/products/shapr3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 98,
-        "url": "https://www.getapp.com/engineering-software/a/shapr3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -3932,7 +3499,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t29",
@@ -4067,40 +3635,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://solvespace.com/download.pl",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.g2.com/products/solvespace/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.capterra.com/p/162828/SolveSpace/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8,
-        "max": 10,
-        "count": 8,
-        "url": "https://www.trustradius.com/products/solvespace/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.getapp.com/engineering-software/a/solvespace/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -4208,7 +3743,8 @@ export const c2Tools: Tool[] = [
     "support_channels": [
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t30",
@@ -4365,40 +3901,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.alibre.com/free-trial/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.g2.com/products/alibre-design/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.capterra.com/p/162835/Alibre-Design/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 22,
-        "url": "https://www.trustradius.com/products/alibre-design/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.getapp.com/engineering-software/a/alibre-design/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -4529,7 +4032,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t31",
@@ -4691,40 +4195,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/maya/free-trial",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.g2.com/products/autodesk-maya/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 280,
-        "url": "https://www.capterra.com/p/132483/Autodesk-Maya/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 95,
-        "url": "https://www.trustradius.com/products/autodesk-maya/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 280,
-        "url": "https://www.getapp.com/creative-multimedia-software/a/autodesk-maya/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -4846,7 +4317,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t32",
@@ -4985,40 +4457,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.blender.org/download/",
     "affiliate_url": null,
     "score": 4.7,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 3100,
-        "url": "https://www.g2.com/products/blender/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 1050,
-        "url": "https://www.capterra.com/p/162816/Blender/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 9.1,
-        "max": 10,
-        "count": 380,
-        "url": "https://www.trustradius.com/products/blender/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 1050,
-        "url": "https://www.getapp.com/creative-multimedia-software/a/blender/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -5154,7 +4593,8 @@ export const c2Tools: Tool[] = [
     "support_channels": [
       "Community",
       "Documentation"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t33",
@@ -5302,40 +4742,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.oqton.com/geomagic-design-x/free-trial/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/geomagic-design-x/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162832/Geomagic-Design-X/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 18,
-        "url": "https://www.trustradius.com/products/geomagic-design-x/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.getapp.com/engineering-software/a/geomagic-design-x/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -5463,7 +4870,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t34",
@@ -5617,40 +5025,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/alias-products/free-trial",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/autodesk-alias/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.capterra.com/p/162831/Autodesk-Alias/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 18,
-        "url": "https://www.trustradius.com/products/autodesk-alias/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.getapp.com/engineering-software/a/autodesk-alias/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -5769,7 +5144,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t35",
@@ -5926,40 +5302,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.zwsoft.com/product/zw3d/download",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/zw3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 78,
-        "url": "https://www.capterra.com/p/162837/ZW3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.1,
-        "max": 10,
-        "count": 25,
-        "url": "https://www.trustradius.com/products/zw3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 78,
-        "url": "https://www.getapp.com/engineering-software/a/zw3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD vs ZWCAD Shortcuts",
@@ -6098,7 +5441,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Community",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t36",
@@ -6245,40 +5589,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.plasticity.xyz/download",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.g2.com/products/plasticity/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 28,
-        "url": "https://www.capterra.com/p/1000624/Plasticity/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 14,
-        "url": "https://www.trustradius.com/products/plasticity/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 28,
-        "url": "https://www.getapp.com/engineering-software/a/plasticity/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -6395,7 +5706,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Email"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t37",
@@ -6540,40 +5852,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://moi3d.com/download.htm",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.g2.com/products/moi3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 20,
-        "url": "https://www.capterra.com/p/162836/MoI3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 10,
-        "url": "https://www.trustradius.com/products/moi3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 20,
-        "url": "https://www.getapp.com/engineering-software/a/moi3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -6700,7 +5979,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Email"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t38",
@@ -6834,40 +6114,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.tinkercad.com/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 480,
-        "url": "https://www.g2.com/products/tinkercad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 320,
-        "url": "https://www.capterra.com/p/162818/Tinkercad/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.9,
-        "max": 10,
-        "count": 110,
-        "url": "https://www.trustradius.com/products/tinkercad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 320,
-        "url": "https://www.getapp.com/engineering-software/a/tinkercad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -6980,7 +6227,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t39",
@@ -7127,40 +6375,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.glovius.com/download/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.g2.com/products/glovius/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162838/Glovius/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 12,
-        "url": "https://www.trustradius.com/products/glovius/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.getapp.com/engineering-software/a/glovius/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -7293,7 +6508,8 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t40",
@@ -7451,40 +6667,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://cadexchanger.com/try-now/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/cad-exchanger/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162839/CAD-Exchanger/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 16,
-        "url": "https://www.trustradius.com/products/cad-exchanger/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.getapp.com/engineering-software/a/cad-exchanger/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "CAD File Converter",
@@ -7624,7 +6807,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t41",
@@ -7780,40 +6964,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://kompas.ru/kompas-3d/download/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.g2.com/products/kompas-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/162841/KOMPAS-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 12,
-        "url": "https://www.trustradius.com/products/kompas-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.getapp.com/engineering-software/a/kompas-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -7935,7 +7086,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t42",
@@ -8090,40 +7242,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.rs-online.com/designspark/mechanical-software",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 68,
-        "url": "https://www.g2.com/products/designspark-mechanical/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/162842/DesignSpark-Mechanical/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.1,
-        "max": 10,
-        "count": 15,
-        "url": "https://www.trustradius.com/products/designspark-mechanical/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.getapp.com/engineering-software/a/designspark-mechanical/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -8237,7 +7356,8 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t43",
@@ -8392,48 +7512,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.3ds.com/products/3dexperience/cloud",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 185,
-        "url": "https://www.g2.com/products/3dexperience/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 120,
-        "url": "https://www.capterra.com/p/162843/3DEXPERIENCE/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 65,
-        "url": "https://www.trustradius.com/products/3dexperience/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.gartner.com/reviews/market/product-lifecycle-management-software/vendor/dassault-systemes/product/3dexperience",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 120,
-        "url": "https://www.getapp.com/engineering-software/a/3dexperience/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "CATIA Shortcuts Sheet",
@@ -8560,7 +7639,8 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Community",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t44",
@@ -8704,40 +7784,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://cadguide.tools/tools/mechcad",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.g2.com/products/mechcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 14,
-        "url": "https://www.capterra.com/p/162844/MECHCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8,
-        "max": 10,
-        "count": 8,
-        "url": "https://www.trustradius.com/products/mechcad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.3,
-        "max": 5,
-        "count": 14,
-        "url": "https://www.getapp.com/engineering-software/a/mechcad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "CAD File Converter",
@@ -8837,7 +7884,8 @@ export const c2Tools: Tool[] = [
       "Email",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t45",
@@ -8947,40 +7995,7 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://cadguide.tools/tools/fabrapid-3d",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.g2.com/products/fabrapid-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.capterra.com/p/162845/FabRapid-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.1,
-        "max": 10,
-        "count": 6,
-        "url": "https://www.trustradius.com/products/fabrapid-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.getapp.com/engineering-software/a/fabrapid-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -9069,7 +8084,8 @@ export const c2Tools: Tool[] = [
     "support_channels": [
       "Documentation",
       "Community"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t_os_dune3d",
@@ -9112,24 +8128,7 @@ export const c2Tools: Tool[] = [
     "donate_url": "https://github.com/sponsors/lukasK",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "GitHub",
-        "score": 4.8,
-        "max": 5,
-        "count": 1950,
-        "url": "https://github.com/dune3d/dune3d",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "AlternativeTo",
-        "score": 4.6,
-        "max": 5,
-        "count": 28,
-        "url": "https://alternativeto.net/software/dune-3d/about/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Parametric 3D Part Generator",
@@ -9259,6 +8258,7 @@ export const c2Tools: Tool[] = [
       "3MF",
       "DXF",
       "SVG"
-    ]
+    ],
+    "verified": false
   }
 ];

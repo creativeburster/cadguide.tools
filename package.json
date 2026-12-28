@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "eslint",
     "export": "next export",
-    "audit:links": "node scripts/audit-links.js"
+    "audit:links": "node scripts/audit-links.js",
+    "verify:tools": "node scripts/verify-tools-integrity.mjs"
   },
   "dependencies": {
     "@babel/parser": "^7.29.2",

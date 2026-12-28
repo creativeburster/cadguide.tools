@@ -155,32 +155,7 @@ export const c5Tools: Tool[] = [
       "Desktop software runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Custom post-processor creation and simulation setup require specialized engineering configuration."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 420,
-        "url": "https://www.g2.com/products/nx/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 290,
-        "url": "https://www.capterra.com/p/162814/Siemens-NX/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-software/vendor/siemens-digital-industries-software/product/nx",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Siemens NX primarily used for?",
@@ -219,7 +194,8 @@ export const c5Tools: Tool[] = [
       "catia",
       "ptc-creo",
       "solidworks"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t28",
@@ -369,24 +345,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Interface contains legacy menus and legacy dialog options alongside modernized ribbon controls."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 280,
-        "url": "https://www.g2.com/products/mastercam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 190,
-        "url": "https://www.capterra.com/p/162817/Mastercam/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Mastercam Dynamic Motion technology?",
@@ -425,7 +384,8 @@ export const c5Tools: Tool[] = [
       "solidcam",
       "hypermill",
       "camworks"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t31",
@@ -571,24 +531,7 @@ export const c5Tools: Tool[] = [
       "Demands high-performance workstation hardware with modern dedicated GPUs to achieve real-time rendering.",
       "Certified exclusively for Windows workstations, with no native macOS or Linux interactive GUI."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 80,
-        "url": "https://www.g2.com/products/ntopology/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.capterra.com/p/189214/nTop/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is implicit modeling in nTop?",
@@ -627,7 +570,8 @@ export const c5Tools: Tool[] = [
       "magics",
       "altair-hyperworks",
       "ansys-mechanical"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t32",
@@ -773,24 +717,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Learning all parameters within the advanced Technology Wizard requires dedicated machining experience."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/solidcam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.capterra.com/p/162816/SolidCAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is SolidCAM iMachining?",
@@ -829,7 +756,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "camworks",
       "hypermill"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t38",
@@ -977,24 +905,7 @@ export const c5Tools: Tool[] = [
       "Not designed for parametric original CAD design; focuses on mesh conditioning and build preparation.",
       "Runs exclusively on 64-bit Windows operating systems, with no native macOS workstation build."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/materialise-magics/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/172814/Materialise-Magics/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Materialise Magics used for?",
@@ -1033,7 +944,8 @@ export const c5Tools: Tool[] = [
       "ntop",
       "meshlab",
       "blender"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t81",
@@ -1181,24 +1093,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Interoperability with non-standard legacy CAD formats occasionally requires intermediate STEP export."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.g2.com/products/cimatron/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162818/Cimatron/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Cimatron software used for?",
@@ -1237,7 +1132,8 @@ export const c5Tools: Tool[] = [
       "visi",
       "topsolid",
       "mastercam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t84",
@@ -1384,32 +1280,7 @@ export const c5Tools: Tool[] = [
       "Large transient dynamics simulations require massive disk storage and high-speed NVMe arrays.",
       "Post-processing complex stress tensors and fatigue lives requires careful engineering interpretation."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 580,
-        "url": "https://www.g2.com/products/ansys-mechanical/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 390,
-        "url": "https://www.capterra.com/p/162813/Ansys-Mechanical/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.8,
-        "max": 10,
-        "count": 120,
-        "url": "https://www.trustradius.com/products/ansys-mechanical/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Ansys Mechanical used for?",
@@ -1448,7 +1319,8 @@ export const c5Tools: Tool[] = [
       "msc-nastran",
       "altair-hyperworks",
       "ntop"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t85",
@@ -1591,24 +1463,7 @@ export const c5Tools: Tool[] = [
       "Non-linear post-processing workflows require deep understanding of solver convergence diagnostics.",
       "Substantial computational memory and storage required for large full-vehicle dynamic frequency response databases."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/msc-nastran/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.capterra.com/p/162812/MSC-Nastran/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Why is MSC Nastran considered the aerospace standard?",
@@ -1647,7 +1502,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "altair-hyperworks",
       "simulia-abaqus"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t86",
@@ -1795,24 +1651,7 @@ export const c5Tools: Tool[] = [
       "Managing solver deck compatibility across diverse third-party solvers can require custom scripts.",
       "Legacy menu commands can occasionally confuse users adjusting to the modern unified UI."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 210,
-        "url": "https://www.g2.com/products/altair-hyperworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.capterra.com/p/162811/Altair-HyperWorks/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Altair HyperMesh used for?",
@@ -1851,7 +1690,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "msc-nastran",
       "ntop"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t247",
@@ -1997,24 +1837,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Advanced multi-tasking mill-turn and 5-axis modules represent a significant software upgrade investment."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 90,
-        "url": "https://www.g2.com/products/camworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.capterra.com/p/162810/CAMWorks/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Automatic Feature Recognition in CAMWorks?",
@@ -2053,7 +1876,8 @@ export const c5Tools: Tool[] = [
       "solidcam",
       "mastercam",
       "featurecam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t101",
@@ -2201,24 +2025,7 @@ export const c5Tools: Tool[] = [
       "Custom post-processor configuration and machine simulation modeling require specialized technical support.",
       "Large project databases require structured database administration and periodic backup maintenance."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.g2.com/products/topsolid/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.capterra.com/p/162809/TopSolid/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What makes TopSolid different from other CAD/CAM software?",
@@ -2257,7 +2064,8 @@ export const c5Tools: Tool[] = [
       "cimatron",
       "mastercam",
       "visi"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t124",
@@ -2405,24 +2213,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows operating systems, with no native macOS workstation build.",
       "Custom post-processor generation for specialized wire EDM machines requires technical coordination."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/visi/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162808/VISI/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is VISI software used for?",
@@ -2461,7 +2252,8 @@ export const c5Tools: Tool[] = [
       "cimatron",
       "topsolid",
       "mastercam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t125",
@@ -2607,24 +2399,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "User interface contains dense parameter options that require formal training for new machinists."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 80,
-        "url": "https://www.g2.com/products/edgecam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.capterra.com/p/162807/Edgecam/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Edgecam Waveform roughing?",
@@ -2663,7 +2438,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "solidcam",
       "gibbscam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t138",
@@ -2808,24 +2584,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Full drivetrain system modeling in KISSsys requires substantial kinematic setup time."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.g2.com/products/kisssoft/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/178914/KISSsoft/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is KISSsoft used for in mechanical engineering?",
@@ -2864,7 +2623,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "solidworks",
       "siemens-nx"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t149",
@@ -3009,24 +2769,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows operating systems, with no native macOS workstation build.",
       "Requires establishing and maintaining tooling databases to reflect exact shop crib inventory."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/featurecam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 70,
-        "url": "https://www.capterra.com/p/162806/FeatureCAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is automated feature recognition in FeatureCAM?",
@@ -3065,7 +2808,8 @@ export const c5Tools: Tool[] = [
       "camworks",
       "mastercam",
       "solidcam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t150",
@@ -3212,24 +2956,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows operating systems, with no native macOS workstation build.",
       "Surface finish generation on ultra-high-precision optical molds requires careful toolpath parameter tuning."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.g2.com/products/gibbscam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.capterra.com/p/162805/GibbsCAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is GibbsCAM Multi-Task Machining (MTM)?",
@@ -3268,7 +2995,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "edgecam",
       "solidcam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t152",
@@ -3413,24 +3141,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Overkill for shops that only perform simple 2.5D prismatic plate milling."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/hypermill/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.capterra.com/p/162804/hyperMILL/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What makes hyperMILL famous in the CAM industry?",
@@ -3469,7 +3180,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "tebis",
       "solidcam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t153",
@@ -3615,24 +3327,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Initial implementation of custom digital twins and company machining templates requires dedicated consulting."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.g2.com/products/tebis/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.capterra.com/p/162803/Tebis/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Tebis primarily used for?",
@@ -3671,7 +3366,8 @@ export const c5Tools: Tool[] = [
       "hypermill",
       "cimatron",
       "siemens-nx"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t154",
@@ -3817,24 +3513,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Custom post-processor configuration for complex 5-axis milling centers requires experienced technical setup."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.g2.com/products/worknc/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162802/WorkNC/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is WorkNC Auto 5 technology?",
@@ -3873,7 +3552,8 @@ export const c5Tools: Tool[] = [
       "cimatron",
       "tebis",
       "hypermill"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t155",
@@ -4020,24 +3700,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows operating systems, with no native macOS workstation build.",
       "Simulating complex multi-channel mill-turn centers requires detailed custom machine environment modeling."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.g2.com/products/surfcam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.capterra.com/p/162801/SURFCAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is TRUEMill technology in SURFCAM?",
@@ -4076,7 +3739,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "gibbscam",
       "edgecam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t156",
@@ -4223,24 +3887,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Custom post-processors for non-standard multi-channel machines may require technical adjustments."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 70,
-        "url": "https://www.g2.com/products/bobcad-cam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 50,
-        "url": "https://www.capterra.com/p/162800/BobCAD-CAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is BobCAM for SolidWorks?",
@@ -4279,7 +3926,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "camworks",
       "solidcam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t166",
@@ -4424,24 +4072,7 @@ export const c5Tools: Tool[] = [
       "Advanced multi-station progressive die simulation requires extensive physical tooling kinematic setup.",
       "CAD surface modeling tools are tailored specifically for die faces rather than general aesthetic product styling."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/autoform/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162799/AutoForm/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Why is AutoForm considered the standard in automotive stamping?",
@@ -4480,7 +4111,8 @@ export const c5Tools: Tool[] = [
       "ls-dyna",
       "altair-hyperworks",
       "visi"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t168",
@@ -4626,24 +4258,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for 64-bit Windows workstations, with no native macOS workstation build.",
       "Cloud solving options consume Autodesk Flex tokens or additional cloud compute credits."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 130,
-        "url": "https://www.g2.com/products/autodesk-moldflow/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 90,
-        "url": "https://www.capterra.com/p/162798/Moldflow/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is the difference between Moldflow Adviser and Moldflow Insight?",
@@ -4682,7 +4297,8 @@ export const c5Tools: Tool[] = [
       "moldex3d",
       "ansys-mechanical",
       "cimatron"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t169",
@@ -4828,24 +4444,7 @@ export const c5Tools: Tool[] = [
       "Desktop GUI is focused primarily on 64-bit Windows workstations, with Linux utilized for cluster solving.",
       "Setting up complex multi-component insert molds with moving cores requires structured pre-processing time."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.g2.com/products/moldex3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162797/Moldex3D/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What makes Moldex3D different from traditional 2.5D injection simulation?",
@@ -4884,7 +4483,8 @@ export const c5Tools: Tool[] = [
       "moldflow",
       "ansys-mechanical",
       "cimatron"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t179",
@@ -5032,24 +4632,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Configuring custom machine post-processors for non-standard multi-axis aggregates requires technical assistance."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/alphacam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162796/AlphaCAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What industries use AlphaCAM?",
@@ -5088,7 +4671,8 @@ export const c5Tools: Tool[] = [
       "topsolid",
       "mastercam",
       "surfcam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t180",
@@ -5235,24 +4819,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows operating systems, with no native macOS workstation build.",
       "Configuring custom machine post-processors for specialized combination punch/laser machines requires technical expertise."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.g2.com/products/radan/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162795/Radan/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Radan software used for?",
@@ -5291,7 +4858,8 @@ export const c5Tools: Tool[] = [
       "sigmanest",
       "lantek-expert",
       "topsolid"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t182",
@@ -5438,24 +5006,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows operating systems, with no native macOS workstation build.",
       "Custom post-processors for non-standard combination machines require initial engineering configuration."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/lantek-expert/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162794/Lantek-Expert/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What cutting machine brands does Lantek Expert support?",
@@ -5494,7 +5045,8 @@ export const c5Tools: Tool[] = [
       "sigmanest",
       "radan",
       "topsolid"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t183",
@@ -5641,24 +5193,7 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "User interface contains dense industrial scheduling options that require formal operator training."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.g2.com/products/sigmanest/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.capterra.com/p/162793/SigmaNEST/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What makes SigmaNEST popular in sheet metal fabrication?",
@@ -5697,7 +5232,8 @@ export const c5Tools: Tool[] = [
       "lantek-expert",
       "radan",
       "topsolid"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t185",
@@ -5845,32 +5381,7 @@ export const c5Tools: Tool[] = [
       "Pre-processing dirty imported CAD models still requires diligence in defeaturing and surface wrapping.",
       "Advanced custom user-defined functions (UDF) require proficiency in C programming."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.g2.com/products/ansys-fluent/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.capterra.com/p/162792/Ansys-Fluent/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 65,
-        "url": "https://www.trustradius.com/products/ansys-fluent/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Ansys Fluent primarily used for?",
@@ -5909,7 +5420,8 @@ export const c5Tools: Tool[] = [
       "simcenter-star-ccm",
       "openfoam",
       "simscale"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t186",
@@ -6045,24 +5557,7 @@ export const c5Tools: Tool[] = [
       "Certified for 64-bit Windows and enterprise Linux, with no native macOS workstation build.",
       "Requires active licenses for the underlying solvers (such as Mechanical or Fluent) to perform computations."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.g2.com/products/ansys-workbench/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.capterra.com/p/162791/Ansys-Workbench/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Ansys Workbench?",
@@ -6101,7 +5596,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "ansys-fluent",
       "comsol-multiphysics"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t187",
@@ -6247,24 +5743,7 @@ export const c5Tools: Tool[] = [
       "Large, multi-part assemblies with complex contact interactions require switching to Refine mode.",
       "Annual subscription cost represents a notable software addition for generalist design teams."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.g2.com/products/ansys-discovery/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/182914/Ansys-Discovery/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "How does Ansys Discovery provide real-time simulation?",
@@ -6303,7 +5782,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "simscale",
       "solidworks"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t188",
@@ -6450,24 +5930,7 @@ export const c5Tools: Tool[] = [
       "Compilation of user subroutines requires configuring specific compatible versions of Fortran and C++ compilers.",
       "Large explicit dynamic output databases (.odb) can quickly consume terabytes of high-speed storage."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 220,
-        "url": "https://www.g2.com/products/abaqus-unified-fea/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 130,
-        "url": "https://www.capterra.com/p/162790/Abaqus/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is the difference between Abaqus/Standard and Abaqus/Explicit?",
@@ -6506,7 +5969,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "ls-dyna",
       "msc-nastran"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t189",
@@ -6656,24 +6120,7 @@ export const c5Tools: Tool[] = [
       "Solving highly coupled multi-physics systems can result in large, ill-conditioned matrices that require tuning.",
       "CAD direct modeling tools are less feature-rich than dedicated mechanical CAD authoring programs."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.g2.com/products/comsol-multiphysics/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.capterra.com/p/162789/COMSOL-Multiphysics/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What makes COMSOL Multiphysics unique?",
@@ -6712,7 +6159,8 @@ export const c5Tools: Tool[] = [
       "ansys-mechanical",
       "ansys-fluent",
       "abaqus"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t190",
@@ -6856,24 +6304,7 @@ export const c5Tools: Tool[] = [
       "Time-step stability limits in explicit analysis require careful mass-scaling discipline.",
       "Full vehicle crash simulations generate massive multi-gigabyte d3plot result databases."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/ls-dyna/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.capterra.com/p/162788/LS-DYNA/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is LS-DYNA primarily used for?",
@@ -6912,7 +6343,8 @@ export const c5Tools: Tool[] = [
       "abaqus",
       "altair-hyperworks",
       "ansys-mechanical"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t191",
@@ -7059,24 +6491,7 @@ export const c5Tools: Tool[] = [
       "Interactive GUI is supported on Windows and Linux, but demands dedicated graphics hardware.",
       "Complex Java macro automation scripts require programming experience to customize advanced routines."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 120,
-        "url": "https://www.g2.com/products/star-ccm/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 80,
-        "url": "https://www.capterra.com/p/162787/Simcenter-STAR-CCM-Plus/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Simcenter STAR-CCM+?",
@@ -7115,7 +6530,8 @@ export const c5Tools: Tool[] = [
       "ansys-fluent",
       "openfoam",
       "simscale"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t192",
@@ -7243,24 +6659,7 @@ export const c5Tools: Tool[] = [
       "Post-processing requires exporting to external open-source viewers like ParaView.",
       "Commercial technical support and training must be purchased separately through engineering consultancies."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/openfoam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/162786/OpenFOAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is OpenFOAM completely free for commercial use?",
@@ -7299,7 +6698,8 @@ export const c5Tools: Tool[] = [
       "ansys-fluent",
       "simcenter-star-ccm",
       "simscale"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t193",
@@ -7451,24 +6851,7 @@ export const c5Tools: Tool[] = [
       "Extremely specialized non-standard multiphysics formulations (like custom Fortran subroutines) cannot be injected.",
       "Direct CAD geometry modifications still require external CAD tools prior to cloud import."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.g2.com/products/simscale/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 90,
-        "url": "https://www.capterra.com/p/162785/SimScale/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is SimScale?",
@@ -7507,7 +6890,8 @@ export const c5Tools: Tool[] = [
       "ansys-fluent",
       "openfoam",
       "ansys-discovery"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t194",
@@ -7654,24 +7038,7 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Large dynamic models with millions of elements require workstations with high RAM and high-end dedicated GPUs."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/femap/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.capterra.com/p/162784/Femap/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Siemens Femap used for?",
@@ -7710,7 +7077,8 @@ export const c5Tools: Tool[] = [
       "msc-nastran",
       "altair-hyperworks",
       "ansys-mechanical"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t195",
@@ -7839,24 +7207,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.g2.com/products/altair-inspire/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.capterra.com/p/186521/Altair-Inspire/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Intuitive modern user interface allows non-specialist design engineers to conduct finite element and topology optimization with minimal training.",
       "PolyNURBS tool enables rapid conversion of jagged optimization boundary meshes into manufacturable, watertight solid CAD bodies.",
@@ -7890,10 +7241,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -7916,7 +7263,8 @@ export const c5Tools: Tool[] = [
       "fusion-360",
       "creo",
       "solidworks"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t196",
@@ -8045,24 +7393,7 @@ export const c5Tools: Tool[] = [
       "Windows",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.1,
-        "max": 5,
-        "count": 28,
-        "url": "https://www.g2.com/products/msc-patran/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8,
-        "max": 10,
-        "count": 12,
-        "url": "https://www.trustradius.com/products/msc-patran/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Unrivaled direct compatibility and syntax validation for MSC Nastran input decks (BDF and DAT format).",
       "Proven capability to handle massive structural models exceeding millions of elements for aerospace airframe certification.",
@@ -8096,10 +7427,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -8122,7 +7449,8 @@ export const c5Tools: Tool[] = [
       "ansys-workbench",
       "hypermesh",
       "abaqus"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t197",
@@ -8248,24 +7576,7 @@ export const c5Tools: Tool[] = [
       "Windows",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 36,
-        "url": "https://www.g2.com/products/msc-adams/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.capterra.com/p/210452/MSC-Adams/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The global benchmark for full-vehicle ride, handling, and suspension dynamic simulation with the Adams Car vertical module.",
       "Accurately extracts real dynamic contact forces and linkage loads to serve as inputs for finite element fatigue evaluations.",
@@ -8299,10 +7610,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -8325,7 +7632,8 @@ export const c5Tools: Tool[] = [
       "ansys-motion",
       "recurdyn",
       "simpack"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t209",
@@ -8449,24 +7757,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 54,
-        "url": "https://www.g2.com/products/caesar-ii/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.capterra.com/p/178942/CAESAR-II/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The undisputed global authority and specification requirement for pipe stress compliance in energy, petrochem, and EPC contracts.",
       "Comprehensive database of global piping codes including ASME B31 series, EN 13480, and specialized nuclear standards.",
@@ -8500,10 +7791,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -8527,7 +7814,8 @@ export const c5Tools: Tool[] = [
       "rohr2",
       "pipepak",
       "cae-pipe"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t210",
@@ -8649,24 +7937,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 31,
-        "url": "https://www.g2.com/products/autopipe/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 14,
-        "url": "https://www.capterra.com/p/214589/Bentley-AutoPIPE/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Exceptional pipe-structure interaction via native bi-directional integration with Bentley STAAD.Pro structural engineering models.",
       "Certified nuclear piping analysis compliance (ASME Section III Class 1, 2, and 3) widely accepted by nuclear regulatory bodies.",
@@ -8700,10 +7971,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -8726,7 +7993,8 @@ export const c5Tools: Tool[] = [
       "rohr2",
       "staad-pro",
       "cae-pipe"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t211",
@@ -8850,24 +8118,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 29,
-        "url": "https://www.g2.com/products/pv-elite/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 11,
-        "url": "https://www.capterra.com/p/178945/PV-Elite/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The global benchmark software for ASME Section VIII pressure vessel and heat exchanger design verification.",
       "Comprehensive built-in material property databases adhering to ASME Section II and European standards across temperature ranges.",
@@ -8901,10 +8152,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -8928,7 +8175,8 @@ export const c5Tools: Tool[] = [
       "autodesk-inventor",
       "caesar-ii",
       "tank"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t212",
@@ -9050,24 +8298,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 78,
-        "url": "https://www.g2.com/products/aspen-hysys/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 34,
-        "url": "https://www.capterra.com/p/180231/Aspen-HYSYS/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The undisputed global standard for process engineering in oil, gas, refining, and petrochemical design.",
       "Comprehensive, rigorously validated thermodynamic property database covering hydrocarbons, sour gases, and glycols.",
@@ -9101,10 +8332,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Process & Chemical Plant CAD Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -9127,7 +8354,8 @@ export const c5Tools: Tool[] = [
       "chemcad",
       "pro-ii",
       "unisim-design"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t233",
@@ -9253,24 +8481,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 62,
-        "url": "https://www.g2.com/products/sap2000/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 29,
-        "url": "https://www.capterra.com/p/192341/SAP2000/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Remarkable versatility handling everything from simple 2D trusses to complex multi-span bridges, stadiums, and industrial facilities.",
       "Fast, numerically stable 64-bit equation solvers capable of handling large-scale nonlinear dynamics and fast nonlinear analysis (FNA).",
@@ -9304,10 +8515,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -9331,7 +8538,8 @@ export const c5Tools: Tool[] = [
       "staad-pro",
       "midas-gen",
       "robot-structural-analysis"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t234",
@@ -9457,24 +8665,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.g2.com/products/etabs/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.capterra.com/p/192345/ETABS/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The global industry standard and preferred software for tall building and multi-story structural design.",
       "Dedicated story-based modeling workflow radically speeds up model generation compared to generic finite element programs.",
@@ -9508,10 +8699,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -9535,7 +8722,8 @@ export const c5Tools: Tool[] = [
       "staad-pro",
       "autodesk-robot",
       "midas-gen"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t235",
@@ -9659,24 +8847,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 84,
-        "url": "https://www.g2.com/products/staad-pro/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 41,
-        "url": "https://www.capterra.com/p/174567/STAAD-Pro/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Massive global code coverage featuring over 90 national standards across steel, concrete, timber, and cold-formed sections.",
       "The physical modeler streamlines modifications by allowing engineers to manipulate full physical members without splitting nodes.",
@@ -9710,10 +8881,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -9737,7 +8904,8 @@ export const c5Tools: Tool[] = [
       "etabs",
       "risa-3d",
       "robot-structural-analysis"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t236",
@@ -9858,24 +9026,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 23,
-        "url": "https://www.g2.com/products/tekla-tedds/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.capterra.com/p/184512/Tekla-Tedds/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Drastically reduces engineering hours spent checking standard component calculations (retaining walls, pad footings, lintels).",
       "Generates transparent, equation-based calculation sheets that municipal building officials and peer reviewers can audit immediately.",
@@ -9909,10 +9060,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -9936,7 +9083,8 @@ export const c5Tools: Tool[] = [
       "tekla-structural-designer",
       "enercalc",
       "s-frame"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t242",
@@ -10060,24 +9208,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/robot-structural-analysis-professional/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 21,
-        "url": "https://www.capterra.com/p/179234/Robot-Structural-Analysis/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Deepest native integration with Autodesk Revit, enabling continuous bi-directional synchronization between BIM and analytical models.",
       "Integrated virtual wind tunnel feature provides CFD-based wind pressure modeling for non-standard architectural forms.",
@@ -10111,10 +9242,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -10137,7 +9264,8 @@ export const c5Tools: Tool[] = [
       "staad-pro",
       "scia-engineer",
       "midas-gen"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t243",
@@ -10260,24 +9388,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.7,
-        "max": 5,
-        "count": 39,
-        "url": "https://www.g2.com/products/idea-statica/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 17,
-        "url": "https://www.capterra.com/p/204561/IDEA-StatiCa/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Pioneered and perfected the Component-Based Finite Element Method (CBFEM), solving non-standard steel joints impossible to check with standard handbooks.",
       "Seamless integration with major BIM and CAD software (Tekla Structures, Advance Steel, Revit, STAAD.Pro) via IDEA StatiCa Checkbot.",
@@ -10311,10 +9422,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -10338,7 +9445,8 @@ export const c5Tools: Tool[] = [
       "ram-connection",
       "limcon",
       "risa-connection"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t244",
@@ -10461,24 +9569,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 34,
-        "url": "https://www.g2.com/products/risa-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 19,
-        "url": "https://www.capterra.com/p/189234/RISA-3D/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Extremely fast and user-friendly spreadsheet interface coupled with intuitive 3D graphical modeling.",
       "Comprehensive multi-material capabilities covering steel, concrete, engineered wood, cold-formed steel, and masonry in a single model.",
@@ -10512,10 +9603,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -10538,7 +9625,8 @@ export const c5Tools: Tool[] = [
       "sap2000",
       "enercalc",
       "ram-structural-system"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t126",
@@ -10662,24 +9750,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 27,
-        "url": "https://www.g2.com/products/midas-civil/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 14,
-        "url": "https://www.capterra.com/p/214789/midas-Civil/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The international industry benchmark for complex bridge engineering and infrastructure analysis.",
       "Comprehensive staged construction simulation realistically predicting deflection and camber throughout every erection step.",
@@ -10713,10 +9784,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -10739,7 +9806,8 @@ export const c5Tools: Tool[] = [
       "sofistik",
       "larp",
       "midas-gen"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t127",
@@ -10864,24 +9932,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 24,
-        "url": "https://www.g2.com/products/midas-gen/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.capterra.com/p/214790/midas-Gen/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Outstanding versatility for irregular spatial geometries, freeform canopies, airport roofs, and multi-tower transfer podiums.",
       "Robust Performance-Based Seismic Design (PBD) module with fiber elements capturing progressive concrete degradation.",
@@ -10915,10 +9966,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -10941,7 +9988,8 @@ export const c5Tools: Tool[] = [
       "sap2000",
       "autodesk-robot",
       "scia-engineer"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t147",
@@ -11064,24 +10112,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 33,
-        "url": "https://www.g2.com/products/scia-engineer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 16,
-        "url": "https://www.capterra.com/p/178234/SCIA-Engineer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "The premier European design package with deep, flawless Eurocode implementation across dozens of national annexes.",
       "True multi-material modeling allowing engineers to combine steel, concrete, timber, and masonry seamlessly in one structural model.",
@@ -11115,10 +10146,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Structural & Piping Design Guide",
-        "href": "/guides/structural-cad-standards"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -11142,7 +10169,8 @@ export const c5Tools: Tool[] = [
       "staad-pro",
       "dlubal-rfem",
       "midas-gen"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t148",
@@ -11268,24 +10296,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 68,
-        "url": "https://www.g2.com/products/powermill/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 27,
-        "url": "https://www.capterra.com/p/181245/PowerMill/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Industry benchmark for surface finish quality on hardened tool steels, drastically reducing manual hand polishing in mold making.",
       "Unmatched 5-axis collision avoidance that dynamically tilts cutting tools around complex obstructions and deep cavity walls.",
@@ -11319,10 +10330,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CNC Machining & CAM Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -11345,7 +10352,8 @@ export const c5Tools: Tool[] = [
       "hypermill",
       "tebis",
       "mastercam"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t151",
@@ -11472,24 +10480,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 52,
-        "url": "https://www.g2.com/products/esprit-cam/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/179512/ESPRIT-CAM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Recognized industry leader in programming complex multi-tasking mill-turn centers and sliding headstock Swiss-type machines.",
       "Digital twin machine tool simulation replicates exact machine physical kinematics, virtually eliminating crashes on complex setups.",
@@ -11523,10 +10514,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CNC Machining & CAM Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -11550,7 +10537,8 @@ export const c5Tools: Tool[] = [
       "gibbscam",
       "edgecam",
       "siemens-nx"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t167",
@@ -11675,24 +10663,7 @@ export const c5Tools: Tool[] = [
       "Windows",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 19,
-        "url": "https://www.g2.com/products/pam-stamp/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.1,
-        "max": 10,
-        "count": 8,
-        "url": "https://www.trustradius.com/products/pam-stamp/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "pros": [
       "Recognized automotive and aerospace benchmark for sheet metal deep drawing and progressive die simulation.",
       "Industry-leading springback prediction accuracy with automated die compensation tools that morph tooling geometry to eliminate physical rework.",
@@ -11726,10 +10697,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CNC Machining & CAM Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -11752,7 +10719,8 @@ export const c5Tools: Tool[] = [
       "ls-dyna",
       "dynaform",
       "abaqus"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t249",
@@ -11863,24 +10831,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Web"
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.8,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.capterra.com/p/219842/NestForge/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "SourceForge",
-        "score": 4.9,
-        "max": 5,
-        "count": 8,
-        "url": "https://sourceforge.net/projects/nestforge/reviews/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Laser & Plasma Metal Cutting",
       "CNC Router Woodworking & Cabinetry",
@@ -11927,10 +10878,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CNC Machining & CAM Guide",
-        "href": "/guides/cam-toolpath-optimization"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -11940,7 +10887,8 @@ export const c5Tools: Tool[] = [
       "radan",
       "lantek-expert",
       "deepnest"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t253",
@@ -12041,16 +10989,7 @@ export const c5Tools: Tool[] = [
       "Windows",
       "Linux"
     ],
-    "external_ratings": [
-      {
-        "source": "SourceForge",
-        "score": 4.6,
-        "max": 5,
-        "count": 14,
-        "url": "https://sourceforge.net/projects/quantcad-hybrid/reviews/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Semiconductor Device R&D",
       "Quantum Computing Hardware",
@@ -12096,10 +11035,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -12108,7 +11043,8 @@ export const c5Tools: Tool[] = [
       "comsol-multiphysics",
       "openfoam",
       "ansys-discovery"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t260",
@@ -12212,24 +11148,7 @@ export const c5Tools: Tool[] = [
     "platforms": [
       "Web"
     ],
-    "external_ratings": [
-      {
-        "source": "SourceForge",
-        "score": 4.7,
-        "max": 5,
-        "count": 18,
-        "url": "https://sourceforge.net/projects/engineering-on-web/reviews/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 9,
-        "url": "https://www.capterra.com/p/218945/Engineering-on-Web/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "industries": [
       "Mechanical Engineering Education",
       "Prototyping & Maker Workshops",
@@ -12276,10 +11195,6 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Finite Element Analysis Guide",
-        "href": "/guides/fea-simulation-basics"
-      },
-      {
         "label": "CAD File Format Converter",
         "href": "/toolbox/cad-file-converter"
       }
@@ -12289,6 +11204,7 @@ export const c5Tools: Tool[] = [
       "simscale",
       "freecad",
       "fusion-360"
-    ]
+    ],
+    "verified": false
   }
 ];

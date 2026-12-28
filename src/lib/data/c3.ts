@@ -157,48 +157,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/revit/free-trial",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 3200,
-        "url": "https://www.g2.com/products/revit/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 2850,
-        "url": "https://www.capterra.com/p/132486/Revit/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.8,
-        "max": 10,
-        "count": 920,
-        "url": "https://www.trustradius.com/products/autodesk-revit/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 410,
-        "url": "https://www.gartner.com/reviews/market/building-design-software/vendor/autodesk/product/revit",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 2850,
-        "url": "https://www.getapp.com/architecture-software/a/revit/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Revit Shortcuts Sheet",
@@ -338,7 +297,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t47",
@@ -494,48 +454,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://graphisoft.com/try-archicad/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 680,
-        "url": "https://www.g2.com/products/archicad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 540,
-        "url": "https://www.capterra.com/p/132488/ArchiCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.7,
-        "max": 10,
-        "count": 160,
-        "url": "https://www.trustradius.com/products/graphisoft-archicad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 80,
-        "url": "https://www.gartner.com/reviews/market/building-design-software/vendor/graphisoft/product/archicad",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 540,
-        "url": "https://www.getapp.com/architecture-software/a/archicad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ArchiCAD Shortcuts Sheet",
@@ -670,7 +589,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t48",
@@ -824,48 +744,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.tekla.com/products/tekla-structures/trial",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 420,
-        "url": "https://www.g2.com/products/tekla-structures/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.capterra.com/p/132490/Tekla-Structures/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 125,
-        "url": "https://www.trustradius.com/products/tekla-structures/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 75,
-        "url": "https://www.gartner.com/reviews/market/building-design-software/vendor/trimble/product/tekla-structures",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.getapp.com/construction-management-software/a/tekla-structures/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AWS Welding Symbol Reference",
@@ -995,7 +874,8 @@ export const c3Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t49",
@@ -1140,48 +1020,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.vectorworks.net/en-US/trial/form",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 350,
-        "url": "https://www.g2.com/products/vectorworks-architect/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 240,
-        "url": "https://www.capterra.com/p/132489/Vectorworks-Architect/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 85,
-        "url": "https://www.trustradius.com/products/vectorworks-architect/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.gartner.com/reviews/market/building-design-software/vendor/nemetschek/product/vectorworks",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 240,
-        "url": "https://www.getapp.com/architecture-software/a/vectorworks-architect/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ArchiCAD Shortcuts Sheet",
@@ -1310,7 +1149,8 @@ export const c3Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t50",
@@ -1455,40 +1295,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.chiefarchitect.com/products/trial.html",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 160,
-        "url": "https://www.g2.com/products/chief-architect-premier/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 190,
-        "url": "https://www.capterra.com/p/132491/Chief-Architect-Premier/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 45,
-        "url": "https://www.trustradius.com/products/chief-architect/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 190,
-        "url": "https://www.getapp.com/architecture-software/a/chief-architect-premier/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ADA Ramp Slope Calculator",
@@ -1603,7 +1410,8 @@ export const c3Tools: Tool[] = [
       "Community",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t51",
@@ -1759,48 +1567,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/civil-3d/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 680,
-        "url": "https://www.g2.com/products/autodesk-civil-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 490,
-        "url": "https://www.capterra.com/p/132487/Civil-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 180,
-        "url": "https://www.trustradius.com/products/autodesk-civil-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.5,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.gartner.com/reviews/market/building-design-software/vendor/autodesk/product/civil-3d",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 490,
-        "url": "https://www.getapp.com/engineering-software/a/civil-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ADA Ramp Slope Calculator",
@@ -1931,7 +1698,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t52",
@@ -2076,40 +1844,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.vectorworks.net/en-US/trial/form",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 140,
-        "url": "https://www.g2.com/products/vectorworks-landmark/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.capterra.com/p/162846/Vectorworks-Landmark/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 35,
-        "url": "https://www.trustradius.com/products/vectorworks-landmark/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.getapp.com/architecture-software/a/vectorworks-landmark/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ADA Ramp Slope Calculator",
@@ -2233,7 +1968,8 @@ export const c3Tools: Tool[] = [
       "Community",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t53",
@@ -2376,40 +2112,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.allplan.com/products/allplan-trial/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 120,
-        "url": "https://www.g2.com/products/allplan/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.capterra.com/p/162847/Allplan/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 28,
-        "url": "https://www.trustradius.com/products/allplan/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.getapp.com/architecture-software/a/allplan/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Beam Deflection Calculator",
@@ -2534,7 +2237,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Community",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t54",
@@ -2666,40 +2370,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.bentley.com/software/openroads-designer/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.g2.com/products/openroads-designer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.capterra.com/p/162848/OpenRoads-Designer/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 45,
-        "url": "https://www.trustradius.com/products/bentley-openroads-designer/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.getapp.com/engineering-software/a/openroads-designer/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "ADA Ramp Slope Calculator",
@@ -2817,7 +2488,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Community",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t55",
@@ -2949,40 +2621,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.cadwork.com/contact/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 42,
-        "url": "https://www.g2.com/products/cadwork/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/162849/cadwork/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 14,
-        "url": "https://www.trustradius.com/products/cadwork/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.7,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.getapp.com/engineering-software/a/cadwork/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Beam Deflection Calculator",
@@ -3093,7 +2732,8 @@ export const c3Tools: Tool[] = [
       "Email",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t56",
@@ -3225,40 +2865,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.magicad.com/free-trial/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/magicad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.capterra.com/p/162850/MagiCAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.5,
-        "max": 10,
-        "count": 18,
-        "url": "https://www.trustradius.com/products/magicad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.getapp.com/engineering-software/a/magicad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Air Duct Pressure Calculator",
@@ -3366,7 +2973,8 @@ export const c3Tools: Tool[] = [
       "Email",
       "Documentation",
       "Knowledge Base"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t57",
@@ -3476,40 +3084,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.dds-cad.com/downloads/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/dds-cad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.capterra.com/p/162851/DDS-CAD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 12,
-        "url": "https://www.trustradius.com/products/dds-cad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.getapp.com/engineering-software/a/dds-cad/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Air Duct Pressure Calculator",
@@ -3614,7 +3189,8 @@ export const c3Tools: Tool[] = [
       "Email",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t58",
@@ -3743,40 +3319,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.drofus.com/contact/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 38,
-        "url": "https://www.g2.com/products/drofus/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/162852/dRofus/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 10,
-        "url": "https://www.trustradius.com/products/drofus/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.getapp.com/engineering-software/a/drofus/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Area Unit Converter",
@@ -3882,7 +3425,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t59",
@@ -4026,48 +3570,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/autocad/free-trial",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.g2.com/products/autocad-plant-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 220,
-        "url": "https://www.capterra.com/p/132485/AutoCAD-Plant-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.3,
-        "max": 10,
-        "count": 85,
-        "url": "https://www.trustradius.com/products/autodesk-autocad-plant-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.gartner.com/reviews/market/computer-aided-design-cad/vendor/autodesk/product/autocad-plant-3d",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.5,
-        "max": 5,
-        "count": 220,
-        "url": "https://www.getapp.com/engineering-software/a/autocad-plant-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "AutoCAD Shortcuts Sheet",
@@ -4182,7 +3685,8 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base",
       "Reseller Network"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t60",
@@ -4314,40 +3818,7 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://hexagon.com/products/smart-3d",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.g2.com/products/intergraph-smart-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.capterra.com/p/162853/SmartPlant-3D/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 30,
-        "url": "https://www.trustradius.com/products/hexagon-smart-3d/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "GetApp",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.getapp.com/engineering-software/a/smartplant-3d/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -4455,7 +3926,8 @@ export const c3Tools: Tool[] = [
       "Knowledge Base",
       "Documentation",
       "Training"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t208",
@@ -4603,24 +4075,7 @@ export const c3Tools: Tool[] = [
       "Strictly limited to the Windows operating system with no native macOS or Linux workstation support.",
       "Enterprise licensing and add-on module costs represent a notable investment for boutique piping design firms."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 48,
-        "url": "https://www.g2.com/products/cadworx/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 32,
-        "url": "https://www.capterra.com/p/158914/CADWorx-Plant-Professional/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What host CAD platforms are supported by CADWorx Plant Professional?",
@@ -4659,7 +4114,8 @@ export const c3Tools: Tool[] = [
       "cadwork"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t229",
@@ -4824,40 +4280,7 @@ export const c3Tools: Tool[] = [
       "Onboarding non-technical subcontractors to digital forms and RFI procedures requires structured change management.",
       "Exporting complete project data backups for offline archival requires dedicated export routines."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 2350,
-        "url": "https://www.g2.com/products/autodesk-construction-cloud/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 1820,
-        "url": "https://www.capterra.com/p/202697/Autodesk-Construction-Cloud/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.4,
-        "max": 10,
-        "count": 410,
-        "url": "https://www.trustradius.com/products/autodesk-construction-cloud/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Gartner Peer Insights",
-        "score": 4.3,
-        "max": 5,
-        "count": 320,
-        "url": "https://www.gartner.com/reviews/market/construction-management-software/vendor/autodesk/product/autodesk-construction-cloud",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is the difference between Autodesk Docs, BIM Collaborate, and Autodesk Build?",
@@ -4896,7 +4319,8 @@ export const c3Tools: Tool[] = [
       "navisworks"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t230",
@@ -5060,32 +4484,7 @@ export const c3Tools: Tool[] = [
       "Custom property set filtering requires administrative familiarity with data schema configuration.",
       "Offline cache synchronization on the Windows desktop client can consume significant local drive space on multi-trade projects."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 420,
-        "url": "https://www.g2.com/products/trimble-connect/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 310,
-        "url": "https://www.capterra.com/p/175821/Trimble-Connect/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.6,
-        "max": 10,
-        "count": 85,
-        "url": "https://www.trustradius.com/products/trimble-connect/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is Trimble Connect free for commercial use?",
@@ -5124,7 +4523,8 @@ export const c3Tools: Tool[] = [
       "solibri"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t231",
@@ -5279,24 +4679,7 @@ export const c3Tools: Tool[] = [
       "Large federated project models with millions of IFC elements require workstations with dedicated high-performance GPUs.",
       "Initial setup of custom model validation smart properties requires training in buildingSMART data schemas."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.g2.com/products/bimcollab/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.capterra.com/p/162841/BIMcollab/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is BIMcollab used for in construction projects?",
@@ -5335,7 +4718,8 @@ export const c3Tools: Tool[] = [
       "trimble-connect"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t232",
@@ -5478,24 +4862,7 @@ export const c3Tools: Tool[] = [
       "Memory consumption can spike significantly when generating millions of complex solids within a single execution cycle.",
       "Desktop execution is tethered to Windows, with no native standalone macOS runtime version."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 65,
-        "url": "https://www.g2.com/products/dynamo-bim/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 40,
-        "url": "https://www.capterra.com/p/182931/Dynamo-BIM/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is Autodesk Dynamo free software?",
@@ -5534,7 +4901,8 @@ export const c3Tools: Tool[] = [
       "autocad"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t136",
@@ -5680,24 +5048,7 @@ export const c3Tools: Tool[] = [
       "Complex module-based purchasing structure requires carefully selecting specific country design codes.",
       "Automated rebar suggestions often require minor manual adjustments to match specific contractor jobsite preferences."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 55,
-        "url": "https://www.g2.com/products/cypecad/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.2,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.capterra.com/p/169123/CYPECAD/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What types of structures can CYPECAD analyze and design?",
@@ -5736,7 +5087,8 @@ export const c3Tools: Tool[] = [
       "allplan"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t141",
@@ -5882,24 +5234,7 @@ export const c3Tools: Tool[] = [
       "Windows-only operating system compatibility, with no native macOS or web-based editing environment.",
       "Steep learning curve for detailers unfamiliar with cold-formed steel engineering framing standards."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/178491/Vertex-BD/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 20,
-        "url": "https://www.g2.com/products/vertex-bd/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What framing materials does Vertex BD support?",
@@ -5938,7 +5273,8 @@ export const c3Tools: Tool[] = [
       "planbar"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t158",
@@ -6083,24 +5419,7 @@ export const c3Tools: Tool[] = [
       "Operates strictly on Windows 64-bit operating systems, with no native macOS workstation build.",
       "Requires specialized expertise to troubleshoot factory machine interface protocols."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/181294/Planbar/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.g2.com/products/planbar/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What precast elements can be designed using Planbar?",
@@ -6139,7 +5458,8 @@ export const c3Tools: Tool[] = [
       "vertex-bd"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t258",
@@ -6279,24 +5599,7 @@ export const c3Tools: Tool[] = [
       "Focuses purely on format conversion and geometric extraction rather than full BIM model editing.",
       "Cloud tier imposes file size limitations for free web conversions."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 18,
-        "url": "https://www.capterra.com/p/210492/RVT-Converter/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.g2.com/products/rvt-converter/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Do I need Autodesk Revit installed to use RVT Converter?",
@@ -6335,7 +5638,8 @@ export const c3Tools: Tool[] = [
       "navisworks"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t261",
@@ -6473,24 +5777,7 @@ export const c3Tools: Tool[] = [
       "Exporting to professional CAD formats (such as DWG) is restricted to premium subscription plans.",
       "Internet connectivity is recommended for loading the full cloud library of furniture."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 120,
-        "url": "https://www.capterra.com/p/192841/3D-House-Planner/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 85,
-        "url": "https://www.g2.com/products/3d-house-planner/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is 3D House Planner free to use?",
@@ -6529,7 +5816,8 @@ export const c3Tools: Tool[] = [
       "vectorworks"
     ],
     "category_id": "c3",
-    "affiliate_url": null
+    "affiliate_url": null,
+    "verified": false
   },
   {
     "id": "t_os_bonsai",
@@ -6572,24 +5860,7 @@ export const c3Tools: Tool[] = [
     "donate_url": "https://opencollective.com/opensourcebim",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "GitHub",
-        "score": 4.9,
-        "max": 5,
-        "count": 4600,
-        "url": "https://github.com/IfcOpenShell/IfcOpenShell",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "AlternativeTo",
-        "score": 4.7,
-        "max": 5,
-        "count": 42,
-        "url": "https://alternativeto.net/software/blenderbim/about/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online IFC Viewer & Validator",
@@ -6735,6 +6006,7 @@ export const c3Tools: Tool[] = [
       "PDF",
       "GLTF",
       "OBJ"
-    ]
+    ],
+    "verified": false
   }
 ];

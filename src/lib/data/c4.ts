@@ -163,32 +163,7 @@ export const c4Tools: Tool[] = [
       "Occasional cloud synchronization latency when multiple users add dense markups simultaneously in Studio Sessions.",
       "Feature disparity exists between the full Windows desktop application and the lighter Bluebeam Cloud web app."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.6,
-        "max": 5,
-        "count": 1280,
-        "url": "https://www.g2.com/products/bluebeam-revu/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.7,
-        "max": 5,
-        "count": 950,
-        "url": "https://www.capterra.com/p/85214/Bluebeam-Revu/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.8,
-        "max": 10,
-        "count": 310,
-        "url": "https://www.trustradius.com/products/bluebeam-revu/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Bluebeam Revu used for in construction?",
@@ -227,7 +202,8 @@ export const c4Tools: Tool[] = [
       "navisworks",
       "solibri",
       "autodesk-construction-cloud"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t35",
@@ -380,32 +356,7 @@ export const c4Tools: Tool[] = [
       "Manual coordination file syncing across subcontractors requires strict file naming discipline.",
       "Subscription pricing can be costly if only needed for periodic model review rather than full clash management."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 820,
-        "url": "https://www.g2.com/products/autodesk-navisworks/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 510,
-        "url": "https://www.capterra.com/p/142981/Navisworks/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "TrustRadius",
-        "score": 8.2,
-        "max": 10,
-        "count": 160,
-        "url": "https://www.trustradius.com/products/autodesk-navisworks/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is the difference between Navisworks Manage and Navisworks Simulate?",
@@ -444,7 +395,8 @@ export const c4Tools: Tool[] = [
       "solibri",
       "bimcollab",
       "trimble-connect"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t36",
@@ -597,24 +549,7 @@ export const c4Tools: Tool[] = [
       "Initial parsing of massive federated hospital or campus models can demand significant system memory.",
       "Strict data validation rules can produce extensive error reports if modeling standards were loosely applied."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 150,
-        "url": "https://www.g2.com/products/solibri/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 110,
-        "url": "https://www.capterra.com/p/162819/Solibri/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "How does Solibri differ from Navisworks?",
@@ -653,7 +588,8 @@ export const c4Tools: Tool[] = [
       "navisworks",
       "bimcollab",
       "trimble-connect"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t37",
@@ -790,24 +726,7 @@ export const c4Tools: Tool[] = [
       "Complex algorithmic filter parameters require theoretical knowledge of computational 3D geometry.",
       "Very large point clouds with tens of millions of vertices require significant workstation RAM."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/meshlab/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 30,
-        "url": "https://www.capterra.com/p/162894/MeshLab/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is MeshLab primarily used for?",
@@ -846,7 +765,8 @@ export const c4Tools: Tool[] = [
       "recap-pro",
       "blender",
       "geomagic-design-x"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t39",
@@ -987,24 +907,7 @@ export const c4Tools: Tool[] = [
       "Manual tie-point correction tools can feel cumbersome on challenging scans with repetitive geometry.",
       "Primarily focused on point cloud conditioning rather than direct parametric CAD surface creation."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 180,
-        "url": "https://www.g2.com/products/autodesk-recap-pro/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 95,
-        "url": "https://www.capterra.com/p/162854/Autodesk-ReCap-Pro/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is the difference between Autodesk ReCap and ReCap Pro?",
@@ -1043,7 +946,8 @@ export const c4Tools: Tool[] = [
       "meshlab",
       "geomagic-design-x",
       "navisworks"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t48",
@@ -1169,24 +1073,7 @@ export const c4Tools: Tool[] = [
       "Lacks advanced batch markup and BCF collaboration issue tracking capabilities.",
       "Requires downloading a multi-gigabyte installer package similar to full CAD software."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 25,
-        "url": "https://www.capterra.com/p/162874/Solid-Edge-Viewer/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 20,
-        "url": "https://www.g2.com/products/solid-edge-viewer/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is Siemens Solid Edge Viewer completely free?",
@@ -1225,7 +1112,8 @@ export const c4Tools: Tool[] = [
       "solid-edge",
       "glovius",
       "cad-exchanger"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t49",
@@ -1351,24 +1239,7 @@ export const c4Tools: Tool[] = [
       "Does not support 3D solid modeling editing or advanced BIM IFC workflows.",
       "Startup time can be noticeably slower than modern lightweight cloud or mobile DWG viewers."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 410,
-        "url": "https://www.g2.com/products/dwg-trueview/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 280,
-        "url": "https://www.capterra.com/p/162881/DWG-TrueView/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is Autodesk DWG TrueView used for?",
@@ -1407,7 +1278,8 @@ export const c4Tools: Tool[] = [
       "dwg-fastview",
       "cad-reader",
       "qcad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t53",
@@ -1553,24 +1425,7 @@ export const c4Tools: Tool[] = [
       "Drawing cloud sync requires creating an account and stable internet connectivity.",
       "Very heavy drawing files with external references (XREFs) require uploading all parent and child files."
     ],
-    "external_ratings": [
-      {
-        "source": "G2",
-        "score": 4.5,
-        "max": 5,
-        "count": 340,
-        "url": "https://www.g2.com/products/dwg-fastview/reviews",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "Capterra",
-        "score": 4.6,
-        "max": 5,
-        "count": 290,
-        "url": "https://www.capterra.com/p/175894/DWG-FastView/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Is DWG FastView free to use?",
@@ -1609,7 +1464,8 @@ export const c4Tools: Tool[] = [
       "dwg-trueview",
       "cad-reader",
       "gstarcad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t93",
@@ -1750,24 +1606,7 @@ export const c4Tools: Tool[] = [
       "3D solid viewing capabilities are basic compared to full BIM coordination viewers.",
       "Customer support is primarily managed via email and digital self-service channels."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.4,
-        "max": 5,
-        "count": 60,
-        "url": "https://www.capterra.com/p/192184/CAD-Reader/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.3,
-        "max": 5,
-        "count": 45,
-        "url": "https://www.g2.com/products/cad-reader/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What is CAD Reader used for?",
@@ -1806,7 +1645,8 @@ export const c4Tools: Tool[] = [
       "dwg-fastview",
       "dwg-trueview",
       "qcad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t250",
@@ -1941,24 +1781,7 @@ export const c4Tools: Tool[] = [
       "Does not support 3D solid modeling or complex multi-sheet BIM coordination.",
       "Very large multi-megabyte architectural plans can take several minutes to analyze."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.3,
-        "max": 5,
-        "count": 15,
-        "url": "https://www.capterra.com/p/210842/DXF-Medic/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.2,
-        "max": 5,
-        "count": 12,
-        "url": "https://www.g2.com/products/dxf-medic/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "Why do DXF files fail when sent to laser or CNC cutting machines?",
@@ -1997,7 +1820,8 @@ export const c4Tools: Tool[] = [
       "cad-exchanger",
       "dwg-trueview",
       "qcad"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t254",
@@ -2189,7 +2013,9 @@ export const c4Tools: Tool[] = [
       "3dstudio-web-tools",
       "cad-reader",
       "dwg-fastview"
-    ]
+    ],
+    "verified": false,
+    "external_ratings": []
   },
   {
     "id": "t255",
@@ -2327,24 +2153,7 @@ export const c4Tools: Tool[] = [
       "Advanced complex rendering materials and textures may not translate into neutral output formats.",
       "Complex nested assemblies with hundreds of sub-components can take time to parse client-side."
     ],
-    "external_ratings": [
-      {
-        "source": "Capterra",
-        "score": 4.5,
-        "max": 5,
-        "count": 35,
-        "url": "https://www.capterra.com/p/210992/3Dstudio-Web-Tools/",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "G2",
-        "score": 4.4,
-        "max": 5,
-        "count": 22,
-        "url": "https://www.g2.com/products/3dstudio-web-tools/reviews",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "faqs": [
       {
         "q": "What are 3Dstudio.co Web Tools?",
@@ -2381,7 +2190,8 @@ export const c4Tools: Tool[] = [
       "cadprops",
       "cad-reader",
       "dwg-fastview"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t_os_mayo",
@@ -2423,24 +2233,7 @@ export const c4Tools: Tool[] = [
     "trial_url": "https://github.com/fougue/mayo/releases",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "GitHub",
-        "score": 4.9,
-        "max": 5,
-        "count": 2100,
-        "url": "https://github.com/fougue/mayo",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "AlternativeTo",
-        "score": 4.7,
-        "max": 5,
-        "count": 19,
-        "url": "https://alternativeto.net/software/mayo/about/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online 3D CAD Viewer & Converter",
@@ -2584,7 +2377,8 @@ export const c4Tools: Tool[] = [
       "PLY",
       "VRML",
       "PNG"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t_os_f3d",
@@ -2626,24 +2420,7 @@ export const c4Tools: Tool[] = [
     "trial_url": "https://f3d.app/doc/user/INSTALLATION.html",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [
-      {
-        "source": "GitHub",
-        "score": 4.9,
-        "max": 5,
-        "count": 3500,
-        "url": "https://github.com/f3d-app/f3d",
-        "verified_date": "Nov 2026"
-      },
-      {
-        "source": "AlternativeTo",
-        "score": 4.8,
-        "max": 5,
-        "count": 24,
-        "url": "https://alternativeto.net/software/f3d/about/",
-        "verified_date": "Nov 2026"
-      }
-    ],
+    "external_ratings": [],
     "related_links": [
       {
         "label": "Online 3D CAD Viewer",
@@ -2777,7 +2554,8 @@ export const c4Tools: Tool[] = [
     "file_formats_out": [
       "PNG",
       "JPG"
-    ]
+    ],
+    "verified": false
   },
   {
     "id": "t263",
@@ -2993,7 +2771,9 @@ export const c4Tools: Tool[] = [
         "alt": "STEP File Viewer with the inch-block.stp sample loaded, showing a 3D box and Model details with source unit in and overall size 1 x 2 x 3 in",
         "caption": "Viewer with the inch-block.stp sample loaded: source unit in, overall size 1 × 2 × 3 in."
       }
-    ]
+    ],
+    "verified": false,
+    "external_ratings": []
   },
   {
     "id": "t264",
@@ -3319,6 +3099,8 @@ export const c4Tools: Tool[] = [
         "alt": "Pocket CAD measuring a 40.00 mm hole diameter on a machined bracket STEP model",
         "caption": "Tap a circular edge to read its hole diameter (Pro) or measure point-to-point distances (Free)."
       }
-    ]
+    ],
+    "verified": false,
+    "external_ratings": []
   }
 ];

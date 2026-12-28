@@ -147,6 +147,9 @@ export interface Tool {
   /** Marketing / product screenshots (used on the detail page gallery). */
   screenshots?: { url: string; alt: string; caption?: string }[];
 
+  /** True only after official URLs, platforms, status and third-party ratings are manually verified. */
+  verified?: boolean;
+
   /**
    * Third-party review aggregator ratings. `score` is on the source's
    * own scale (G2: 0-5, Gartner: 0-5, Capterra: 0-5). `count` is the
