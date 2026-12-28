@@ -216,7 +216,24 @@ export const c1Tools: Tool[] = [
     "system_reqs_url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-AutoCAD.html",
     "affiliate_url": null,
     "score": 4.8,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 2000,
+        "url": "https://www.g2.com/products/autocad/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 3400,
+        "url": "https://www.capterra.com/p/174021/AutoCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "AutoCAD Shortcuts Sheet",
@@ -406,7 +423,7 @@ export const c1Tools: Tool[] = [
       ],
       "docs_url": "https://aps.autodesk.com/developer/overview/autocad"
     },
-    "verified": false
+    "verified": true
   },
   {
     "id": "t2",
@@ -610,7 +627,24 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.zwsoft.com/product/zwcad/download",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.6,
+        "max": 5,
+        "count": 365,
+        "url": "https://www.g2.com/products/zwcad/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 18,
+        "url": "https://www.capterra.com/p/82082/ZWCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "ZWCAD Shortcuts Sheet",
@@ -751,7 +785,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t3",
@@ -940,12 +974,29 @@ export const c1Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.bricsys.com/bricscad",
-    "pricing_url": "https://www.bricsys.com/bricscad/pricing",
+    "official_url": "https://bricscad.octave.com/",
+    "pricing_url": "https://bricscad.octave.com/store/bricscad",
     "trial_url": "https://www.bricsys.com/bricscad/download",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 130,
+        "url": "https://www.g2.com/products/octave-bricscad/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 18,
+        "url": "https://www.capterra.com/p/159378/BricsCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "BricsCAD Shortcuts Sheet",
@@ -1078,7 +1129,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t4",
@@ -1246,12 +1297,21 @@ export const c1Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.bentley.com/software/microstation/",
-    "pricing_url": "https://virtuosity.bentley.com/product/microstation/",
+    "official_url": "https://www.bentley.com/en/products/microstation/",
+    "pricing_url": "https://www.bentley.com/en/products/microstation/",
     "trial_url": "https://www.bentley.com/software/microstation/free-trial/",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.3,
+        "max": 5,
+        "count": 176,
+        "url": "https://www.capterra.com/p/192416/MicroStation/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "MicroStation Shortcuts Sheet",
@@ -1386,7 +1446,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t5",
@@ -1575,7 +1635,24 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.draftsight.com/freetrial",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.3,
+        "max": 5,
+        "count": 308,
+        "url": "https://www.g2.com/products/draftsight/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 112,
+        "url": "https://www.capterra.com/p/172808/DraftSight/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "DraftSight Shortcuts Sheet",
@@ -1709,7 +1786,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t6",
@@ -1864,11 +1941,13 @@ export const c1Tools: Tool[] = [
     ],
     "country": "China",
     "category_id": "c1",
-    "pricing_type": "Perpetual",
+    "pricing_type": "Subscription / Perpetual",
     "starting_price": 599,
     "price_period": "one-time",
     "platforms": [
-      "Windows"
+      "Windows",
+      "macOS",
+      "Linux"
     ],
     "industries": [
       "Architecture",
@@ -1893,11 +1972,20 @@ export const c1Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.gstarcad.net/",
-    "pricing_url": "https://www.gstarcad.net/buy/",
+    "pricing_url": "https://www.gstarcad.net/Eshop",
     "trial_url": "https://www.gstarcad.net/download/",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.3,
+        "max": 5,
+        "count": 13,
+        "url": "https://www.capterra.com/p/111552/GstarCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "GstarCAD Shortcuts Chart",
@@ -1925,7 +2013,7 @@ export const c1Tools: Tool[] = [
       "Includes innovative drafting utilities like Magnifier (in-place zoom), Auto-XXref, and Barcode/QR Code drawing generation."
     ],
     "cons": [
-      "Native desktop application is currently developed for Microsoft Windows workstations only, with no native macOS or Linux desktop builds.",
+      "Specialized industry vertical modules (such as Mechanical and Architecture) remain focused primarily on Windows workstations, while macOS and Linux builds focus on core 2D/3D CAD workflows.",
       "Parametric 3D solid modeling is direct/ACIS based and does not support history-tree parametric feature assemblies found in dedicated MCAD packages.",
       "Cloud collaboration tools and web browser drafting ecosystem are less extensive than Autodesk's AutoCAD Web / Construction Cloud.",
       "Third-party plugin market is concentrated mainly in AEC and mechanical drafting, with fewer specialized niche civil or geotechnical extensions.",
@@ -1943,7 +2031,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "How much does GstarCAD cost in my country?",
-        "a": "Gstarsoft provides flexible perpetual licenses (buy once, keep forever with optional upgrades) and subscription options, offered in standalone and network floating seat editions. Because pricing varies by country and regional distributor, check the [Official GstarCAD Buy Page](https://www.gstarcad.net/buy/) for your localized quote."
+        "a": "Gstarsoft provides flexible perpetual licenses and subscription options in standalone and network floating editions. Because pricing varies by country, currency, and edition, check the [Official GstarCAD Eshop](https://www.gstarcad.net/Eshop) for localized official pricing."
       },
       {
         "q": "Does GstarCAD offer a free trial?",
@@ -1951,7 +2039,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "What operating systems does GstarCAD support?",
-        "a": "GstarCAD runs on 64-bit and 32-bit Microsoft Windows 11, Windows 10, Windows 8, and Windows 7 (requiring 4 GB RAM minimum, 8 GB+ recommended; OpenGL 3.3+ or DirectX 11 hardware graphics acceleration recommended). Review full specifications on the [GstarCAD Technical Requirements](https://www.gstarcad.net/)."
+        "a": "GstarCAD officially supports Microsoft Windows (Windows 7/8/10/11), native macOS (including Apple Silicon M-series and Intel), and mainstream Linux distributions (including Ubuntu, Debian, and Astra Linux). Review installers and platform specifications on the [Official GstarCAD Download Portal](https://www.gstarcad.net/download/) and [GstarCAD for Linux](https://www.gstarcad.net/cad_linux/)."
       },
       {
         "q": "Which file formats does GstarCAD support?",
@@ -2037,7 +2125,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t7",
@@ -2226,7 +2314,16 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.qcad.org/en/qcad-downloads-trial",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.1,
+        "max": 5,
+        "count": 7,
+        "url": "https://www.capterra.com/p/172927/QCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online DWG to DXF Batch Converter",
@@ -2351,7 +2448,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Email"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t8",
@@ -2535,11 +2632,20 @@ export const c1Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://nanocad.com/",
-    "pricing_url": "https://nanocad.com/pricing/",
+    "pricing_url": "https://nanocad.com/buy/",
     "trial_url": "https://nanocad.com/download/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.2,
+        "max": 5,
+        "count": 23,
+        "url": "https://www.g2.com/products/nanocad-free/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "nanoCAD Shortcuts Sheet",
@@ -2662,7 +2768,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t9",
@@ -2846,7 +2952,7 @@ export const c1Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.progesoft.com/",
-    "pricing_url": "https://www.progesoft.com/buy-now",
+    "pricing_url": "https://www.progesoft.com/shop",
     "trial_url": "https://www.progesoft.com/downloads/free-trial-download",
     "affiliate_url": null,
     "score": 4.4,
@@ -3148,7 +3254,24 @@ export const c1Tools: Tool[] = [
     "donate_url": "https://librecad.org/#donate",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.1,
+        "max": 5,
+        "count": 49,
+        "url": "https://www.capterra.com/p/170177/LibreCAD/",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "G2",
+        "score": 3.8,
+        "max": 5,
+        "count": 25,
+        "url": "https://www.g2.com/products/librecad/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online DWG to DXF Batch Converter",
@@ -3288,7 +3411,7 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t11",
@@ -3726,12 +3849,12 @@ export const c1Tools: Tool[] = [
       "Freelancers",
       "SMB"
     ],
-    "official_url": "https://www.coreldraw.com/en/product/corel-cad/",
-    "pricing_url": "https://www.coreldraw.com/en/product/corel-cad/",
+    "official_url": "https://www.graebert.com/corelcad/",
+    "pricing_url": "https://www.graebert.com/corelcad/",
     "affiliate_url": null,
     "score": 4.2,
     "discontinued": true,
-    "discontinued_note": "Corel officially retired CorelCAD in December 2023, ceasing commercial sales. Existing license holders retain access, while active users are advised to transition to ARES Commander or DraftSight.",
+    "discontinued_note": "Corel (Alludo) officially discontinued CorelCAD in 2023 (final release: CorelCAD 2023) and partnered with Graebert to migrate existing users to ARES Commander.",
     "external_ratings": [],
     "related_links": [
       {
@@ -4572,7 +4695,16 @@ export const c1Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/autocad-lt/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 288,
+        "url": "https://www.g2.com/products/autocad-lt/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "AutoCAD Shortcuts Sheet",
@@ -4699,7 +4831,7 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t16",
@@ -4837,7 +4969,6 @@ export const c1Tools: Tool[] = [
       "SMB"
     ],
     "official_url": "https://www.mcadonline.com/",
-    "pricing_url": "https://www.mcadonline.com/pricing",
     "trial_url": "https://www.mcadonline.com/trial",
     "affiliate_url": null,
     "score": 4.1,
@@ -4949,6 +5080,8 @@ export const c1Tools: Tool[] = [
       "Email",
       "Documentation"
     ],
-    "verified": false
+    "verified": false,
+    "discontinued": true,
+    "discontinued_note": "The legacy mcadonline.com domain no longer hosts this CAD product (redirects to Informa corporate site) and its pricing page returns 404."
   }
 ];

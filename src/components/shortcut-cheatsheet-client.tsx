@@ -61,7 +61,7 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
   ],
   solidworks: [
     {
-      label: 'SolidWorks vs Fusion 360',
+      label: 'SolidWorks vs Autodesk Fusion',
       href: '/compare/fusion-360-vs-solidworks',
       badge: 'Comparison',
       desc: 'Cloud collaboration vs heavy industrial assembly modeling showdown'

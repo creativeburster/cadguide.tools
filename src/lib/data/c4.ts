@@ -249,7 +249,7 @@ export const c4Tools: Tool[] = [
     ],
     "official_url": "https://www.autodesk.com/products/navisworks/overview",
     "trial_url": "https://www.autodesk.com/products/navisworks/free-trial",
-    "pricing_url": "https://www.autodesk.com/products/navisworks/pricing",
+    "pricing_url": "https://www.autodesk.com/products/navisworks/subscribe",
     "support_channels": [
       "Email",
       "Phone",
@@ -356,7 +356,24 @@ export const c4Tools: Tool[] = [
       "Manual coordination file syncing across subcontractors requires strict file naming discipline.",
       "Subscription pricing can be costly if only needed for periodic model review rather than full clash management."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 206,
+        "url": "https://www.g2.com/products/navisworks/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.7,
+        "max": 5,
+        "count": 30,
+        "url": "https://www.capterra.com/p/233414/Navisworks/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is the difference between Navisworks Manage and Navisworks Simulate?",
@@ -396,7 +413,7 @@ export const c4Tools: Tool[] = [
       "bimcollab",
       "trimble-connect"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t36",
@@ -798,9 +815,9 @@ export const c4Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.autodesk.com/products/recap-pro/overview",
+    "official_url": "https://www.autodesk.com/products/recap/overview",
     "trial_url": "https://www.autodesk.com/products/recap-pro/free-trial",
-    "pricing_url": "https://www.autodesk.com/products/recap-pro/pricing",
+    "pricing_url": "https://www.autodesk.com/products/recap/subscribe",
     "support_channels": [
       "Email",
       "Phone",
@@ -1239,7 +1256,16 @@ export const c4Tools: Tool[] = [
       "Does not support 3D solid modeling editing or advanced BIM IFC workflows.",
       "Startup time can be noticeably slower than modern lightweight cloud or mobile DWG viewers."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 75,
+        "url": "https://www.g2.com/products/autodesk-dwg-trueview/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is Autodesk DWG TrueView used for?",
@@ -1279,7 +1305,7 @@ export const c4Tools: Tool[] = [
       "cad-reader",
       "qcad"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t53",
@@ -1325,7 +1351,7 @@ export const c4Tools: Tool[] = [
     ],
     "official_url": "https://en.dwgfastview.com",
     "trial_url": "https://en.dwgfastview.com",
-    "pricing_url": "https://en.dwgfastview.com/pricing/",
+    "pricing_url": "https://en.dwgfastview.com/upgrade/",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -1425,7 +1451,16 @@ export const c4Tools: Tool[] = [
       "Drawing cloud sync requires creating an account and stable internet connectivity.",
       "Very heavy drawing files with external references (XREFs) require uploading all parent and child files."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.3,
+        "max": 5,
+        "count": 7,
+        "url": "https://www.capterra.com/p/186701/DWG-FastView-Plus/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "Is DWG FastView free to use?",
@@ -1465,7 +1500,7 @@ export const c4Tools: Tool[] = [
       "cad-reader",
       "gstarcad"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t93",
@@ -2014,7 +2049,7 @@ export const c4Tools: Tool[] = [
       "cad-reader",
       "dwg-fastview"
     ],
-    "verified": false,
+    "verified": true,
     "external_ratings": []
   },
   {
@@ -2772,7 +2807,7 @@ export const c4Tools: Tool[] = [
         "caption": "Viewer with the inch-block.stp sample loaded: source unit in, overall size 1 × 2 × 3 in."
       }
     ],
-    "verified": false,
+    "verified": true,
     "external_ratings": []
   },
   {
@@ -3100,7 +3135,7 @@ export const c4Tools: Tool[] = [
         "caption": "Tap a circular edge to read its hole diameter (Pro) or measure point-to-point distances (Free)."
       }
     ],
-    "verified": false,
+    "verified": true,
     "external_ratings": []
   }
 ];

@@ -84,15 +84,15 @@ const FAQ = [
   },
   {
     q: 'Should I start with 2D or 3D CAD?',
-    a: 'If you want to do mechanical design or product design, start with 3D parametric CAD (Onshape Free or Fusion 360 Personal). If you are interested in architecture, drafting, or floor plans, start with 2D CAD (LibreCAD or QCAD). Tinkercad is a good neutral starting point for absolute beginners who are not sure which direction to take.',
+    a: 'If you want to do mechanical design or product design, start with 3D parametric CAD (Onshape Free or Autodesk Fusion Personal). If you are interested in architecture, drafting, or floor plans, start with 2D CAD (LibreCAD or QCAD). Tinkercad is a good neutral starting point for absolute beginners who are not sure which direction to take.',
   },
   {
     q: 'How long does it take to learn CAD?',
-    a: 'Tinkercad: minutes. SketchUp: a few hours to feel comfortable. Onshape or Fusion 360: 1-2 weeks for basic modeling, 3-6 months for proficiency. FreeCAD: 2-4 weeks for basic use, longer for advanced assemblies. Professional-level SolidWorks or Creo: 6-12 months of regular use.',
+    a: 'Tinkercad: minutes. SketchUp: a few hours to feel comfortable. Onshape or Autodesk Fusion: 1-2 weeks for basic modeling, 3-6 months for proficiency. FreeCAD: 2-4 weeks for basic use, longer for advanced assemblies. Professional-level SolidWorks or Creo: 6-12 months of regular use.',
   },
   {
     q: 'What hardware do I need for beginner CAD?',
-    a: 'Tinkercad and SketchUp Free run on any laptop with a browser. Onshape Free runs in Chrome on most machines. FreeCAD and LibreCAD run on modest hardware (8GB RAM, integrated graphics). Fusion 360 benefits from a dedicated GPU. None of these tools require a workstation-grade computer.',
+    a: 'Tinkercad and SketchUp Free run on any laptop with a browser. Onshape Free runs in Chrome on most machines. FreeCAD and LibreCAD run on modest hardware (8GB RAM, integrated graphics). Autodesk Fusion benefits from a dedicated GPU. None of these tools require a workstation-grade computer.',
   },
 ];
 

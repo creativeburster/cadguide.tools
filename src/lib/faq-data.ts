@@ -415,8 +415,8 @@ export const accordionFaqs: AccordionFaq[] = [
   {
     category: 'standards',
     tools: ['solidworks'],
-    q: 'How to import and map SolidWorks geometries into Autodesk Fusion 360?',
-    a: 'Fusion 360 can read SolidWorks `.sldprt` and `.sldasm` files directly using cloud translation. To preserve parametric design history and geometric precision on complex models, export the SolidWorks file as a STEP AP242 file. This format preserves annotations and product manufacturing information (PMI) during import.'
+    q: 'How to import and map SolidWorks geometries into Autodesk Fusion?',
+    a: 'Autodesk Fusion can read SolidWorks `.sldprt` and `.sldasm` files directly using cloud translation. To preserve parametric design history and geometric precision on complex models, export the SolidWorks file as a STEP AP242 file. This format preserves annotations and product manufacturing information (PMI) during import.'
   },
   {
     category: 'standards',

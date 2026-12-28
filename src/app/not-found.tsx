@@ -17,15 +17,15 @@ const POPULAR_TOOLS = [
   { slug: 'autocad', name: 'AutoCAD' },
   { slug: 'solidworks', name: 'SolidWorks' },
   { slug: 'revit', name: 'Revit' },
-  { slug: 'fusion-360', name: 'Fusion 360' },
-  { slug: 'rhino', name: 'Rhino' },
+  { slug: 'fusion-360', name: 'Autodesk Fusion' },
+  { slug: 'rhino-3d', name: 'Rhino 3D' },
   { slug: 'blender', name: 'Blender' },
   { slug: 'catia', name: 'CATIA' },
   { slug: 'siemens-nx', name: 'Siemens NX' },
   { slug: 'sketchup', name: 'SketchUp' },
   { slug: 'civil-3d', name: 'Civil 3D' },
   { slug: 'archicad', name: 'ArchiCAD' },
-  { slug: 'inventor', name: 'Inventor' },
+  { slug: 'autodesk-inventor', name: 'Autodesk Inventor' },
 ];
 
 

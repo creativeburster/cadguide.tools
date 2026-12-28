@@ -235,7 +235,7 @@ function CompareContent({ initialEditorPicks = [], initialAllPairs = [] }: Compa
             <Sparkles className="w-3.5 h-3.5 text-blue-500" /> Instant Matchups:
           </span>
           {[
-            { label: 'Fusion 360 vs SolidWorks', href: '/compare/fusion-360-vs-solidworks' },
+            { label: 'Autodesk Fusion vs SolidWorks', href: '/compare/fusion-360-vs-solidworks' },
             { label: 'AutoCAD vs BricsCAD', href: '/compare/autocad-vs-bricscad' },
             { label: 'ArchiCAD vs Revit', href: '/compare/archicad-vs-revit' },
             { label: 'Inventor vs SolidWorks', href: '/compare/autodesk-inventor-vs-solidworks' },

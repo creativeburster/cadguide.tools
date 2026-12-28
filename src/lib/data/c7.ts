@@ -1913,7 +1913,16 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.7,
+        "max": 5,
+        "count": 36,
+        "url": "https://www.capterra.com/p/215341/UltiMaker-Cura-Enterprise/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "Additive Manufacturing & 3D Printing Service Bureaus",
       "Rapid Prototyping & Product Design",
@@ -1971,7 +1980,7 @@ export const c7Tools: Tool[] = [
       "simplify3d",
       "autodesk-netfabb"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t214",
@@ -2003,9 +2012,9 @@ export const c7Tools: Tool[] = [
       "Open-Source",
       "Free"
     ],
-    "official_url": "https://www.prusa3d.com/page/prusaslicer_424/",
-    "trial_url": "https://www.prusa3d.com/page/prusaslicer_424/",
-    "pricing_url": "https://www.prusa3d.com/page/prusaslicer_424/",
+    "official_url": "https://www.prusa3d.com/p/prusaslicer/",
+    "trial_url": "https://www.prusa3d.com/p/prusaslicer/",
+    "pricing_url": "https://www.prusa3d.com/p/prusaslicer/",
     "support_channels": [
       "Community",
       "Documentation",
@@ -2136,7 +2145,7 @@ export const c7Tools: Tool[] = [
       "simplify3d",
       "autodesk-netfabb"
     ],
-    "verified": false,
+    "verified": true,
     "external_ratings": []
   },
   {
@@ -3133,7 +3142,24 @@ export const c7Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 294,
+        "url": "https://www.g2.com/products/v-ray/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 67,
+        "url": "https://www.capterra.com/p/228828/V-Ray-Collection/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "High-End Architectural Visualization (ArchViz)",
       "Hollywood Feature Film Visual Effects",
@@ -3191,7 +3217,7 @@ export const c7Tools: Tool[] = [
       "keyshot",
       "d5-render"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t227",

@@ -79,7 +79,7 @@ export default function Page() {
                 {[
                   { name: 'AutoCAD vs ZWCAD', slug: 'autocad-vs-zwcad' },
                   { name: 'AutoCAD vs GstarCAD', slug: 'autocad-vs-gstarcad' },
-                  { name: 'SolidWorks vs Fusion 360', slug: 'fusion-360-vs-solidworks' },
+                  { name: 'SolidWorks vs Autodesk Fusion', slug: 'fusion-360-vs-solidworks' },
                   { name: 'Revit vs ArchiCAD', slug: 'archicad-vs-revit' },
                   { name: 'SketchUp vs Rhino', slug: 'rhino-3d-vs-sketchup' }
                 ].map((item) => (

@@ -153,11 +153,28 @@ export const c3Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/revit/overview",
-    "pricing_url": "https://www.autodesk.com/products/revit/pricing",
+    "pricing_url": "https://www.autodesk.com/products/revit/subscribe",
     "trial_url": "https://www.autodesk.com/products/revit/free-trial",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.6,
+        "max": 5,
+        "count": 1258,
+        "url": "https://www.g2.com/products/revit/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 484,
+        "url": "https://www.capterra.com/p/183122/Revit/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Revit Shortcuts Sheet",
@@ -298,7 +315,7 @@ export const c3Tools: Tool[] = [
       "Knowledge Base",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t47",
@@ -454,7 +471,24 @@ export const c3Tools: Tool[] = [
     "trial_url": "https://graphisoft.com/try-archicad/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.6,
+        "max": 5,
+        "count": 306,
+        "url": "https://www.g2.com/products/archicad/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 280,
+        "url": "https://www.capterra.com/p/2018/ArchiCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "ArchiCAD Shortcuts Sheet",
@@ -590,7 +624,7 @@ export const c3Tools: Tool[] = [
       "Knowledge Base",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t48",
@@ -740,11 +774,28 @@ export const c3Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.tekla.com/products/tekla-structures",
-    "pricing_url": "https://www.tekla.com/pricing",
+    "pricing_url": "https://www.tekla.com/products/tekla-structures/subscription",
     "trial_url": "https://www.tekla.com/products/tekla-structures/trial",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 64,
+        "url": "https://www.g2.com/products/tekla-structures/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 37,
+        "url": "https://www.capterra.com/p/92964/Tekla-Structures/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "AWS Welding Symbol Reference",
@@ -875,7 +926,7 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t49",
@@ -1016,11 +1067,28 @@ export const c3Tools: Tool[] = [
       "Boutique Studios"
     ],
     "official_url": "https://www.vectorworks.net/en-US/architect",
-    "pricing_url": "https://www.vectorworks.net/en-US/pricing",
+    "pricing_url": "https://www.vectorworks.net/en-US/architect/buy",
     "trial_url": "https://www.vectorworks.net/en-US/trial/form",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 377,
+        "url": "https://www.g2.com/products/vectorworks-architect/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 50,
+        "url": "https://www.capterra.com/p/29995/Vectorworks-Architect/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "ArchiCAD Shortcuts Sheet",
@@ -1150,7 +1218,7 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t50",
@@ -1291,7 +1359,7 @@ export const c3Tools: Tool[] = [
       "Residential Builders"
     ],
     "official_url": "https://www.chiefarchitect.com/",
-    "pricing_url": "https://www.chiefarchitect.com/products/pricing.html",
+    "pricing_url": "https://www.chiefarchitect.com/software-subscription/",
     "trial_url": "https://www.chiefarchitect.com/products/trial.html",
     "affiliate_url": null,
     "score": 4.5,
@@ -1563,11 +1631,20 @@ export const c3Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/civil-3d/overview",
-    "pricing_url": "https://www.autodesk.com/products/civil-3d/pricing",
+    "pricing_url": "https://www.autodesk.com/products/civil-3d/subscribe",
     "trial_url": "https://www.autodesk.com/products/civil-3d/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 40,
+        "url": "https://www.capterra.com/p/199886/Civil-3D/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "ADA Ramp Slope Calculator",
@@ -1699,7 +1776,7 @@ export const c3Tools: Tool[] = [
       "Knowledge Base",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t52",
@@ -1840,7 +1917,7 @@ export const c3Tools: Tool[] = [
       "Landscape Firms"
     ],
     "official_url": "https://www.vectorworks.net/en-US/landmark",
-    "pricing_url": "https://www.vectorworks.net/en-US/pricing",
+    "pricing_url": "https://www.vectorworks.net/en-US/landmark/buy",
     "trial_url": "https://www.vectorworks.net/en-US/trial/form",
     "affiliate_url": null,
     "score": 4.5,
@@ -3566,7 +3643,7 @@ export const c3Tools: Tool[] = [
       "Process Engineering"
     ],
     "official_url": "https://www.autodesk.com/products/autocad/included-toolsets/autocad-plant-3d",
-    "pricing_url": "https://www.autodesk.com/products/autocad/pricing",
+    "pricing_url": "https://www.autodesk.com/products/autocad/subscribe",
     "trial_url": "https://www.autodesk.com/products/autocad/free-trial",
     "affiliate_url": null,
     "score": 4.4,

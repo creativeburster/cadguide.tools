@@ -160,7 +160,24 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://my.solidworks.com/try-solidworks",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 800,
+        "url": "https://www.g2.com/products/solidworks/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 760,
+        "url": "https://www.capterra.com/p/93121/SolidWorks-Premium/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "SolidWorks Shortcuts Sheet",
@@ -310,7 +327,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t18",
@@ -469,12 +486,29 @@ export const c2Tools: Tool[] = [
       "SMB",
       "Mid-Market"
     ],
-    "official_url": "https://www.sketchup.com/",
-    "pricing_url": "https://www.sketchup.com/plans-and-pricing",
+    "official_url": "https://sketchup.trimble.com/en",
+    "pricing_url": "https://sketchup.trimble.com/en/plans-and-pricing",
     "trial_url": "https://www.sketchup.com/try-sketchup",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 1328,
+        "url": "https://www.g2.com/products/sketchup/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 1046,
+        "url": "https://www.capterra.com/p/211798/SketchUp/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "SketchUp Shortcuts Sheet",
@@ -611,7 +645,7 @@ export const c2Tools: Tool[] = [
       "Email",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t19",
@@ -798,10 +832,27 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.autodesk.com/products/fusion-360/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 500,
+        "url": "https://www.g2.com/products/autodesk-fusion/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 325,
+        "url": "https://www.capterra.com/p/178416/Fusion-360/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
-        "label": "Fusion 360 Shortcuts Sheet",
+        "label": "Autodesk Fusion Shortcuts Sheet",
         "href": "/toolbox/fusion360-shortcuts-sheet"
       },
       {
@@ -935,7 +986,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t20",
@@ -1092,11 +1143,20 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.rhino3d.com/",
-    "pricing_url": "https://www.rhino3d.com/buy/",
+    "pricing_url": "https://www.rhino3d.com/sales/",
     "trial_url": "https://www.rhino3d.com/download/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 192,
+        "url": "https://www.g2.com/products/rhinoceros/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Rhino 3D Shortcuts Sheet",
@@ -1239,7 +1299,7 @@ export const c2Tools: Tool[] = [
       "Phone",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t21",
@@ -1394,12 +1454,21 @@ export const c2Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.3ds.com/products-services/catia/",
+    "official_url": "https://www.3ds.com/products/catia",
     "pricing_url": "https://www.3ds.com/how-to-buy/",
     "trial_url": "https://www.3ds.com/products/catia/cloud",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 200,
+        "url": "https://www.capterra.com/p/100453/CATIA/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "CATIA Shortcuts Sheet",
@@ -1525,7 +1594,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t22",
@@ -1660,7 +1729,24 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.freecad.org/downloads.php",
     "affiliate_url": null,
     "score": 4.2,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.3,
+        "max": 5,
+        "count": 140,
+        "url": "https://www.capterra.com/p/167527/FreeCAD/",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "G2",
+        "score": 4.1,
+        "max": 5,
+        "count": 61,
+        "url": "https://www.g2.com/products/freecad/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "FreeCAD Shortcuts Sheet",
@@ -1789,7 +1875,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t23",
@@ -1951,7 +2037,24 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.onshape.com/en/try-onshape-free",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.7,
+        "max": 5,
+        "count": 724,
+        "url": "https://www.g2.com/products/onshape/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 357,
+        "url": "https://www.capterra.com/p/164681/Onshape/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Onshape Shortcuts Sheet",
@@ -2081,7 +2184,7 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t24",
@@ -2237,7 +2340,16 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://solidedge.siemens.com/en/free-software/free-trial/",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.2,
+        "max": 5,
+        "count": 733,
+        "url": "https://www.g2.com/products/designcenter-solid-edge/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Solid Edge Shortcuts Sheet",
@@ -2371,7 +2483,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Community"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t25",
@@ -2523,11 +2635,28 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/inventor/overview",
-    "pricing_url": "https://www.autodesk.com/products/inventor/pricing",
+    "pricing_url": "https://www.autodesk.com/products/inventor/subscribe",
     "trial_url": "https://www.autodesk.com/products/inventor/free-trial",
     "affiliate_url": null,
     "score": 4.5,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 440,
+        "url": "https://www.g2.com/products/inventor/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.5,
+        "max": 5,
+        "count": 279,
+        "url": "https://www.capterra.com/p/174020/Inventor/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Inventor Shortcuts Sheet",
@@ -2664,7 +2793,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Community"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t26",
@@ -2816,11 +2945,28 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.ptc.com/en/products/creo",
-    "pricing_url": "https://www.ptc.com/en/products/creo/pricing",
+    "pricing_url": "https://www.ptc.com/en/products/creo/packages",
     "trial_url": "https://www.ptc.com/en/products/creo/trial",
     "affiliate_url": null,
     "score": 4.4,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.2,
+        "max": 5,
+        "count": 205,
+        "url": "https://www.g2.com/products/creo/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 150,
+        "url": "https://www.capterra.com/p/164678/Creo/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Creo Shortcuts Sheet",
@@ -2960,7 +3106,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t27",
@@ -3095,7 +3241,16 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://openscad.org/downloads.html",
     "affiliate_url": null,
     "score": 4.3,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4,
+        "max": 5,
+        "count": 3,
+        "url": "https://www.capterra.com/p/1016103/OpenSCAD/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -3212,7 +3367,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t28",
@@ -3369,7 +3524,24 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.shapr3d.com/download",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.8,
+        "max": 5,
+        "count": 173,
+        "url": "https://www.g2.com/products/shapr3d/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 22,
+        "url": "https://www.capterra.com/p/184498/Shapr3D/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -3500,7 +3672,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t29",
@@ -3744,7 +3916,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t30",
@@ -4191,7 +4363,7 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/maya/overview",
-    "pricing_url": "https://www.autodesk.com/products/maya/pricing",
+    "pricing_url": "https://www.autodesk.com/products/maya/subscribe",
     "trial_url": "https://www.autodesk.com/products/maya/free-trial",
     "affiliate_url": null,
     "score": 4.4,
@@ -4457,7 +4629,24 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.blender.org/download/",
     "affiliate_url": null,
     "score": 4.7,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.7,
+        "max": 5,
+        "count": 957,
+        "url": "https://www.capterra.com/p/167519/Blender/",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "G2",
+        "score": 4.6,
+        "max": 5,
+        "count": 319,
+        "url": "https://www.g2.com/products/blender/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online STEP to OBJ & glTF",
@@ -4594,7 +4783,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t33",
@@ -4737,8 +4926,8 @@ export const c2Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.oqton.com/geomagic-design-x/",
-    "pricing_url": "https://www.oqton.com/contact-us/",
+    "official_url": "https://hexagon.com/products/geomagic-design-x",
+    "pricing_url": "https://hexagon.com/products/geomagic-design-x",
     "trial_url": "https://www.oqton.com/geomagic-design-x/free-trial/",
     "affiliate_url": null,
     "score": 4.5,
@@ -5021,7 +5210,7 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/alias-products/overview",
-    "pricing_url": "https://www.autodesk.com/products/alias-products/pricing",
+    "pricing_url": "https://www.autodesk.com/products/alias-products/subscribe",
     "trial_url": "https://www.autodesk.com/products/alias-products/free-trial",
     "affiliate_url": null,
     "score": 4.3,
@@ -6114,7 +6303,16 @@ export const c2Tools: Tool[] = [
     "trial_url": "https://www.tinkercad.com/",
     "affiliate_url": null,
     "score": 4.6,
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 53,
+        "url": "https://www.capterra.com/p/207354/Tinkercad/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "related_links": [
       {
         "label": "Online STEP to STL Slicer",
@@ -6228,7 +6426,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Knowledge Base"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t39",
@@ -6371,7 +6569,7 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.glovius.com/",
-    "pricing_url": "https://www.glovius.com/pricing/",
+    "pricing_url": "https://www.glovius.com/store/",
     "trial_url": "https://www.glovius.com/download/",
     "affiliate_url": null,
     "score": 4.4,
@@ -6960,7 +7158,7 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://kompas.ru/",
-    "pricing_url": "https://kompas.ru/price/",
+    "pricing_url": "https://kompas.ru/en/",
     "trial_url": "https://kompas.ru/kompas-3d/download/",
     "affiliate_url": null,
     "score": 4.4,
@@ -7752,7 +7950,7 @@ export const c2Tools: Tool[] = [
     ],
     "country": "Germany",
     "category_id": "c2",
-    "pricing_type": "Perpetual",
+    "pricing_type": "Freemium",
     "starting_price": 590,
     "price_period": "one-time",
     "platforms": [
@@ -7779,9 +7977,9 @@ export const c2Tools: Tool[] = [
       "SMB",
       "Job Shops"
     ],
-    "official_url": "https://cadguide.tools/tools/mechcad",
-    "pricing_url": "https://cadguide.tools/tools/mechcad",
-    "trial_url": "https://cadguide.tools/tools/mechcad",
+    "official_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
+    "pricing_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
+    "trial_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
     "affiliate_url": null,
     "score": 4.3,
     "external_ratings": [],
@@ -7892,8 +8090,8 @@ export const c2Tools: Tool[] = [
     "name": "FabRapid 3D",
     "slug": "fabrapid-3d",
     "logo_url": "/logos/fabrapid-3d.svg",
-    "short_desc": "Agile rapid prototyping and direct 3D modeling tool optimized for quick manufacturing turnaround, CNC fixture setups, and 3D printing.",
-    "description": "FabRapid 3D is a lightweight, agile 3D CAD modeling software tool designed specifically for job-shop machinists, prototype fabricators, and 3D printing makers. Focused on speed and simplicity, FabRapid 3D allows users to import standard STEP and STL files, modify mounting holes, generate custom manufacturing fixtures and soft jaws, and slice parts directly for additive or subtractive fabrication without cumbersome engineering constraints.",
+    "short_desc": "Free browser-based 3D model converter and viewer by FabRapid for quick mesh and CAD file translation online.",
+    "description": "FabRapid 3D (hosted at 3d-tools.fabrapid.com by FabRapid) is a free browser-based 3D model conversion and inspection utility designed for rapid prototyping and manufacturing preparation. It runs directly in a web browser with no desktop installation required.",
     "pricing_tiers": [
       {
         "name": "FabRapid 3D Free Community",
@@ -7967,7 +8165,7 @@ export const c2Tools: Tool[] = [
     "starting_price": 0,
     "price_period": "one-time",
     "platforms": [
-      "Windows"
+      "Web"
     ],
     "industries": [
       "Rapid Prototyping",
@@ -7990,9 +8188,9 @@ export const c2Tools: Tool[] = [
       "Maker",
       "Job Shops"
     ],
-    "official_url": "https://cadguide.tools/tools/fabrapid-3d",
-    "pricing_url": "https://cadguide.tools/tools/fabrapid-3d",
-    "trial_url": "https://cadguide.tools/tools/fabrapid-3d",
+    "official_url": "https://3d-tools.fabrapid.com/",
+    "pricing_url": "https://3d-tools.fabrapid.com/",
+    "trial_url": "https://3d-tools.fabrapid.com/",
     "affiliate_url": null,
     "score": 4.3,
     "external_ratings": [],

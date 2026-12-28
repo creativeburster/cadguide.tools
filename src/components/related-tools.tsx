@@ -117,7 +117,7 @@ const TOOL_POOL: WorkflowToolItem[] = [
     domain: 'mcad',
   },
   {
-    name: 'SolidWorks vs Fusion 360',
+    name: 'SolidWorks vs Autodesk Fusion',
     desc: 'Deep side-by-side comparison of parametric modeling, cloud PDM, CAM, and pricing in 2027.',
     link: '/compare/fusion-360-vs-solidworks',
     icon: Scale,

@@ -126,7 +126,24 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 1000,
+        "url": "https://www.g2.com/products/altium-develop/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 182,
+        "url": "https://www.capterra.com/p/175058/Altium-Designer/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "Consumer Electronics",
       "Automotive Systems & Electric Vehicles",
@@ -184,7 +201,7 @@ export const c6Tools: Tool[] = [
       "orcad",
       "pads-professional"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t42",
@@ -192,31 +209,19 @@ export const c6Tools: Tool[] = [
     "slug": "eagle",
     "logo_url": "/logos/eagle.png",
     "discontinued": true,
-    "discontinued_note": "Autodesk officially retired standalone EAGLE on June 7, 2026. New subscriptions and support have ended; PCB schematic and layout workflows continue inside Autodesk Fusion Electronics.",
-    "short_desc": "Autodesk’s accessible PCB design and schematic software integrated directly within the Autodesk Fusion manufacturing ecosystem.",
-    "description": "Autodesk EAGLE (Easily Applicable Graphical Layout Editor, now fully embedded into Autodesk Fusion Electronics) is an established Electronic Design Automation (EDA) software suite. Built for electrical engineers, IoT inventors, and hardware makers, EAGLE combines intuitive schematic diagramming, multi-layer PCB layout routing, extensive modular component libraries, and custom User Language Programs (ULP) scripting. Integrated natively inside the Autodesk Fusion CAD/CAM environment, EAGLE enables mechanical and electrical engineers to coordinate PCB enclosures and board layouts with zero file conversions.",
+    "discontinued_note": "Autodesk officially retired standalone EAGLE on June 7, 2026. Standalone sales, activations, and official support have ended; schematic and PCB workflows continue inside Autodesk Fusion Electronics (Windows and macOS).",
+    "short_desc": "Discontinued standalone PCB design and schematic software by Autodesk (retired June 7, 2026); workflows now continue inside Autodesk Fusion Electronics.",
+    "description": "Autodesk EAGLE (Easily Applicable Graphical Layout Editor) was a widely used PCB schematic capture and board layout application originally created by CadSoft and acquired by Autodesk in 2016. Autodesk officially retired standalone EAGLE on June 7, 2026, ending standalone sales and support. Existing .sch, .brd, and library assets migrate directly into the Electronics workspace inside Autodesk Fusion (Windows and macOS) or open-source alternatives such as KiCad.",
     "pricing_tiers": [
       {
-        "name": "Autodesk Fusion Electronics Standard",
-        "price": "Official Store",
-        "period": "annual term subscription",
+        "name": "Standalone EAGLE (Discontinued June 7, 2026)",
+        "price": "Discontinued",
+        "period": "migrated to Autodesk Fusion",
         "features": [
-          "Integrated Schematic Capture & PCB Routing",
-          "Bi-Directional Synchronized 3D PCB Modeling in Autodesk Fusion",
-          "Full Electronic Component & Footprint Library Access",
-          "User Language Programs (ULP) Custom Script Automation"
-        ],
-        "is_popular": true
-      },
-      {
-        "name": "Fusion with EAGLE Ultimate",
-        "price": "Contact Sales",
-        "period": "enterprise network licensing",
-        "features": [
-          "Unlimited Signal Layers & Unlimited Board Dimensions",
-          "Advanced High-Speed Differential Pair Autorouting",
-          "Multi-User Cloud Data Management via Autodesk Cloud",
-          "Direct Manufacturing BOM & Pick-and-Place Generation"
+          "Standalone Autodesk EAGLE sales, renewals, and technical support ended on June 7, 2026",
+          "Successor workflow: Electronics workspace included in Autodesk Fusion (Windows and macOS only)",
+          "Native import of legacy EAGLE .sch schematics, .brd layouts, component libraries, and ULPs",
+          "Non-Autodesk migration paths: KiCad (open source) and EasyEDA include built-in EAGLE importers"
         ],
         "is_popular": false
       }
@@ -306,10 +311,18 @@ export const c6Tools: Tool[] = [
     "affiliate_url": null,
     "platforms": [
       "Windows",
-      "macOS",
-      "Linux"
+      "macOS"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4,
+        "max": 5,
+        "count": 59,
+        "url": "https://www.g2.com/products/autodesk-eagle/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "Makers & Hardware Startups",
       "Consumer IoT Products",
@@ -338,20 +351,20 @@ export const c6Tools: Tool[] = [
     ],
     "faqs": [
       {
-        "q": "Is Autodesk EAGLE still available as a standalone software?",
-        "a": "Autodesk has integrated EAGLE's capabilities directly into Autodesk Fusion Electronics as a unified electrical and mechanical design platform."
+        "q": "Is Autodesk EAGLE still available as standalone software?",
+        "a": "No. Autodesk officially retired standalone EAGLE on June 7, 2026, ceasing standalone sales and support. PCB schematic and layout workflows continue inside Autodesk Fusion Electronics. See the [Autodesk EAGLE FAQ](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html)."
       },
       {
-        "q": "How does EAGLE transfer boards into 3D CAD?",
-        "a": "In Autodesk Fusion Electronics, clicking 3D PCB converts copper traces, vias, and package models into a native parametric 3D CAD assembly that can be checked against mechanical enclosures."
+        "q": "Can I still open legacy EAGLE .sch and .brd files?",
+        "a": "Yes. Legacy EAGLE schematics (.sch), board layouts (.brd), libraries, and ULPs can be imported directly into Autodesk Fusion Electronics, as well as open-source alternatives like KiCad."
       },
       {
-        "q": "What export formats are available for PCB manufacturing in EAGLE?",
-        "a": "EAGLE exports industry-standard RS-274X Gerber files, Excellon drill files, DXF drawings, BOM spreadsheets, and 3D STEP models."
+        "q": "Which operating systems support the successor Autodesk Fusion Electronics?",
+        "a": "Autodesk Fusion (including the Electronics workspace) supports 64-bit Windows and macOS. Native Linux desktop builds are not offered by Autodesk Fusion; Linux PCB designers typically migrate to KiCad."
       },
       {
-        "q": "Which operating systems support Autodesk EAGLE?",
-        "a": "Autodesk EAGLE / Autodesk Fusion Electronics runs across 64-bit Windows, macOS, and Linux."
+        "q": "What export formats are supported for PCB manufacturing?",
+        "a": "EAGLE and Autodesk Fusion Electronics export standard RS-274X Gerber files, Excellon drill files, DXF drawings, BOM spreadsheets, and 3D STEP board assemblies."
       }
     ],
     "related_links": [
@@ -366,7 +379,7 @@ export const c6Tools: Tool[] = [
       "altium-designer",
       "diptrace"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t63",
@@ -486,7 +499,16 @@ export const c6Tools: Tool[] = [
     "platforms": [
       "Windows"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "Capterra",
+        "score": 3.9,
+        "max": 5,
+        "count": 16,
+        "url": "https://www.capterra.com/p/152595/Electric-P8/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "Industrial Automation & Machine Building",
       "Automotive Plant Engineering",
@@ -543,14 +565,14 @@ export const c6Tools: Tool[] = [
       "solidworks-electrical",
       "see-electrical"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t103",
-    "name": "EPLAN",
+    "name": "EPLAN Platform",
     "slug": "eplan",
     "logo_url": "/logos/eplan.png",
-    "short_desc": "EPLAN’s integrated multi-disciplinary engineering platform spanning electrical, 3D control cabinet design, fluid power, and cloud workflows.",
+    "short_desc": "Underlying multi-disciplinary engineering framework connecting EPLAN Electric P8, Pro Panel, Fluid, and Preplanning on a shared parts database.",
     "description": "The EPLAN Platform is a comprehensive, multi-disciplinary engineering software ecosystem that unites electrical schematics (Electric P8), 3D control cabinet panel layout (Pro Panel), fluid power systems (Fluid), and process instrumentation (Preplanning). By operating on a unified relational engineering database, the EPLAN Platform ensures complete digital continuity across all engineering disciplines. From initial plant concept through virtual 3D enclosure wire routing to automated CNC wire fabrication and cloud-based site commissioning (eVIEW), the EPLAN Platform powers the digital twin of industrial automation.",
     "pricing_tiers": [
       {
@@ -586,9 +608,9 @@ export const c6Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.eplan.com/",
-    "trial_url": "https://www.eplan.com/",
-    "pricing_url": "https://www.eplan.com/",
+    "official_url": "https://www.eplan.com/gb-en/products/eplan-platform/",
+    "trial_url": "https://www.eplan.com/gb-en/products/eplan-platform/",
+    "pricing_url": "https://www.eplan.com/gb-en/products/eplan-platform/",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -1082,7 +1104,7 @@ export const c6Tools: Tool[] = [
       "pads-professional",
       "kicad"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t162",
@@ -1555,7 +1577,24 @@ export const c6Tools: Tool[] = [
       "macOS",
       "Linux"
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 69,
+        "url": "https://www.g2.com/products/kicad-eda/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.4,
+        "max": 5,
+        "count": 17,
+        "url": "https://www.capterra.com/p/1045560/KiCad-EDA/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "industries": [
       "Open-Source Hardware & Research Labs",
       "Consumer Hardware Startups",
@@ -1613,7 +1652,7 @@ export const c6Tools: Tool[] = [
       "easyeda",
       "diptrace"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t199",
@@ -2673,7 +2712,7 @@ export const c6Tools: Tool[] = [
       "autodesk-fusion-360",
       "kicad"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t205",

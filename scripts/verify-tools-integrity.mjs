@@ -126,11 +126,21 @@ for (const { tool, file, line } of records) {
   // Official URL validation
   if (!isValidHttpUrl(tool.official_url)) {
     errors.push(`[INVALID_OFFICIAL_URL] ${loc}: official_url="${tool.official_url || ''}"`);
-  } else if (!tool.discontinued) {
+  } else {
     const norm = normalizeUrl(tool.official_url);
-    const list = officialUrlMap.get(norm) || [];
-    list.push(loc);
-    officialUrlMap.set(norm, list);
+    if (norm.startsWith('cadguide.tools')) {
+      errors.push(`[SELF_REFERENCING_URL] ${loc}: official_url points to cadguide.tools ("${tool.official_url}")`);
+    }
+    if (!tool.discontinued) {
+      const list = officialUrlMap.get(norm) || [];
+      list.push(loc);
+      officialUrlMap.set(norm, list);
+    }
+  }
+
+  // Discontinued tools must carry an explanation note
+  if (tool.discontinued && (!tool.discontinued_note || !String(tool.discontinued_note).trim())) {
+    errors.push(`[MISSING_DISCONTINUED_NOTE] ${loc}: discontinued=true requires discontinued_note`);
   }
 
   // Pricing URL validation
@@ -138,6 +148,8 @@ for (const { tool, file, line } of records) {
   if (tool.pricing_url !== undefined && tool.pricing_url !== '') {
     if (!isValidHttpUrl(tool.pricing_url)) {
       errors.push(`[INVALID_PRICING_URL] ${loc}: pricing_url="${tool.pricing_url}"`);
+    } else if (normalizeUrl(tool.pricing_url).startsWith('cadguide.tools')) {
+      errors.push(`[SELF_REFERENCING_URL] ${loc}: pricing_url points to cadguide.tools ("${tool.pricing_url}")`);
     }
   } else if (!isFree && !tool.discontinued) {
     errors.push(`[MISSING_PRICING_URL] ${loc}: commercial tool (${tool.pricing_type}) lacks pricing_url`);
@@ -205,6 +217,7 @@ for (const { tool, file, line } of records) {
       [`faqs[${idx}].q`, f.q],
       [`faqs[${idx}].a`, f.a],
     ]),
+    ...(tool.related_links || []).map((rl, idx) => [`related_links[${idx}].label`, rl.label]),
   ];
 
   for (const [field, value] of textFields) {

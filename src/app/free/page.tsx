@@ -33,8 +33,8 @@ const FAQ = [
     a: 'Free tier with no expiry, no watermark on commercial output, and no compulsory upgrade after a trial period. We include Free, Freemium (gated paid tier), and Open Source.',
   },
   {
-    q: "Is Fusion 360 free?",
-    a: 'Fusion 360 has a free Personal Use tier for non-commercial / hobbyist work. For commercial use you need the paid Standard or Premium tier.',
+    q: "Is Autodesk Fusion free?",
+    a: 'Autodesk Fusion (formerly Fusion 360) has a free Personal Use tier for non-commercial / hobbyist work. Commercial use requires a paid Autodesk Fusion subscription.',
   },
   {
     q: 'Best free CAD for beginners?',
@@ -131,7 +131,7 @@ function FreeCadSafetyWidget() {
               <h4 className="font-extrabold text-white">Freemium Limits</h4>
             </div>
             <p className="text-slate-300 text-xs leading-relaxed">
-              <strong>Fusion 360 Personal</strong> and <strong>Onshape Free</strong> restrict active documents, disable multi-sheet drawing exports, and legally forbid any direct or indirect commercial use.
+              <strong>Autodesk Fusion Personal</strong> and <strong>Onshape Free</strong> restrict active documents, disable multi-sheet drawing exports, and legally forbid any direct or indirect commercial use.
             </p>
           </div>
 
@@ -180,7 +180,7 @@ function FreeTierMatrix() {
       privacy: 'Public-by-default (Public web)',
     },
     {
-      name: 'Fusion 360 Personal',
+      name: 'Autodesk Fusion Personal',
       category: 'Solid Modeling',
       suitability: 'Makers & CNC Users',
       limitations: '10 active files, standard formats only',
@@ -267,7 +267,7 @@ export default function FreeCadPage() {
               {TITLE}
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
-              Free CAD does not have to mean crippled demo-ware or forced watermarks. Today, robust open-source engines are production-ready (FreeCAD, KiCad, LibreCAD) and industry giants offer structured student and hobbyist licenses (Tinkercad, SketchUp Free, Fusion 360 Personal, Onshape Free). Below are the top {list.length} fully functional CAD tools you can access today for zero cost, audited by our team of draftspeople and mechanical engineers.
+              Free CAD does not have to mean crippled demo-ware or forced watermarks. Today, robust open-source engines are production-ready (FreeCAD, KiCad, LibreCAD) and industry giants offer structured student and hobbyist licenses (Tinkercad, SketchUp Free, Autodesk Fusion Personal, Onshape Free). Below are the top {list.length} fully functional CAD tools you can access today for zero cost, audited by our team of draftspeople and mechanical engineers.
             </p>
             <p className="mt-4 text-sm text-slate-500">
               Prefer strictly open-source programs? Jump directly to our{' '}

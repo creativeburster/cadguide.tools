@@ -116,12 +116,15 @@ export function toolKeywords(tool: Tool, category?: Category): string[] {
 
 /** Map our pricing_type strings to Schema.org price-spec values. */
 function offerForTool(tool: Tool) {
+  const availability = tool.discontinued
+    ? "https://schema.org/Discontinued"
+    : "https://schema.org/InStock";
   if (tool.pricing_type === "Free" || tool.pricing_type === "Open Source") {
     return {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      availability: "https://schema.org/InStock",
+      availability,
       url: tool.pricing_url || tool.official_url,
     };
   }
@@ -129,7 +132,7 @@ function offerForTool(tool: Tool) {
   return {
     "@type": "Offer",
     priceCurrency: "USD",
-    availability: "https://schema.org/InStock",
+    availability,
     url: tool.pricing_url || tool.official_url,
   };
 }
@@ -221,6 +224,7 @@ export function softwareApplicationLd(tool: Tool, category?: Category) {
       tool.short_desc ||
       `${tool.name} ${categoryName} software.`,
     url: toolCanonical(tool),
+    sameAs: tool.official_url ? [tool.official_url] : undefined,
     applicationCategory: "DesignApplication",
     applicationSubCategory: categoryName,
     operatingSystem: tool.platforms.join(", "),

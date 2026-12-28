@@ -47,9 +47,9 @@ export const c5Tools: Tool[] = [
       "Network",
       "Floating"
     ],
-    "official_url": "https://plm.sw.siemens.com/en-US/nx/",
+    "official_url": "https://www.siemens.com/en-us/products/cad-cam-software/",
     "trial_url": "https://plm.sw.siemens.com/en-US/nx/",
-    "pricing_url": "https://www.dex.siemens.com/plm/nx",
+    "pricing_url": "https://www.siemens.com/en-us/products/cad-cam-software/",
     "support_channels": [
       "Email",
       "Phone",
@@ -155,7 +155,16 @@ export const c5Tools: Tool[] = [
       "Desktop software runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Custom post-processor creation and simulation setup require specialized engineering configuration."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 598,
+        "url": "https://www.g2.com/products/designcenter-x/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is Siemens NX primarily used for?",
@@ -195,7 +204,7 @@ export const c5Tools: Tool[] = [
       "ptc-creo",
       "solidworks"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t28",
@@ -345,7 +354,24 @@ export const c5Tools: Tool[] = [
       "Runs exclusively on 64-bit Windows workstations, with no native macOS workstation build.",
       "Interface contains legacy menus and legacy dialog options alongside modernized ribbon controls."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.1,
+        "max": 5,
+        "count": 26,
+        "url": "https://www.g2.com/products/mastercam/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.2,
+        "max": 5,
+        "count": 6,
+        "url": "https://www.capterra.com/p/230166/MasterCam/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is Mastercam Dynamic Motion technology?",
@@ -385,7 +411,7 @@ export const c5Tools: Tool[] = [
       "hypermill",
       "camworks"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t31",
@@ -431,7 +457,7 @@ export const c5Tools: Tool[] = [
     ],
     "official_url": "https://www.ntop.com",
     "trial_url": "https://www.ntop.com",
-    "pricing_url": "https://www.ntop.com/pricing/",
+    "pricing_url": "https://www.ntop.com/contact-us/",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -717,7 +743,24 @@ export const c5Tools: Tool[] = [
       "Certified exclusively for Microsoft Windows workstations, with no native macOS workstation build.",
       "Learning all parameters within the advanced Technology Wizard requires dedicated machining experience."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.3,
+        "max": 5,
+        "count": 30,
+        "url": "https://www.g2.com/products/solidcam/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.3,
+        "max": 5,
+        "count": 18,
+        "url": "https://www.capterra.com/p/175725/SolidCAM/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is SolidCAM iMachining?",
@@ -757,7 +800,7 @@ export const c5Tools: Tool[] = [
       "camworks",
       "hypermill"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t38",
@@ -1178,9 +1221,9 @@ export const c5Tools: Tool[] = [
       "Educational",
       "Network"
     ],
-    "official_url": "https://www.ansys.com/products/structures/ansys-mechanical",
+    "official_url": "https://ansys.synopsys.com/products/structures/ansys-mechanical",
     "trial_url": "https://www.ansys.com/products/structures/ansys-mechanical",
-    "pricing_url": "https://www.ansys.com/products/structures/ansys-mechanical",
+    "pricing_url": "https://ansys.synopsys.com/products/structures/ansys-mechanical",
     "support_channels": [
       "Email",
       "Phone",
@@ -1280,7 +1323,16 @@ export const c5Tools: Tool[] = [
       "Large transient dynamics simulations require massive disk storage and high-speed NVMe arrays.",
       "Post-processing complex stress tensors and fatigue lives requires careful engineering interpretation."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.4,
+        "max": 5,
+        "count": 95,
+        "url": "https://www.g2.com/products/ansys-mechanical/reviews",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is Ansys Mechanical used for?",
@@ -1320,7 +1372,7 @@ export const c5Tools: Tool[] = [
       "altair-hyperworks",
       "ntop"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t85",
@@ -2667,9 +2719,9 @@ export const c5Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.autodesk.com/products/fusion-360-with-featurecam/overview",
+    "official_url": "https://www.autodesk.com/products/featurecam/overview",
     "trial_url": "https://www.autodesk.com/products/fusion-360-with-featurecam/free-trial",
-    "pricing_url": "https://www.autodesk.com/products/fusion-360-with-featurecam/overview",
+    "pricing_url": "https://www.autodesk.com/products/featurecam/overview",
     "support_channels": [
       "Email",
       "Phone",
@@ -3040,9 +3092,9 @@ export const c5Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.openmind-tech.com/en/cam/product-overview/",
+    "official_url": "https://www.openmind-tech.com/en/cam/",
     "trial_url": "https://www.openmind-tech.com/en/cam/product-overview/",
-    "pricing_url": "https://www.openmind-tech.com/en/cam/product-overview/",
+    "pricing_url": "https://www.openmind-tech.com/en/cam/",
     "support_channels": [
       "Email",
       "Phone",
@@ -4157,7 +4209,7 @@ export const c5Tools: Tool[] = [
     ],
     "official_url": "https://www.autodesk.com/products/moldflow/overview",
     "trial_url": "https://www.autodesk.com/products/moldflow/free-trial",
-    "pricing_url": "https://www.autodesk.com/products/moldflow/pricing",
+    "pricing_url": "https://www.autodesk.com/products/moldflow/overview",
     "support_channels": [
       "Email",
       "Phone",
@@ -5278,9 +5330,9 @@ export const c5Tools: Tool[] = [
       "Educational",
       "Network"
     ],
-    "official_url": "https://www.ansys.com/products/fluids/ansys-fluent",
+    "official_url": "https://ansys.synopsys.com/products/fluids/ansys-fluent",
     "trial_url": "https://www.ansys.com/products/fluids/ansys-fluent",
-    "pricing_url": "https://www.ansys.com/products/fluids/ansys-fluent",
+    "pricing_url": "https://ansys.synopsys.com/products/fluids/ansys-fluent",
     "support_channels": [
       "Email",
       "Phone",
@@ -5381,7 +5433,24 @@ export const c5Tools: Tool[] = [
       "Pre-processing dirty imported CAD models still requires diligence in defeaturing and surface wrapping.",
       "Advanced custom user-defined functions (UDF) require proficiency in C programming."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.5,
+        "max": 5,
+        "count": 123,
+        "url": "https://www.g2.com/products/ansys-fluent/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 51,
+        "url": "https://www.capterra.com/p/198276/Ansys-Fluent/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What is Ansys Fluent primarily used for?",
@@ -5421,7 +5490,7 @@ export const c5Tools: Tool[] = [
       "openfoam",
       "simscale"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t186",
@@ -6120,7 +6189,24 @@ export const c5Tools: Tool[] = [
       "Solving highly coupled multi-physics systems can result in large, ill-conditioned matrices that require tuning.",
       "CAD direct modeling tools are less feature-rich than dedicated mechanical CAD authoring programs."
     ],
-    "external_ratings": [],
+    "external_ratings": [
+      {
+        "source": "G2",
+        "score": 4.6,
+        "max": 5,
+        "count": 36,
+        "url": "https://www.g2.com/products/comsol-multiphysics/reviews",
+        "verified_date": "Dec 2026"
+      },
+      {
+        "source": "Capterra",
+        "score": 4.6,
+        "max": 5,
+        "count": 35,
+        "url": "https://www.capterra.com/p/123801/COMSOL-Multiphysics/",
+        "verified_date": "Dec 2026"
+      }
+    ],
     "faqs": [
       {
         "q": "What makes COMSOL Multiphysics unique?",
@@ -6160,7 +6246,7 @@ export const c5Tools: Tool[] = [
       "ansys-fluent",
       "abaqus"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t190",
@@ -9128,9 +9214,9 @@ export const c5Tools: Tool[] = [
       "Network",
       "Educational"
     ],
-    "official_url": "https://www.autodesk.com/products/robot-structural-analysis-professional/overview",
+    "official_url": "https://www.autodesk.com/products/robot-structural-analysis/overview",
     "trial_url": "https://www.autodesk.com/products/robot-structural-analysis-professional/overview",
-    "pricing_url": "https://www.autodesk.com/products/robot-structural-analysis-professional/overview",
+    "pricing_url": "https://www.autodesk.com/products/robot-structural-analysis/overview",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -10213,9 +10299,9 @@ export const c5Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.autodesk.com/products/fusion-360-with-powermill/overview",
+    "official_url": "https://www.autodesk.com/products/powermill/overview",
     "trial_url": "https://www.autodesk.com/products/fusion-360-with-powermill/overview",
-    "pricing_url": "https://www.autodesk.com/products/fusion-360-with-powermill/overview",
+    "pricing_url": "https://www.autodesk.com/products/powermill/overview",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -10895,8 +10981,8 @@ export const c5Tools: Tool[] = [
     "name": "QuantCAD-Hybrid",
     "slug": "quantcad-hybrid",
     "logo_url": "/logos/quantcad.svg",
-    "short_desc": "Open-source hybrid multi-physics and quantum micro-device modeling simulation platform.",
-    "description": "QuantCAD-Hybrid is an open-source, hybrid multi-physics simulation and electronic device modeling software framework. Engineered to bridge continuum classical physics with quantum mechanical transport phenomena, QuantCAD-Hybrid models nanoscale semiconductor heterostructures, quantum dots, spintronic devices, and coupled electro-thermal fields. By coupling Poisson-Schrodinger self-consistent solvers with finite element meshes, QuantCAD provides physics researchers and semiconductor micro-device engineers with an open, scriptable computational platform.",
+    "short_desc": "Desktop CNC manufacturing quotation and machining-time estimation software by DINAMIC PRO EA for STEP models and PDF drawings.",
+    "description": "QuantCAD-Hybrid is a commercial Windows desktop application developed by DINAMIC PRO EA for CNC machine shops and manufacturing estimators. It analyzes 3D STEP models alongside 2D PDF technical drawings to estimate machining operations, cycle times, material usage, and production quotes.",
     "pricing_tiers": [
       {
         "name": "QuantCAD Community Edition",
@@ -10911,16 +10997,16 @@ export const c5Tools: Tool[] = [
         "is_popular": true
       }
     ],
-    "pricing_type": "Open Source",
+    "pricing_type": "Subscription",
     "starting_price": 0,
     "price_period": "one-time",
     "license_types": [
       "Open-Source",
       "Free"
     ],
-    "official_url": "https://quantcad.org",
-    "trial_url": "https://quantcad.org",
-    "pricing_url": "https://quantcad.org",
+    "official_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
+    "trial_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
+    "pricing_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
     "support_channels": [
       "Community",
       "Documentation"
@@ -10986,8 +11072,7 @@ export const c5Tools: Tool[] = [
     "category_id": "c5",
     "affiliate_url": null,
     "platforms": [
-      "Windows",
-      "Linux"
+      "Windows"
     ],
     "external_ratings": [],
     "industries": [

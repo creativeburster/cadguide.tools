@@ -736,7 +736,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       },
       {
         q: "Can I open a STEP file for free?",
-        a: "Yes. FreeCAD, eDrawings Viewer, and Open Cascade-based viewers all read STEP for free. For editing, FreeCAD and Fusion 360 (free for non-commercial) are the most accessible.",
+        a: "Yes. FreeCAD, eDrawings Viewer, and Open Cascade-based viewers all read STEP for free. For editing, FreeCAD and Autodesk Fusion (free for non-commercial) are the most accessible.",
       },
     ],
   },
@@ -886,7 +886,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
       },
       {
         q: "Can I use 3MF files in standard CAD and slicer programs?",
-        a: "Yes. Almost all modern 3D CAD platforms (like SolidWorks, Fusion 360) and standard slicers (such as PrusaSlicer, Bambu Studio, and Cura) fully support 3MF as a primary import and export format for 3D printing workflows.",
+        a: "Yes. Almost all modern 3D CAD platforms (like SolidWorks, Autodesk Fusion) and standard slicers (such as PrusaSlicer, Bambu Studio, and Cura) fully support 3MF as a primary import and export format for 3D printing workflows.",
       },
     ],
   },
@@ -900,7 +900,7 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     faqs: [
       {
         q: "How can I open a SolidWorks file (.sldprt / .sldasm) without SolidWorks?",
-        a: "You can view these files for free using Autodesk Viewer, Dassault's official free eDrawings Viewer, or Pocket CAD (Web, read only — opens .sldprt and .sldasm locally in the browser with no account or upload, up to 20 MB; drawings are not supported, Android app 1.4+ also opens .sldprt parts directly, while iPhone/iPad 1.3 does not support these native formats yet: https://getpocketcad.com/sldprt-viewer-online). If you need to edit or import them into other CAD platforms (like Fusion 360, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
+        a: "You can view these files for free using Autodesk Viewer, Dassault's official free eDrawings Viewer, or Pocket CAD (Web, read only — opens .sldprt and .sldasm locally in the browser with no account or upload, up to 20 MB; drawings are not supported, Android app 1.4+ also opens .sldprt parts directly, while iPhone/iPad 1.3 does not support these native formats yet: https://getpocketcad.com/sldprt-viewer-online). If you need to edit or import them into other CAD platforms (like Autodesk Fusion, Rhino, or Onshape), these platforms have built-in importers that convert them to their native geometries.",
       },
       {
         q: "What is the best way to convert SLDPRT files to a universal format?",
@@ -1204,13 +1204,13 @@ export const FILE_FORMAT_PAGES: Record<string, FormatPage> = {
     slug: "f3d",
     formatName: "F3D",
     formatValues: ["F3D", "F3Z"],
-    fullName: "Autodesk Fusion 360 Archive",
+    fullName: "Autodesk Fusion Archive",
     intro:
-      "F3D and F3Z are the native export formats of Autodesk Fusion 360, a cloud-first CAD/CAM/CAE platform. Since Fusion 360 stores projects by default in Autodesk's cloud servers, F3D acts as a local backup archive for an individual part. F3Z is a zipped container used for assemblies, archiving the top-level model along with all externally referenced part files. These archives contain full parametric feature trees, multi-body geometry, simulation meshes, rendering parameters, and CNC CAM toolpaths.",
+      "F3D and F3Z are the native export formats of Autodesk Fusion, a cloud-first CAD/CAM/CAE platform. Since Autodesk Fusion stores projects by default in Autodesk's cloud servers, F3D acts as a local backup archive for an individual part. F3Z is a zipped container used for assemblies, archiving the top-level model along with all externally referenced part files. These archives contain full parametric feature trees, multi-body geometry, simulation meshes, rendering parameters, and CNC CAM toolpaths.",
     faqs: [
       {
         q: "How do I open an F3D file offline?",
-        a: "You can import F3D files directly into the Fusion 360 desktop client. Once loaded, you can edit the models in offline mode; the software will automatically queue changes and sync the design back to your cloud hub once internet connection is re-established.",
+        a: "You can import F3D files directly into the Autodesk Fusion desktop client. Once loaded, you can edit the models in offline mode; the software will automatically queue changes and sync the design back to your cloud hub once internet connection is re-established.",
       },
     ],
   },
@@ -1331,15 +1331,15 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "Product Design",
       ]),
     intro:
-      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2027 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Fusion 360, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — sorted by expert score.",
+      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2027 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Autodesk Fusion, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — sorted by expert score.",
     faqs: [
       {
-        q: "SolidWorks or Fusion 360 for mechanical design?",
-        a: "SolidWorks is the industry standard, has the deepest plugin ecosystem, and is the safest hiring pool bet. Fusion 360 is dramatically cheaper, runs natively on Mac, and has integrated CAM. For startups and freelancers, Fusion 360. For mid-market and enterprise, SolidWorks.",
+        q: "SolidWorks or Autodesk Fusion for mechanical design?",
+        a: "SolidWorks is the industry standard, has the deepest plugin ecosystem, and is the safest hiring pool bet. Autodesk Fusion is dramatically cheaper, runs natively on Mac, and has integrated CAM. For startups and freelancers, Autodesk Fusion. For mid-market and enterprise, SolidWorks.",
       },
       {
         q: "Best free mechanical CAD?",
-        a: "FreeCAD (open-source, parametric, Linux/Mac/Windows). Onshape Free (browser-based, public-only projects). Fusion 360 Personal (free for non-commercial use).",
+        a: "FreeCAD (open-source, parametric, Linux/Mac/Windows). Onshape Free (browser-based, public-only projects). Autodesk Fusion Personal (free for non-commercial use).",
       },
     ],
   },
@@ -1378,7 +1378,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
     faqs: [
       {
         q: "Best free CAD for engineering students?",
-        a: "Fusion 360 (free for students), Onshape (free for educational use), and FreeCAD (open-source, never expires) cover the parametric MCAD needs of most engineering programs.",
+        a: "Autodesk Fusion (free for students), Onshape (free for educational use), and FreeCAD (open-source, never expires) cover the parametric MCAD needs of most engineering programs.",
       },
       {
         q: "Best free CAD for architecture students?",
@@ -1452,11 +1452,11 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         t.slug.includes(s),
       ),
     intro:
-      "3D printing combines two distinct tool categories: modeling (where you design the part) and slicing (where you convert the model into printer-specific G-code). The modeling side is dominated by Tinkercad for beginners, Fusion 360 for parametric design, and Blender / ZBrush for organic / artistic modeling. The slicing side belongs to Ultimaker Cura, PrusaSlicer, and Bambu Studio. Below are every modeling tool that exports STL/3MF, and every slicer, in our catalog.",
+      "3D printing combines two distinct tool categories: modeling (where you design the part) and slicing (where you convert the model into printer-specific G-code). The modeling side is dominated by Tinkercad for beginners, Autodesk Fusion for parametric design, and Blender / ZBrush for organic / artistic modeling. The slicing side belongs to Ultimaker Cura, PrusaSlicer, and Bambu Studio. Below are every modeling tool that exports STL/3MF, and every slicer, in our catalog.",
     faqs: [
       {
         q: "Best free 3D modeller for 3D printing?",
-        a: "Tinkercad (beginners, browser-based), Fusion 360 (parametric, free for personal use), Blender (organic / artistic, open-source), FreeCAD (parametric, open-source).",
+        a: "Tinkercad (beginners, browser-based), Autodesk Fusion (parametric, free for personal use), Blender (organic / artistic, open-source), FreeCAD (parametric, open-source).",
       },
       {
         q: "Cura, PrusaSlicer, or Bambu Studio for slicing?",
@@ -1474,11 +1474,11 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       t.pricing_type === "Freemium" ||
       (!t.quote_only && t.starting_price > 0 && annualizedPrice(t) <= 1200),
     intro:
-      "Startups need CAD tools that scale with the team, run in the browser (no IT department), have flexible per-seat pricing, and integrate with modern dev workflows (version control, REST APIs, webhooks). The 2027 landscape rewards cloud-native CAD (Onshape, Fusion 360, Shapr3D) and free/open-source options that don't require capex approval. Below are every CAD tool in our catalog with founder-friendly pricing: free, freemium, open-source, or subscription under $100/month.",
+      "Startups need CAD tools that scale with the team, run in the browser (no IT department), have flexible per-seat pricing, and integrate with modern dev workflows (version control, REST APIs, webhooks). The 2027 landscape rewards cloud-native CAD (Onshape, Autodesk Fusion, Shapr3D) and free/open-source options that don't require capex approval. Below are every CAD tool in our catalog with founder-friendly pricing: free, freemium, open-source, or subscription under $100/month.",
     faqs: [
       {
         q: "What CAD do hardware startups use?",
-        a: "Most US hardware startups standardise on SolidWorks (incumbent ecosystem) or Onshape (cloud-native, no IT). For early prototypes, Fusion 360 is the workhorse.",
+        a: "Most US hardware startups standardise on SolidWorks (incumbent ecosystem) or Onshape (cloud-native, no IT). For early prototypes, Autodesk Fusion is the workhorse.",
       },
     ],
   },
@@ -1493,7 +1493,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
       (!t.quote_only && t.starting_price > 0 && annualizedPrice(t) <= 1800) ||
       (t.license_types ?? []).includes("Perpetual"),
     intro:
-      "Freelancers face two CAD problems enterprise users don't: perpetual licensing (because clients move on and you don't always want to keep paying), and file compatibility with whatever the client uses. The 2027 winning move is a primary tool with strong file format support (BricsCAD, Vectorworks, Rhino) plus a free/freemium backup (Fusion 360 Personal, Onshape Free) for the occasional outlier client. Below are every CAD tool in our catalog with a credible freelancer-friendly licensing path: free, perpetual, or low-cost subscription.",
+      "Freelancers face two CAD problems enterprise users don't: perpetual licensing (because clients move on and you don't always want to keep paying), and file compatibility with whatever the client uses. The 2027 winning move is a primary tool with strong file format support (BricsCAD, Vectorworks, Rhino) plus a free/freemium backup (Autodesk Fusion Personal, Onshape Free) for the occasional outlier client. Below are every CAD tool in our catalog with a credible freelancer-friendly licensing path: free, perpetual, or low-cost subscription.",
     faqs: [
       {
         q: "Is there still perpetual-licence CAD in 2027?",
@@ -1798,7 +1798,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
     faqs: [
       {
         q: "What are the benefits of integrated CAD/CAM versus standalone CAM?",
-        a: "Integrated CAD/CAM (like Fusion 360 or SolidCAM inside SolidWorks) eliminates file conversion issues and maintains associativity. If you change the 3D model, the toolpaths automatically update. Standalone CAM is preferred by dedicated machine shops that receive file formats from multiple different client CAD tools.",
+        a: "Integrated CAD/CAM (like Autodesk Fusion or SolidCAM inside SolidWorks) eliminates file conversion issues and maintains associativity. If you change the 3D model, the toolpaths automatically update. Standalone CAM is preferred by dedicated machine shops that receive file formats from multiple different client CAD tools.",
       },
       {
         q: "What is high-speed machining (HSM) or dynamic milling?",
@@ -2207,9 +2207,9 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     description: "Free and open-source 3D modeling tools — FreeCAD, Blender, OpenSCAD, SolveSpace, and more. Parametric, mesh, and script-based options.",
     intro: "Free 3D CAD in 2027 is genuinely production-capable. FreeCAD delivers parametric solid modeling with a growing assembly workbench. Blender handles organic mesh modeling, sculpting, and rendering. OpenSCAD lets you build geometry from code. Below are every free and freemium 3D modeling tool in our catalog, sorted by expert score.",
     faqs: [
-      { q: "Is FreeCAD good enough for professional mechanical design?", a: "FreeCAD has matured significantly and is now used in professional mechanical design, especially for small studios and startups that cannot justify SolidWorks or Fusion 360 subscriptions. The Part Design workbench is stable for parametric modeling, though the assembly workbench is still evolving." },
+      { q: "Is FreeCAD good enough for professional mechanical design?", a: "FreeCAD has matured significantly and is now used in professional mechanical design, especially for small studios and startups that cannot justify SolidWorks or Autodesk Fusion subscriptions. The Part Design workbench is stable for parametric modeling, though the assembly workbench is still evolving." },
       { q: "Blender vs FreeCAD for 3D modeling?", a: "They serve different purposes. FreeCAD is a parametric solid modeler (good for engineering, dimensions, constraints). Blender is a polygon mesh modeler (good for organic shapes, animation, rendering). Many users run both." },
-      { q: "Can I use free 3D CAD for commercial product design?", a: "FreeCAD, Blender, and OpenSCAD are all GPL or open-source licensed with no commercial-use restrictions. Fusion 360 Personal and Onshape Free are freemium but prohibit commercial use in their terms." },
+      { q: "Can I use free 3D CAD for commercial product design?", a: "FreeCAD, Blender, and OpenSCAD are all GPL or open-source licensed with no commercial-use restrictions. Autodesk Fusion Personal and Onshape Free are freemium but prohibit commercial use in their terms." },
     ],
   },
   bim: {
@@ -2244,9 +2244,9 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     categoryIds: ["c5"],
     title: "Best Free CAM Software in 2027",
     description: "Free and open-source CAM / CNC programming tools — FreeCAD Path, Blender CAM, and freemium CAM options for makers and hobbyists.",
-    intro: "Free CAM software has improved dramatically, though it still trails commercial packages like Mastercam and Fusion 360's CAM module in toolpath sophistication and post-processor coverage. FreeCAD's Path workbench and Blender CAM cover basic 2.5D and 3D routing. Below are all free and freemium CAM-capable tools in our catalog.",
+    intro: "Free CAM software has improved dramatically, though it still trails commercial packages like Mastercam and Autodesk Fusion's CAM module in toolpath sophistication and post-processor coverage. FreeCAD's Path workbench and Blender CAM cover basic 2.5D and 3D routing. Below are all free and freemium CAM-capable tools in our catalog.",
     faqs: [
-      { q: "Is free CAM software safe for production CNC machining?", a: "FreeCAD Path is suitable for simple 2.5D parts and hobbyist CNC work. For production machining with complex 3D surfacing, high-speed toolpaths, or 5-axis operations, commercial CAM (Fusion 360, Mastercam, NX CAM) is strongly recommended for both capability and safety." },
+      { q: "Is free CAM software safe for production CNC machining?", a: "FreeCAD Path is suitable for simple 2.5D parts and hobbyist CNC work. For production machining with complex 3D surfacing, high-speed toolpaths, or 5-axis operations, commercial CAM (Autodesk Fusion, Mastercam, NX CAM) is strongly recommended for both capability and safety." },
       { q: "Can I use FreeCAD Path for 3D carving?", a: "Yes, FreeCAD Path supports 3D surface machining with ball-nose toolpaths. It is slower and less optimized than commercial alternatives, but functional for wood, foam, and soft materials." },
       { q: "What is the best free CAM for a hobbyist CNC router?", a: "FreeCAD Path for 2.5D pocketing and profiling. For simple G-code editing and simulation, NCViewer (browser-based) is a handy companion tool." },
     ],
