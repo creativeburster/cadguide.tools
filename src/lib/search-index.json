@@ -190,35 +190,6 @@
     "country": "Germany"
   },
   {
-    "id": "t8",
-    "name": "Siemens NX",
-    "slug": "siemens-nx",
-    "short_desc": "Siemens’ premier enterprise CAD, CAM, and CAE solution for advanced product engineering, complex surfaces, and digital twin manufacturing.",
-    "score": 4.6,
-    "logo_url": "/logos/siemens-nx.png",
-    "official_url": "https://www.siemens.com/en-us/products/cad-cam-software/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Aerospace & Defense",
-      "Automotive & Transportation",
-      "Industrial Heavy Machinery",
-      "Consumer Electronics",
-      "Medical Device Engineering"
-    ],
-    "features": [
-      "parametric-modeling",
-      "generative-design",
-      "reverse-engineering",
-      "simulation-fea",
-      "mesh-modeling",
-      "piping-routing",
-      "surface-modeling"
-    ],
-    "country": ""
-  },
-  {
     "id": "t9",
     "name": "progeCAD Professional",
     "slug": "progecad",
@@ -261,29 +232,6 @@
       "drafting-detailing"
     ],
     "country": "International"
-  },
-  {
-    "id": "t10",
-    "name": "Altium Designer",
-    "slug": "altium-designer",
-    "short_desc": "The premier unified PCB design and electronic hardware development software connecting schematics, 3D layout, and Altium 365 cloud collaboration.",
-    "score": 4.8,
-    "logo_url": "/logos/altium-designer.png",
-    "official_url": "https://www.altium.com",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Consumer Electronics",
-      "Automotive Systems & Electric Vehicles",
-      "Aerospace & Avionics",
-      "Medical Devices",
-      "Industrial IoT & Automation"
-    ],
-    "features": [
-      "cloud-collaboration"
-    ],
-    "country": ""
   },
   {
     "id": "t11",
@@ -733,29 +681,6 @@
     "country": "Hungary"
   },
   {
-    "id": "t28",
-    "name": "Mastercam",
-    "slug": "mastercam",
-    "short_desc": "Sandvik’s industry-leading CAM software for multi-axis CNC milling, turning, mill-turn, wire EDM, and routing.",
-    "score": 4.6,
-    "logo_url": "/logos/mastercam.png",
-    "official_url": "https://www.mastercam.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Precision CNC Machining",
-      "Aerospace Component Manufacturing",
-      "Automotive Tool & Die",
-      "Medical Device Prototyping",
-      "Job Shop Subcontracting"
-    ],
-    "features": [
-      "integrated-cam"
-    ],
-    "country": ""
-  },
-  {
     "id": "t29",
     "name": "SolveSpace",
     "slug": "solvespace",
@@ -822,29 +747,6 @@
     "country": "United States"
   },
   {
-    "id": "t31",
-    "name": "nTop",
-    "slug": "ntop",
-    "short_desc": "Computational engineering software using implicit modeling for generative design, complex TPMS lattices, and additive manufacturing.",
-    "score": 4.6,
-    "logo_url": "/logos/ntop.png",
-    "official_url": "https://www.ntop.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Aerospace & Defense Lightweighting",
-      "Metal Additive Manufacturing",
-      "Medical Implants & Orthopedics",
-      "Advanced Heat Exchangers",
-      "Automotive Performance Engineering"
-    ],
-    "features": [
-      "generative-design"
-    ],
-    "country": ""
-  },
-  {
     "id": "t32",
     "name": "Blender",
     "slug": "blender",
@@ -868,29 +770,6 @@
       "mesh-modeling"
     ],
     "country": "Netherlands"
-  },
-  {
-    "id": "t32",
-    "name": "SolidCAM",
-    "slug": "solidcam",
-    "short_desc": "Leader in integrated CAM for SolidWorks and Inventor featuring patented iMachining high-speed milling technology.",
-    "score": 4.5,
-    "logo_url": "/logos/solidcam.png",
-    "official_url": "https://www.solidcam.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Precision Production Machining",
-      "Medical Implants & Miniature Swiss Turning",
-      "Aerospace Machined Components",
-      "Automotive Parts Manufacturing",
-      "Tool, Die & Mold Making"
-    ],
-    "features": [
-      "integrated-cam"
-    ],
-    "country": ""
   },
   {
     "id": "t33",
@@ -938,27 +817,6 @@
     "country": "United States"
   },
   {
-    "id": "t34",
-    "name": "Bluebeam Revu",
-    "slug": "bluebeam-revu",
-    "short_desc": "Nemetschek’s industry-standard construction PDF markup, quantity takeoff, and real-time cloud collaboration software.",
-    "score": 4.6,
-    "logo_url": "/logos/bluebeam-revu.png",
-    "official_url": "https://www.bluebeam.com",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Commercial Construction",
-      "General Contracting",
-      "Architecture & Engineering",
-      "Electrical & Plumbing Subcontracting",
-      "Quantity Surveying & Estimating"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t35",
     "name": "ZW3D",
     "slug": "zw3d",
@@ -983,27 +841,6 @@
     "country": "China"
   },
   {
-    "id": "t35",
-    "name": "Navisworks",
-    "slug": "navisworks",
-    "short_desc": "Autodesk’s multi-discipline 3D model aggregation, clash detection, and 4D construction schedule simulation software.",
-    "score": 4.4,
-    "logo_url": "/logos/navisworks.svg",
-    "official_url": "https://www.autodesk.com/products/navisworks/overview",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "BIM Coordination",
-      "General Contracting",
-      "MEP Systems Coordination",
-      "Civil Infrastructure",
-      "Industrial Plant Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t36",
     "name": "Plasticity",
     "slug": "plasticity",
@@ -1023,27 +860,6 @@
     ],
     "features": [],
     "country": "United States"
-  },
-  {
-    "id": "t36",
-    "name": "Solibri",
-    "slug": "solibri",
-    "short_desc": "Nemetschek’s rule-based model checking software for automated BIM quality assurance, code compliance, and quantity takeoff.",
-    "score": 4.5,
-    "logo_url": "/logos/solibri.png",
-    "official_url": "https://www.solibri.com",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "BIM Management",
-      "Architectural Quality Assurance",
-      "Code Compliance & Permitting",
-      "General Contracting",
-      "Owner & Facility Management"
-    ],
-    "features": [],
-    "country": ""
   },
   {
     "id": "t37",
@@ -1067,29 +883,6 @@
     "country": "United States"
   },
   {
-    "id": "t37",
-    "name": "MeshLab",
-    "slug": "meshlab",
-    "short_desc": "Open-source system for the processing, editing, cleaning, healing, inspecting, rendering, and converting of large unstructured 3D triangular meshes.",
-    "score": 4.4,
-    "logo_url": "/logos/meshlab.png",
-    "official_url": "https://www.meshlab.net",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "3D Scanning & Metrology",
-      "Archaeology & Cultural Heritage",
-      "Reverse Engineering",
-      "Additive Manufacturing (3D Printing)",
-      "Scientific & Academic Research"
-    ],
-    "features": [
-      "mesh-modeling"
-    ],
-    "country": ""
-  },
-  {
     "id": "t38",
     "name": "Tinkercad",
     "slug": "tinkercad",
@@ -1111,27 +904,6 @@
     "country": "United States"
   },
   {
-    "id": "t38",
-    "name": "Magics",
-    "slug": "magics",
-    "short_desc": "Materialise’s industry-standard data preparation and STL editing software for industrial 3D printing and additive manufacturing.",
-    "score": 4.6,
-    "logo_url": "/logos/magics.png",
-    "official_url": "https://www.materialise.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Industrial 3D Printing Bureaus",
-      "Aerospace Additive Manufacturing",
-      "Medical Implants & Dental Devices",
-      "Automotive Prototyping",
-      "Tooling & Rapid Prototyping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t39",
     "name": "Glovius",
     "slug": "glovius",
@@ -1151,27 +923,6 @@
     ],
     "features": [],
     "country": "India"
-  },
-  {
-    "id": "t39",
-    "name": "Recap Pro",
-    "slug": "recap-pro",
-    "short_desc": "Autodesk’s reality capture software for turning laser scans and drone photographs into 3D point clouds and textured meshes.",
-    "score": 4.4,
-    "logo_url": "/logos/recap-pro.svg",
-    "official_url": "https://www.autodesk.com/products/recap/overview",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Reality Capture & Land Surveying",
-      "Scan-to-BIM Architecture",
-      "Historical Preservation & Heritage",
-      "Industrial Plant As-Built Modeling",
-      "Civil & Highway Earthworks"
-    ],
-    "features": [],
-    "country": ""
   },
   {
     "id": "t40",
@@ -1237,27 +988,6 @@
     "country": "United Kingdom"
   },
   {
-    "id": "t42",
-    "name": "Autodesk EAGLE",
-    "slug": "eagle",
-    "short_desc": "Discontinued standalone PCB design and schematic software by Autodesk (retired June 7, 2026); workflows now continue inside Autodesk Fusion Electronics.",
-    "score": 4.4,
-    "logo_url": "/logos/eagle.png",
-    "official_url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Makers & Hardware Startups",
-      "Consumer IoT Products",
-      "Robotics & Automation Hardware",
-      "Academic Electronics Laboratories",
-      "Small-Scale Electronic Manufacturing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t43",
     "name": "3DEXPERIENCE",
     "slug": "3dexperience",
@@ -1318,9 +1048,8 @@
     "industries": [
       "Rapid Prototyping",
       "3D Printing & Additive Manufacturing",
-      "CNC Job Shops",
-      "Maker Spaces",
-      "Custom Fabrication"
+      "Product Design",
+      "Maker Spaces"
     ],
     "features": [],
     "country": "International"
@@ -1398,27 +1127,6 @@
     "country": "Finland"
   },
   {
-    "id": "t48",
-    "name": "Solid Edge Viewer",
-    "slug": "solid-edge-viewer",
-    "short_desc": "Siemens’ official free viewer for opening, measuring, sectioning, and reviewing native Solid Edge 3D models and 2D draft drawings.",
-    "score": 4.3,
-    "logo_url": "/logos/solid-edge-viewer.png",
-    "official_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Mechanical Machinery",
-      "Sheet Metal Fabrication",
-      "Manufacturing Supply Chain",
-      "Quality Assurance & Inspection",
-      "Automotive & Aerospace Subcontracting"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t49",
     "name": "Vectorworks",
     "slug": "vectorworks",
@@ -1440,27 +1148,6 @@
       "bim-integration"
     ],
     "country": "United States"
-  },
-  {
-    "id": "t49",
-    "name": "DWG TrueView",
-    "slug": "dwg-trueview",
-    "short_desc": "Autodesk’s official free software to view, plot, and convert native AutoCAD DWG and DXF drawing files.",
-    "score": 4.4,
-    "logo_url": "/logos/dwg-trueview.svg",
-    "official_url": "https://www.autodesk.com/products/dwg-trueview/overview",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Architecture & Drafting",
-      "Civil Infrastructure",
-      "General Construction",
-      "Manufacturing & Fabrication",
-      "Facility Management"
-    ],
-    "features": [],
-    "country": ""
   },
   {
     "id": "t50",
@@ -1545,27 +1232,6 @@
     ],
     "features": [],
     "country": "Germany"
-  },
-  {
-    "id": "t53",
-    "name": "DWG FastView",
-    "slug": "dwg-fastview",
-    "short_desc": "GstarCAD’s cross-platform CAD viewer and lightweight drafting tool for Windows, Web, Android, and iOS.",
-    "score": 4.5,
-    "logo_url": "/logos/dwg-fastview.ico",
-    "official_url": "https://en.dwgfastview.com",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Construction Field Inspection",
-      "Architecture & Interior Design",
-      "Real Estate & Property Management",
-      "Surveying & Civil Engineering",
-      "Subcontractor Trade Coordination"
-    ],
-    "features": [],
-    "country": ""
   },
   {
     "id": "t54",
@@ -3445,7 +3111,7 @@
     "short_desc": "Trimble’s open BIM collaboration environment and cloud platform for connecting multidisciplinary project data, models, and field workflows.",
     "score": 4.4,
     "logo_url": "/logos/trimble-connect.png",
-    "official_url": "https://connect.trimble.com",
+    "official_url": "https://www.trimble.com/en/products/trimble-connect",
     "category_id": "c3",
     "category_name": "BIM",
     "aliases": [],
@@ -3808,10 +3474,10 @@
     "category_name": "CAE/CAM",
     "aliases": [],
     "industries": [
-      "Semiconductor Device R&D",
-      "Quantum Computing Hardware",
-      "Nanotechnology & Microelectronics",
-      "University Physics Research Labs"
+      "CNC Machining",
+      "Manufacturing",
+      "Job Shops",
+      "Industrial Estimation"
     ],
     "features": [],
     "country": ""
@@ -3984,6 +3650,339 @@
       "3D Printing & Prototyping",
       "Procurement & Supplier Quoting",
       "Field Inspection & Architecture"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t265",
+    "name": "Bluebeam Revu",
+    "slug": "bluebeam-revu",
+    "short_desc": "Nemetschek’s industry-standard construction PDF markup, quantity takeoff, and real-time cloud collaboration software.",
+    "score": 4.6,
+    "logo_url": "/logos/bluebeam-revu.png",
+    "official_url": "https://www.bluebeam.com",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Commercial Construction",
+      "General Contracting",
+      "Architecture & Engineering",
+      "Electrical & Plumbing Subcontracting",
+      "Quantity Surveying & Estimating"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t266",
+    "name": "Navisworks",
+    "slug": "navisworks",
+    "short_desc": "Autodesk’s multi-discipline 3D model aggregation, clash detection, and 4D construction schedule simulation software.",
+    "score": 4.4,
+    "logo_url": "/logos/navisworks.svg",
+    "official_url": "https://www.autodesk.com/products/navisworks/overview",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "BIM Coordination",
+      "General Contracting",
+      "MEP Systems Coordination",
+      "Civil Infrastructure",
+      "Industrial Plant Engineering"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t267",
+    "name": "Solibri",
+    "slug": "solibri",
+    "short_desc": "Nemetschek’s rule-based model checking software for automated BIM quality assurance, code compliance, and quantity takeoff.",
+    "score": 4.5,
+    "logo_url": "/logos/solibri.png",
+    "official_url": "https://www.solibri.com",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "BIM Management",
+      "Architectural Quality Assurance",
+      "Code Compliance & Permitting",
+      "General Contracting",
+      "Owner & Facility Management"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t268",
+    "name": "MeshLab",
+    "slug": "meshlab",
+    "short_desc": "Open-source system for the processing, editing, cleaning, healing, inspecting, rendering, and converting of large unstructured 3D triangular meshes.",
+    "score": 4.4,
+    "logo_url": "/logos/meshlab.png",
+    "official_url": "https://www.meshlab.net",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "3D Scanning & Metrology",
+      "Archaeology & Cultural Heritage",
+      "Reverse Engineering",
+      "Additive Manufacturing (3D Printing)",
+      "Scientific & Academic Research"
+    ],
+    "features": [
+      "mesh-modeling"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t269",
+    "name": "Recap Pro",
+    "slug": "recap-pro",
+    "short_desc": "Autodesk’s reality capture software for turning laser scans and drone photographs into 3D point clouds and textured meshes.",
+    "score": 4.4,
+    "logo_url": "/logos/recap-pro.svg",
+    "official_url": "https://www.autodesk.com/products/recap/overview",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Reality Capture & Land Surveying",
+      "Scan-to-BIM Architecture",
+      "Historical Preservation & Heritage",
+      "Industrial Plant As-Built Modeling",
+      "Civil & Highway Earthworks"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t270",
+    "name": "Solid Edge Viewer",
+    "slug": "solid-edge-viewer",
+    "short_desc": "Siemens’ official free viewer for opening, measuring, sectioning, and reviewing native Solid Edge 3D models and 2D draft drawings.",
+    "score": 4.3,
+    "logo_url": "/logos/solid-edge-viewer.png",
+    "official_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Mechanical Machinery",
+      "Sheet Metal Fabrication",
+      "Manufacturing Supply Chain",
+      "Quality Assurance & Inspection",
+      "Automotive & Aerospace Subcontracting"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t271",
+    "name": "DWG TrueView",
+    "slug": "dwg-trueview",
+    "short_desc": "Autodesk’s official free software to view, plot, and convert native AutoCAD DWG and DXF drawing files.",
+    "score": 4.4,
+    "logo_url": "/logos/dwg-trueview.svg",
+    "official_url": "https://www.autodesk.com/products/dwg-trueview/overview",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Architecture & Drafting",
+      "Civil Infrastructure",
+      "General Construction",
+      "Manufacturing & Fabrication",
+      "Facility Management"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t272",
+    "name": "DWG FastView",
+    "slug": "dwg-fastview",
+    "short_desc": "GstarCAD’s cross-platform CAD viewer and lightweight drafting tool for Windows, Web, Android, and iOS.",
+    "score": 4.5,
+    "logo_url": "/logos/dwg-fastview.ico",
+    "official_url": "https://en.dwgfastview.com",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Construction Field Inspection",
+      "Architecture & Interior Design",
+      "Real Estate & Property Management",
+      "Surveying & Civil Engineering",
+      "Subcontractor Trade Coordination"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t273",
+    "name": "Siemens NX",
+    "slug": "siemens-nx",
+    "short_desc": "Siemens’ premier enterprise CAD, CAM, and CAE solution for advanced product engineering, complex surfaces, and digital twin manufacturing.",
+    "score": 4.6,
+    "logo_url": "/logos/siemens-nx.png",
+    "official_url": "https://www.siemens.com/en-us/products/cad-cam-software/",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Aerospace & Defense",
+      "Automotive & Transportation",
+      "Industrial Heavy Machinery",
+      "Consumer Electronics",
+      "Medical Device Engineering"
+    ],
+    "features": [
+      "parametric-modeling",
+      "generative-design",
+      "reverse-engineering",
+      "simulation-fea",
+      "mesh-modeling",
+      "piping-routing",
+      "surface-modeling"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t274",
+    "name": "Mastercam",
+    "slug": "mastercam",
+    "short_desc": "Sandvik’s industry-leading CAM software for multi-axis CNC milling, turning, mill-turn, wire EDM, and routing.",
+    "score": 4.6,
+    "logo_url": "/logos/mastercam.png",
+    "official_url": "https://www.mastercam.com",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Precision CNC Machining",
+      "Aerospace Component Manufacturing",
+      "Automotive Tool & Die",
+      "Medical Device Prototyping",
+      "Job Shop Subcontracting"
+    ],
+    "features": [
+      "integrated-cam"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t275",
+    "name": "nTop",
+    "slug": "ntop",
+    "short_desc": "Computational engineering software using implicit modeling for generative design, complex TPMS lattices, and additive manufacturing.",
+    "score": 4.6,
+    "logo_url": "/logos/ntop.png",
+    "official_url": "https://www.ntop.com",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Aerospace & Defense Lightweighting",
+      "Metal Additive Manufacturing",
+      "Medical Implants & Orthopedics",
+      "Advanced Heat Exchangers",
+      "Automotive Performance Engineering"
+    ],
+    "features": [
+      "generative-design"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t276",
+    "name": "SolidCAM",
+    "slug": "solidcam",
+    "short_desc": "Leader in integrated CAM for SolidWorks and Inventor featuring patented iMachining high-speed milling technology.",
+    "score": 4.5,
+    "logo_url": "/logos/solidcam.png",
+    "official_url": "https://www.solidcam.com",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Precision Production Machining",
+      "Medical Implants & Miniature Swiss Turning",
+      "Aerospace Machined Components",
+      "Automotive Parts Manufacturing",
+      "Tool, Die & Mold Making"
+    ],
+    "features": [
+      "integrated-cam"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t277",
+    "name": "Magics",
+    "slug": "magics",
+    "short_desc": "Materialise’s industry-standard data preparation and STL editing software for industrial 3D printing and additive manufacturing.",
+    "score": 4.6,
+    "logo_url": "/logos/magics.png",
+    "official_url": "https://www.materialise.com",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Industrial 3D Printing Bureaus",
+      "Aerospace Additive Manufacturing",
+      "Medical Implants & Dental Devices",
+      "Automotive Prototyping",
+      "Tooling & Rapid Prototyping"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
+    "id": "t278",
+    "name": "Altium Designer",
+    "slug": "altium-designer",
+    "short_desc": "The premier unified PCB design and electronic hardware development software connecting schematics, 3D layout, and Altium 365 cloud collaboration.",
+    "score": 4.8,
+    "logo_url": "/logos/altium-designer.png",
+    "official_url": "https://www.altium.com",
+    "category_id": "c6",
+    "category_name": "EDA",
+    "aliases": [],
+    "industries": [
+      "Consumer Electronics",
+      "Automotive Systems & Electric Vehicles",
+      "Aerospace & Avionics",
+      "Medical Devices",
+      "Industrial IoT & Automation"
+    ],
+    "features": [
+      "cloud-collaboration"
+    ],
+    "country": ""
+  },
+  {
+    "id": "t279",
+    "name": "Autodesk EAGLE",
+    "slug": "eagle",
+    "short_desc": "Discontinued standalone PCB design and schematic software by Autodesk (retired June 7, 2026); workflows now continue inside Autodesk Fusion Electronics.",
+    "score": 4.4,
+    "logo_url": "/logos/eagle.png",
+    "official_url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Autodesk-EAGLE-Announcement-Next-steps-and-FAQ.html",
+    "category_id": "c6",
+    "category_name": "EDA",
+    "aliases": [],
+    "industries": [
+      "Makers & Hardware Startups",
+      "Consumer IoT Products",
+      "Robotics & Automation Hardware",
+      "Academic Electronics Laboratories",
+      "Small-Scale Electronic Manufacturing"
     ],
     "features": [],
     "country": ""

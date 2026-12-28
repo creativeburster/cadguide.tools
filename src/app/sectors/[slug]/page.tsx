@@ -315,7 +315,7 @@ function guessGeometryKernel(t: Tool): string {
   if (name.includes('solidworks') || name.includes('solid edge') || name.includes('nx') || name.includes('parasolid')) return 'Parasolid (Siemens)';
   if (name.includes('inventor') || name.includes('autocad') || name.includes('revit')) return 'ShapeManager / ACIS (Autodesk)';
   if (name.includes('rhino') || name.includes('rhinoceros')) return 'OpenNURBS (Robert McNeel)';
-  if (name.includes('fusion 360')) return 'Parasolid / ShapeManager';
+  if (name.includes('autodesk fusion') || name.includes('fusion 360')) return 'Autodesk ShapeManager (ASM)';
   if (name.includes('freecad') || name.includes('opencascade')) return 'Open CASCADE (Open Source)';
   if (name.includes('shapr3d')) return 'Parasolid';
   return 'Proprietary Vector B-Rep';

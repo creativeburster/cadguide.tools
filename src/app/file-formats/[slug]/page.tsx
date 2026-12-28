@@ -370,7 +370,7 @@ function BRepIntegrityWidget({ slug }: { slug: string }) {
       ]
     },
     'f3d': {
-      title: "Fusion 360 Local Archive Specifications",
+      title: "Autodesk Fusion Local Archive (.F3D) Specifications",
       points: [
         "Unified Parametric Containers: F3D local backup files bundle 2D sketches, modeling history, simulation properties, and CAM tooling parameters in one database.",
         "Assembly Reference Packing: When archiving assemblies containing external links, export as a `.f3z` package to zip all referenced components together.",

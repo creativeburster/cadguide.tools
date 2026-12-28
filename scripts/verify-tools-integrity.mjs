@@ -2,16 +2,18 @@
 /**
  * Tools Directory Integrity Gate (`npm run verify:tools`)
  *
- * Validates all software records in `src/lib/data/c1.ts` .. `c7.ts` against:
- * 1. Duplicate Capterra IDs across tools
- * 2. Duplicate third-party rating URLs (G2 / Capterra / TrustRadius / GetApp / etc.)
- * 3. Rating URL domain mismatches against declared `source`
- * 4. Unverified tools carrying non-empty `external_ratings`, or malformed rating entries
- * 5. Missing or invalid `official_url` / `pricing_url`
- * 6. Duplicate `official_url` across active (non-discontinued) tools
- * 7. Hardcoded currency amounts in pricing tiers or copy
- * 8. Legacy/renamed product names (e.g. "Fusion 360")
- * 9. Dead/410 `/guides/*` internal links inside `related_links`
+ * Validates all software records in `src/lib/data/c1.ts` .. `c7.ts` and `src/lib/deals-data.ts` against:
+ * 1. Duplicate tool IDs or slugs across tools
+ * 2. Duplicate Capterra IDs across tools
+ * 3. Duplicate third-party rating URLs (G2 / Capterra / TrustRadius / GetApp / etc.)
+ * 4. Rating URL domain mismatches against declared `source`
+ * 5. Unverified tools carrying non-empty `external_ratings`, or malformed rating entries
+ * 6. Missing, invalid, or self-referencing `official_url` / `pricing_url` / FAQ URLs
+ * 7. Duplicate `official_url` across active (non-discontinued) tools
+ * 8. Hardcoded currency amounts in pricing tiers or copy
+ * 9. Legacy/renamed product names (e.g. "Fusion 360") across all user-facing fields
+ * 10. Dead/410 `/guides/*` and non-existent internal routes inside `related_links`
+ * 11. `deals-data.ts` toolId/toolSlug consistency and discontinued-tool guards
  */
 
 import fs from 'node:fs';
@@ -43,10 +45,8 @@ const LEGACY_NAME_RULES = [
   { label: 'Legacy name "Fusion 360" (renamed to Autodesk Fusion)', regex: /\bfusion\s*360\b/i },
 ];
 
-function loadToolFile(filename) {
-  const fullPath = path.join(DATA_DIR, filename);
+function transpileAndLoad(fullPath) {
   const src = fs.readFileSync(fullPath, 'utf8');
-  const lines = src.split(/\r?\n/);
   const transpiled = ts.transpileModule(src, {
     compilerOptions: {
       module: ts.ModuleKind.CommonJS,
@@ -57,8 +57,15 @@ function loadToolFile(filename) {
 
   const mod = { exports: {} };
   const fn = new Function('exports', 'require', 'module', '__filename', '__dirname', transpiled);
-  fn(mod.exports, require, mod, fullPath, DATA_DIR);
-  const arr = Object.values(mod.exports).find((v) => Array.isArray(v)) || [];
+  fn(mod.exports, require, mod, fullPath, path.dirname(fullPath));
+  return { exports: mod.exports, src };
+}
+
+function loadToolFile(filename) {
+  const fullPath = path.join(DATA_DIR, filename);
+  const { exports: modExports, src } = transpileAndLoad(fullPath);
+  const lines = src.split(/\r?\n/);
+  const arr = Object.values(modExports).find((v) => Array.isArray(v)) || [];
 
   return arr.map((tool) => {
     const escapedSlug = String(tool.slug || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -72,6 +79,54 @@ function loadToolFile(filename) {
     }
     return { tool, file: `src/lib/data/${filename}`, line };
   });
+}
+
+function buildKnownInternalRoutes() {
+  const routes = new Set(['/', '/tools', '/toolbox', '/convert', '/compare', '/deals', '/matchmaker', '/free', '/open-source', '/best', '/platforms', '/pricing', '/alternatives']);
+
+  // Static directories under src/app/toolbox
+  const tbAppDir = path.join(ROOT, 'src', 'app', 'toolbox');
+  if (fs.existsSync(tbAppDir)) {
+    for (const entry of fs.readdirSync(tbAppDir)) {
+      const p = path.join(tbAppDir, entry);
+      if (fs.statSync(p).isDirectory() && !entry.startsWith('[')) {
+        routes.add(`/toolbox/${entry}`);
+      }
+    }
+  }
+
+  // Dynamic toolbox slugs from src/lib/toolbox-data.ts
+  const tbDataPath = path.join(ROOT, 'src', 'lib', 'toolbox-data.ts');
+  if (fs.existsSync(tbDataPath)) {
+    const tbSrc = fs.readFileSync(tbDataPath, 'utf8');
+    for (const m of tbSrc.matchAll(/["']?slug["']?:\s*["']([a-z0-9-]+)["']/g)) {
+      routes.add(`/toolbox/${m[1]}`);
+    }
+  }
+
+  // Dynamic converter pairs from src/lib/converter-data.json
+  const convDataPath = path.join(ROOT, 'src', 'lib', 'converter-data.json');
+  if (fs.existsSync(convDataPath)) {
+    const convData = JSON.parse(fs.readFileSync(convDataPath, 'utf8'));
+    const pairs = convData && convData.pairs ? convData.pairs : {};
+    for (const slug of Object.keys(pairs)) {
+      routes.add(`/convert/${slug}`);
+    }
+  }
+
+  // File format guides from src/app/file-formats/[slug]/page.tsx or src/lib/seo-content.ts
+  const seoContentPath = path.join(ROOT, 'src', 'lib', 'seo-content.ts');
+  if (fs.existsSync(seoContentPath)) {
+    const seoSrc = fs.readFileSync(seoContentPath, 'utf8');
+    for (const m of seoSrc.matchAll(/slug:\s*["']([a-z0-9-]+)["']/g)) {
+      routes.add(`/file-formats/${m[1]}`);
+      routes.add(`/sectors/${m[1]}`);
+      routes.add(`/for/${m[1]}`);
+      routes.add(`/platforms/${m[1]}`);
+    }
+  }
+
+  return routes;
 }
 
 function normalizeUrl(url) {
@@ -96,10 +151,13 @@ function isValidHttpUrl(url) {
 }
 
 const records = TOOL_FILES.flatMap(loadToolFile);
+const knownRoutes = buildKnownInternalRoutes();
 const errors = [];
 const warnings = [];
 
+const idMap = new Map();
 const slugSet = new Map();
+const bySlug = new Map();
 const capterraIdMap = new Map();
 const ratingUrlMap = new Map();
 const officialUrlMap = new Map();
@@ -109,11 +167,23 @@ let totalRatings = 0;
 
 for (const { tool, file, line } of records) {
   const loc = `${file}:${line} (${tool.slug})`;
+  bySlug.set(tool.slug, tool);
+  knownRoutes.add(`/tools/${tool.slug}`);
+  knownRoutes.add(`/alternatives/${tool.slug}`);
 
   if (typeof tool.verified !== 'boolean') {
     errors.push(`[MISSING_VERIFIED_FLAG] ${loc}: missing boolean field "verified"`);
   } else if (tool.verified) {
     verifiedCount++;
+  }
+
+  // Unique ID check
+  if (!tool.id || !String(tool.id).trim()) {
+    errors.push(`[MISSING_ID] ${loc}: missing tool.id`);
+  } else if (idMap.has(tool.id)) {
+    errors.push(`[DUPLICATE_ID] ${loc} duplicates id "${tool.id}" from ${idMap.get(tool.id)}`);
+  } else {
+    idMap.set(tool.id, loc);
   }
 
   // Unique slug check
@@ -202,6 +272,16 @@ for (const { tool, file, line } of records) {
     ['description', tool.description],
     ['expert_verdict', tool.expert_verdict],
     ['discontinued_note', tool.discontinued_note],
+    ...(tool.core_features || []).map((cf, idx) => [`core_features[${idx}]`, cf]),
+    ...(tool.detailed_features || []).flatMap((df, i) => [
+      [`detailed_features[${i}].category`, df.category],
+      ...(df.items || []).map((it, j) => [`detailed_features[${i}].items[${j}].name`, it.name]),
+    ]),
+    ...(tool.tech_specs ? [
+      ['tech_specs.engine', tool.tech_specs.engine],
+      ['tech_specs.multicore', tool.tech_specs.multicore],
+      ['tech_specs.gpu_optimization', tool.tech_specs.gpu_optimization],
+    ] : []),
     ...(tool.pricing_tiers || []).flatMap((pt) => [
       [`pricing_tiers[${pt.name}].name`, pt.name],
       [`pricing_tiers[${pt.name}].price`, pt.price],
@@ -223,21 +303,31 @@ for (const { tool, file, line } of records) {
   for (const [field, value] of textFields) {
     if (!value) continue;
     const str = String(value);
-    const priceHits = str.match(PRICE_REGEX);
-    if (priceHits) {
-      errors.push(`[HARDCODED_PRICE] ${loc}.${field}: matched ${[...new Set(priceHits)].join(', ')}`);
+    // Avoid false positives on Pixar USD format ("glTF 2.0, USD")
+    if (!field.startsWith('detailed_features')) {
+      const priceHits = str.match(PRICE_REGEX);
+      if (priceHits) {
+        errors.push(`[HARDCODED_PRICE] ${loc}.${field}: matched ${[...new Set(priceHits)].join(', ')}`);
+      }
     }
     for (const rule of LEGACY_NAME_RULES) {
       if (rule.regex.test(str)) {
         errors.push(`[LEGACY_PRODUCT_NAME] ${loc}.${field}: ${rule.label}`);
       }
     }
+    if (field.startsWith('faqs[') && /https?:\/\/(?:www\.)?cadguide\.tools\/tools\//i.test(str)) {
+      errors.push(`[SELF_REFERENCING_FAQ_URL] ${loc}.${field}: FAQ contains self-referencing cadguide.tools tool link`);
+    }
   }
 
-  // Check related_links for dead 410 /guides/* references
+  // Check related_links for dead 410 /guides/* or non-existent internal routes
   for (const rl of tool.related_links || []) {
-    if (typeof rl.href === 'string' && (rl.href === '/guides' || rl.href.startsWith('/guides/'))) {
+    if (typeof rl.href !== 'string') continue;
+    const cleanHref = rl.href.split('?')[0].split('#')[0].replace(/\/$/, '') || '/';
+    if (cleanHref === '/guides' || cleanHref.startsWith('/guides/')) {
       errors.push(`[DEAD_GUIDES_LINK] ${loc}.related_links: "${rl.href}" returns 410 Gone`);
+    } else if (cleanHref.startsWith('/') && !knownRoutes.has(cleanHref)) {
+      errors.push(`[DEAD_RELATED_LINK] ${loc}.related_links: "${rl.href}" does not match any known internal route`);
     }
   }
 }
@@ -260,10 +350,34 @@ for (const [url, list] of officialUrlMap.entries()) {
   }
 }
 
+// Validate src/lib/deals-data.ts against tools catalog
+const dealsPath = path.join(ROOT, 'src', 'lib', 'deals-data.ts');
+let dealsCount = 0;
+if (fs.existsSync(dealsPath)) {
+  const { exports: dealsMod } = transpileAndLoad(dealsPath);
+  const deals = Array.isArray(dealsMod.activeDeals) ? dealsMod.activeDeals : [];
+  dealsCount = deals.length;
+  for (const d of deals) {
+    const tool = bySlug.get(d.toolSlug);
+    if (!tool) {
+      errors.push(`[DEAL_ORPHAN_SLUG] src/lib/deals-data.ts (${d.id}): toolSlug="${d.toolSlug}" not found in catalog`);
+      continue;
+    }
+    if (tool.id !== d.toolId) {
+      errors.push(`[DEAL_ID_MISMATCH] src/lib/deals-data.ts (${d.id}): toolId="${d.toolId}" does not match ${tool.slug}'s id "${tool.id}"`);
+    }
+    if (tool.discontinued) {
+      errors.push(`[DEAL_ON_DISCONTINUED] src/lib/deals-data.ts (${d.id}): active deal linked to discontinued tool "${tool.slug}"`);
+    }
+  }
+}
+
 console.log(`Tools Integrity Verification Summary:`);
 console.log(`  Total tools scanned : ${records.length}`);
+console.log(`  Unique tool IDs     : ${idMap.size}`);
 console.log(`  Verified tools      : ${verifiedCount}`);
 console.log(`  External ratings    : ${totalRatings}`);
+console.log(`  Deals verified      : ${dealsCount}`);
 console.log(`  Errors              : ${errors.length}`);
 console.log(`  Warnings            : ${warnings.length}`);
 

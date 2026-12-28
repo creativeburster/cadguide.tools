@@ -63,9 +63,9 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideTitle: 'Selection Guide: Finding Your Ideal AI-Assisted CAD',
     selectionGuideIntro: 'Every engineering pipeline is unique. Use this high-level selection template based on your organization structure:',
     selectionItems: [
-      'For Distributed Teams: Choose cloud-native environments like Onshape or Fusion 360 to run zero-install workspaces, keeping large engineering teams completely synchronized.',
-      'For High-Stakes Prototyping: Rely on Fusion 360. Autodesk\'s generative design engine calculates stress factors and optimizes structural components natively.',
-      'For Budget Constraints & Non-Commercial Projects: Choose the fully open-source FreeCAD platform or leverage Fusion 360\'s highly accessible personal tier.',
+      'For Distributed Teams: Choose cloud-native environments like Onshape or Autodesk Fusion to run zero-install workspaces, keeping large engineering teams completely synchronized.',
+      'For High-Stakes Prototyping: Rely on Autodesk Fusion. Autodesk\'s generative design engine calculates stress factors and optimizes structural components natively.',
+      'For Budget Constraints & Non-Commercial Projects: Choose the fully open-source FreeCAD platform or leverage Autodesk Fusion\'s highly accessible personal tier.',
       'For Legacy Technical Environments: Integrate AI add-ons directly into the industry-standard SolidWorks or Creo configurations to maintain workflow parity.'
     ],
     faqs: [
@@ -79,7 +79,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
       },
       {
         q: 'Do AI modeling features require powerful local workstation hardware?',
-        a: 'It depends on the architecture. Cloud-first tools like Onshape and Fusion 360 compute intensive generative design layouts and predictive simulations on high-performance cloud clusters. Desktop tools like SolidWorks rely heavily on local GPU cores and processor threads to render and optimize on the fly.'
+        a: 'It depends on the architecture. Cloud-first tools like Onshape and Autodesk Fusion compute intensive generative design layouts and predictive simulations on high-performance cloud clusters. Desktop tools like SolidWorks rely heavily on local GPU cores and processor threads to render and optimize on the fly.'
       }
     ]
   },
@@ -115,7 +115,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideIntro: 'Use this reference guide to match your collaborative requirements against the top tools:',
     selectionItems: [
       'For Pure SaaS & Multi-User Co-Authoring: Onshape is the unmatched gold standard for simultaneous mechanical modeling directly in the browser.',
-      'For Flexible Design-to-Manufacturing pipelines: Autodesk Fusion 360 offers cloud data storage and collaborative reviews alongside powerful desktop CAD/CAM solvers.',
+      'For Flexible Design-to-Manufacturing pipelines: Autodesk Fusion offers cloud data storage and collaborative reviews alongside powerful desktop CAD/CAM solvers.',
       'For Architectural Collaboration: ArchiCAD (via BIMcloud) and Revit (via Autodesk Construction Cloud) offer dedicated multi-user architectural workflows.',
       'For Secure Local Teams with Cloud backups: Standard desktop tools like SolidWorks with 3DEXPERIENCE provide secure cloud vaulting.'
     ],
@@ -126,7 +126,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
       },
       {
         q: 'Can cloud CAD tools function in offline environments?',
-        a: 'Some hybrid tools (such as Fusion 360) support local offline caching, allowing you to model without an internet connection and sync later. Pure SaaS systems (like Onshape) require active internet connectivity.'
+        a: 'Some hybrid tools (such as Autodesk Fusion) support local offline caching, allowing you to model without an internet connection and sync later. Pure SaaS systems (like Onshape) require active internet connectivity.'
       }
     ]
   },
@@ -163,7 +163,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionItems: [
       'For Mid-Market Manufacturing & Product Design: SolidWorks remains the global industry standard, supported by a massive ecosystem and talent pool.',
       'For Aerospace, Automotive & High-End Assembly: PTC Creo and Siemens NX offer unmatched stability for complex assemblies with millions of parts.',
-      'For Integrated CAD/CAM/CAE workflows: Fusion 360 represents an exceptionally cohesive, modern, and value-driven workspace.',
+      'For Integrated CAD/CAM/CAE workflows: Autodesk Fusion represents an exceptionally cohesive, modern, and value-driven workspace.',
       'For Open-Source & Scripted Modeling: FreeCAD is highly extensible via Python, offering completely free parametric modeling.'
     ],
     faqs: [
@@ -209,7 +209,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideIntro: 'Choose a rendering setup tailored to your specific presentation needs:',
     selectionItems: [
       'For Real-Time Architectural Walkthroughs: Specialist renderers like Lumion and Twinmotion deliver incredibly rich environment simulations.',
-      'For Product Design & Studio Shots: Fusion 360 (built-in Ray Tracing) and SolidWorks (via PhotoView 360 / Visualize) offer excellent studio environments.',
+      'For Product Design & Studio Shots: Autodesk Fusion (built-in Ray Tracing) and SolidWorks (via PhotoView 360 / Visualize) offer excellent studio environments.',
       'For Creative & VFX Visualisation: Blender (Eeevee/Cycles engines) is an unmatched, free open-source powerhouse for visual styling.',
       'For Architectural Design with Native Render: ArchiCAD (integrating CineRender) and Vectorworks provide excellent rendering pipelines.'
     ],
@@ -256,7 +256,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideIntro: 'Select a CAD environment based on your workshop complexity and nesting integration:',
     selectionItems: [
       'For Standard Industrial Fabrication: Choose SolidWorks or Autodesk Inventor. They possess the deepest K-factor tables, robust forming tools, and seamless integration with industrial laser nesting software.',
-      'For Dynamic Prototyping & Startups: Rely on Autodesk Fusion 360. Its parametric sheet metal rules make it incredibly easy to modify material thickness and bend radius globally.',
+      'For Dynamic Prototyping & Startups: Rely on Autodesk Fusion. Its parametric sheet metal rules make it incredibly easy to modify material thickness and bend radius globally.',
       'For Budget-Constrained Workshops: FreeCAD represents a solid open-source choice, supported by a modular sheet metal addon library that is completely free of licensing limits.',
       'For DWG-Native Legacy drafting: BricsCAD offers powerful direct modeling tools optimized for sheet metal, with automated assembly unfolding to clean 2D vectors.'
     ],
@@ -302,7 +302,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideTitle: 'Selecting Your Generative Optimization Suite',
     selectionGuideIntro: 'Choose an optimization setup tailored to your manufacturing constraints:',
     selectionItems: [
-      'For High-Performance Additive Prototyping: Choose Fusion 360 or nTop. Fusion 360 computes hundreds of stress simulations in the cloud, while nTop excels at advanced micro-structures.',
+      'For High-Performance Additive Prototyping: Choose Autodesk Fusion or nTop. Autodesk Fusion computes hundreds of stress simulations in the cloud, while nTop excels at advanced micro-structures.',
       'For Traditional Aerospace & Automotive chains: PTC Creo and Siemens NX offer deeply integrated generative design extensions that work directly on parametric solids.',
       'For Concept-Stage Simulation: Altair Inspire provides lightning-fast local stress solvers to guide product architecture before detailed CAD modeling.'
     ],
@@ -395,7 +395,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionGuideIntro: 'Choose a CAD/CAM integration tailored to your CNC workshop hardware:',
     selectionItems: [
       'For Specialized CNC Machining Workshops: Mastercam remains the global titan for complex multi-axis milling, turning, and EDM programming.',
-      'For Unified Prototyping & Production: Autodesk Fusion 360 represents the most modern, accessible, and comprehensive cloud-collaborative CAD/CAM system.',
+      'For Unified Prototyping & Production: Autodesk Fusion represents the most modern, accessible, and comprehensive cloud-collaborative CAD/CAM system.',
       'For SolidWorks-centric Pipelines: SolidCAM and CAMWorks offer complete integration, running seamlessly inside the SolidWorks user interface.',
       'For High-Volume Tooling & Die Maker: Cimatron provides purpose-built CAD/CAM solutions optimized for mold and die design and production.'
     ],
@@ -444,7 +444,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
       'For High-End Multi-Physics & Research: COMSOL Multiphysics and ANSYS represent the industry standard, offering unmatched stability for coupled physics systems and complex material definitions.',
       'For Mid-Market Manufacturing & Product Design: SolidWorks Simulation provides an exceptionally user-friendly, fully integrated FEA environment with rich materials libraries and stress calculations.',
       'For Conceptual & Fast Dynamic Prototyping: ANSYS Discovery and Altair Inspire offer GPU-accelerated live simulation, showing thermal and load variations instantaneously as you pull and push geometry.',
-      'For Unified Budget & SaaS Teams: Autodesk Fusion 360 includes cloud-based FEA solvers that let you offload intense load calculations to cloud servers without locking up local workstations.'
+      'For Unified Budget & SaaS Teams: Autodesk Fusion includes cloud-based FEA solvers that let you offload intense load calculations to cloud servers without locking up local workstations.'
     ],
     faqs: [
       {
@@ -490,7 +490,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionItems: [
       'For Precision Industrial & Automotive Surface Design: Rhino 3D represents the absolute gold standard, offering seamless conversion between organic subdivision faces and mathematically perfect NURBS surfaces.',
       'For Concept Sculpting & Pure VFX: Blender provides an exceptionally powerful, completely free open-source subdivision surface modeler backed by a massive community and rich rendering engines.',
-      'For Integrated Product Design: Autodesk Fusion 360 features a dedicated T-Splines workspace, allowing designers to sculpt organic housings directly within their parametric solid assembly.',
+      'For Integrated Product Design: Autodesk Fusion features a dedicated T-Splines workspace, allowing designers to sculpt organic housings directly within their parametric solid assembly.',
       'For Mobile & Touch-First Modeling: Shapr3D leverages Apple Pencil and WebGPU to deliver exceptionally smooth subdivision freeform modeling on iPad Pro and macOS.'
     ],
     faqs: [
@@ -585,7 +585,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
       'For Fast Conceptual Sculpting & AEC: SketchUp Pro is the global favorite, providing a highly tactile, incredibly easy-to-learn push-pull interface for architectural layout planning.',
       'For Industrial Surface & Advanced Geometry: Rhino 3D provides unparalleled direct surface editing, letting designers manipulate organic freeform curves and control points directly.',
       'For High-End CAD Preparation & Nesting: Ansys SpaceClaim is the industry pioneer, designed specifically for rapid geometry simplification, de-featuring, and clean CAD repair.',
-      'For Modern Hybrid Modeling: Shapr3D and Autodesk Fusion 360 offer exceptionally flexible hybrid workflows, letting designers switch seamlessly between parametric rules and history-free direct editing.'
+      'For Modern Hybrid Modeling: Shapr3D and Autodesk Fusion offer exceptionally flexible hybrid workflows, letting designers switch seamlessly between parametric rules and history-free direct editing.'
     ],
     faqs: [
       {
@@ -631,7 +631,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
     selectionItems: [
       'For Creative Sculpting & Freeform Design: Blender is the ultimate open-source champion, delivering top-tier polygonal modeling, voxel sculpting, and mesh retopology tools.',
       'For Scan-to-CAD & Professional Engineering: Geomagic Design X is the industry gold standard, boasting unmatched feature-extraction algorithms to convert complex mesh scans into parametric solids.',
-      'For Hybrid Engineering & STL Workflows: Rhino 3D and Autodesk Fusion 360 offer highly versatile mesh-editing tools, enabling smooth solid-mesh hybrid workflows.',
+      'For Hybrid Engineering & STL Workflows: Rhino 3D and Autodesk Fusion offer highly versatile mesh-editing tools, enabling smooth solid-mesh hybrid workflows.',
       'For Quick Model Viewing & STL Diagnosis: MeshLab provides powerful, free, academic-grade mesh analysis, filtering, and polygon cleaning tools.'
     ],
     faqs: [

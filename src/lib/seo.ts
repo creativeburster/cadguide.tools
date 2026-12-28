@@ -114,7 +114,12 @@ export function toolKeywords(tool: Tool, category?: Category): string[] {
 
 // ------- JSON-LD --------------------------------------------------------
 
-/** Map our pricing_type strings to Schema.org price-spec values. */
+/** Map our pricing_type strings to Schema.org Offer values.
+ * Google Search Central requires `offers.price` whenever an Offer is present on
+ * SoftwareApplication. For Free/Open Source software we emit a valid $0 Offer;
+ * for commercial tools (where regional pricing is intentionally never hardcoded)
+ * we omit `offers` rather than emitting an invalid Offer missing `price`.
+ */
 function offerForTool(tool: Tool) {
   const availability = tool.discontinued
     ? "https://schema.org/Discontinued"
@@ -128,54 +133,26 @@ function offerForTool(tool: Tool) {
       url: tool.pricing_url || tool.official_url,
     };
   }
-  // Commercial tools link directly to the official vendor pricing portal
-  return {
-    "@type": "Offer",
-    priceCurrency: "USD",
-    availability,
-    url: tool.pricing_url || tool.official_url,
-  };
+  return undefined;
 }
 
 /**
- * Build the aggregateRating payload from real external review counts
- * (G2 / Capterra / TrustRadius). If no verifiable ratings are present we
- * omit aggregateRating entirely — we never emit a placeholder or
- * synthesised count, since fake review structured data risks a Google
- * manual action.
+ * Google Review Snippet guidelines explicitly state:
+ * "Don't aggregate reviews or ratings from other websites."
+ * Third-party G2/Capterra ratings remain visibly rendered in the page UI with
+ * direct citations and verification dates for users and GEO, while JSON-LD
+ * links those authoritative profiles via `sameAs` instead of emitting
+ * cross-site aggregated `AggregateRating` structured data.
  */
-function aggregateRatingFor(tool: Tool) {
-  const ratings = tool.external_ratings ?? [];
-  if (ratings.length > 0) {
-    // Normalise each source onto a 0-5 scale, weight by review count.
-    const weighted = ratings.reduce(
-      (acc, r) => {
-        const norm = (r.score / r.max) * 5;
-        acc.weightedSum += norm * r.count;
-        acc.totalCount += r.count;
-        return acc;
-      },
-      { weightedSum: 0, totalCount: 0 },
-    );
-    if (weighted.totalCount > 0) {
-      const ratingValue = (weighted.weightedSum / weighted.totalCount).toFixed(
-        1,
-      );
-      return {
-        "@type": "AggregateRating",
-        ratingValue,
-        bestRating: "5",
-        worstRating: "0",
-        ratingCount: String(weighted.totalCount),
-        reviewCount: String(weighted.totalCount),
-      };
+function sameAsForTool(tool: Tool): string[] | undefined {
+  const urls: string[] = [];
+  if (tool.official_url) urls.push(tool.official_url);
+  for (const r of tool.external_ratings ?? []) {
+    if (r.url && !urls.includes(r.url)) {
+      urls.push(r.url);
     }
   }
-  // No real external review data: do NOT fabricate a rating count. Emitting a
-  // placeholder reviewCount (e.g. 24) on tools that have no actual user reviews
-  // is exactly the kind of fake structured data that risks a Google manual
-  // action. Omit aggregateRating entirely until real external_ratings exist.
-  return undefined;
+  return urls.length > 0 ? urls : undefined;
 }
 
 // Independent platform publisher metadata
@@ -224,7 +201,7 @@ export function softwareApplicationLd(tool: Tool, category?: Category) {
       tool.short_desc ||
       `${tool.name} ${categoryName} software.`,
     url: toolCanonical(tool),
-    sameAs: tool.official_url ? [tool.official_url] : undefined,
+    sameAs: sameAsForTool(tool),
     applicationCategory: "DesignApplication",
     applicationSubCategory: categoryName,
     operatingSystem: tool.platforms.join(", "),
@@ -234,7 +211,6 @@ export function softwareApplicationLd(tool: Tool, category?: Category) {
     softwareVersion: undefined,
     dateModified: undefined,
     offers: offerForTool(tool),
-    aggregateRating: aggregateRatingFor(tool),
     publisher: SITE_PUBLISHER,
   };
 }

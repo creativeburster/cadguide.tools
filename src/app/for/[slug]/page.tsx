@@ -266,7 +266,7 @@ function CreativeWorkflowWidget({ slug }: { slug: string }) {
     '3d-printing': {
       title: "Maker & Prototypes FDM/SLA Printing Flow",
       stages: [
-        { name: "1. Solid CAD Modeling", tool: "Fusion 360 / Tinkercad", desc: "Establishing strict dimensional thickness constraints and parametric joints." },
+        { name: "1. Solid CAD Modeling", tool: "Autodesk Fusion / Tinkercad", desc: "Establishing strict dimensional thickness constraints and parametric joints." },
         { name: "2. Mesh Integrity Check", tool: "MeshLab / Netfabb", desc: "Scanning for self-intersecting shells, holes, and non-manifold edges." },
         { name: "3. G-Code Generation", tool: "PrusaSlicer / Cura", desc: "Layer slicing, defining infill patterns, wall perimeters, and nozzle heat schedules." }
       ]
@@ -360,7 +360,7 @@ function BusinessChecklistWidget({ slug }: { slug: string }) {
     'startups': {
       title: "Startup CAD Stack Setup & ROI Checklist",
       points: [
-        { label: "IP Access Protection", desc: "Enforce multi-user cloud CAD permissions (e.g. Onshape, Fusion 360) with role-based access levels to prevent proprietary design database leakage." },
+        { label: "IP Access Protection", desc: "Enforce multi-user cloud CAD permissions (e.g. Onshape, Autodesk Fusion) with role-based access levels to prevent proprietary design database leakage." },
         { label: "SaaS Scaling Flexibility", desc: "Select subscription tiers with monthly rolling agreements to dynamically adjust seat counts according to product milestones." },
         { label: "Downstream PLM Connectivity", desc: "Verify that your selected CAD stack can hook directly into ECAD/MCAD cloud databases (Altium 365, Arena PLM) to streamline supply chain releases." }
       ]

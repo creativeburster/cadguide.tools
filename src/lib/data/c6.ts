@@ -4,7 +4,7 @@ import type { Tool } from '../types';
 
 export const c6Tools: Tool[] = [
   {
-    "id": "t10",
+    "id": "t278",
     "name": "Altium Designer",
     "slug": "altium-designer",
     "logo_url": "/logos/altium-designer.png",
@@ -191,8 +191,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -204,7 +204,7 @@ export const c6Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t42",
+    "id": "t279",
     "name": "Autodesk EAGLE",
     "slug": "eagle",
     "logo_url": "/logos/eagle.png",
@@ -369,8 +369,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -555,8 +555,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -733,8 +733,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -914,8 +914,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1094,8 +1094,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1274,8 +1274,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1454,8 +1454,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1642,8 +1642,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1822,8 +1822,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2003,8 +2003,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2180,8 +2180,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2344,8 +2344,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2523,8 +2523,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2702,14 +2702,14 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
       "altium-designer",
       "upverter",
-      "autodesk-fusion-360",
+      "fusion-360",
       "kicad"
     ],
     "verified": true
@@ -2864,8 +2864,8 @@ export const c6Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [

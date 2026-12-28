@@ -168,8 +168,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -347,8 +347,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -526,8 +526,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -706,8 +706,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -889,8 +889,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1071,8 +1071,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1257,8 +1257,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1437,8 +1437,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1615,8 +1615,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1795,8 +1795,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -1970,8 +1970,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2135,8 +2135,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2301,8 +2301,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2475,8 +2475,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -2655,12 +2655,12 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
-      "materialise-magics",
+      "magics",
       "ansys-discovery",
       "bambu-studio",
       "prusaslicer"
@@ -2832,8 +2832,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3010,8 +3010,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3207,8 +3207,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3385,8 +3385,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3567,8 +3567,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3748,8 +3748,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -3933,8 +3933,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -4113,8 +4113,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -4291,8 +4291,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -4470,8 +4470,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -4650,8 +4650,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -4824,8 +4824,8 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -5074,20 +5074,20 @@ export const c7Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Tolerance & Fit Calculator",
-        "href": "/toolbox/tolerance-fit-calculator"
+        "label": "ISO Limits & Fits Calculator",
+        "href": "/toolbox/limits-and-fits-calculator"
       },
       {
-        "label": "Gear Ratio & Torque Calculator",
-        "href": "/toolbox/gear-ratio-calculator"
+        "label": "Gear Ratio & Speed Calculator",
+        "href": "/toolbox/gear-ratio-speed-calculator"
       },
       {
         "label": "Beam Deflection Calculator",
-        "href": "/toolbox/beam-deflection-calculator"
+        "href": "/toolbox/beam-deflection-structural-calculator"
       }
     ],
     "alternatives": [

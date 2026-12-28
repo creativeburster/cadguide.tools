@@ -499,8 +499,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/ada-ramp-slope-calculator"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -538,7 +538,7 @@ export const c3Tools: Tool[] = [
       },
       {
         "q": "Can I try ArchiCAD for free?",
-        "a": "Yes. Graphisoft provides a 30-day fully functional free trial of ArchiCAD for commercial architecture studios, as well as renewable free educational licenses for students and architecture faculties. Request a download on the [Official Graphisoft Trial Page](https://graphisoft.com/try-archicad/)."
+        "a": "Yes. Graphisoft provides an official, fully functional free trial of ArchiCAD for commercial architecture studios, as well as renewable free educational licenses for students and architecture faculties. Request a download on the [Official Graphisoft Trial Page](https://graphisoft.com/try-archicad/)."
       },
       {
         "q": "Which file formats does ArchiCAD support?",
@@ -841,7 +841,7 @@ export const c3Tools: Tool[] = [
       },
       {
         "q": "Does Trimble offer a free trial of Tekla Structures?",
-        "a": "Yes. Trimble provides a 30-day free trial of Tekla Structures Diamond for commercial structural engineering and fabrication companies. Free learning editions are also available via Tekla Campus for qualifying engineering students. Request a trial on the [Official Tekla Structures Trial Portal](https://www.tekla.com/products/tekla-structures/trial)."
+        "a": "Yes. Trimble provides an official free trial of Tekla Structures Diamond for commercial structural engineering and fabrication companies. Free learning editions are also available via Tekla Campus for qualifying engineering students. Request a trial on the [Official Tekla Structures Trial Portal](https://www.tekla.com/products/tekla-structures/trial)."
       },
       {
         "q": "What hardware is required to run Tekla Structures?",
@@ -1095,8 +1095,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/archicad-shortcuts-sheet"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -1655,8 +1655,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/area-unit-converter"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -1690,7 +1690,7 @@ export const c3Tools: Tool[] = [
       },
       {
         "q": "Can I try Civil 3D before purchasing?",
-        "a": "Yes. Autodesk provides a 30-day fully functional free trial of Civil 3D for commercial engineering consultancies and municipal agencies. Qualifying engineering students can access renewable free educational licenses. Request access on the [Official Civil 3D Free Trial Portal](https://www.autodesk.com/products/civil-3d/free-trial)."
+        "a": "Yes. Autodesk provides an official, fully functional free trial of Civil 3D for commercial engineering consultancies and municipal agencies. Qualifying engineering students can access renewable free educational licenses. Request access on the [Official Civil 3D Free Trial Portal](https://www.autodesk.com/products/civil-3d/free-trial)."
       },
       {
         "q": "What operating systems are supported by Civil 3D?",
@@ -1932,8 +1932,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/area-unit-converter"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -2458,8 +2458,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/area-unit-converter"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -3168,8 +3168,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/air-duct-pressure-calculator"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -3658,8 +3658,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/cloud-dwg-to-step-iges-converter"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -3857,7 +3857,7 @@ export const c3Tools: Tool[] = [
       }
     ],
     "alternatives": [
-      "aveva-everything3d",
+      "aveva-e3d-design",
       "autocad-plant-3d",
       "cadworx"
     ],
@@ -3902,8 +3902,8 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/cloud-dwg-to-step-iges-converter"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
@@ -4173,16 +4173,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -4378,16 +4378,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -4455,9 +4455,9 @@ export const c3Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://connect.trimble.com",
-    "trial_url": "https://connect.trimble.com",
-    "pricing_url": "https://connect.trimble.com",
+    "official_url": "https://www.trimble.com/en/products/trimble-connect",
+    "trial_url": "https://www.trimble.com/en/products/trimble-connect",
+    "pricing_url": "https://www.trimble.com/en/products/trimble-connect",
     "support_channels": [
       "Email",
       "Community",
@@ -4582,16 +4582,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -4777,16 +4777,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -4960,16 +4960,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Command Translator",
-        "href": "/toolbox/command-translator"
+        "label": "CAD Command Cross-Translator",
+        "href": "/toolbox/cad-command-cross-translator"
       }
     ],
     "alternatives": [
@@ -5146,16 +5146,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -5332,16 +5332,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -5517,16 +5517,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -5697,16 +5697,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -5875,16 +5875,16 @@ export const c3Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "alternatives": [
@@ -6003,10 +6003,10 @@ export const c3Tools: Tool[] = [
       }
     ],
     "alternatives": [
-      "autodesk-revit",
+      "revit",
       "archicad",
       "bricscad",
-      "solibri-office"
+      "solibri"
     ],
     "pros": [
       "Operates directly on native ISO 16739-1 .ifc files, eliminating destructive import/export translation cycles.",

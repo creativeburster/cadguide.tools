@@ -4,7 +4,7 @@ import type { Tool } from '../types';
 
 export const c5Tools: Tool[] = [
   {
-    "id": "t8",
+    "id": "t273",
     "name": "Siemens NX",
     "slug": "siemens-nx",
     "logo_url": "/logos/siemens-nx.png",
@@ -185,16 +185,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       }
     ],
     "category_id": "c5",
@@ -207,7 +207,7 @@ export const c5Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t28",
+    "id": "t274",
     "name": "Mastercam",
     "slug": "mastercam",
     "logo_url": "/logos/mastercam.png",
@@ -392,16 +392,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -414,7 +414,7 @@ export const c5Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t31",
+    "id": "t275",
     "name": "nTop",
     "slug": "ntop",
     "logo_url": "/logos/ntop.png",
@@ -578,16 +578,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -600,7 +600,7 @@ export const c5Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t32",
+    "id": "t276",
     "name": "SolidCAM",
     "slug": "solidcam",
     "logo_url": "/logos/solidcam.png",
@@ -781,16 +781,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -803,7 +803,7 @@ export const c5Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t38",
+    "id": "t277",
     "name": "Magics",
     "slug": "magics",
     "logo_url": "/logos/magics.png",
@@ -969,16 +969,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       }
     ],
     "category_id": "c5",
@@ -1157,16 +1157,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -1353,16 +1353,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -1536,16 +1536,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -1553,7 +1553,7 @@ export const c5Tools: Tool[] = [
     "alternatives": [
       "ansys-mechanical",
       "altair-hyperworks",
-      "simulia-abaqus"
+      "abaqus"
     ],
     "verified": false
   },
@@ -1724,16 +1724,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -1910,16 +1910,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -2098,16 +2098,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -2286,16 +2286,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -2472,16 +2472,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -2657,16 +2657,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -2842,16 +2842,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3029,16 +3029,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3214,16 +3214,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3400,16 +3400,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3586,16 +3586,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3773,16 +3773,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -3960,16 +3960,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -4145,16 +4145,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -4331,16 +4331,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -4517,16 +4517,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -4705,16 +4705,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -4892,16 +4892,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -5079,16 +5079,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -5266,16 +5266,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -5471,16 +5471,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -5647,16 +5647,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -5833,16 +5833,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6020,16 +6020,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6227,16 +6227,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6411,16 +6411,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6598,16 +6598,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6766,16 +6766,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -6958,16 +6958,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -7145,16 +7145,16 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c5",
@@ -7327,8 +7327,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.5,
@@ -7347,7 +7347,7 @@ export const c5Tools: Tool[] = [
     "alternatives": [
       "ansys-discovery",
       "fusion-360",
-      "creo",
+      "ptc-creo",
       "solidworks"
     ],
     "verified": false
@@ -7513,8 +7513,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.2,
@@ -7696,8 +7696,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.4,
@@ -7877,8 +7877,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.6,
@@ -8057,8 +8057,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.4,
@@ -8238,8 +8238,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.5,
@@ -8418,8 +8418,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.6,
@@ -8601,8 +8601,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.6,
@@ -8623,7 +8623,7 @@ export const c5Tools: Tool[] = [
       "etabs",
       "staad-pro",
       "midas-gen",
-      "robot-structural-analysis"
+      "autodesk-robot"
     ],
     "verified": false
   },
@@ -8785,8 +8785,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.7,
@@ -8967,8 +8967,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.4,
@@ -8989,7 +8989,7 @@ export const c5Tools: Tool[] = [
       "sap2000",
       "etabs",
       "risa-3d",
-      "robot-structural-analysis"
+      "autodesk-robot"
     ],
     "verified": false
   },
@@ -9146,8 +9146,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.5,
@@ -9328,8 +9328,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.3,
@@ -9508,8 +9508,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.8,
@@ -9689,8 +9689,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.5,
@@ -9870,8 +9870,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.7,
@@ -10052,8 +10052,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.6,
@@ -10232,8 +10232,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.4,
@@ -10416,8 +10416,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.6,
@@ -10600,8 +10600,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.5,
@@ -10783,8 +10783,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "score": 4.3,
@@ -10964,8 +10964,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
@@ -10985,89 +10985,88 @@ export const c5Tools: Tool[] = [
     "description": "QuantCAD-Hybrid is a commercial Windows desktop application developed by DINAMIC PRO EA for CNC machine shops and manufacturing estimators. It analyzes 3D STEP models alongside 2D PDF technical drawings to estimate machining operations, cycle times, material usage, and production quotes.",
     "pricing_tiers": [
       {
-        "name": "QuantCAD Community Edition",
-        "price": "Open Source",
-        "period": "open-source license",
+        "name": "QuantCAD-Hybrid Commercial License",
+        "price": "Official Store",
+        "period": "commercial license",
         "features": [
-          "Coupled Poisson-Schrodinger Quantum Device Solvers",
-          "Continuum Multi-Physics Thermal & Electromagnetic Engines",
-          "Automated Unstructured Triangular & Tetrahedral Meshing",
-          "Python Scripting Interface for Parametric Device Sweeps"
+          "Local Windows Desktop Application for CNC RFQ & Quotation Workflows",
+          "Imports 3D STEP Models, 2D PDF Technical Drawings & Reference Docs",
+          "Automated Geometry, Tolerance, Tooling, Setup & Process Plan Analysis",
+          "Machining Time, Semi-Finished Material & Production Cost Estimation",
+          "Risk Control, Confidence Levels & Documented Technical Dossier Export"
         ],
         "is_popular": true
       }
     ],
     "pricing_type": "Subscription",
     "starting_price": 0,
-    "price_period": "one-time",
+    "price_period": "year",
     "license_types": [
-      "Open-Source",
-      "Free"
+      "Commercial"
     ],
     "official_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
     "trial_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
     "pricing_url": "https://www.dinamicpro.ro/en/quantcad-hybrid.html",
     "support_channels": [
-      "Community",
+      "Email",
       "Documentation"
     ],
     "core_features": [
-      "Quantum Electronic & Multi-Physics Simulation",
-      "Micro-Device Geometric Modeling",
-      "Poisson-Schrodinger Self-Consistent Solvers",
-      "Open-Source GPL Code Base",
-      "Cross-Platform Linux & Windows Compatibility",
-      "Python API Extensibility"
+      "Local Desktop CNC Quoting & Cost Structure Analysis",
+      "STEP 3D Model & PDF Drawing Import",
+      "Automated Process Planning (Machines, Setups & Tooling)",
+      "Cycle Time, Material & External Operation Calculation",
+      "Risk Flagging & P50 Estimate Confidence Control",
+      "Documented Quote & Production Preparation Export"
     ],
     "detailed_features": [
       {
-        "category": "Quantum Transport & Electrostatics",
+        "category": "RFQ Analysis & Process Planning",
         "items": [
           {
-            "name": "Self-Consistent Solvers resolving coupled nonlinear Poisson and Schrodinger differential equations iteratively",
+            "name": "Direct import of STEP 3D models, 2D PDF drawings, quantities, and associated reference files",
             "status": true
           },
           {
-            "name": "Band Structure Engineering calculating electron confinement energies, wave functions, and tunneling probabilities",
+            "name": "Geometry, material, tolerance, and missing-information diagnostics prior to quoting",
+            "status": true
+          },
+          {
+            "name": "Machine, setup orientation, fixture, tooling, and candidate machining strategy planning",
             "status": true
           }
         ]
       },
       {
-        "category": "Multi-Physics & Python Scripting",
+        "category": "Cost Calculation & Risk Control",
         "items": [
           {
-            "name": "Electro-Thermal Coupling predicting local Joule heating dissipation and carrier mobility degradation in sub-micron channels",
+            "name": "Machining cycle time, semi-finished stock, consumables, and external operation costing",
             "status": true
           },
           {
-            "name": "Python Automated Workflow enabling parametric geometry changes, batch eigenvalue extraction, and Matplotlib data export",
+            "name": "Explainable risk, contradiction, and uncertainty checks with documented quote delivery",
             "status": true
           }
         ]
       }
     ],
     "tech_specs": {
-      "engine": "QuantCAD Hybrid Finite Element & Quantum Kernel",
-      "multicore": "OpenMP parallelized sparse matrix eigensolvers for 2D and 3D quantum potential calculations",
-      "gpu_optimization": "OpenGL hardware acceleration for 3D electron probability density and wave function visualization",
+      "engine": "Local Desktop CNC Costing & Process-Planning Engine (DINAMIC PRO EA)",
+      "multicore": "Local workstation processing without mandatory cloud upload",
+      "gpu_optimization": "Desktop 3D STEP inspection viewport",
       "standards": [
         "STEP",
-        "DXF",
-        "JSON",
-        "VTK"
+        "PDF"
       ]
     },
     "file_formats_in": [
       "STEP",
-      "DXF",
-      "JSON"
+      "PDF"
     ],
     "file_formats_out": [
-      "VTK",
-      "CSV",
       "PDF",
-      "DXF"
+      "CSV"
     ],
     "category_id": "c5",
     "affiliate_url": null,
@@ -11076,58 +11075,56 @@ export const c5Tools: Tool[] = [
     ],
     "external_ratings": [],
     "industries": [
-      "Semiconductor Device R&D",
-      "Quantum Computing Hardware",
-      "Nanotechnology & Microelectronics",
-      "University Physics Research Labs"
+      "CNC Machining",
+      "Manufacturing",
+      "Job Shops",
+      "Industrial Estimation"
     ],
     "user_scales": [
-      "Academic Researchers",
-      "Specialized R&D Teams"
+      "SMB",
+      "Manufacturing Teams"
     ],
     "score": 4.3,
-    "expert_verdict": "QuantCAD-Hybrid offers a specialized open-source bridge between micro-scale CAD geometry and quantum self-consistent physics simulation.",
+    "expert_verdict": "QuantCAD-Hybrid is a local desktop CNC quotation and process-planning tool by DINAMIC PRO EA designed to turn STEP models and PDF drawings into auditable machining time and cost dossiers.",
     "pros": [
-      "Completely open-source with transparent mathematical formulation of quantum confinement and electrostatic potentials.",
-      "Bridges the gap between traditional mechanical/thermal finite element software and solid-state quantum physics.",
-      "Scriptable Python interface simplifies automated parametric batch runs and convergence studies.",
-      "Zero software licensing cost, enabling university research groups to conduct micro-device simulation freely.",
-      "Cross-platform support across both 64-bit Windows and scientific Linux distributions."
+      "Runs locally on a desktop workstation so proprietary customer STEP models and PDF drawings remain in-house.",
+      "Combines 3D STEP geometry with 2D PDF drawing tolerances and shop rules in a structured six-step RFQ workflow.",
+      "Separates baseline cycle-time and cost calculations from uncertainty and risk validation points before quote approval.",
+      "Outputs documented technical dossiers that bridge estimation and downstream CAM/production preparation."
     ],
     "cons": [
-      "Requires deep theoretical understanding of semiconductor physics, band theory, and quantum mechanics.",
-      "User interface is oriented toward command-line scripting and Python APIs rather than commercial turnkey GUIs.",
-      "Limited community-contributed documentation compared to major commercial EDA platforms.",
-      "3D mesh generation on highly irregular arbitrary geometries requires pre-processing in external tools."
+      "Specialized for CNC manufacturing estimation rather than full 3D CAD solid authoring or G-code toolpath generation.",
+      "Requires initial configuration of shop machines, tooling libraries, and cost rules for accurate quoting.",
+      "Commercial licensing and regional availability require checking directly with DINAMIC PRO EA."
     ],
     "faqs": [
       {
         "q": "What is the primary application of QuantCAD-Hybrid?",
-        "a": "QuantCAD-Hybrid simulates quantum confinement, carrier transport, and coupled electrostatic-thermal behavior in nanoscale semiconductor devices and quantum dots."
+        "a": "According to DINAMIC PRO EA, QuantCAD-Hybrid is a local desktop application for CNC quoting that converts STEP models, PDF drawings, and shop data into a documented machining process plan, cycle-time estimate, and cost dossier."
       },
       {
         "q": "Is QuantCAD-Hybrid open-source?",
-        "a": "Yes, QuantCAD-Hybrid is released under an open-source license and can be inspected, compiled, and extended freely."
+        "a": "No. QuantCAD-Hybrid is commercial desktop software licensed by DINAMIC PRO EA. Check current licensing terms and request a demonstration on the [Official QuantCAD-Hybrid Page](https://www.dinamicpro.ro/en/quantcad-hybrid.html)."
       },
       {
-        "q": "Which CAD geometry formats can QuantCAD-Hybrid import?",
-        "a": "QuantCAD-Hybrid imports STEP, DXF, and JSON structural descriptions, and outputs analysis results in VTK, CSV, and DXF formats."
+        "q": "Which file formats does QuantCAD-Hybrid import?",
+        "a": "Per the vendor's six-step RFQ workflow, QuantCAD-Hybrid imports 3D STEP models, 2D PDF technical drawings, and associated reference documents."
       },
       {
-        "q": "What operating systems are supported by QuantCAD-Hybrid?",
-        "a": "QuantCAD-Hybrid runs on 64-bit Windows and Linux operating systems."
+        "q": "Does QuantCAD-Hybrid run locally or in the cloud?",
+        "a": "QuantCAD-Hybrid is distributed as a local desktop application designed for explainable, rule-compliant in-house CNC quoting."
       }
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [
-      "comsol-multiphysics",
-      "openfoam",
-      "ansys-discovery"
+      "mastercam",
+      "solidcam",
+      "fusion-360"
     ],
     "verified": false
   },
@@ -11280,8 +11277,8 @@ export const c5Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Format Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "alternatives": [

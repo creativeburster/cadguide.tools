@@ -34,7 +34,7 @@ interface Props {
 export function ToolDetailClient({ tool, category, alternativeTools, toolComparisons = [], linkTools, trendingTools }: Props) {
   const [activeSection, setActiveSection] = useState("overview");
   const [showAllLanguages, setShowAllLanguages] = useState(false);
-  const bestDeal = getBestDealForTool(tool.id);
+  const bestDeal = tool.discontinued ? null : getBestDealForTool(tool.slug);
 
   // Long localization lists (e.g. LibreCAD's 42 community catalogs) would otherwise
   // flood the card, so the first few render and the rest sit behind a toggle.

@@ -4,7 +4,7 @@ import type { Tool } from '../types';
 
 export const c4Tools: Tool[] = [
   {
-    "id": "t34",
+    "id": "t265",
     "name": "Bluebeam Revu",
     "slug": "bluebeam-revu",
     "logo_url": "/logos/bluebeam-revu.png",
@@ -184,16 +184,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -206,7 +206,7 @@ export const c4Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t35",
+    "id": "t266",
     "name": "Navisworks",
     "slug": "navisworks",
     "logo_url": "/logos/navisworks.svg",
@@ -394,16 +394,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -416,7 +416,7 @@ export const c4Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t36",
+    "id": "t267",
     "name": "Solibri",
     "slug": "solibri",
     "logo_url": "/logos/solibri.png",
@@ -587,16 +587,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -609,7 +609,7 @@ export const c4Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t37",
+    "id": "t268",
     "name": "MeshLab",
     "slug": "meshlab",
     "logo_url": "/logos/meshlab.png",
@@ -764,16 +764,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       }
     ],
     "category_id": "c4",
@@ -786,7 +786,7 @@ export const c4Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t39",
+    "id": "t269",
     "name": "Recap Pro",
     "slug": "recap-pro",
     "logo_url": "/logos/recap-pro.svg",
@@ -945,16 +945,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       }
     ],
     "category_id": "c4",
@@ -967,7 +967,7 @@ export const c4Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t48",
+    "id": "t270",
     "name": "Solid Edge Viewer",
     "slug": "solid-edge-viewer",
     "logo_url": "/logos/solid-edge-viewer.png",
@@ -1111,16 +1111,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Hardware Spec Checker",
-        "href": "/toolbox/hardware-spec-checker"
+        "label": "CAD Workstation Spec Builder",
+        "href": "/toolbox/cad-hardware-workstation-spec-builder"
       }
     ],
     "category_id": "c4",
@@ -1133,7 +1133,7 @@ export const c4Tools: Tool[] = [
     "verified": false
   },
   {
-    "id": "t49",
+    "id": "t271",
     "name": "DWG TrueView",
     "slug": "dwg-trueview",
     "logo_url": "/logos/dwg-trueview.svg",
@@ -1286,16 +1286,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Command Translator",
-        "href": "/toolbox/command-translator"
+        "label": "CAD Command Cross-Translator",
+        "href": "/toolbox/cad-command-cross-translator"
       }
     ],
     "category_id": "c4",
@@ -1308,7 +1308,7 @@ export const c4Tools: Tool[] = [
     "verified": true
   },
   {
-    "id": "t53",
+    "id": "t272",
     "name": "DWG FastView",
     "slug": "dwg-fastview",
     "logo_url": "/logos/dwg-fastview.ico",
@@ -1481,16 +1481,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -1662,16 +1662,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -1837,16 +1837,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "License Cost Calculator",
-        "href": "/toolbox/license-cost-calculator"
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
       }
     ],
     "category_id": "c4",
@@ -2032,12 +2032,12 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
         "label": "Area Unit Converter",
@@ -2209,16 +2209,16 @@ export const c4Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
-        "label": "CAD Viewer Online",
-        "href": "/toolbox/cad-viewer"
+        "label": "Online 3D CAD Viewer",
+        "href": "/toolbox/online-3d-cad-viewer-collaborator"
       },
       {
-        "label": "Scale Factor Calculator",
-        "href": "/toolbox/scale-factor-calculator"
+        "label": "CAD Drawing Scale Calculator",
+        "href": "/toolbox/cad-drawing-scale-calculator"
       }
     ],
     "alternatives": [

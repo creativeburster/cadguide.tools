@@ -694,7 +694,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does ZWCAD offer a free trial?",
-        "a": "Yes. ZWSOFT provides a fully functional 30-day free trial that allows users to evaluate all 2D drafting and 3D modeling capabilities without functional restrictions. Download the installer from the [Official ZWCAD Download Portal](https://www.zwsoft.com/product/zwcad/download)."
+        "a": "Yes. ZWSOFT provides an official, fully functional free trial that allows users to evaluate all 2D drafting and 3D modeling capabilities without functional restrictions. Download the installer from the [Official ZWCAD Download Portal](https://www.zwsoft.com/product/zwcad/download)."
       },
       {
         "q": "What operating systems and hardware does ZWCAD support?",
@@ -1046,7 +1046,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does BricsCAD offer a free trial?",
-        "a": "Yes. Bricsys offers a full-featured 30-day free trial of BricsCAD Ultimate, giving complete access to all 2D, 3D, BIM, and Mechanical tools during evaluation. Download the trial directly from the [Official BricsCAD Download Portal](https://www.bricsys.com/bricscad/download)."
+        "a": "Yes. Bricsys offers an official, full-featured free trial of BricsCAD Ultimate, giving complete access to all 2D, 3D, BIM, and Mechanical tools during evaluation. Download the trial directly from the [Official BricsCAD Download Portal](https://www.bricsys.com/bricscad/download)."
       },
       {
         "q": "What operating systems does BricsCAD support?",
@@ -1361,7 +1361,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does MicroStation offer a free trial?",
-        "a": "Yes. Bentley Systems provides an official 14-day free trial that gives full access to MicroStation for infrastructure modeling and drafting evaluation. You can request trial access directly on the [Official MicroStation Free Trial Page](https://www.bentley.com/software/microstation/free-trial/)."
+        "a": "Yes. Bentley Systems provides an official free trial that gives full access to MicroStation for infrastructure modeling and drafting evaluation. You can request trial access directly on the [Official MicroStation Free Trial Page](https://www.bentley.com/software/microstation/free-trial/)."
       },
       {
         "q": "What operating systems and hardware does MicroStation require?",
@@ -1702,7 +1702,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does DraftSight offer a free trial?",
-        "a": "Yes. Dassault Systèmes provides an official 30-day free trial of DraftSight Premium with full 2D drafting and 3D modeling features enabled. Download the installer on the [Official DraftSight Free Trial Page](https://www.draftsight.com/freetrial)."
+        "a": "Yes. Dassault Systèmes provides an official free trial of DraftSight Premium with full 2D drafting and 3D modeling features enabled. Download the installer on the [Official DraftSight Free Trial Page](https://www.draftsight.com/freetrial)."
       },
       {
         "q": "What operating systems does DraftSight support?",
@@ -2035,7 +2035,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does GstarCAD offer a free trial?",
-        "a": "Yes. Gstarsoft provides a 30-day fully functional free trial of GstarCAD Professional, allowing users to test all 2D, 3D, and API capabilities without restrictions. Download the setup file from the [Official GstarCAD Download Portal](https://www.gstarcad.net/download/)."
+        "a": "Yes. Gstarsoft provides an official, fully functional free trial of GstarCAD Professional, allowing users to test all 2D, 3D, and API capabilities without restrictions. Download the setup file from the [Official GstarCAD Download Portal](https://www.gstarcad.net/download/)."
       },
       {
         "q": "What operating systems does GstarCAD support?",
@@ -2695,7 +2695,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does nanoCAD offer a free trial or free edition?",
-        "a": "Yes. Nanosoft provides a 30-day fully functional free trial of nanoCAD Pro and all specialized modules, allowing users to evaluate commercial capabilities. The older nanoCAD 5.0 freeware release is legacy and discontinued. Download the official trial from the [Official nanoCAD Download Portal](https://nanocad.com/download/)."
+        "a": "Yes. Nanosoft provides an official, fully functional free trial of nanoCAD Pro and all specialized modules, allowing users to evaluate commercial capabilities. The older nanoCAD 5.0 freeware release is legacy and discontinued. Download the official trial from the [Official nanoCAD Download Portal](https://nanocad.com/download/)."
       },
       {
         "q": "What operating systems does nanoCAD support?",
@@ -4754,7 +4754,7 @@ export const c1Tools: Tool[] = [
       },
       {
         "q": "Does AutoCAD LT offer a free trial?",
-        "a": "Yes. Autodesk provides an official 30-day free trial that gives full access to AutoCAD LT for precision 2D drafting evaluation. Download the trial installer from the [Official AutoCAD LT Free Trial Page](https://www.autodesk.com/products/autocad-lt/free-trial)."
+        "a": "Yes. Autodesk provides an official free trial that gives full access to AutoCAD LT for precision 2D drafting evaluation. Download the trial installer from the [Official AutoCAD LT Free Trial Page](https://www.autodesk.com/products/autocad-lt/free-trial)."
       },
       {
         "q": "What operating systems does AutoCAD LT support?",
@@ -4842,29 +4842,15 @@ export const c1Tools: Tool[] = [
     "description": "MCAD is a lightweight, high-speed 2D computer-aided design (CAD) software program developed for mechanical drafting, workshop fabrication, electrical schematics, and CNC toolpath planning. Built around native DWG and DXF interoperability, MCAD provides an uncluttered drafting environment with over 230 standard commands, layer control, and smart dimensioning. It features an integrated electrical library with automated wiring schematics, true-shape sheet metal nesting, and direct CNC G-code toolpath export, available through both perpetual desktop licenses and modern cloud browser access.",
     "pricing_tiers": [
       {
-        "name": "MCAD Web (Monthly / Annual)",
-        "price": "Official Store",
-        "period": "subscription",
+        "name": "Discontinued / Unverified Legacy Listing",
+        "price": "Discontinued",
+        "period": "no active storefront",
         "features": [
-          "Full 2D CAD Drafting Directly in Any Web Browser",
-          "Native DWG/DXF File Read, Edit and Cloud Storage",
-          "Electrical Wiring Schematic Creation Wizard",
-          "True-Shape Sheet Nesting & Basic G-Code Output"
+          "The legacy mcadonline.com domain no longer hosts this 2D CAD product",
+          "No active official storefront or verified commercial download portal is available",
+          "Consider maintained 2D DWG/DXF alternatives such as QCAD, LibreCAD, DraftSight, or AutoCAD LT"
         ],
         "is_popular": false
-      },
-      {
-        "name": "Desktop Perpetual",
-        "price": "Official Store",
-        "period": "perpetual buyout",
-        "features": [
-          "One-Time Perpetual License for Windows Workstation",
-          "Offline Operation with Zero Telemetry or Forced Cloud",
-          "233 Standard Commands, Smart Dimensioning & Layers",
-          "540+ Symbol Electrical Library & Automated Wire Numbering",
-          "Direct CNC G-Code Generation for Plasma, Laser & Waterjet"
-        ],
-        "is_popular": true
       }
     ],
     "detailed_features": [
@@ -4969,7 +4955,6 @@ export const c1Tools: Tool[] = [
       "SMB"
     ],
     "official_url": "https://www.mcadonline.com/",
-    "trial_url": "https://www.mcadonline.com/trial",
     "affiliate_url": null,
     "score": 4.1,
     "external_ratings": [],
@@ -5021,8 +5006,8 @@ export const c1Tools: Tool[] = [
         "a": "MCAD includes true-shape part nesting to optimize raw sheet stock and directly exports standard CNC G-code toolpaths for 2D laser cutters, plasma tables, waterjets, and CNC routers."
       },
       {
-        "q": "How much does MCAD cost?",
-        "a": "MCAD is offered as an affordable one-time perpetual desktop license or via an annual MCAD Web browser subscription. Check current prices on the [Official MCAD Pricing Portal](https://www.mcadonline.com/pricing)."
+        "q": "Is MCAD still available for purchase?",
+        "a": "No active storefront is currently available at the legacy mcadonline.com domain (which redirects to an unrelated corporate site and returns 404 for pricing). Users seeking active 2D DWG/DXF drafting tools should evaluate QCAD, LibreCAD, DraftSight, or AutoCAD LT."
       },
       {
         "q": "What operating systems does MCAD support?",

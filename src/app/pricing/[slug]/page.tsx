@@ -322,7 +322,7 @@ function LicensingComplianceWidget() {
               <h4 className="font-extrabold text-white">Export Locks</h4>
             </div>
             <p className="text-slate-300 text-xs leading-relaxed">
-              Hobbyist models (such as Fusion 360 Personal) cripple professional output formats, blocking precise solid model conversions (STEP, IGES) and multi-sheet production drafting layout sheets (DXF, DWG).
+              Hobbyist models (such as Autodesk Fusion Personal) restrict select commercial export formats, limiting automated solid conversions and multi-sheet production drawing workflows.
             </p>
           </div>
 

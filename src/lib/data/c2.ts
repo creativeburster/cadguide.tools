@@ -558,7 +558,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Does SketchUp offer a free trial?",
-        "a": "Yes. Trimble provides an official 30-day free trial of SketchUp Studio that includes full desktop access to SketchUp Pro, LayOut, SketchUp for iPad, and V-Ray. Download the trial from the [Official SketchUp Free Trial Page](https://www.sketchup.com/try-sketchup)."
+        "a": "Yes. Trimble provides an official free trial of SketchUp Studio that includes full desktop access to SketchUp Pro, LayOut, SketchUp for iPad, and V-Ray. Download the trial from the [Official SketchUp Free Trial Page](https://www.sketchup.com/try-sketchup)."
       },
       {
         "q": "What operating systems does SketchUp support?",
@@ -856,8 +856,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/fusion360-shortcuts-sheet"
       },
       {
-        "label": "Online STEP to STL Converter",
-        "href": "/toolbox/online-step-to-stl-cloud-converter"
+        "label": "STEP to STL Converter",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STEP Assembly Size Reducer",
@@ -1210,7 +1210,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Does Rhino offer a free trial?",
-        "a": "Yes. McNeel provides an official, fully functional 90-day free evaluation version that allows complete saving and plugin access. Download the trial on the [Official Rhino Download Portal](https://www.rhino3d.com/download/)."
+        "a": "Yes. McNeel provides an official, fully functional free evaluation version that allows complete saving and plugin access. Download the trial on the [Official Rhino Download Portal](https://www.rhino3d.com/download/)."
       },
       {
         "q": "What operating systems does Rhino support?",
@@ -2391,7 +2391,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Is there a free trial of Solid Edge available?",
-        "a": "Yes. Siemens provides a fully functional 30-day free trial of Solid Edge Premium that includes synchronous modeling, sheet metal, simulation, and rendering. Request a download on the [Official Solid Edge Free Trial Page](https://solidedge.siemens.com/en/free-software/free-trial/)."
+        "a": "Yes. Siemens provides an official, fully functional free trial of Solid Edge Premium that includes synchronous modeling, sheet metal, simulation, and rendering. Request a download on the [Official Solid Edge Free Trial Page](https://solidedge.siemens.com/en/free-software/free-trial/)."
       },
       {
         "q": "Can Solid Edge open files from other CAD systems?",
@@ -2702,7 +2702,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Can I get a free trial of Autodesk Inventor?",
-        "a": "Yes. Autodesk offers a full-featured 30-day free trial of Inventor Professional for commercial teams and businesses. Free renewable educational licenses are also provided to qualifying students and educators. Request access on the [Official Autodesk Inventor Trial Page](https://www.autodesk.com/products/inventor/free-trial)."
+        "a": "Yes. Autodesk offers an official, full-featured free trial of Inventor Professional for commercial teams and businesses. Free renewable educational licenses are also provided to qualifying students and educators. Request access on the [Official Autodesk Inventor Trial Page](https://www.autodesk.com/products/inventor/free-trial)."
       },
       {
         "q": "What operating systems are supported by Autodesk Inventor?",
@@ -3012,7 +3012,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Does PTC offer a free trial of Creo?",
-        "a": "Yes. PTC provides a 30-day free trial of Creo Parametric for commercial engineering organizations to evaluate its modeling and simulation capabilities. Request trial access on the [Official PTC Creo Trial Page](https://www.ptc.com/en/products/creo/trial)."
+        "a": "Yes. PTC provides an official free trial of Creo Parametric for commercial engineering organizations to evaluate its modeling and simulation capabilities. Request trial access on the [Official PTC Creo Trial Page](https://www.ptc.com/en/products/creo/trial)."
       },
       {
         "q": "What operating systems are supported by PTC Creo?",
@@ -6584,8 +6584,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/step-file-header-parser"
       },
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       }
     ],
     "pros": [
@@ -6868,8 +6868,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -7985,8 +7985,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "CAD File Converter",
-        "href": "/toolbox/cad-file-converter"
+        "label": "CAD File Format Converters",
+        "href": "/convert"
       },
       {
         "label": "Cloud DWG to STEP & IGES",
@@ -8012,7 +8012,7 @@ export const c2Tools: Tool[] = [
     "faqs": [
       {
         "q": "What is MECHCAD designed for?",
-        "a": "MECHCAD is a practical 2D/3D mechanical CAD software application tailored for machine builders, fabrication job shops, and mechanical drafters who need reliable drafting, standard part libraries, and 3D modeling without heavy enterprise bloat. Learn more on the [Official MECHCAD Overview](https://cadguide.tools/tools/mechcad)."
+        "a": "MECHCAD is a lightweight mechanical CAD application available through the Microsoft Store for Windows. Check current features and licensing details on the [Microsoft Store Listing](https://apps.microsoft.com/detail/9nt9ltp36984)."
       },
       {
         "q": "Does MECHCAD offer perpetual licensing?",
@@ -8094,70 +8094,54 @@ export const c2Tools: Tool[] = [
     "description": "FabRapid 3D (hosted at 3d-tools.fabrapid.com by FabRapid) is a free browser-based 3D model conversion and inspection utility designed for rapid prototyping and manufacturing preparation. It runs directly in a web browser with no desktop installation required.",
     "pricing_tiers": [
       {
-        "name": "FabRapid 3D Free Community",
+        "name": "FabRapid 3D Browser Utility (Free)",
         "price": "Free",
-        "period": "free software application",
+        "period": "browser-based utility",
         "features": [
-          "Direct 3D Part Modification and Feature Editing",
-          "STEP, IGES, and STL Model Import and Mesh Repair",
-          "Watertight Mesh Export (STL, 3MF, OBJ) for 3D Printing",
-          "Standard Community Support and Knowledge Base"
+          "Browser-based 3D model conversion across major CAD and mesh formats",
+          "Interactive 3D viewer with exploded view inspection in the browser",
+          "3D mesh compression and Image-to-3D workflow tools",
+          "Local browser session processing with no desktop installation required"
         ],
         "is_popular": true
       }
     ],
     "detailed_features": [
       {
-        "category": "Rapid Prototyping & Direct Edits",
+        "category": "Browser-Based Conversion & Compression",
         "items": [
           {
-            "name": "Fast Direct Geometry Modification (Push/Pull Faces and Hole Sizing)",
+            "name": "Automatic source format detection for dropped CAD, mesh, and scene files",
             "status": true
           },
           {
-            "name": "Automated Mesh Healing, Defeaturing, and Wall Thickness Diagnostics",
+            "name": "Multi-format conversion across STEP, IGES, STL, GLB, OBJ, FBX, and PLY workflows",
             "status": true
           },
           {
-            "name": "Custom CNC Soft Jaw and Fixture Cavity Generation Tools",
-            "status": true
-          },
-          {
-            "name": "Direct Slicing Preparation and 3MF Multi-Material Export",
-            "status": true
-          },
-          {
-            "name": "Instant Measurement and Dynamic Cross-Section Inspection",
+            "name": "Integrated 3D model compression and Image-to-3D utilities in one browser session",
             "status": true
           }
         ]
       },
       {
-        "category": "Interoperability & Open Architecture",
+        "category": "In-Browser Inspection",
         "items": [
           {
-            "name": "High-Speed STEP and IGES Neutral CAD Import",
+            "name": "Interactive 3D browser viewer with exploded view drag inspection",
             "status": true
           },
           {
-            "name": "Direct Export of Clean Polygon Meshes (STL, 3MF, OBJ)",
-            "status": true
-          },
-          {
-            "name": "100% Free Software with Zero Mandatory Licensing Keys",
-            "status": true
-          },
-          {
-            "name": "Lightweight Portable Binary Operation on Windows Workstations",
+            "name": "Runs directly in modern web browsers without desktop installation",
             "status": true
           }
         ]
       }
     ],
     "alternatives": [
-      "freecad",
-      "plasticity",
-      "tinkercad"
+      "step-file-viewer",
+      "cadprops",
+      "freecad"
     ],
     "country": "International",
     "category_id": "c2",
@@ -8170,18 +8154,15 @@ export const c2Tools: Tool[] = [
     "industries": [
       "Rapid Prototyping",
       "3D Printing & Additive Manufacturing",
-      "CNC Job Shops",
-      "Maker Spaces",
-      "Custom Fabrication"
+      "Product Design",
+      "Maker Spaces"
     ],
     "core_features": [
-      "Agile Direct 3D Modeling for Rapid Prototyping",
-      "Fast STEP & IGES Geometry Import & Mesh Healing",
-      "Custom CNC Soft Jaw & Fixture Cavity Generation",
-      "Watertight 3D Printing Slicer Export (STL, 3MF, OBJ)",
-      "Dynamic Cross-Section & Wall Thickness Diagnostics",
-      "100% Free Software with Zero Subscription Overhead",
-      "Lightweight Portable Execution on Windows Systems"
+      "Free Browser-Based 3D Model Converter",
+      "STEP, IGES, STL, GLB, OBJ, FBX & PLY Format Support",
+      "Interactive Browser 3D Viewer with Exploded View",
+      "Built-In 3D Compression & Image-to-3D Tools",
+      "Local Browser Session Processing (Zero Install)"
     ],
     "user_scales": [
       "Individual",
@@ -8205,52 +8186,49 @@ export const c2Tools: Tool[] = [
       }
     ],
     "pros": [
-      "Completely free software designed for rapid prototyping without licensing hurdles.",
-      "Fast direct modeling tools allow quick hole adjustments and face modifications on imported STEP files.",
-      "Dedicated soft jaw and fixture generation features save valuable preparation time in CNC machine shops.",
-      "Exports clean, watertight STL and 3MF files directly compatible with modern additive slicing software.",
-      "Lightweight installation with near-instant launch times on modern Windows workstations.",
-      "Simple, no-nonsense interface that machinists can use immediately without extensive CAD training."
+      "Runs directly inside a modern web browser with no desktop software installation required.",
+      "Combines 3D file conversion, mesh compression, and interactive viewing in a single workspace.",
+      "Broad format coverage across engineering CAD formats (STEP, IGES, DWG, DXF) and mesh/scene formats (STL, GLB, OBJ, FBX, PLY).",
+      "Automatic source format detection streamlines quick prototyping and 3D printing format handoffs."
     ],
     "cons": [
-      "Not intended for complex multi-thousand-part engineering assemblies or product lifecycle management.",
-      "Lacks advanced engineering simulation workbenches (such as non-linear FEA, CFD, or dynamic kinematics).",
-      "No native associative 2D technical drawing generation with comprehensive GD&T callouts.",
-      "Runs on 64-bit Microsoft Windows; no native installation for macOS or Linux systems.",
-      "Smaller user community compared to dominant open-source platforms like FreeCAD or Blender.",
-      "Support is community and documentation-driven."
+      "Designed as a conversion, compression, and viewing utility rather than a full parametric CAD modeler.",
+      "Large multi-hundred-megabyte assemblies are bounded by browser memory and WebGL limits.",
+      "Lacks associative 2D drafting, GD&T drawings, or FEA/CAM engineering modules.",
+      "Limited third-party enterprise review history compared to established desktop CAD suites."
     ],
     "faqs": [
       {
         "q": "What is FabRapid 3D used for?",
-        "a": "FabRapid 3D is a lightweight 3D modeling tool engineered for prototype fabricators, CNC machinists, and 3D printing makers who need to make fast geometry modifications, build custom fixture setups, and export clean meshes quickly. Learn more on the [Official FabRapid 3D Overview](https://cadguide.tools/tools/fabrapid-3d)."
+        "a": "FabRapid 3D is a free browser-based utility for converting, compressing, and inspecting 3D CAD and mesh files directly in a web browser. Visit [3d-tools.fabrapid.com](https://3d-tools.fabrapid.com/) for the supported format list."
       },
       {
         "q": "Is FabRapid 3D free?",
-        "a": "Yes. FabRapid 3D is provided free for commercial and personal prototyping use with no subscription fees."
+        "a": "Yes. FabRapid 3D provides free browser-based 3D model conversion, compression, and viewing without requiring desktop software installation."
       },
       {
-        "q": "Can FabRapid 3D import STEP files?",
-        "a": "Yes. FabRapid 3D imports neutral STEP (AP203/AP214) and IGES CAD files as well as STL meshes."
+        "q": "Can FabRapid 3D import STEP and STL files?",
+        "a": "Yes. Per the official site, FabRapid 3D supports engineering CAD formats including STEP and IGES alongside mesh and scene formats such as STL, GLB, OBJ, FBX, and PLY."
       },
       {
         "q": "What operating systems are supported by FabRapid 3D?",
-        "a": "FabRapid 3D runs on 64-bit Microsoft Windows 11 and Windows 10."
+        "a": "FabRapid 3D runs as a browser-based web application on modern desktop browsers across Windows, macOS, and Linux."
       }
     ],
     "tech_specs": {
-      "engine": "Fast Direct B-Rep to Mesh Prototyping Pipeline",
-      "multicore": "Multi-threaded mesh tessellation & 3MF export",
-      "gpu_optimization": "DirectX hardware-accelerated 3D viewport rendering",
+      "engine": "Browser-Based 3D Conversion & Inspection Pipeline",
+      "multicore": "Client-side browser session processing",
+      "gpu_optimization": "WebGL browser 3D viewport rendering",
       "standards": [
-        "STEP (AP203/AP214)",
+        "STEP",
         "IGES",
         "STL",
-        "3MF",
-        "OBJ"
+        "GLB",
+        "OBJ",
+        "FBX"
       ]
     },
-    "expert_verdict": "FabRapid 3D is a nimble, zero-cost utility for job-shop machinists and 3D printing makers who need to tweak geometry, build soft jaws, and slice prototypes without waiting on heavy enterprise CAD software.",
+    "expert_verdict": "FabRapid 3D is a convenient zero-install browser utility for quickly converting, compressing, and inspecting STEP, STL, GLB, and OBJ models online.",
     "file_formats_in": [
       "STEP",
       "STP",

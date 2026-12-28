@@ -101,7 +101,7 @@ export default function DealsPage() {
       <section className="container mx-auto px-4 pb-24 relative z-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {visibleDeals.map((deal) => {
-            const tool = tools.find((t) => t.id === deal.toolId);
+            const tool = tools.find((t) => t.slug === deal.toolSlug || t.id === deal.toolId);
             return (
               <Card
                 key={deal.id}
