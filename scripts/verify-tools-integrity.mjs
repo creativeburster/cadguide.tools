@@ -385,6 +385,33 @@ if (fs.existsSync(dealsPath)) {
   }
 }
 
+// Static UI guard: forbid rendering internal tool.score / t.score in UI pages or components
+function walkTsxFiles(dir, out = []) {
+  if (!fs.existsSync(dir)) return out;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory()) walkTsxFiles(full, out);
+    else if (ent.name.endsWith('.tsx')) out.push(full);
+  }
+  return out;
+}
+
+const uiFiles = [
+  ...walkTsxFiles(path.join(ROOT, 'src', 'app')),
+  ...walkTsxFiles(path.join(ROOT, 'src', 'components')),
+];
+const FORBIDDEN_INTERNAL_SCORE_RENDER = /\b(?:t|tool)\.score\??\.toFixed\(/;
+for (const file of uiFiles) {
+  const src = fs.readFileSync(file, 'utf8');
+  const lines = src.split(/\r?\n/);
+  lines.forEach((line, idx) => {
+    if (FORBIDDEN_INTERNAL_SCORE_RENDER.test(line)) {
+      const rel = path.relative(ROOT, file).replace(/\\/g, '/');
+      errors.push(`[INTERNAL_SCORE_RENDERED] ${rel}:${idx + 1}: never render internal tool.score in UI; use verified external_ratings only`);
+    }
+  });
+}
+
 console.log(`Tools Integrity Verification Summary:`);
 console.log(`  Total tools scanned : ${records.length}`);
 console.log(`  Unique tool IDs     : ${idMap.size}`);

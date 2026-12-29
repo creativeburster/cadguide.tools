@@ -463,10 +463,15 @@ function renderPersonaList(list: Tool[], style: PersonaStyle, fullListLength: nu
                   <Link href={`/tools/${t.slug}`} className="text-lg sm:text-xl font-bold text-slate-900 hover:text-blue-600">{t.name}</Link>
                   <span className="text-sm text-slate-500">{pricingLabel(t)} · {t.platforms.join(' / ')}</span>
                 </div>
-                <div className="mt-1 flex items-center gap-2">
-                  <span className="text-sm text-amber-500 font-bold">★ {t.score.toFixed(1)}</span>
-                  <span className="text-xs text-slate-400">/ 5 Rating</span>
-                </div>
+                {t.external_ratings && t.external_ratings.length > 0 && (
+                  <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs font-semibold text-amber-800">
+                    {t.external_ratings.slice(0, 2).map((r) => (
+                      <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70">
+                        ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                      </span>
+                    ))}
+                  </div>
+                )}
                 <p className="mt-3 text-slate-700 leading-relaxed text-sm sm:text-base">{t.short_desc}</p>
                 <div className="mt-4">
                   <Link href={`/tools/${t.slug}`} className="text-xs font-bold text-blue-600 hover:underline">

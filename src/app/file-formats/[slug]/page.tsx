@@ -179,7 +179,12 @@ function ToolCard({ t, capability }: { t: Tool; capability: 'read' | 'write' | '
             <Link href={`/tools/${t.slug}`} className="text-lg font-bold text-slate-900 hover:text-blue-600">{t.name}</Link>
             <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${capColor}`}>{capLabel}</span>
           </div>
-          <div className="mt-1 text-xs text-slate-500">{pricingLabel(t)} · {t.platforms.join(' / ')} · ★ {t.score.toFixed(1)}</div>
+          <div className="mt-1 text-xs text-slate-500">
+            {pricingLabel(t)} · {t.platforms.join(' / ')}
+            {t.external_ratings && t.external_ratings.length > 0
+              ? ` · ★ ${t.external_ratings[0].score.toFixed(1)}/${t.external_ratings[0].max} ${t.external_ratings[0].source}`
+              : ''}
+          </div>
           <p className="mt-2 text-sm text-slate-600 line-clamp-2">{t.short_desc}</p>
         </div>
       </div>

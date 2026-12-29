@@ -46,7 +46,10 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const category = categories.find((c) => c.id === tool.category_id);
   const categoryName = category?.name ?? 'CAD';
   const price = pricingSummary(tool);
-  const score = tool.score?.toFixed(1) ?? '—';
+  const primaryRating =
+    tool.external_ratings && tool.external_ratings.length > 0
+      ? tool.external_ratings[0]
+      : null;
   const platforms = tool.platforms.join(' / ');
 
   // Long tool names overflow the hero, so shrink the font in steps. Using
@@ -153,7 +156,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           </div>
         </div>
 
-        {/* Footer — score / pricing / platforms */}
+        {/* Footer — verified external rating (if any) / pricing / platforms */}
         <div
           style={{
             display: 'flex',
@@ -162,33 +165,35 @@ export default async function Image({ params }: { params: Promise<{ slug: string
             marginTop: 24,
           }}
         >
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 12,
-              padding: '14px 26px',
-              borderRadius: 16,
-              background: '#fbbf24',
-              color: '#1f2937',
-              fontSize: 28,
-              fontWeight: 900,
-            }}
-          >
-            {/* Stylised star — built from a rotated/translated square so we
-                don't depend on Unicode glyphs that `next/og` can't fetch
-                from the dynamic-font CDN inside sandboxed CI environments. */}
+          {primaryRating && (
             <div
               style={{
-                width: 0,
-                height: 0,
-                borderLeft: '14px solid transparent',
-                borderRight: '14px solid transparent',
-                borderBottom: '20px solid #1f2937',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 12,
+                padding: '14px 26px',
+                borderRadius: 16,
+                background: '#fbbf24',
+                color: '#1f2937',
+                fontSize: 28,
+                fontWeight: 900,
               }}
-            />
-            {score} / 5
-          </div>
+            >
+              {/* Stylised star — built from a rotated/translated square so we
+                  don't depend on Unicode glyphs that `next/og` can't fetch
+                  from the dynamic-font CDN inside sandboxed CI environments. */}
+              <div
+                style={{
+                  width: 0,
+                  height: 0,
+                  borderLeft: '14px solid transparent',
+                  borderRight: '14px solid transparent',
+                  borderBottom: '20px solid #1f2937',
+                }}
+              />
+              {primaryRating.score.toFixed(1)} / {primaryRating.max} · {primaryRating.source}
+            </div>
+          )}
           <div
             style={{
               padding: '14px 26px',

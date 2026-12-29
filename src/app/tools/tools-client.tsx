@@ -327,7 +327,11 @@ function ToolsList() {
       const matchCategory = filters.category.length === 0 || filters.category.includes(tool.category_id);
       const matchUserScale = filters.userScale.length === 0 || tool.user_scales.some(s => filters.userScale.includes(s));
       const matchKernel = filters.kernel.length === 0 || (tool.tech_specs?.engine && filters.kernel.includes(tool.tech_specs.engine));
-      const matchRating = tool.score >= filters.minRating;
+      const topExternalScore5 =
+        tool.external_ratings && tool.external_ratings.length > 0
+          ? Math.max(...tool.external_ratings.map((r) => (r.score / r.max) * 5))
+          : 0;
+      const matchRating = filters.minRating === 0 || topExternalScore5 >= filters.minRating;
 
       return matchQuery && matchPricing && matchOS && matchIndustry && matchCategory && matchUserScale && matchKernel && matchRating;
     });
