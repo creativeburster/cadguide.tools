@@ -18739,5 +18739,33 @@
         "val": "1,152 triangles (57,684 bytes)"
       }
     ]
+  },
+  "online-cad-file-compressor": {
+    "title": "Online CAD File Size Compressor & Optimizer",
+    "description": "Pure client-side CAD & BIM file compressor for STL, IFC, STEP, IGES, DXF, OBJ, and SVG, plus lossless ZIP transfer packaging and native AutoCAD .scr purge script generation for DWG.",
+    "discipline": "CAD / BIM File Optimization & Data Exchange",
+    "standards": "ISO 10303-21 (STEP / IFC-SPF), buildingSMART IFCZIP (.ifczip), Binary STL (84 + 50*N bytes), AutoCAD DXF Reference, PKZIP 2.0 (APPNOTE.TXT), RFC 1952 (GZIP)",
+    "cadContext": "Processes open ASCII and mesh CAD formats locally inside browser memory using deterministic encoders and Web CompressionStream without uploading proprietary engineering geometry to external servers.",
+    "formula": "Binary_STL_Bytes = 84 + 50 × N_triangles • Saving% = (Original_Bytes − Compressed_Bytes) / Original_Bytes × 100",
+    "inputs": [
+      {
+        "label": "Sample ASCII STL Flange",
+        "val": "240 triangles (~54 KB plain-text ASCII STL)"
+      },
+      {
+        "label": "Compression Mode",
+        "val": "Binary STL (.stl) — deterministic 32-bit float encoding"
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Exact Binary STL Output Size",
+        "val": "12,084 bytes (84 + 240 × 50 = 11.80 KB)"
+      },
+      {
+        "label": "Typical Size Reduction",
+        "val": "75%–82% (ASCII→Binary STL) / 75%–90% (IFC→IFCZIP & STEP→STPZ)"
+      }
+    ]
   }
 }

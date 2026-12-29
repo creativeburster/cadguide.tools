@@ -280,12 +280,18 @@ export function CompressCadGuideClient() {
         <div className="space-y-1">
           <div className="inline-flex items-center gap-2 text-xs font-black text-blue-700 uppercase tracking-wider">
             <ShieldCheck className="w-4 h-4" />
-            <span>Zero-Upload Engineering Guide (No Fake Online File Upload)</span>
+            <span>Offline Engineering Guide &amp; Compression Budget</span>
           </div>
           <p className="text-sm text-slate-700 font-medium leading-relaxed">
-            Proprietary binary CAD files (.dwg, .rvt, .sldasm) cannot be safely compressed by browser JavaScript without risking geometry loss or IP exposure. Use the estimator and verified offline commands below to shrink your files locally inside native CAD or open-source desktop tools.
+            Proprietary binary CAD files (.dwg, .rvt, .sldasm) should be purged locally inside native desktop tools. For open formats (STL, IFC, STEP, IGES, DXF, OBJ, SVG), you can run real local zero-upload compression right in your browser.
           </p>
         </div>
+        <Link
+          href="/toolbox/online-cad-file-compressor"
+          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-black whitespace-nowrap shadow-sm transition-colors shrink-0"
+        >
+          <span>Open Local Browser Compressor →</span>
+        </Link>
       </section>
 
       {/* Interactive Format Switcher + Size Reduction Budget Calculator */}

@@ -67,7 +67,6 @@ assert(htmlFiles.length >= 980, `out/ contains >= 980 HTML pages (got ${htmlFile
 // Check retired slugs are truly absent from out/toolbox/
 const mustBeGone = [
   '/toolbox/gear-module-calculator-2',
-  '/toolbox/online-cad-file-compressor',
   '/toolbox/online-rvt-to-nwd-navisworks-converter',
   '/toolbox/online-pdf-to-dwg-converter',
   '/toolbox/cloud-bim-rvt-to-ifc-converter',
@@ -210,6 +209,124 @@ try {
   const rvtBody = await page.locator('body').innerText();
   assert(rvtFileInputs === 0, '/convert/rvt-to-nwd has 0 file upload inputs');
   assert(/NWC Export Utility/i.test(rvtBody), '/convert/rvt-to-nwd renders official Navisworks NWC Export Utility guide');
+
+  // 1d. /toolbox/online-cad-file-compressor — real client-side compression E2E (STL, IFC, DXF, STEP, DWG)
+  await page.goto(`${baseUrl}/toolbox/online-cad-file-compressor`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('h1');
+  const compH1 = await page.locator('h1').first().innerText();
+  assert(/Online CAD File Size\s+Compressor/i.test(compH1), `/toolbox/online-cad-file-compressor retains canonical SEO H1 ("${compH1}")`);
+
+  // Test A: Built-in 240-triangle ASCII STL sample -> exact Binary STL (84 + 240*50 = 12,084 bytes) + real download verification
+  await page.getByTestId('btn-sample-stl').click();
+  await page.waitForSelector('[data-testid="result-compressed-bytes"]');
+  const stlOrigBytes = Number(await page.getByTestId('result-original-bytes').getAttribute('data-bytes'));
+  const stlCompBytes = Number(await page.getByTestId('result-compressed-bytes').getAttribute('data-bytes'));
+  assert(
+    stlCompBytes === 84 + 240 * 50 && stlCompBytes < stlOrigBytes * 0.35,
+    `/toolbox/online-cad-file-compressor ASCII STL -> exact Binary STL 12084 B (orig ${stlOrigBytes} B -> ${stlCompBytes} B)`
+  );
+  const [stlDl] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByTestId('btn-download-compressed').click(),
+  ]);
+  const stlDlPath = await stlDl.path();
+  const stlBuf = fs.readFileSync(stlDlPath);
+  const stlTriCount = stlBuf.readUInt32LE(80);
+  assert(
+    stlBuf.length === 12084 && stlTriCount === 240,
+    `/toolbox/online-cad-file-compressor downloaded Binary STL verified (${stlBuf.length} B, ${stlTriCount} triangles)`
+  );
+
+  // Test B: Built-in IFC4 sample -> official .ifczip starting with PKZIP magic 50 4B 03 04 and much smaller
+  await page.getByTestId('btn-sample-ifc').click();
+  await page.waitForFunction(() => {
+    const el = document.querySelector('[data-testid="result-output-filename"]');
+    return el && el.textContent && el.textContent.endsWith('.ifczip');
+  });
+  const ifcOrigBytes = Number(await page.getByTestId('result-original-bytes').getAttribute('data-bytes'));
+  const ifcCompBytes = Number(await page.getByTestId('result-compressed-bytes').getAttribute('data-bytes'));
+  const [ifcDl] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByTestId('btn-download-compressed').click(),
+  ]);
+  const ifcBuf = fs.readFileSync(await ifcDl.path());
+  assert(
+    ifcCompBytes < ifcOrigBytes * 0.3 && ifcBuf[0] === 0x50 && ifcBuf[1] === 0x4b && ifcBuf[2] === 0x03 && ifcBuf[3] === 0x04,
+    `/toolbox/online-cad-file-compressor IFC -> valid PKZIP .ifczip (${ifcOrigBytes} B -> ${ifcCompBytes} B)`
+  );
+
+  // Test C: Built-in bloated ASCII DXF -> native optimized .dxf with THUMBNAILIMAGE stripped & valid EOF
+  await page.getByTestId('btn-sample-dxf').click();
+  await page.waitForFunction(() => {
+    const el = document.querySelector('[data-testid="result-output-filename"]');
+    return el && el.textContent && el.textContent.endsWith('_optimized.dxf');
+  });
+  const dxfOrigBytes = Number(await page.getByTestId('result-original-bytes').getAttribute('data-bytes'));
+  const dxfCompBytes = Number(await page.getByTestId('result-compressed-bytes').getAttribute('data-bytes'));
+  const [dxfDl] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByTestId('btn-download-compressed').click(),
+  ]);
+  const dxfOutText = fs.readFileSync(await dxfDl.path(), 'utf8');
+  assert(
+    dxfCompBytes < dxfOrigBytes * 0.5 && !dxfOutText.includes('THUMBNAILIMAGE') && dxfOutText.includes('ENTITIES') && dxfOutText.includes('EOF'),
+    `/toolbox/online-cad-file-compressor DXF strips THUMBNAILIMAGE & stays valid ASCII DXF (${dxfOrigBytes} B -> ${dxfCompBytes} B)`
+  );
+
+  // Test D: Real uploaded STEP file -> native minified .stp keeping ISO-10303-21
+  const sampleStep = [
+    'ISO-10303-21;',
+    'HEADER;',
+    '/* Verbose CAD export comment that wastes bytes */',
+    "FILE_DESCRIPTION( ( 'STEP AP214' ) , '2;1' ) ;",
+    "FILE_NAME( 'bracket.stp' , '2026-12-29' , ( 'CAD' ) , ( 'Org' ) , 'Pre' , 'Sys' , '' ) ;",
+    "FILE_SCHEMA( ( 'AUTOMOTIVE_DESIGN' ) ) ;",
+    'ENDSEC;',
+    'DATA;',
+    ...Array.from({ length: 40 }, (_, i) => `/* point ${i} */\n#${i + 1} = CARTESIAN_POINT ( 'P_${i}' , ( ${i}.000000 , 0.000000 , 0.000000 ) ) ;`),
+    'ENDSEC;',
+    'END-ISO-10303-21;',
+  ].join('\n');
+  await page.getByTestId('compressor-file-input').setInputFiles({
+    name: 'bracket.stp',
+    mimeType: 'application/step',
+    buffer: Buffer.from(sampleStep, 'utf8'),
+  });
+  await page.waitForFunction(() => {
+    const el = document.querySelector('[data-testid="result-output-filename"]');
+    return el && el.textContent && el.textContent.startsWith('bracket.');
+  });
+  await page.getByTestId('mode-step-min').click();
+  await page.waitForFunction(() => {
+    const el = document.querySelector('[data-testid="result-output-filename"]');
+    return el && el.textContent === 'bracket_optimized.stp';
+  });
+  const stepOrigBytes = Number(await page.getByTestId('result-original-bytes').getAttribute('data-bytes'));
+  const stepCompBytes = Number(await page.getByTestId('result-compressed-bytes').getAttribute('data-bytes'));
+  const [stepDl] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByTestId('btn-download-compressed').click(),
+  ]);
+  const stepOutText = fs.readFileSync(await stepDl.path(), 'utf8');
+  assert(
+    stepCompBytes < stepOrigBytes && stepOutText.startsWith('ISO-10303-21;') && !stepOutText.includes('/*'),
+    `/toolbox/online-cad-file-compressor STEP native minifier preserves ISO-10303-21 & shrinks (${stepOrigBytes} B -> ${stepCompBytes} B)`
+  );
+
+  // Test E: Proprietary DWG binary (AC1032) -> honest proprietary guard + real -PURGE .scr script + lossless .zip
+  const fakeDwg = Buffer.concat([Buffer.from('AC1032\x00\x00\x00\x00', 'ascii'), Buffer.alloc(4096, 0x41)]);
+  await page.getByTestId('compressor-file-input').setInputFiles({
+    name: 'plant_layout.dwg',
+    mimeType: 'application/acad',
+    buffer: fakeDwg,
+  });
+  await page.waitForSelector('[data-testid="dwg-purge-script"]');
+  const dwgDetected = await page.getByTestId('detected-format-label').innerText();
+  const dwgScriptText = await page.getByTestId('dwg-purge-script').innerText();
+  assert(
+    dwgDetected.includes('AC1032') && dwgScriptText.includes('-PURGE') && dwgScriptText.includes('AUDIT'),
+    `/toolbox/online-cad-file-compressor identifies DWG AC1032 & generates real -PURGE/AUDIT .scr script`
+  );
 
   // 2. /toolbox/online-cad-license-audit-shield — pure calculator, 0 fake file upload
   await page.goto(`${baseUrl}/toolbox/online-cad-license-audit-shield`, { waitUntil: 'domcontentloaded' });

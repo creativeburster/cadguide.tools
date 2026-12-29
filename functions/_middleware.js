@@ -394,7 +394,6 @@ const BACKLINK_301_REDIRECTS = new Map([
   ["/toolbox/online-ifc-to-revit-converter", "/convert/revit-to-ifc"],
   ["/toolbox/online-fbx-dae-to-dwg-converter", "/convert/fbx-to-glb"],
   ["/toolbox/scan2cad-image-to-dxf-converter", "/convert/image-to-dwg"],
-  ["/toolbox/online-cad-file-compressor", "/convert/compress-cad-file"],
   ["/toolbox/online-rvt-to-nwd-navisworks-converter", "/convert/rvt-to-nwd"],
   ["/toolbox/online-solid-edge-to-step-iges-converter", "/convert"],
   ["/toolbox/online-dwg-to-kml-gis-converter", "/convert"],
@@ -426,9 +425,9 @@ const BACKLINK_301_REDIRECTS = new Map([
   ["/toolbox/online-cfd-simulation-platform", "/tools"],
   ["/toolbox/online-fea-simulation-platform", "/tools"],
   ["/toolbox/online-injection-mold-flow-analysis", "/tools"],
-  ["/toolbox/step-file-size-reducer", "/convert/compress-cad-file"],
+  ["/toolbox/step-file-size-reducer", "/toolbox/online-cad-file-compressor"],
   ["/toolbox/stl-mesh-decimator-reducer", "/toolbox/stl-mesh-checker"],
-  ["/toolbox/ifc-model-size-optimizer", "/convert/compress-cad-file"],
+  ["/toolbox/ifc-model-size-optimizer", "/toolbox/online-cad-file-compressor"],
   ["/toolbox/online-bim-coordination-checker", "/toolbox/revit-warnings-cleanup-wizard"],
 
   // 6. Stage 3 decommissioned duplicate /toolbox/convert hub & 47 /toolbox/<pair> -> /convert/<pair>

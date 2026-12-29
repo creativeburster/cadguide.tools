@@ -49,6 +49,17 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-06-04',
     keywords: ['dwg version checker', 'dwg header code', 'ac1032 compatibility', 'autocad drawing reader']
   },
+  {
+    slug: 'online-cad-file-compressor',
+    title: 'Online CAD File Size Compressor & Optimizer',
+    description: 'Compress STL, IFC, STEP, IGES, DXF, OBJ, and SVG CAD files locally in your browser with zero server uploads, plus safe DWG purge scripts and ZIP packaging.',
+    detailDesc: '100% client-side CAD and BIM file compressor supporting ASCII-to-Binary STL conversion, official buildingSMART .ifczip packaging, ISO 10303-21 STEP minification and .stpz compression, ASCII DXF THUMBNAILIMAGE stripping, OBJ/SVG optimization, and safe lossless ZIP + AutoCAD -PURGE .scr script generation for proprietary DWG/RVT files.',
+    category: 'converter',
+    status: 'released',
+    origin: 'native',
+    releasedDate: '2026-07-09',
+    keywords: ['cad file compressor', 'compress cad file', 'ascii to binary stl', 'ifczip compressor', 'compress step file', 'dxf optimizer', 'dwg purge script']
+  },
   
   // coming-soon (native)
   {
