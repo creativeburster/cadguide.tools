@@ -57,7 +57,7 @@ export const c4Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.bluebeam.com",
+    "official_url": "https://www.bluebeam.com/",
     "trial_url": "https://www.bluebeam.com/trial/",
     "pricing_url": "https://www.bluebeam.com/pricing/",
     "support_channels": [
@@ -133,7 +133,9 @@ export const c4Tools: Tool[] = [
       "XLSX"
     ],
     "platforms": [
-      "Windows"
+      "Windows",
+      "Web",
+      "iOS"
     ],
     "industries": [
       "Commercial Construction",
@@ -202,7 +204,8 @@ export const c4Tools: Tool[] = [
       "navisworks",
       "solibri"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t266",
@@ -410,7 +413,8 @@ export const c4Tools: Tool[] = [
     "alternatives": [
       "solibri"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t267",
@@ -465,9 +469,9 @@ export const c4Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.solibri.com",
+    "official_url": "https://www.solibri.com/",
     "trial_url": "https://www.solibri.com/trial",
-    "pricing_url": "https://www.solibri.com/pricing",
+    "pricing_url": "https://www.solibri.com/our-offerings",
     "support_channels": [
       "Email",
       "Phone",
@@ -601,7 +605,8 @@ export const c4Tools: Tool[] = [
     "alternatives": [
       "navisworks"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Finland"
   },
   {
     "id": "t270",
@@ -630,9 +635,9 @@ export const c4Tools: Tool[] = [
     "license_types": [
       "Free"
     ],
-    "official_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
-    "trial_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
-    "pricing_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
+    "official_url": "https://resources.sw.siemens.com/en-US/download-solid-edge-free-viewer/",
+    "trial_url": "https://resources.sw.siemens.com/en-US/download-solid-edge-free-viewer/",
+    "pricing_url": "https://resources.sw.siemens.com/en-US/download-solid-edge-free-viewer/",
     "support_channels": [
       "Documentation",
       "Knowledge Base",
@@ -765,7 +770,8 @@ export const c4Tools: Tool[] = [
     "alternatives": [
       "solid-edge"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t271",
@@ -939,7 +945,8 @@ export const c4Tools: Tool[] = [
       "dwg-fastview",
       "qcad"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t272",
@@ -1133,7 +1140,8 @@ export const c4Tools: Tool[] = [
       "dwg-trueview",
       "gstarcad"
     ],
-    "verified": true
+    "verified": true,
+    "country": "China"
   },
   {
     "id": "t254",
@@ -1541,7 +1549,8 @@ export const c4Tools: Tool[] = [
       }
     ],
     "verified": true,
-    "external_ratings": []
+    "external_ratings": [],
+    "country": "Turkey"
   },
   {
     "id": "t264",
@@ -1868,6 +1877,7 @@ export const c4Tools: Tool[] = [
       }
     ],
     "verified": true,
-    "external_ratings": []
+    "external_ratings": [],
+    "country": "Turkey"
   }
 ];

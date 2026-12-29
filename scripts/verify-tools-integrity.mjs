@@ -177,6 +177,19 @@ for (const { tool, file, line } of records) {
     verifiedCount++;
   }
 
+  if (!tool.country || !String(tool.country).trim()) {
+    errors.push(`[MISSING_COUNTRY] ${loc}: missing country of origin`);
+  }
+
+  if (tool.verified) {
+    for (const [fIdx, faq] of (tool.faqs || []).entries()) {
+      const combined = `${faq.q || ''} ${faq.a || ''}`;
+      if (/\b\d+[- ]day\s+(?:free\s+)?trial\b/i.test(combined)) {
+        errors.push(`[HARDCODED_TRIAL_DAYS] ${loc}.faqs[${fIdx}]: avoid hardcoding volatile trial day counts`);
+      }
+    }
+  }
+
   // Unique ID check
   if (!tool.id || !String(tool.id).trim()) {
     errors.push(`[MISSING_ID] ${loc}: missing tool.id`);

@@ -4066,7 +4066,7 @@ export const c2Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.autodesk.com/products/maya/overview",
-    "pricing_url": "https://www.autodesk.com/products/maya/subscribe",
+    "pricing_url": "https://www.autodesk.com/products/maya/overview?panel=buy",
     "trial_url": "https://www.autodesk.com/products/maya/free-trial",
     "affiliate_url": null,
     "score": 4.4,
@@ -4193,7 +4193,7 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t32",
@@ -4763,7 +4763,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t34",
@@ -4959,7 +4959,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Can I test Alias AutoStudio with a free trial?",
-        "a": "Yes. Autodesk offers a 30-day free trial of Alias products for automotive styling teams and commercial design firms. Educational licenses are also available for qualifying transport design students. Request a trial on the [Official Autodesk Alias Trial Page](https://www.autodesk.com/products/alias-products/free-trial)."
+        "a": "Yes. Autodesk offers an official free trial of Alias products for automotive styling teams and commercial design firms. Educational licenses are also available for qualifying transport design students. Request a trial on the [Official Autodesk Alias Trial Page](https://www.autodesk.com/products/alias-products/free-trial)."
       },
       {
         "q": "What hardware is required to run Alias AutoStudio?",
@@ -5037,7 +5037,7 @@ export const c2Tools: Tool[] = [
       "Knowledge Base",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t36",
@@ -5230,7 +5230,7 @@ export const c2Tools: Tool[] = [
       },
       {
         "q": "Can I try Plasticity before purchasing?",
-        "a": "Yes. Plasticity provides a 30-day free trial that allows you to test the full modeling environment, shortcuts, and meshing tools on your local computer. Download the trial on the [Official Plasticity Download Page](https://www.plasticity.xyz/download)."
+        "a": "Yes. Plasticity provides an official free trial that allows you to test the full modeling environment, shortcuts, and meshing tools on your local computer. Download the trial on the [Official Plasticity Download Page](https://www.plasticity.xyz/download)."
       },
       {
         "q": "What operating systems are supported by Plasticity?",
@@ -5302,7 +5302,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Email"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t37",
@@ -5575,7 +5575,7 @@ export const c2Tools: Tool[] = [
       "Documentation",
       "Email"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t38",
@@ -5982,7 +5982,7 @@ export const c2Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.3ds.com/3dexperience",
+    "official_url": "https://www.3ds.com/products/3dexperience",
     "pricing_url": "https://www.3ds.com/how-to-buy/",
     "trial_url": "https://www.3ds.com/products/3dexperience/cloud",
     "affiliate_url": null,
@@ -6115,7 +6115,7 @@ export const c2Tools: Tool[] = [
       "Community",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t44",
@@ -6386,9 +6386,8 @@ export const c2Tools: Tool[] = [
     "pricing_type": "Open Source",
     "starting_price": 0,
     "platforms": [
-      "Windows",
       "Linux",
-      "macOS"
+      "Windows"
     ],
     "industries": [
       "Mechanical Engineering",
@@ -6409,8 +6408,8 @@ export const c2Tools: Tool[] = [
       "Makers & Engineers",
       "SMB"
     ],
-    "official_url": "https://dune3d.org",
-    "pricing_url": "https://dune3d.org",
+    "official_url": "https://dune3d.org/",
+    "pricing_url": "https://dune3d.org/",
     "trial_url": "https://github.com/dune3d/dune3d/releases",
     "donate_url": "https://github.com/sponsors/lukasK",
     "affiliate_url": null,
@@ -6546,6 +6545,6 @@ export const c2Tools: Tool[] = [
       "DXF",
       "SVG"
     ],
-    "verified": false
+    "verified": true
   }
 ];

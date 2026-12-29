@@ -44,9 +44,9 @@ export const c7Tools: Tool[] = [
       "Subscription",
       "Commercial"
     ],
-    "official_url": "https://www.gemvision.com/matrixgold",
-    "trial_url": "https://www.gemvision.com/matrixgold",
-    "pricing_url": "https://www.gemvision.com/matrixgold",
+    "official_url": "https://gemvision.com/matrixgold",
+    "trial_url": "https://gemvision.com/matrixgold",
+    "pricing_url": "https://gemvision.com/matrixgold",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -177,7 +177,8 @@ export const c7Tools: Tool[] = [
       "blender",
       "3design"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t68",
@@ -355,7 +356,8 @@ export const c7Tools: Tool[] = [
       "autodesk-inventor",
       "siemens-nx"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United Kingdom"
   },
   {
     "id": "t69",
@@ -398,7 +400,7 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.clo3d.com",
+    "official_url": "https://www.clo3d.com/",
     "trial_url": "https://www.clo3d.com",
     "pricing_url": "https://www.clo3d.com/pricing",
     "support_channels": [
@@ -534,7 +536,8 @@ export const c7Tools: Tool[] = [
       "browzwear",
       "blender"
     ],
-    "verified": false
+    "verified": true,
+    "country": "South Korea"
   },
   {
     "id": "ext-3ds-max",
@@ -717,7 +720,8 @@ export const c7Tools: Tool[] = [
       "cinema-4d",
       "sketchup"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "ext-lumion",
@@ -760,9 +764,9 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://lumion.com",
+    "official_url": "https://lumion.com/",
     "trial_url": "https://lumion.com",
-    "pricing_url": "https://lumion.com/pricing",
+    "pricing_url": "https://lumion.com/product/buy",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -896,7 +900,8 @@ export const c7Tools: Tool[] = [
       "twinmotion",
       "v-ray"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Netherlands"
   },
   {
     "id": "ext-enscape",
@@ -907,26 +912,34 @@ export const c7Tools: Tool[] = [
     "description": "Chaos Enscape is an industry-leading real-time rendering and virtual reality (VR) plugin that integrates directly into major architectural CAD and BIM design platforms, including Autodesk Revit, SketchUp, McNeel Rhino, Archicad, and Vectorworks. Rather than requiring users to export geometry into an external application, Enscape operates directly inside the CAD viewport. With one-click instant VR navigation, physically based materials, dynamic daylight studies, and real-time ray-traced reflections, Enscape empowers architectural design teams to walk through their digital buildings in real time as they design.",
     "pricing_tiers": [
       {
-        "name": "Enscape Fixed-Seat Subscription",
+        "name": "Enscape Solo (Named User)",
         "price": "Official Store",
-        "period": "annual workstation subscription",
+        "period": "monthly or annual subscription",
         "features": [
-          "100% Real-Time Viewport Rendering Inside Revit, SketchUp & Rhino",
-          "One-Click Virtual Reality (VR) Headset Walkthroughs",
-          "Comprehensive Asset & Material Library (Thousands of 3D Models)",
-          "Standalone Web Standalone Executable & Panorama Export"
+          "Real-time rendering plugin for Windows and macOS host CAD/BIM apps",
+          "Includes Chaos Cosmos asset library and cloud collaboration",
+          "Single named-user seat billed monthly or annually"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "Enscape Premium (Named or Floating)",
+        "price": "Official Store",
+        "period": "annual subscription",
+        "features": [
+          "Expanded Chaos Cosmos render-ready asset library and AI workflow tools",
+          "Available as Named User or Floating team license",
+          "Supports Revit (Windows), SketchUp, Rhino, Archicad, and Vectorworks"
         ],
         "is_popular": true
       },
       {
-        "name": "Enscape Floating Multi-User License",
-        "price": "Contact Sales",
-        "period": "enterprise network licensing",
+        "name": "ArchDesign Collection",
+        "price": "Official Store",
+        "period": "annual subscription",
         "features": [
-          "Shared Network Floating License across Architectural Teams",
-          "Bi-Directional Chaos Ecosystem Bridge to Chaos V-Ray",
-          "BIM Parameter Inspection Mode for Construction Reviews",
-          "Dedicated Enterprise Technical Support & Deployment Services"
+          "Includes Enscape Premium plus Chaos Envision and Chaos Impact modules",
+          "Available as Named User or Floating team licensing"
         ],
         "is_popular": false
       }
@@ -939,9 +952,9 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://enscape3d.com",
-    "trial_url": "https://enscape3d.com",
-    "pricing_url": "https://enscape3d.com/pricing/",
+    "official_url": "https://www.chaos.com/enscape",
+    "trial_url": "https://www.chaos.com/enscape",
+    "pricing_url": "https://www.chaos.com/pricing",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -1073,7 +1086,8 @@ export const c7Tools: Tool[] = [
       "twinmotion",
       "v-ray"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "ext-twinmotion",
@@ -1117,7 +1131,7 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.twinmotion.com",
+    "official_url": "https://www.twinmotion.com/",
     "trial_url": "https://www.twinmotion.com",
     "pricing_url": "https://www.twinmotion.com/pricing",
     "support_channels": [
@@ -1252,7 +1266,8 @@ export const c7Tools: Tool[] = [
       "enscape",
       "blender"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t213",
@@ -1425,7 +1440,8 @@ export const c7Tools: Tool[] = [
       "prusaslicer",
       "bambu-studio"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Netherlands"
   },
   {
     "id": "t214",
@@ -1589,7 +1605,8 @@ export const c7Tools: Tool[] = [
       "ultimaker-cura"
     ],
     "verified": true,
-    "external_ratings": []
+    "external_ratings": [],
+    "country": "Czech Republic"
   },
   {
     "id": "t215",
@@ -1752,7 +1769,8 @@ export const c7Tools: Tool[] = [
       "prusaslicer",
       "ultimaker-cura"
     ],
-    "verified": false
+    "verified": true,
+    "country": "China"
   },
   {
     "id": "t222",
@@ -1795,9 +1813,9 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://marvelousdesigner.com",
-    "trial_url": "https://marvelousdesigner.com",
-    "pricing_url": "https://marvelousdesigner.com/pricing",
+    "official_url": "https://www.marvelousdesigner.com/",
+    "trial_url": "https://www.marvelousdesigner.com/",
+    "pricing_url": "https://www.marvelousdesigner.com/pricing",
     "support_channels": [
       "Email",
       "Knowledge Base",
@@ -1928,7 +1946,8 @@ export const c7Tools: Tool[] = [
       "blender",
       "maya"
     ],
-    "verified": false
+    "verified": true,
+    "country": "South Korea"
   },
   {
     "id": "t226",
@@ -2123,7 +2142,8 @@ export const c7Tools: Tool[] = [
       "corona-renderer",
       "lumion"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Bulgaria"
   },
   {
     "id": "t227",
@@ -2299,7 +2319,8 @@ export const c7Tools: Tool[] = [
       "v-ray",
       "lumion"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Czech Republic"
   },
   {
     "id": "t228",
@@ -2343,7 +2364,7 @@ export const c7Tools: Tool[] = [
       "Commercial",
       "Educational"
     ],
-    "official_url": "https://www.adobe.com/products/substance3d-painter.html",
+    "official_url": "https://www.adobe.com/products/substance3d/apps/painter.html",
     "trial_url": "https://www.adobe.com/products/substance3d-painter.html",
     "pricing_url": "https://www.adobe.com/creativecloud/plans.html",
     "support_channels": [
@@ -2479,7 +2500,8 @@ export const c7Tools: Tool[] = [
       "blender",
       "3ds-max"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t251",
@@ -2522,8 +2544,8 @@ export const c7Tools: Tool[] = [
       "Subscription",
       "Commercial"
     ],
-    "official_url": "https://pic2cad.ai",
-    "trial_url": "https://pic2cad.ai",
+    "official_url": "https://pic2cad.ai/",
+    "trial_url": "https://pic2cad.ai/",
     "pricing_url": "https://pic2cad.ai/pricing",
     "support_channels": [
       "Email",
@@ -2654,6 +2676,7 @@ export const c7Tools: Tool[] = [
       "inkscape",
       "draftsight"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Spain"
   }
 ];

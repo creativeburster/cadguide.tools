@@ -823,7 +823,7 @@
     "short_desc": "Dassault Systèmes’ unified cloud platform integrating CATIA, SOLIDWORKS, SIMULIA, and ENOVIA for enterprise product lifecycle collaboration.",
     "score": 4.4,
     "logo_url": "/logos/3dexperience.svg",
-    "official_url": "https://www.3ds.com/3dexperience",
+    "official_url": "https://www.3ds.com/products/3dexperience",
     "category_id": "c2",
     "category_name": "3D Modeling",
     "aliases": [],
@@ -1028,7 +1028,7 @@
     "short_desc": "Nemetschek’s integrated BIM design-to-build software for architects, structural engineers, and precast concrete fabricators.",
     "score": 4.5,
     "logo_url": "/logos/allplan.svg",
-    "official_url": "https://www.allplan.com/",
+    "official_url": "https://www.allplan.com/us_en",
     "category_id": "c3",
     "category_name": "BIM",
     "aliases": [],
@@ -1049,7 +1049,7 @@
     "short_desc": "Bentley’s comprehensive civil transportation software for road, highway, drainage, and subsurface utility modeling (MicroStation-based).",
     "score": 4.4,
     "logo_url": "/logos/openroads-designer.svg",
-    "official_url": "https://www.bentley.com/software/openroads-designer/",
+    "official_url": "https://www.bentley.com/en/products/openroads-designer/",
     "category_id": "c3",
     "category_name": "BIM",
     "aliases": [],
@@ -1124,7 +1124,7 @@
       "Building Automation & Controls"
     ],
     "features": [],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t65",
@@ -1133,7 +1133,7 @@
     "short_desc": "Gemvision’s industry-standard 3D CAD software specialized for professional jewelry design, gemstone pavé, and photorealistic rendering.",
     "score": 4.8,
     "logo_url": "/logos/matrixgold.png",
-    "official_url": "https://www.gemvision.com/matrixgold",
+    "official_url": "https://gemvision.com/matrixgold",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -1145,7 +1145,7 @@
       "Lost-Wax Casting Toolrooms"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t68",
@@ -1166,7 +1166,7 @@
       "Specialized Dredgers & Oceanographic Ships"
     ],
     "features": [],
-    "country": ""
+    "country": "United Kingdom"
   },
   {
     "id": "t69",
@@ -1175,7 +1175,7 @@
     "short_desc": "The fashion industry’s premier 3D garment design, pattern making, and true-to-life fabric draping simulation software.",
     "score": 4.8,
     "logo_url": "/logos/clo-3d.png",
-    "official_url": "https://www.clo3d.com",
+    "official_url": "https://www.clo3d.com/",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -1187,7 +1187,7 @@
       "Automotive & Aerospace Interior Seating"
     ],
     "features": [],
-    "country": ""
+    "country": "South Korea"
   },
   {
     "id": "t84",
@@ -1210,7 +1210,7 @@
     "features": [
       "simulation-fea"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t103",
@@ -1231,7 +1231,7 @@
       "Power Distribution & Renewable Utilities"
     ],
     "features": [],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t126",
@@ -1252,7 +1252,7 @@
       "Civil Infrastructure"
     ],
     "features": [],
-    "country": ""
+    "country": "South Korea"
   },
   {
     "id": "t138",
@@ -1261,7 +1261,7 @@
     "short_desc": "Gleason’s specialized engineering calculation software for sizing, optimizing, and calculating gears, shafts, bearings, and complete gearboxes.",
     "score": 4.6,
     "logo_url": "/logos/kisssoft.png",
-    "official_url": "https://www.kisssoft.com/",
+    "official_url": "https://www.kisssoft.com/en",
     "category_id": "c5",
     "category_name": "CAE/CAM",
     "aliases": [],
@@ -1273,7 +1273,7 @@
       "Precision Robotics & Harmonic Drives"
     ],
     "features": [],
-    "country": ""
+    "country": "Switzerland"
   },
   {
     "id": "t148",
@@ -1294,7 +1294,7 @@
       "Precision 5-Axis Centers"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t152",
@@ -1317,7 +1317,7 @@
     "features": [
       "integrated-cam"
     ],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t153",
@@ -1326,7 +1326,7 @@
     "short_desc": "Tebis AG’s high-end CAD/CAM process solution for automotive die, mold, model making, and industrial robotic machining.",
     "score": 4.7,
     "logo_url": "/logos/tebis.png",
-    "official_url": "https://www.tebis.com/",
+    "official_url": "https://www.tebis.com/en",
     "category_id": "c5",
     "category_name": "CAE/CAM",
     "aliases": [],
@@ -1338,7 +1338,7 @@
       "Robotic Trimming & Laser Cutting"
     ],
     "features": [],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t161",
@@ -1359,7 +1359,7 @@
       "Defense & Power Supply Electronics"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t169",
@@ -1380,7 +1380,7 @@
       "Aerospace Composite Structures"
     ],
     "features": [],
-    "country": ""
+    "country": "Taiwan"
   },
   {
     "id": "t182",
@@ -1401,7 +1401,7 @@
       "Shipbuilding & Plate Steel Profiling"
     ],
     "features": [],
-    "country": ""
+    "country": "Spain"
   },
   {
     "id": "t185",
@@ -1424,7 +1424,7 @@
     "features": [
       "simulation-fea"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t188",
@@ -1447,7 +1447,7 @@
     "features": [
       "simulation-fea"
     ],
-    "country": ""
+    "country": "France"
   },
   {
     "id": "t189",
@@ -1470,7 +1470,7 @@
     "features": [
       "simulation-fea"
     ],
-    "country": ""
+    "country": "Sweden"
   },
   {
     "id": "t198",
@@ -1491,7 +1491,7 @@
       "Embedded Systems & IoT Development"
     ],
     "features": [],
-    "country": ""
+    "country": "International (Open Source)"
   },
   {
     "id": "t199",
@@ -1500,7 +1500,7 @@
     "short_desc": "Cloud-based PCB design tool integrated with JLCPCB manufacturing and LCSC electronic component sourcing.",
     "score": 4.6,
     "logo_url": "/logos/easyeda.png",
-    "official_url": "https://easyeda.com",
+    "official_url": "https://easyeda.com/",
     "category_id": "c6",
     "category_name": "EDA",
     "aliases": [],
@@ -1514,7 +1514,7 @@
     "features": [
       "cloud-collaboration"
     ],
-    "country": ""
+    "country": "China"
   },
   {
     "id": "t204",
@@ -1535,7 +1535,7 @@
       "Contract Engineering Consultancies"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t209",
@@ -1556,7 +1556,7 @@
       "Chemical Facilities"
     ],
     "features": [],
-    "country": ""
+    "country": "Sweden"
   },
   {
     "id": "t211",
@@ -1577,7 +1577,7 @@
       "Power Plants"
     ],
     "features": [],
-    "country": ""
+    "country": "Sweden"
   },
   {
     "id": "t213",
@@ -1598,7 +1598,7 @@
       "Automotive & Aerospace Replacement Parts"
     ],
     "features": [],
-    "country": ""
+    "country": "Netherlands"
   },
   {
     "id": "t214",
@@ -1619,7 +1619,7 @@
       "Open-Source Hardware & Maker Community"
     ],
     "features": [],
-    "country": ""
+    "country": "Czech Republic"
   },
   {
     "id": "t215",
@@ -1640,7 +1640,7 @@
       "Educational Makerspaces & Engineering Labs"
     ],
     "features": [],
-    "country": ""
+    "country": "China"
   },
   {
     "id": "t222",
@@ -1649,7 +1649,7 @@
     "short_desc": "CLO Virtual Fashion’s industry-standard 3D cloth simulation and digital garment creation software for game development and VFX.",
     "score": 4.8,
     "logo_url": "/logos/marvelous-designer.png",
-    "official_url": "https://marvelousdesigner.com",
+    "official_url": "https://www.marvelousdesigner.com/",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -1661,7 +1661,7 @@
       "Digital Fashion Concept Art"
     ],
     "features": [],
-    "country": ""
+    "country": "South Korea"
   },
   {
     "id": "t226",
@@ -1684,7 +1684,7 @@
     "features": [
       "rendering"
     ],
-    "country": ""
+    "country": "Bulgaria"
   },
   {
     "id": "t227",
@@ -1705,7 +1705,7 @@
       "Automotive Interior CGI"
     ],
     "features": [],
-    "country": ""
+    "country": "Czech Republic"
   },
   {
     "id": "t228",
@@ -1714,7 +1714,7 @@
     "short_desc": "Adobe’s industry-standard 3D texturing, PBR material painting, and real-time viewport shading software for gaming, VFX, and product design.",
     "score": 4.9,
     "logo_url": "/logos/substance-painter.png",
-    "official_url": "https://www.adobe.com/products/substance3d-painter.html",
+    "official_url": "https://www.adobe.com/products/substance3d/apps/painter.html",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -1726,7 +1726,7 @@
       "Consumer Goods Digital Marketing & AR"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t242",
@@ -1747,7 +1747,7 @@
       "Multi-Disciplinary AEC"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t251",
@@ -1756,7 +1756,7 @@
     "short_desc": "AI-powered image, blueprint, and hand-drawn sketch to precision 2D and 3D CAD vector conversion software.",
     "score": 4.5,
     "logo_url": "/logos/pic2cad.svg",
-    "official_url": "https://pic2cad.ai",
+    "official_url": "https://pic2cad.ai/",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -1768,7 +1768,7 @@
       "Construction Blueprint Digitization"
     ],
     "features": [],
-    "country": ""
+    "country": "Spain"
   },
   {
     "id": "t253",
@@ -1788,7 +1788,7 @@
       "Industrial Estimation"
     ],
     "features": [],
-    "country": ""
+    "country": "Romania"
   },
   {
     "id": "t254",
@@ -1816,10 +1816,10 @@
     "id": "t258",
     "name": "RVT Converter",
     "slug": "rvt-convert",
-    "short_desc": "Specialized conversion utility for transforming Autodesk Revit RVT and RFA project files into open IFC, DWG, STEP, and web-ready 3D formats.",
+    "short_desc": "Free browser-based Revit file version downgrader for converting newer .rvt, .rfa, .rte, and .rft files to Revit 2023 format.",
     "score": 4.3,
     "logo_url": "/logos/rvt-convert.svg",
-    "official_url": "https://rvtconvert.com",
+    "official_url": "https://rvtconvert.com/",
     "category_id": "c3",
     "category_name": "BIM",
     "aliases": [],
@@ -1834,7 +1834,7 @@
       "bim-integration",
       "cloud-collaboration"
     ],
-    "country": ""
+    "country": "International"
   },
   {
     "id": "t263",
@@ -1855,7 +1855,7 @@
       "Education & CAD Training"
     ],
     "features": [],
-    "country": ""
+    "country": "Turkey"
   },
   {
     "id": "t264",
@@ -1876,7 +1876,7 @@
       "Field Inspection & Architecture"
     ],
     "features": [],
-    "country": ""
+    "country": "Turkey"
   },
   {
     "id": "t265",
@@ -1885,7 +1885,7 @@
     "short_desc": "Nemetschek’s industry-standard construction PDF markup, quantity takeoff, and real-time cloud collaboration software.",
     "score": 4.6,
     "logo_url": "/logos/bluebeam-revu.png",
-    "official_url": "https://www.bluebeam.com",
+    "official_url": "https://www.bluebeam.com/",
     "category_id": "c4",
     "category_name": "Viewer",
     "aliases": [],
@@ -1897,7 +1897,7 @@
       "Quantity Surveying & Estimating"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t266",
@@ -1918,7 +1918,7 @@
       "Industrial Plant Engineering"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t267",
@@ -1927,7 +1927,7 @@
     "short_desc": "Nemetschek’s rule-based model checking software for automated BIM quality assurance, code compliance, and quantity takeoff.",
     "score": 4.5,
     "logo_url": "/logos/solibri.png",
-    "official_url": "https://www.solibri.com",
+    "official_url": "https://www.solibri.com/",
     "category_id": "c4",
     "category_name": "Viewer",
     "aliases": [],
@@ -1939,7 +1939,7 @@
       "Owner & Facility Management"
     ],
     "features": [],
-    "country": ""
+    "country": "Finland"
   },
   {
     "id": "t270",
@@ -1948,7 +1948,7 @@
     "short_desc": "Siemens’ official free viewer for opening, measuring, sectioning, and reviewing native Solid Edge 3D models and 2D draft drawings.",
     "score": 4.3,
     "logo_url": "/logos/solid-edge-viewer.png",
-    "official_url": "https://solidedge.siemens.com/en/solutions/users/free-viewers/",
+    "official_url": "https://resources.sw.siemens.com/en-US/download-solid-edge-free-viewer/",
     "category_id": "c4",
     "category_name": "Viewer",
     "aliases": [],
@@ -1960,7 +1960,7 @@
       "Automotive & Aerospace Subcontracting"
     ],
     "features": [],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t271",
@@ -1981,7 +1981,7 @@
       "Facility Management"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t272",
@@ -2002,7 +2002,7 @@
       "Subcontractor Trade Coordination"
     ],
     "features": [],
-    "country": ""
+    "country": "China"
   },
   {
     "id": "t273",
@@ -2031,7 +2031,7 @@
       "piping-routing",
       "surface-modeling"
     ],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "t274",
@@ -2054,7 +2054,7 @@
     "features": [
       "integrated-cam"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t276",
@@ -2077,7 +2077,7 @@
     "features": [
       "integrated-cam"
     ],
-    "country": ""
+    "country": "Israel"
   },
   {
     "id": "t278",
@@ -2100,7 +2100,7 @@
     "features": [
       "cloud-collaboration"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t279",
@@ -2121,7 +2121,7 @@
       "Small-Scale Electronic Manufacturing"
     ],
     "features": [],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "ext-3ds-max",
@@ -2146,7 +2146,7 @@
       "subdivision-modeling",
       "mesh-modeling"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "ext-lumion",
@@ -2155,7 +2155,7 @@
     "short_desc": "Act-3D’s intuitive real-time architectural visualization and rendering software built for architects and landscape designers.",
     "score": 4.7,
     "logo_url": "/logos/lumion.png",
-    "official_url": "https://lumion.com",
+    "official_url": "https://lumion.com/",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -2169,7 +2169,7 @@
     "features": [
       "rendering"
     ],
-    "country": ""
+    "country": "Netherlands"
   },
   {
     "id": "ext-enscape",
@@ -2178,7 +2178,7 @@
     "short_desc": "Chaos Enscape’s real-time rendering and virtual reality plugin deeply integrated inside Revit, SketchUp, Rhino, and Archicad.",
     "score": 4.8,
     "logo_url": "/logos/enscape.png",
-    "official_url": "https://enscape3d.com",
+    "official_url": "https://www.chaos.com/enscape",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -2192,7 +2192,7 @@
     "features": [
       "rendering"
     ],
-    "country": ""
+    "country": "Germany"
   },
   {
     "id": "ext-twinmotion",
@@ -2201,7 +2201,7 @@
     "short_desc": "Epic Games’ real-time architectural visualization tool powered by Unreal Engine 5 with Lumen dynamic global illumination.",
     "score": 4.7,
     "logo_url": "/logos/twinmotion.png",
-    "official_url": "https://www.twinmotion.com",
+    "official_url": "https://www.twinmotion.com/",
     "category_id": "c7",
     "category_name": "Specialized",
     "aliases": [],
@@ -2215,7 +2215,7 @@
     "features": [
       "rendering"
     ],
-    "country": ""
+    "country": "United States"
   },
   {
     "id": "t_os_dune3d",
@@ -2224,7 +2224,7 @@
     "short_desc": "Modern open-source parametric 3D CAD application powered by Open CASCADE and the SolveSpace geometric constraint solver.",
     "score": 4.5,
     "logo_url": "/logos/freecad.ico",
-    "official_url": "https://dune3d.org",
+    "official_url": "https://dune3d.org/",
     "category_id": "c2",
     "category_name": "3D Modeling",
     "aliases": [],
@@ -2244,7 +2244,7 @@
     "short_desc": "Open-source native IFC4 authoring, 4D/5D QTO, clash detection, and openBIM validation platform powered by IfcOpenShell.",
     "score": 4.6,
     "logo_url": "/logos/blender.ico",
-    "official_url": "https://bonsaibim.org",
+    "official_url": "https://bonsaibim.org/",
     "category_id": "c3",
     "category_name": "BIM",
     "aliases": [],

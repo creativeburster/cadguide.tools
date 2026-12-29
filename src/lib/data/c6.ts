@@ -199,7 +199,8 @@ export const c6Tools: Tool[] = [
       "kicad",
       "orcad"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t279",
@@ -376,7 +377,8 @@ export const c6Tools: Tool[] = [
       "easyeda",
       "altium-designer"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t63",
@@ -562,7 +564,8 @@ export const c6Tools: Tool[] = [
       "solidworks-electrical",
       "see-electrical"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t103",
@@ -740,7 +743,8 @@ export const c6Tools: Tool[] = [
       "solidworks-electrical",
       "see-electrical"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t161",
@@ -918,7 +922,8 @@ export const c6Tools: Tool[] = [
       "altium-designer",
       "kicad"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t198",
@@ -1105,7 +1110,8 @@ export const c6Tools: Tool[] = [
       "eagle",
       "easyeda"
     ],
-    "verified": true
+    "verified": true,
+    "country": "International (Open Source)"
   },
   {
     "id": "t199",
@@ -1148,9 +1154,9 @@ export const c6Tools: Tool[] = [
       "Subscription",
       "Commercial"
     ],
-    "official_url": "https://easyeda.com",
+    "official_url": "https://easyeda.com/",
     "trial_url": "https://easyeda.com",
-    "pricing_url": "https://easyeda.com/pricing",
+    "pricing_url": "https://easyeda.com/page/pricing",
     "support_channels": [
       "Email",
       "Community",
@@ -1284,7 +1290,8 @@ export const c6Tools: Tool[] = [
       "eagle",
       "altium-designer"
     ],
-    "verified": false
+    "verified": true,
+    "country": "China"
   },
   {
     "id": "t204",
@@ -1463,6 +1470,7 @@ export const c6Tools: Tool[] = [
       "fusion-360",
       "kicad"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   }
 ];

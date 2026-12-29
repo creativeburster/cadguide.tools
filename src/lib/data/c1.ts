@@ -2952,7 +2952,7 @@ export const c1Tools: Tool[] = [
       "Enterprise"
     ],
     "official_url": "https://www.progesoft.com/",
-    "pricing_url": "https://www.progesoft.com/shop",
+    "pricing_url": "https://www.progesoft.com/shop/progecad-professional",
     "trial_url": "https://www.progesoft.com/downloads/free-trial-download",
     "affiliate_url": null,
     "score": 4.4,
@@ -3093,7 +3093,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Reseller Network"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t10",
@@ -3659,7 +3659,7 @@ export const c1Tools: Tool[] = [
       "Documentation",
       "Community"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t13",
@@ -3917,7 +3917,7 @@ export const c1Tools: Tool[] = [
       "Community",
       "Documentation"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t15",

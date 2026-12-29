@@ -1475,7 +1475,7 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t51",
@@ -2042,7 +2042,7 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t53",
@@ -2180,8 +2180,8 @@ export const c3Tools: Tool[] = [
       "Mid-Market",
       "Enterprise"
     ],
-    "official_url": "https://www.allplan.com/",
-    "pricing_url": "https://www.allplan.com/",
+    "official_url": "https://www.allplan.com/us_en",
+    "pricing_url": "https://www.allplan.com/us_en",
     "trial_url": "https://www.allplan.com/products/allplan-trial/",
     "affiliate_url": null,
     "score": 4.5,
@@ -2311,7 +2311,7 @@ export const c3Tools: Tool[] = [
       "Community",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t54",
@@ -2438,8 +2438,8 @@ export const c3Tools: Tool[] = [
       "Enterprise",
       "DOT Agencies"
     ],
-    "official_url": "https://www.bentley.com/software/openroads-designer/",
-    "pricing_url": "https://www.bentley.com/software/openroads-designer/",
+    "official_url": "https://www.bentley.com/en/products/openroads-designer/",
+    "pricing_url": "https://www.bentley.com/en/products/openroads-designer/",
     "trial_url": "https://www.bentley.com/software/openroads-designer/",
     "affiliate_url": null,
     "score": 4.4,
@@ -2562,7 +2562,7 @@ export const c3Tools: Tool[] = [
       "Community",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t56",
@@ -2801,7 +2801,7 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Knowledge Base"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t60",
@@ -3034,52 +3034,37 @@ export const c3Tools: Tool[] = [
       "Documentation",
       "Training"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": "t258",
     "name": "RVT Converter",
     "slug": "rvt-convert",
     "logo_url": "/logos/rvt-convert.svg",
-    "short_desc": "Specialized conversion utility for transforming Autodesk Revit RVT and RFA project files into open IFC, DWG, STEP, and web-ready 3D formats.",
-    "description": "RVT Converter is a dedicated BIM format conversion and geometric extraction software designed to transform proprietary Autodesk Revit files (.RVT and .RFA) into open industry standards and lightweight downstream formats without requiring an active Autodesk Revit workstation license. By utilizing high-fidelity BIM parsing engines, RVT Converter translates complex building geometry, parametric element hierarchies, and custom parameter data into IFC, DWG, DXF, OBJ, and web-ready GLTF assets for visualization, game engines, and multidisciplinary coordination.",
+    "short_desc": "Free browser-based Revit file version downgrader for converting newer .rvt, .rfa, .rte, and .rft files to Revit 2023 format.",
+    "description": "RVT Convert (rvtconvert.com) is a free online utility focused on downgrading newer Autodesk Revit project (.rvt), family (.rfa), template (.rte), and family template (.rft) files to Revit 2023 format without requiring a local Revit installation.",
     "pricing_tiers": [
       {
-        "name": "RVT Converter Free Web Tier",
+        "name": "Free Online Web Utility",
         "price": "Free",
-        "period": "free online tier",
+        "period": "free online service (donation-supported)",
         "features": [
-          "Convert Individual Small RVT/RFA Files Online",
-          "Export to Standard IFC & OBJ 3D Meshes",
-          "Browser-Based Conversion Without Software Installation",
-          "Standard Geometry Extraction"
-        ],
-        "is_popular": false
-      },
-      {
-        "name": "RVT Converter Pro Desktop",
-        "price": "Official Store",
-        "period": "annual workstation term",
-        "features": [
-          "Unlimited Local Batch File Processing",
-          "High-Fidelity IFC, DWG, DXF & STEP Export",
-          "Preserved BIM Metadata & Parameter Property Trees",
-          "Fast Multi-Core Processing for Massive Building Models"
+          "Downgrade Revit .rvt, .rfa, .rte, and .rft files to Revit 2023 in the browser",
+          "No local Autodesk Revit installation required",
+          "Supports workshared central models (open with Detach from Central)"
         ],
         "is_popular": true
       }
     ],
-    "pricing_type": "Freemium",
+    "pricing_type": "Free",
     "starting_price": 0,
     "price_period": "year",
     "license_types": [
-      "Free",
-      "Subscription",
-      "Commercial"
+      "Free"
     ],
-    "official_url": "https://rvtconvert.com",
-    "trial_url": "https://rvtconvert.com",
-    "pricing_url": "https://rvtconvert.com",
+    "official_url": "https://rvtconvert.com/",
+    "trial_url": "https://rvtconvert.com/",
+    "pricing_url": "https://rvtconvert.com/",
     "support_channels": [
       "Email",
       "Documentation"
@@ -3143,8 +3128,7 @@ export const c3Tools: Tool[] = [
       "OBJ"
     ],
     "platforms": [
-      "Web",
-      "Windows"
+      "Web"
     ],
     "industries": [
       "BIM Data Management",
@@ -3213,7 +3197,11 @@ export const c3Tools: Tool[] = [
     ],
     "category_id": "c3",
     "affiliate_url": null,
-    "verified": false
+    "verified": true,
+    "country": "International",
+    "deployment_options": [
+      "Web"
+    ]
   },
   {
     "id": "t_os_bonsai",
@@ -3250,8 +3238,8 @@ export const c3Tools: Tool[] = [
       "Architectural Studios",
       "Enterprise VDC Teams"
     ],
-    "official_url": "https://bonsaibim.org",
-    "pricing_url": "https://bonsaibim.org",
+    "official_url": "https://bonsaibim.org/",
+    "pricing_url": "https://bonsaibim.org/",
     "trial_url": "https://bonsaibim.org/download.html",
     "donate_url": "https://opencollective.com/opensourcebim",
     "affiliate_url": null,
@@ -3403,6 +3391,6 @@ export const c3Tools: Tool[] = [
       "GLTF",
       "OBJ"
     ],
-    "verified": false
+    "verified": true
   }
 ];

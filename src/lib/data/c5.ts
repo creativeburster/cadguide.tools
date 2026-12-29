@@ -204,7 +204,8 @@ export const c5Tools: Tool[] = [
       "ptc-creo",
       "solidworks"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t274",
@@ -410,7 +411,8 @@ export const c5Tools: Tool[] = [
       "solidcam",
       "hypermill"
     ],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t276",
@@ -612,7 +614,8 @@ export const c5Tools: Tool[] = [
       "mastercam",
       "hypermill"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Israel"
   },
   {
     "id": "t84",
@@ -804,7 +807,8 @@ export const c5Tools: Tool[] = [
     "category_id": "c5",
     "affiliate_url": null,
     "alternatives": [],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t138",
@@ -849,9 +853,9 @@ export const c5Tools: Tool[] = [
       "Educational",
       "Network"
     ],
-    "official_url": "https://www.kisssoft.com/",
+    "official_url": "https://www.kisssoft.com/en",
     "trial_url": "https://www.kisssoft.com/",
-    "pricing_url": "https://www.kisssoft.com/",
+    "pricing_url": "https://www.kisssoft.com/en",
     "support_channels": [
       "Email",
       "Phone",
@@ -989,7 +993,8 @@ export const c5Tools: Tool[] = [
       "solidworks",
       "siemens-nx"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Switzerland"
   },
   {
     "id": "t152",
@@ -1174,7 +1179,8 @@ export const c5Tools: Tool[] = [
       "tebis",
       "solidcam"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t153",
@@ -1218,9 +1224,9 @@ export const c5Tools: Tool[] = [
       "Commercial",
       "Network"
     ],
-    "official_url": "https://www.tebis.com/",
+    "official_url": "https://www.tebis.com/en",
     "trial_url": "https://www.tebis.com/",
-    "pricing_url": "https://www.tebis.com/",
+    "pricing_url": "https://www.tebis.com/en",
     "support_channels": [
       "Email",
       "Phone",
@@ -1359,7 +1365,8 @@ export const c5Tools: Tool[] = [
       "hypermill",
       "siemens-nx"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Germany"
   },
   {
     "id": "t169",
@@ -1543,7 +1550,8 @@ export const c5Tools: Tool[] = [
     "alternatives": [
       "ansys-mechanical"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Taiwan"
   },
   {
     "id": "t182",
@@ -1726,7 +1734,8 @@ export const c5Tools: Tool[] = [
     "category_id": "c5",
     "affiliate_url": null,
     "alternatives": [],
-    "verified": false
+    "verified": true,
+    "country": "Spain"
   },
   {
     "id": "t185",
@@ -1927,7 +1936,8 @@ export const c5Tools: Tool[] = [
     "category_id": "c5",
     "affiliate_url": null,
     "alternatives": [],
-    "verified": true
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t188",
@@ -2112,7 +2122,8 @@ export const c5Tools: Tool[] = [
     "alternatives": [
       "ansys-mechanical"
     ],
-    "verified": false
+    "verified": true,
+    "country": "France"
   },
   {
     "id": "t189",
@@ -2319,7 +2330,8 @@ export const c5Tools: Tool[] = [
       "ansys-fluent",
       "abaqus"
     ],
-    "verified": true
+    "verified": true,
+    "country": "Sweden"
   },
   {
     "id": "t209",
@@ -2500,7 +2512,8 @@ export const c5Tools: Tool[] = [
       "pipepak",
       "cae-pipe"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Sweden"
   },
   {
     "id": "t211",
@@ -2682,7 +2695,8 @@ export const c5Tools: Tool[] = [
       "caesar-ii",
       "tank"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Sweden"
   },
   {
     "id": "t242",
@@ -2858,7 +2872,8 @@ export const c5Tools: Tool[] = [
     ],
     "expert_verdict": "Autodesk Robot Structural Analysis Professional bridges Revit BIM and finite element simulation with virtual CFD wind tunnel testing and multi-material Eurocode checks.",
     "alternatives": [],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t126",
@@ -3038,7 +3053,8 @@ export const c5Tools: Tool[] = [
       "sofistik",
       "larp"
     ],
-    "verified": false
+    "verified": true,
+    "country": "South Korea"
   },
   {
     "id": "t148",
@@ -3220,7 +3236,8 @@ export const c5Tools: Tool[] = [
       "tebis",
       "mastercam"
     ],
-    "verified": false
+    "verified": true,
+    "country": "United States"
   },
   {
     "id": "t253",
@@ -3372,6 +3389,7 @@ export const c5Tools: Tool[] = [
       "solidcam",
       "fusion-360"
     ],
-    "verified": false
+    "verified": true,
+    "country": "Romania"
   }
 ];
