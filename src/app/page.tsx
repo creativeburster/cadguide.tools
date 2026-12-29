@@ -1,4 +1,5 @@
 import { tools } from '@/lib/data';
+import TOOLBOX_SLIM from '@/lib/toolbox-slim.json';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
@@ -7,6 +8,54 @@ import { Metadata } from 'next';
 import { ToolLogo } from '@/components/tool-logo';
 import { pageMetadata, websiteLd, organizationLd } from '@/lib/seo';
 import { SmartSearch } from '@/components/SmartSearch';
+import { Cog, Gauge, Zap, Waves, Ruler, Building2, Wrench } from 'lucide-react';
+
+const TOOLBOX_COUNT = TOOLBOX_SLIM.length;
+
+const FEATURED_TOOLBOX_CARDS = [
+  {
+    href: '/toolbox/gear-ratio-speed-calculator',
+    title: 'Gear Ratio',
+    subtitle: 'Mechanical',
+    icon: Cog,
+    iconBg: 'bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white',
+  },
+  {
+    href: '/toolbox/hydraulic-cylinder-force-calculator',
+    title: 'Cylinder Force',
+    subtitle: 'Hydraulics',
+    icon: Gauge,
+    iconBg: 'bg-sky-50 text-sky-600 group-hover:bg-sky-600 group-hover:text-white',
+  },
+  {
+    href: '/toolbox/ohms-law-calculator',
+    title: "Ohm's Law",
+    subtitle: 'Electrical',
+    icon: Zap,
+    iconBg: 'bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-white',
+  },
+  {
+    href: '/toolbox/reynolds-number-calculator',
+    title: 'Reynolds No.',
+    subtitle: 'Fluid Flow',
+    icon: Waves,
+    iconBg: 'bg-cyan-50 text-cyan-600 group-hover:bg-cyan-600 group-hover:text-white',
+  },
+  {
+    href: '/toolbox/section-modulus-calculator',
+    title: 'Section Modulus',
+    subtitle: 'Structural',
+    icon: Ruler,
+    iconBg: 'bg-violet-50 text-violet-600 group-hover:bg-violet-600 group-hover:text-white',
+  },
+  {
+    href: '/toolbox/concrete-volume-mix-calculator',
+    title: 'Concrete Mix',
+    subtitle: 'Civil & Site',
+    icon: Building2,
+    iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
+  },
+];
 
 export const metadata: Metadata = pageMetadata({
   title: 'Compare & Find Best CAD & BIM Software | CADGuide.tools',
@@ -113,47 +162,44 @@ function HomeBody() {
         <div className="max-w-[1360px] mx-auto px-6">
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-black bg-blue-100 text-blue-700 border border-blue-200 mb-4 uppercase tracking-widest">
-              🧮 560+ Free Engineering Tools
+              <Wrench className="w-4 h-4" />
+              <span>{TOOLBOX_COUNT} Free Engineering Tools</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-black text-slate-900 tracking-tight mb-4">
               Engineering <span className="text-blue-600">Toolbox</span> — No Sign-up Required
             </h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto font-medium leading-relaxed">
-              Gear ratios, hydraulic forces, pressure vessels, fatigue life, CNC speeds & feeds, Ohm's law, concrete mix and more — all 100% client-side, privacy-first.
+              Gear ratios, hydraulic forces, pressure vessels, fatigue life, CNC speeds &amp; feeds, Ohm&apos;s law, concrete mix and more — all 100% client-side, privacy-first.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-10">
-            <Link href="/toolbox/gear-ratio-speed-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">⚙️</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Gear Ratio</div>
-            </Link>
-            <Link href="/toolbox/hydraulic-cylinder-force-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">🌊</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Cylinder Force</div>
-            </Link>
-            <Link href="/toolbox/ohms-law-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">⚡</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Ohm's Law</div>
-            </Link>
-            <Link href="/toolbox/reynolds-number-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">🌊</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Reynolds No.</div>
-            </Link>
-            <Link href="/toolbox/section-modulus-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">📐</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Section Modulus</div>
-            </Link>
-            <Link href="/toolbox/concrete-volume-mix-calculator" className="group bg-white p-5 rounded-2xl border border-slate-200 hover:border-blue-300 hover:shadow-lg transition-all text-center">
-              <div className="text-2xl mb-2">🏗️</div>
-              <div className="text-sm font-black text-slate-900 group-hover:text-blue-600 transition-colors">Concrete Mix</div>
-            </Link>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 mb-12">
+            {FEATURED_TOOLBOX_CARDS.map((item) => {
+              const Icon = item.icon;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="group bg-white px-5 py-7 rounded-2xl border border-slate-200 hover:border-blue-400 hover:shadow-lg hover:-translate-y-0.5 transition-all flex flex-col items-center justify-center text-center"
+                >
+                  <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-4 transition-all duration-200 group-hover:scale-105 ${item.iconBg}`}>
+                    <Icon className="w-8 h-8 stroke-[2]" />
+                  </div>
+                  <div className="text-base md:text-lg font-extrabold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                    {item.title}
+                  </div>
+                  <div className="text-xs font-semibold text-slate-500 mt-1">
+                    {item.subtitle}
+                  </div>
+                </Link>
+              );
+            })}
           </div>
 
           <div className="text-center">
             <Button asChild size="lg" className="bg-blue-600 hover:bg-blue-700 text-white font-bold h-14 rounded-xl px-8 shadow-lg shadow-blue-200">
               <Link href="/toolbox" className="flex items-center gap-2 text-base">
-                Explore All 560+ Tools
+                Explore All {TOOLBOX_COUNT} Tools
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>
               </Link>
             </Button>
@@ -345,9 +391,9 @@ function HomeBody() {
             </Link>
             {/* Added Box 10: Interactive Toolbox */}
             <Link href="/toolbox" className="block p-6 rounded-2xl bg-white border border-slate-200 hover:border-blue-300 hover:shadow-md transition-all">
-              <div className="text-xs uppercase tracking-wider text-blue-600 font-black">560+ Tools</div>
+              <div className="text-xs uppercase tracking-wider text-blue-600 font-black">{TOOLBOX_COUNT} Tools</div>
               <div className="mt-1 text-lg font-black text-slate-900">Toolbox</div>
-              <div className="mt-1 text-xs text-slate-600">Free engineering calculators, converters & cheat sheets…</div>
+              <div className="mt-1 text-xs text-slate-600">Free engineering calculators, converters &amp; cheat sheets…</div>
             </Link>
           </div>
         </div>
