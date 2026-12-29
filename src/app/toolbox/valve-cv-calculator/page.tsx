@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import ValveCvClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Valve Cv Flow Coefficient Calculator',
-  description: 'Calculate valve flow coefficient (Cv) for liquids and gases. Determine required Cv from flow rate, pressure drop, and specific gravity per ISA-75.01.',
+  title: 'Valve Cv & Kv Flow Coefficient Calculator',
+  description: 'Calculate liquid valve flow coefficient (Cv) and metric flow factor (Kv) with automatic unit conversion between US GPM, L/min, m³/h and bar, psi, kPa.',
   path: '/toolbox/valve-cv-calculator',
 });
 
@@ -26,13 +26,13 @@ export default function ValveCvPage() {
           </div>
           <div className="max-w-[1200px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-teal-500/10 text-teal-400 border border-teal-500/20 mb-6 uppercase tracking-[0.15em]">
-              ISA-75.01 Flow Sizing
+              Control Valve Flow Coefficient
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Valve <span className="text-teal-400">Cv</span> Calculator
+              Valve <span className="text-teal-400">Cv / Kv</span> Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate valve flow coefficient (Cv) for liquids and gases. Determine required Cv from flow rate, pressure drop, and specific gravity per ISA-75.01 standard.
+              Calculate incompressible liquid valve flow coefficient (Cv) and metric flow factor (Kv) with exact pressure and flow unit conversions.
             </p>
           </div>
         </section>
