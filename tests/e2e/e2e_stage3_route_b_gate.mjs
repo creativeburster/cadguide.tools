@@ -62,7 +62,7 @@ for (const ent of fs.readdirSync(OUT_DIR)) {
 }
 
 console.log(`  Total HTML files in out/: ${htmlFiles.length}`);
-assert(htmlFiles.length >= 1150, `out/ contains >= 1150 HTML pages (got ${htmlFiles.length})`);
+assert(htmlFiles.length >= 980, `out/ contains >= 980 HTML pages (got ${htmlFiles.length})`);
 
 // Check retired slugs are truly absent from out/toolbox/
 const mustBeGone = [
@@ -183,6 +183,33 @@ try {
   assert(convFileInputs === 0, '/convert/step-to-stl has 0 file upload inputs (Route-B compliant)');
   assert(!/Workbench Upload Zone/i.test(convBody), '/convert/step-to-stl has no fake upload zone text');
   assert(/STEP/i.test(convBody) && /STL/i.test(convBody), '/convert/step-to-stl renders STEP -> STL guide content');
+
+  // 1b. /convert/compress-cad-file — honest compression guide + hand-verifiable budget calculator, 0 file upload
+  await page.goto(`${baseUrl}/convert/compress-cad-file`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('h1');
+  const compFileInputs = await page.locator('input[type="file"]').count();
+  assert(compFileInputs === 0, '/convert/compress-cad-file has 0 file upload inputs');
+  // Default DWG: 45 MB * (1 - 0.65) * 0.45 = 7.0875 -> 7.1 MB
+  const defFinalMb = (await page.getByTestId('result-final-mb').innerText()).trim();
+  const defCmd = await page.getByTestId('command-snippet').innerText();
+  assert(defFinalMb === '7.1', `/convert/compress-cad-file default DWG final MB hand-check (expected 7.1, got ${defFinalMb})`);
+  assert(defCmd.includes('-PURGE'), '/convert/compress-cad-file renders real AutoCAD -PURGE commands');
+  // Switch to STEP: 180 MB * (1 - 0.55) * 0.22 = 17.82 -> 17.8 MB
+  await page.getByTestId('tab-format-step').click();
+  const stepFinalMb = (await page.getByTestId('result-final-mb').innerText()).trim();
+  assert(stepFinalMb === '17.8', `/convert/compress-cad-file STEP final MB hand-check (expected 17.8, got ${stepFinalMb})`);
+  // Empty input must not show NaN
+  await page.getByTestId('input-orig-mb').fill('');
+  const emptyBody = await page.locator('body').innerText();
+  assert(!/\bNaN\b/.test(emptyBody), '/convert/compress-cad-file has no NaN on empty input');
+
+  // 1c. /convert/rvt-to-nwd — honest Revit to Navisworks guide, 0 file upload
+  await page.goto(`${baseUrl}/convert/rvt-to-nwd`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('h1');
+  const rvtFileInputs = await page.locator('input[type="file"]').count();
+  const rvtBody = await page.locator('body').innerText();
+  assert(rvtFileInputs === 0, '/convert/rvt-to-nwd has 0 file upload inputs');
+  assert(/NWC Export Utility/i.test(rvtBody), '/convert/rvt-to-nwd renders official Navisworks NWC Export Utility guide');
 
   // 2. /toolbox/online-cad-license-audit-shield — pure calculator, 0 fake file upload
   await page.goto(`${baseUrl}/toolbox/online-cad-license-audit-shield`, { waitUntil: 'domcontentloaded' });

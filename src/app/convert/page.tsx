@@ -91,7 +91,7 @@ export default function ConvertHubPage() {
           <div className="max-w-3xl space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/60 text-blue-700 text-xs font-extrabold">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Universal 3D CAD Translation Hub • 28 Active Matrix Pairs</span>
+              <span>Universal 3D CAD Translation Hub • {allPairs.length} Active Matrix Pairs</span>
             </div>
             
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
@@ -99,8 +99,17 @@ export default function ConvertHubPage() {
             </h1>
             
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              High-precision geometric translation pipelines for mechanical engineering, multi-material 3D printing, Web3D eCommerce, and openBIM federation. Compare curated offline tools & cloud services with zero CAD license lock-in.
+              High-precision geometric translation pipelines for mechanical engineering, multi-material 3D printing, Web3D eCommerce, and openBIM federation. Compare curated offline tools &amp; cloud services with zero CAD license lock-in.
             </p>
+            <div className="pt-1">
+              <Link
+                href="/convert/compress-cad-file"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 hover:bg-blue-600 text-white text-xs font-extrabold transition-colors"
+              >
+                <span>Need to shrink DWG, STEP, STL, or IFC size? Open CAD File Compression Guide</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
           </div>
 
           {/* Value Props Ribbon */}

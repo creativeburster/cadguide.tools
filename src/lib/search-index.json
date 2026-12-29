@@ -234,27 +234,6 @@
     "country": "International"
   },
   {
-    "id": "t11",
-    "name": "TurboCAD Platinum",
-    "slug": "turbocad",
-    "short_desc": "IMSI Design’s professional 2D/3D CAD suite featuring hybrid ACIS solid modeling, D-Cubed constraints, and photorealistic Redway3d rendering.",
-    "score": 4.1,
-    "logo_url": "/logos/turbocad.svg",
-    "official_url": "https://www.turbocad.com/",
-    "category_id": "c1",
-    "category_name": "2D CAD",
-    "aliases": [],
-    "industries": [
-      "Architecture",
-      "Mechanical Engineering",
-      "Manufacturing",
-      "Industrial Design",
-      "Construction"
-    ],
-    "features": [],
-    "country": "USA"
-  },
-  {
     "id": "t12",
     "name": "CorelCAD",
     "slug": "corelcad",
@@ -294,27 +273,6 @@
     ],
     "features": [],
     "country": "China"
-  },
-  {
-    "id": "t14",
-    "name": "ARES Commander",
-    "slug": "ares-commander",
-    "short_desc": "Graebert’s multi-platform DWG CAD suite powering the ARES Trinity ecosystem (Desktop, Cloud, and Mobile) with BIM-to-DWG drawing extraction.",
-    "score": 4.4,
-    "logo_url": "/logos/ares-commander.svg",
-    "official_url": "https://www.graebert.com/cad-software/ares-commander/",
-    "category_id": "c1",
-    "category_name": "2D CAD",
-    "aliases": [],
-    "industries": [
-      "Architecture",
-      "BIM",
-      "Mechanical Engineering",
-      "Construction",
-      "Facility Management"
-    ],
-    "features": [],
-    "country": "Germany"
   },
   {
     "id": "t15",
@@ -702,27 +660,6 @@
     "country": "International (Open Source)"
   },
   {
-    "id": "t30",
-    "name": "Alibre Design",
-    "slug": "alibre-design",
-    "short_desc": "Cost-effective professional 3D parametric mechanical CAD featuring perpetual buyout licensing, advanced sheet metal, and ACIS modeling.",
-    "score": 4.5,
-    "logo_url": "/logos/alibre-design.svg",
-    "official_url": "https://www.alibre.com/",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Machinery Manufacturing",
-      "Fabrication & Sheet Metal",
-      "Consumer Products",
-      "Woodworking",
-      "Precision Tooling"
-    ],
-    "features": [],
-    "country": "United States"
-  },
-  {
     "id": "t31",
     "name": "Maya",
     "slug": "maya",
@@ -817,30 +754,6 @@
     "country": "United States"
   },
   {
-    "id": "t35",
-    "name": "ZW3D",
-    "slug": "zw3d",
-    "short_desc": "An all-in-one 3D CAD/CAE/CAM solution powered by the proprietary Overdrive geometric modeling engine for mold and machine design.",
-    "score": 4.4,
-    "logo_url": "/logos/zw3d.svg",
-    "official_url": "https://www.zwsoft.com/product/zw3d",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Mold & Die Tooling",
-      "Machinery Manufacturing",
-      "Consumer Electronics",
-      "Automotive Components",
-      "Precision CNC Machining"
-    ],
-    "features": [
-      "integrated-cam",
-      "mesh-modeling"
-    ],
-    "country": "China"
-  },
-  {
     "id": "t36",
     "name": "Plasticity",
     "slug": "plasticity",
@@ -904,90 +817,6 @@
     "country": "United States"
   },
   {
-    "id": "t39",
-    "name": "Glovius",
-    "slug": "glovius",
-    "short_desc": "Modern multi-platform 3D CAD viewer for Windows, cloud, and mobile to view, measure, analyze, and convert native CAD files without licenses.",
-    "score": 4.4,
-    "logo_url": "/logos/glovius.svg",
-    "official_url": "https://www.glovius.com/",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Machinery Manufacturing",
-      "Shop Floor Assembly",
-      "Procurement & Quoting",
-      "Quality Assurance & Inspection",
-      "Automotive Tier Suppliers"
-    ],
-    "features": [],
-    "country": "India"
-  },
-  {
-    "id": "t40",
-    "name": "CAD Exchanger",
-    "slug": "cad-exchanger",
-    "short_desc": "High-speed 3D CAD data converter, viewer, and developer SDK supporting 30+ proprietary and neutral CAD/BIM/mesh formats.",
-    "score": 4.6,
-    "logo_url": "/logos/cad-exchanger.svg",
-    "official_url": "https://cadexchanger.com/",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "CAD/CAM Software Development",
-      "Digital Twin & AR/VR Pipelines",
-      "Manufacturing Interoperability",
-      "Cloud CAD Web Portals",
-      "Automotive & Aerospace Tier Supply"
-    ],
-    "features": [],
-    "country": "Estonia"
-  },
-  {
-    "id": "t41",
-    "name": "KOMPAS-3D",
-    "slug": "kompas-3d",
-    "short_desc": "ASCON’s professional 3D parametric CAD system powered by the C3D geometric kernel with native GOST engineering standards.",
-    "score": 4.4,
-    "logo_url": "/logos/kompas-3d.svg",
-    "official_url": "https://kompas.ru/",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Heavy Machinery Manufacturing",
-      "Aerospace & Defense",
-      "Power Engineering",
-      "Industrial Equipment",
-      "Sheet Metal Fabrication"
-    ],
-    "features": [],
-    "country": "Russia"
-  },
-  {
-    "id": "t42",
-    "name": "DesignSpark Mechanical",
-    "slug": "designspark-mechanical",
-    "short_desc": "Free and subscription direct 3D CAD modeling software by RS Components and Ansys for rapid electronics and mechanical prototyping.",
-    "score": 4.4,
-    "logo_url": "/logos/designspark-mechanical.svg",
-    "official_url": "https://www.rs-online.com/designspark/mechanical-software",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Electronics & PCB Packaging",
-      "Rapid Prototyping & 3D Printing",
-      "Maker Movement & Education",
-      "Small Mechanical Devices",
-      "Electrical Enclosure Design"
-    ],
-    "features": [],
-    "country": "United Kingdom"
-  },
-  {
     "id": "t43",
     "name": "3DEXPERIENCE",
     "slug": "3dexperience",
@@ -1033,26 +862,6 @@
       "sheet-metal"
     ],
     "country": "Thailand"
-  },
-  {
-    "id": "t45",
-    "name": "FabRapid 3D",
-    "slug": "fabrapid-3d",
-    "short_desc": "Free browser-based 3D model converter and viewer by FabRapid for quick mesh and CAD file translation online.",
-    "score": 4.3,
-    "logo_url": "/logos/fabrapid-3d.svg",
-    "official_url": "https://3d-tools.fabrapid.com/",
-    "category_id": "c2",
-    "category_name": "3D Modeling",
-    "aliases": [],
-    "industries": [
-      "Rapid Prototyping",
-      "3D Printing & Additive Manufacturing",
-      "Product Design",
-      "Maker Spaces"
-    ],
-    "features": [],
-    "country": "International"
   },
   {
     "id": "t46",
@@ -1255,27 +1064,6 @@
     "country": "United States"
   },
   {
-    "id": "t55",
-    "name": "cadwork",
-    "slug": "cadwork",
-    "short_desc": "The leading 3D CAD/CAM software for timber construction, mass timber (CLT), carpentry, and direct CNC joinery fabrication.",
-    "score": 4.6,
-    "logo_url": "/logos/cadwork.svg",
-    "official_url": "https://www.cadwork.com/",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Mass Timber & CLT Construction",
-      "Heavy Timber Framing & Carpentry",
-      "Prefabricated Wood Housing Factories",
-      "Roof Truss & Facade Engineering",
-      "Architectural Woodwork & Joinery"
-    ],
-    "features": [],
-    "country": "Switzerland"
-  },
-  {
     "id": "t56",
     "name": "MagiCAD",
     "slug": "magicad",
@@ -1295,69 +1083,6 @@
     ],
     "features": [],
     "country": "Finland"
-  },
-  {
-    "id": "t57",
-    "name": "DDS-CAD",
-    "slug": "dds-cad",
-    "short_desc": "Standalone OpenBIM MEP design software by Graphisoft for electrical, heating, sanitary, and ventilation engineering.",
-    "score": 4.4,
-    "logo_url": "/logos/dds-cad.svg",
-    "official_url": "https://www.dds-cad.com/",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Mechanical & Electrical Contractors (MEP)",
-      "Building Services Engineering",
-      "Heating & Sanitary Installers",
-      "Ventilation & Air Conditioning Firms",
-      "Prefabricated Building Services"
-    ],
-    "features": [],
-    "country": "Germany"
-  },
-  {
-    "id": "t58",
-    "name": "dRofus",
-    "slug": "drofus",
-    "short_desc": "Integrated cloud planning, room data sheet (RDS), and medical equipment management software for complex hospital and institutional BIM projects.",
-    "score": 4.6,
-    "logo_url": "/logos/drofus.svg",
-    "official_url": "https://www.drofus.com/",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Healthcare & Hospital Design",
-      "Airport & Aviation Infrastructure",
-      "Universities & Higher Education",
-      "Government Institutional Projects",
-      "Large-Scale Commercial Facilities"
-    ],
-    "features": [],
-    "country": "Norway"
-  },
-  {
-    "id": "t59",
-    "name": "AutoCAD Plant 3D",
-    "slug": "autocad-plant-3d",
-    "short_desc": "Autodesk’s specialized 3D plant design software for process piping, P&ID creation, equipment modeling, and isometric drafting.",
-    "score": 4.4,
-    "logo_url": "/logos/autocad-plant-3d.svg",
-    "official_url": "https://www.autodesk.com/products/autocad/included-toolsets/autocad-plant-3d",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Oil & Gas Refining",
-      "Chemical & Petrochemical Processing",
-      "Water & Wastewater Treatment",
-      "Food, Beverage & Pharmaceutical Processing",
-      "Power Generation & Industrial Facilities"
-    ],
-    "features": [],
-    "country": "United States"
   },
   {
     "id": "t60",
@@ -1465,29 +1190,6 @@
     "country": ""
   },
   {
-    "id": "t81",
-    "name": "Cimatron",
-    "slug": "cimatron",
-    "short_desc": "Sandvik’s integrated CAD/CAM software dedicated to mold making, progressive die design, and precision electrode manufacturing.",
-    "score": 4.5,
-    "logo_url": "/logos/cimatron.png",
-    "official_url": "https://www.cimatron.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Plastic Injection Mold Making",
-      "Progressive Stamping Tool & Die",
-      "Electrode Manufacturing & EDM",
-      "Automotive Tooling",
-      "Consumer Electronics Enclosures"
-    ],
-    "features": [
-      "integrated-cam"
-    ],
-    "country": ""
-  },
-  {
     "id": "t84",
     "name": "ANSYS Mechanical",
     "slug": "ansys-mechanical",
@@ -1511,90 +1213,6 @@
     "country": ""
   },
   {
-    "id": "t85",
-    "name": "MSC Nastran",
-    "slug": "msc-nastran",
-    "short_desc": "Hexagon’s premier multidisciplinary structural finite element analysis solver for aerospace, automotive, and defense certification.",
-    "score": 4.6,
-    "logo_url": "/logos/msc-nastran.png",
-    "official_url": "https://hexagon.com/products/msc-nastran",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Commercial Aerospace & Defense",
-      "Automotive Vehicle Architecture",
-      "Shipbuilding & Marine Structures",
-      "Rail Transportation",
-      "Space Launch Vehicles"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t86",
-    "name": "Altair HyperWorks",
-    "slug": "altair-hyperworks",
-    "short_desc": "Altair’s comprehensive multidisciplinary CAE platform for FEA pre/post processing, structural topology optimization, and crash simulation.",
-    "score": 4.6,
-    "logo_url": "/logos/altair-hyperworks.png",
-    "official_url": "https://altair.com/hyperworks",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Crash & BIW Engineering",
-      "Aerospace Airframe Optimization",
-      "Heavy Machinery & Off-Highway",
-      "Rail & Transportation Systems",
-      "Consumer Goods Packaging"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t93",
-    "name": "CAD Reader",
-    "slug": "cad-reader",
-    "short_desc": "Fast CAD Reader’s lightweight, cross-platform DWG/DXF viewer with specialized construction quantity measurement and markup tools.",
-    "score": 4.4,
-    "logo_url": "/logos/cad-reader.png",
-    "official_url": "https://dwg.fastcadreader.com/",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Quantity Surveying & Cost Estimation",
-      "Construction Jobsite Supervision",
-      "Electrical & Mechanical Subcontracting",
-      "Interior Decorating & Fit-out",
-      "Facility Maintenance"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t101",
-    "name": "TopSolid",
-    "slug": "topsolid",
-    "short_desc": "TOPSOLID’s integrated CAD/CAM/ERP ecosystem dedicated to mechanical manufacturing, sheet metal, tooling, and woodworking.",
-    "score": 4.5,
-    "logo_url": "/logos/topsolid.png",
-    "official_url": "https://www.topsolid.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Precision Mechanical Machining",
-      "Architectural Woodworking & Cabinetry",
-      "Sheet Metal & Stamping Die Fabrication",
-      "Mold & Tooling Manufacturing",
-      "Industrial Automation Equipment"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t103",
     "name": "EPLAN Platform",
     "slug": "eplan",
@@ -1611,69 +1229,6 @@
       "Industrial Automation & Packaging Systems",
       "Machine Tool Engineering",
       "Power Distribution & Renewable Utilities"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t121",
-    "name": "AVEVA E3D Design",
-    "slug": "aveva-e3d-design",
-    "short_desc": "AVEVA’s flagship 3D plant design and digital twin engineering software integrating laser scans, piping, and structural modeling.",
-    "score": 4.9,
-    "logo_url": "/logos/aveva.png",
-    "official_url": "https://www.aveva.com/en/products/e3d-design/",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Oil, Gas & LNG Processing Facilities",
-      "Chemical, Petrochemical & Plastics Refineries",
-      "Nuclear & Thermal Power Generation Plants",
-      "Offshore Platforms & Floating Production (FPSO)",
-      "Pharmaceutical & Food Manufacturing Facilities"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t124",
-    "name": "VISI",
-    "slug": "visi",
-    "short_desc": "Hexagon’s dedicated CAD/CAM software for mold and die design, progressive stamping tools, and high-speed CNC milling.",
-    "score": 4.5,
-    "logo_url": "/logos/visi.png",
-    "official_url": "https://hexagon.com/products/visi",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Plastic Injection Mold Tooling",
-      "Progressive Sheet Metal Die Making",
-      "Wire EDM Precision Fabrication",
-      "Automotive Stamping & Tooling",
-      "Medical Device Tooling"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t125",
-    "name": "Edgecam",
-    "slug": "edgecam",
-    "short_desc": "Hexagon’s market-leading production CAM software for intelligent milling, turning, mill-turn, and wire EDM programming.",
-    "score": 4.5,
-    "logo_url": "/logos/edgecam.png",
-    "official_url": "https://hexagon.com/products/edgecam",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Production CNC Machining",
-      "Aerospace Component Manufacturing",
-      "Automotive Powertrain & Transmission",
-      "Oil & Gas Downhole Tooling",
-      "General Precision Subcontracting"
     ],
     "features": [],
     "country": ""
@@ -1700,69 +1255,6 @@
     "country": ""
   },
   {
-    "id": "t127",
-    "name": "midas Gen",
-    "slug": "midas-gen",
-    "short_desc": "MIDAS IT’s integrated finite element system for general building structures, spatial structures, and performance-based seismic design.",
-    "score": 4.6,
-    "logo_url": "/logos/midas-gen.png",
-    "official_url": "https://www.midasuser.com/en/product/gen",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Complex Spatial Architecture",
-      "Airport Concourses & Domes",
-      "Performance-Based Seismic Design",
-      "Industrial Facilities",
-      "High-Rise Towers"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t133",
-    "name": "Maptek Vulcan",
-    "slug": "maptek-vulcan",
-    "short_desc": "Maptek’s premier 3D mining, geological modeling, block estimation, and mine planning software for surface and underground operations.",
-    "score": 4.8,
-    "logo_url": "/logos/maptek.png",
-    "official_url": "https://www.maptek.com/",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Precious & Base Metal Mining (Gold, Copper, Iron Ore)",
-      "Coal & Energy Mineral Extraction",
-      "Industrial Mineral Quarries & Aggregates",
-      "Mineral Exploration & Geotechnical Consultancies",
-      "Mine Surveying & Volumetric Auditing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t136",
-    "name": "CYPECAD",
-    "slug": "cypecad",
-    "short_desc": "CYPE’s structural engineering software for concrete, steel, and composite building design, finite element analysis, and code compliance.",
-    "score": 4.3,
-    "logo_url": "/logos/cypecad.png",
-    "official_url": "https://www.cype.com",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Structural Engineering",
-      "Civil Construction",
-      "Reinforced Concrete Building Design",
-      "Seismic Retrofitting",
-      "Foundation Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t138",
     "name": "KISSsoft",
     "slug": "kisssoft",
@@ -1784,69 +1276,6 @@
     "country": ""
   },
   {
-    "id": "t141",
-    "name": "Vertex BD",
-    "slug": "vertex-bd",
-    "short_desc": "Vertex Systems’ specialized BIM software for light gauge steel (cold-formed) and timber frame prefabricated building design and CNC manufacturing.",
-    "score": 4.5,
-    "logo_url": "/logos/vertex-bd.png",
-    "official_url": "https://vertexcad.com/bd",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Off-Site Construction & Prefabrication",
-      "Cold-Formed Steel Framing",
-      "Modular Home Manufacturing",
-      "Commercial Timber Framing",
-      "Panelized Building Systems"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t142",
-    "name": "CET Designer",
-    "slug": "cet-designer",
-    "short_desc": "Configura’s intelligent rule-based space planning, furniture specification, and commercial interior quoting software.",
-    "score": 4.7,
-    "logo_url": "/logos/configura.png",
-    "official_url": "https://www.configura.com/",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Contract Office Furniture Dealerships",
-      "Commercial Interior Design & Architecture",
-      "Material Handling & Warehouse Logistics Planning",
-      "Kitchen & Bathroom Commercial Layouts",
-      "Corporate Facilities Space Management"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t147",
-    "name": "SCIA Engineer",
-    "slug": "scia-engineer",
-    "short_desc": "Nemetschek’s integrated 3D multi-material structural analysis and design software built on OpenBIM principles and full Eurocode compliance.",
-    "score": 4.4,
-    "logo_url": "/logos/scia-engineer.png",
-    "official_url": "https://www.scia.net/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "European Structural Engineering",
-      "OpenBIM Multi-Material Projects",
-      "Residential & Commercial Framing",
-      "Timber & Aluminum Structures",
-      "Industrial Plants"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t148",
     "name": "PowerMill",
     "slug": "powermill",
@@ -1863,69 +1292,6 @@
       "Automotive Tooling",
       "Industrial Robot Machining",
       "Precision 5-Axis Centers"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t149",
-    "name": "FeatureCAM",
-    "slug": "featurecam",
-    "short_desc": "Autodesk’s feature-based automated CAM software for CNC milling machines, turning, turn-mill centers, and wire EDM.",
-    "score": 4.4,
-    "logo_url": "/logos/featurecam.png",
-    "official_url": "https://www.autodesk.com/products/featurecam/overview",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Production Job Shops",
-      "High-Volume Precision Turning",
-      "Swiss Medical Device Machining",
-      "Automotive Prototype Manufacturing",
-      "General Precision Subcontracting"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t150",
-    "name": "GibbsCAM",
-    "slug": "gibbscam",
-    "short_desc": "Sandvik’s intuitive CAM software for multi-task machining (MTM), 5-axis milling, Swiss turning, and wire EDM.",
-    "score": 4.5,
-    "logo_url": "/logos/gibbscam.png",
-    "official_url": "https://www.gibbscam.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Multi-Task Production Machining",
-      "Medical Implants & Swiss Screw Machining",
-      "Aerospace Machined Components",
-      "Automotive Powertrain",
-      "Precision Production Job Shops"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t151",
-    "name": "ESPRIT CAM",
-    "slug": "esprit",
-    "short_desc": "Hexagon’s premier digital twin CAM software for multi-tasking mill-turn machines, Swiss-type CNCs, and 5-axis manufacturing.",
-    "score": 4.5,
-    "logo_url": "/logos/esprit.png",
-    "official_url": "https://espritcam.hexagon.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Multi-Tasking Mill-Turn Centers",
-      "Swiss-Type CNC Turning",
-      "Aerospace & Medical Implants",
-      "Precision Wire EDM",
-      "Production Machine Shops"
     ],
     "features": [],
     "country": ""
@@ -1975,111 +1341,6 @@
     "country": ""
   },
   {
-    "id": "t154",
-    "name": "WorkNC",
-    "slug": "worknc",
-    "short_desc": "Hexagon’s premier automated CAM software for 2D to 5-axis surface machining of complex molds, dies, and tooling.",
-    "score": 4.5,
-    "logo_url": "/logos/worknc.png",
-    "official_url": "https://hexagon.com/products/worknc",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Stamping Tool & Die",
-      "Plastic Injection Mold Making",
-      "Aerospace Tooling & Prototyping",
-      "Heavy Forging & Casting Dies",
-      "Precision Mold Machining"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t155",
-    "name": "SURFCAM",
-    "slug": "surfcam",
-    "short_desc": "Hexagon’s powerful 2D to 5-axis CNC programming system featuring patented TRUEMill high-speed roughing technology.",
-    "score": 4.4,
-    "logo_url": "/logos/surfcam.png",
-    "official_url": "https://www.surfcam.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Precision Machine Job Shops",
-      "Aerospace Component Fabrication",
-      "Automotive Tool & Prototype Making",
-      "Medical Device Prototyping",
-      "Industrial Valve & Pump Manufacturing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t156",
-    "name": "BobCAD-CAM",
-    "slug": "bobcad-cam",
-    "short_desc": "Accessible, modular CAD/CAM software for CNC milling, turning, mill-turn, router, plasma, laser, waterjet, and wire EDM.",
-    "score": 4.3,
-    "logo_url": "/logos/bobcad-cam.png",
-    "official_url": "https://bobcad.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Small-to-Midsize Machine Job Shops",
-      "Prototyping & Custom Fabrication",
-      "Sheet Metal Laser & Plasma Profiling",
-      "Woodworking & CNC Routing",
-      "Vocational & Technical Education"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t158",
-    "name": "Planbar",
-    "slug": "planbar",
-    "short_desc": "ALLPLAN Precast’s comprehensive CAD/BIM solution for automated industrial design, detailing, and CNC production of precast concrete elements.",
-    "score": 4.4,
-    "logo_url": "/logos/planbar.png",
-    "official_url": "https://www.allplan.com/products/allplan-precast",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Precast Concrete Manufacturing",
-      "Off-Site Construction",
-      "Structural Engineering",
-      "Industrial Precast Facilities",
-      "Prefabricated Floor & Wall Production"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t160",
-    "name": "Cadence Allegro PCB Designer",
-    "slug": "allegro-pcb",
-    "short_desc": "Cadence’s industry-leading enterprise PCB design system for high-density, multi-gigabit, and advanced packaging physical layout.",
-    "score": 4.8,
-    "logo_url": "/logos/allegro-pcb.png",
-    "official_url": "https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/pcb-layout/allegro-pcb-designer.html",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "High-Performance Computing & AI Hardware",
-      "Aerospace, Avionics & Defense Electronics",
-      "5G Telecommunications & Network Infrastructure",
-      "Automotive Autonomous Driving Computers",
-      "Semiconductor Packaging & Silicon Interposers"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t161",
     "name": "Cadence OrCAD",
     "slug": "orcad",
@@ -2096,111 +1357,6 @@
       "Medical Diagnostic Equipment",
       "Automotive Electronic Subsystems",
       "Defense & Power Supply Electronics"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t162",
-    "name": "Siemens PADS Professional",
-    "slug": "pads-professional",
-    "short_desc": "Siemens’ powerful PCB design environment powered by enterprise Xpedition technology for self-sufficient hardware engineers.",
-    "score": 4.5,
-    "logo_url": "/logos/pads-professional.png",
-    "official_url": "https://www.siemens.com/en-us/products/pcb/pads/professional/",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Industrial Machinery & Robotics",
-      "Aerospace & Defense Subsystems",
-      "Medical Diagnostic Devices",
-      "Automotive Tier 1 Suppliers",
-      "Telecommunications Equipment"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t163",
-    "name": "Siemens Xpedition",
-    "slug": "xpedition",
-    "short_desc": "Siemens’ enterprise flagship PCB systems design platform for complex multi-board, advanced packaging, and PLM-connected hardware teams.",
-    "score": 4.8,
-    "logo_url": "/logos/xpedition.png",
-    "official_url": "https://eda.sw.siemens.com/en-US/pcb/xpedition/",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Aerospace, Defense & Avionics",
-      "Automotive Autonomous Driving Platforms",
-      "Telecommunications & Cloud Servers",
-      "Semiconductor Systems & Silicon Interposers",
-      "Medical Life-Critical Hardware"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t166",
-    "name": "AutoForm",
-    "slug": "autoform",
-    "short_desc": "Industry-standard sheet metal forming and die design simulation software for automotive body-in-white manufacturing.",
-    "score": 4.8,
-    "logo_url": "/logos/autoform.png",
-    "official_url": "https://www.autoform.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive OEM Body-in-White (BIW)",
-      "Automotive Stamping Tool & Die",
-      "Appliance Sheet Metal Enclosures",
-      "Aerospace Cold Forming",
-      "High-Volume Progressive Stamping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t167",
-    "name": "PAM-STAMP",
-    "slug": "pam-stamp",
-    "short_desc": "ESI Group’s premier sheet metal forming simulation software for automotive stamping, hot forming, and springback compensation.",
-    "score": 4.3,
-    "logo_url": "/logos/pam-stamp.png",
-    "official_url": "https://www.esi-group.com/products/pam-stamp",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Body-in-White Stamping",
-      "Aerospace Sheet Metal Forming",
-      "Tool & Die Manufacturing",
-      "Hot Stamping Facilities",
-      "Tube Hydroforming"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t168",
-    "name": "Moldflow",
-    "slug": "moldflow",
-    "short_desc": "Autodesk’s industry-leading injection molding simulation software for optimizing plastic part design, mold cooling, and warpage.",
-    "score": 4.7,
-    "logo_url": "/logos/moldflow.png",
-    "official_url": "https://www.autodesk.com/products/moldflow/overview",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Plastic Interior & Exterior Trim",
-      "Consumer Electronics & Appliance Enclosures",
-      "Medical Device Plastic Components",
-      "Packaging & Thin-Wall Containers",
-      "Precision Plastic Injection Toolrooms"
     ],
     "features": [],
     "country": ""
@@ -2227,48 +1383,6 @@
     "country": ""
   },
   {
-    "id": "t179",
-    "name": "AlphaCAM",
-    "slug": "alphacam",
-    "short_desc": "Hexagon’s leading CAD/CAM software for woodworking, stone masonry, marble, and composite material CNC routing.",
-    "score": 4.5,
-    "logo_url": "/logos/alphacam.png",
-    "official_url": "https://hexagon.com/products/alphacam",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Architectural Woodworking & Cabinetry",
-      "Stone Countertop & Marble Fabrication",
-      "Composite Aircraft & Marine Components",
-      "Sign Making & Exhibit Fabrication",
-      "Acoustic & Plastic Panel Processing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t180",
-    "name": "Radan",
-    "slug": "radan",
-    "short_desc": "Hexagon’s total CAD/CAM solution for sheet metal punching, laser cutting, profiling, nesting, and press brake bending.",
-    "score": 4.5,
-    "logo_url": "/logos/radan.png",
-    "official_url": "https://hexagon.com/products/radan",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Precision Sheet Metal Job Shops",
-      "HVAC Ductwork & Enclosures",
-      "Electrical Enclosure & Cabinet Manufacturing",
-      "Agricultural & Yellow Goods Machinery",
-      "Food Service Stainless Steel Equipment"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t182",
     "name": "Lantek Expert",
     "slug": "lantek-expert",
@@ -2285,27 +1399,6 @@
       "Agricultural Machinery & Vehicle Chassis",
       "Sheet Metal Job Shops & Laser Subcontractors",
       "Shipbuilding & Plate Steel Profiling"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t183",
-    "name": "SigmaNEST",
-    "slug": "sigmanest",
-    "short_desc": "SigmaTEK Systems’ industry-leading CAD/CAM nesting software for sheet metal, plate steel, laser, plasma, punch, and waterjet machines.",
-    "score": 4.6,
-    "logo_url": "/logos/sigmanest.png",
-    "official_url": "https://www.sigmateksystems.com/en/sigmanest",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Heavy Industrial Equipment Manufacturing",
-      "Shipbuilding & Structural Steel Fabrication",
-      "Contract Sheet Metal Job Shops",
-      "Agricultural & Yellow Goods Machinery",
-      "Tank, Vessel & Boiler Plate Fabrication"
     ],
     "features": [],
     "country": ""
@@ -2329,52 +1422,6 @@
       "Chemical Processing & Combustion"
     ],
     "features": [
-      "simulation-fea"
-    ],
-    "country": ""
-  },
-  {
-    "id": "t186",
-    "name": "ANSYS Workbench",
-    "slug": "ansys-workbench",
-    "short_desc": "Ansys’ unified project schematic and multiphysics integration platform linking CAD, meshing, FEA, and CFD simulations.",
-    "score": 4.6,
-    "logo_url": "/logos/ansys-workbench.png",
-    "official_url": "https://www.ansys.com/products/ansys-workbench",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Multiphysics Engineering & Consulting",
-      "Automotive Powertrain & Chassis Systems",
-      "Aerospace Propulsion & Structures",
-      "Heavy Machinery & Industrial Equipment",
-      "Electronics Cooling & Thermal Packaging"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t187",
-    "name": "ANSYS Discovery",
-    "slug": "ansys-discovery",
-    "short_desc": "Ansys’ interactive real-time simulation and 3D direct modeling software for rapid early-stage concept exploration.",
-    "score": 4.5,
-    "logo_url": "/logos/ansys-discovery.png",
-    "official_url": "https://www.ansys.com/products/3d-design/ansys-discovery",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Early-Stage Product Concept Design",
-      "Consumer Hardware & Electronics",
-      "Automotive Prototyping",
-      "Industrial Valve & Manifold Design",
-      "General Mechanical Engineering"
-    ],
-    "features": [
-      "ai-assisted",
-      "generative-design",
       "simulation-fea"
     ],
     "country": ""
@@ -2426,177 +1473,6 @@
     "country": ""
   },
   {
-    "id": "t190",
-    "name": "LS-DYNA",
-    "slug": "ls-dyna",
-    "short_desc": "Ansys’ premier explicit dynamic simulation software for vehicle crashworthiness, occupant safety, ballistics, and high-energy impact.",
-    "score": 4.8,
-    "logo_url": "/logos/ls-dyna.png",
-    "official_url": "https://www.ansys.com/products/structures/ansys-ls-dyna",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Vehicle Safety & Crash",
-      "Aerospace Impact & Bird Strike",
-      "Defense & Ballistic Protection",
-      "Consumer Electronics Drop Testing",
-      "Industrial Heavy Equipment Rollover (ROPS)"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t191",
-    "name": "Simcenter STAR-CCM+",
-    "slug": "simcenter-star-ccm",
-    "short_desc": "Siemens’ comprehensive multiphysics computational fluid dynamics (CFD) software for multidisciplinary aerodynamics and thermal simulation.",
-    "score": 4.7,
-    "logo_url": "/logos/simcenter-star-ccm.png",
-    "official_url": "https://plm.sw.siemens.com/en-US/simcenter/fluids-thermal-simulation/star-ccm/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Aerodynamics & Underhood Thermal",
-      "Aerospace Propulsion & External Flow",
-      "Marine Hydrodynamics & Hull Resistance",
-      "Turbomachinery & Gas Turbines",
-      "Chemical Processing & Multiphase Mixing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t192",
-    "name": "OpenFOAM",
-    "slug": "openfoam",
-    "short_desc": "Open-source computational fluid dynamics (CFD) software package with extensive solver libraries for research and industry.",
-    "score": 4.5,
-    "logo_url": "/logos/openfoam.png",
-    "official_url": "https://www.openfoam.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Academic & Government Research",
-      "Aerospace Aerodynamics & Propulsion",
-      "Automotive Motorsport & Vehicle Aerodynamics",
-      "Wind Energy & Atmospheric Boundary Layer Modeling",
-      "Chemical Engineering & Multiphase Mixing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t193",
-    "name": "SimScale",
-    "slug": "simscale",
-    "short_desc": "Cloud-native simulation platform for browser-based computational fluid dynamics (CFD), FEA, thermal, and acoustics.",
-    "score": 4.6,
-    "logo_url": "/logos/simscale.png",
-    "official_url": "https://www.simscale.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Architecture & Urban Wind Comfort",
-      "HVAC & Building Services Engineering",
-      "Electronics Thermal Packaging",
-      "Industrial Valves & Turbomachinery",
-      "Aerospace & Automotive Prototyping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t194",
-    "name": "Femap",
-    "slug": "femap",
-    "short_desc": "Siemens’ advanced engineering FEA pre- and post-processor with native Parasolid modeling and deep Simcenter Nastran integration.",
-    "score": 4.6,
-    "logo_url": "/logos/femap.png",
-    "official_url": "https://plm.sw.siemens.com/en-US/simcenter/mechanical-simulation/femap/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Aerospace Airframe & Spacecraft Structures",
-      "Defense & Naval Shipbuilding",
-      "Heavy Industrial Machinery",
-      "Pressure Vessels & Energy Equipment",
-      "Automotive Chassis Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t195",
-    "name": "Altair Inspire",
-    "slug": "altair-inspire",
-    "short_desc": "Altair’s powerful generative design and topology optimization environment for rapid structural simulation and manufacturing feasibility.",
-    "score": 4.5,
-    "logo_url": "/logos/altair-inspire.png",
-    "official_url": "https://altair.com/inspire",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive Engineering",
-      "Aerospace & Defense",
-      "Heavy Machinery",
-      "Consumer Products",
-      "Additive Manufacturing"
-    ],
-    "features": [
-      "ai-assisted",
-      "generative-design"
-    ],
-    "country": ""
-  },
-  {
-    "id": "t196",
-    "name": "MSC Patran",
-    "slug": "msc-patran",
-    "short_desc": "Hexagon’s premier finite element analysis pre- and post-processing environment supporting MSC Nastran, Marc, and multi-solver workflows.",
-    "score": 4.2,
-    "logo_url": "/logos/msc-patran.png",
-    "official_url": "https://hexagon.com/products/patran",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Aerospace & Defense",
-      "Automotive & Rail",
-      "Naval Architecture",
-      "Heavy Industry",
-      "Defense Contractors"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t197",
-    "name": "MSC Adams",
-    "slug": "msc-adams",
-    "short_desc": "Hexagon’s world-leading multibody dynamics (MBD) software for mechanical system kinematics, dynamic loading, and virtual prototyping.",
-    "score": 4.4,
-    "logo_url": "/logos/msc-adams.png",
-    "official_url": "https://hexagon.com/products/adams",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Automotive OEM & Tier 1",
-      "Aerospace Mechanisms",
-      "Railway Rolling Stock",
-      "Industrial Robotics",
-      "Heavy Equipment"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t198",
     "name": "KiCad",
     "slug": "kicad",
@@ -2641,90 +1517,6 @@
     "country": ""
   },
   {
-    "id": "t200",
-    "name": "DipTrace",
-    "slug": "diptrace",
-    "short_desc": "Intuitive, easy-to-learn PCB design software featuring schematic capture, shape-based autorouting, and real-time 3D board preview.",
-    "score": 4.6,
-    "logo_url": "/logos/diptrace.png",
-    "official_url": "https://diptrace.com",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Independent Hardware Consultants",
-      "Industrial Control Boards",
-      "Audio & Acoustic Equipment",
-      "Medical Device Startups",
-      "Aerospace & Defense Subcontractors"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t201",
-    "name": "NI Multisim",
-    "slug": "multisim",
-    "short_desc": "National Instruments’ industry-standard SPICE simulation and circuit design software featuring interactive virtual test instruments.",
-    "score": 4.5,
-    "logo_url": "/logos/multisim.png",
-    "official_url": "https://www.ni.com/en-us/shop/electronic-test-instrumentation/application-software-for-electronic-test-and-instrumentation-category/what-is-multisim.html",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Higher Education & University Engineering",
-      "Power Electronics Design",
-      "Audio Amplifier Engineering",
-      "Automotive Sensor Circuit Design",
-      "Test & Measurement Prototyping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t202",
-    "name": "Analog Devices LTspice",
-    "slug": "ltspice",
-    "short_desc": "High-performance, ultra-fast free SPICE simulation software optimized for switching regulators, power electronics, and analog circuits.",
-    "score": 4.8,
-    "logo_url": "/logos/ltspice.png",
-    "official_url": "https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Power Supply & Switch-Mode Converter Design",
-      "Analog & Mixed-Signal Circuit Engineering",
-      "Automotive Power Electronics & Battery Systems",
-      "Consumer Electronics Hardware",
-      "Academic & Industrial Electronics Research"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t203",
-    "name": "Proteus Design Suite",
-    "slug": "proteus-design-suite",
-    "short_desc": "Labcenter’s integrated EDA software combining schematic capture, SPICE simulation, microcontroller firmware co-simulation, and PCB layout.",
-    "score": 4.7,
-    "logo_url": "/logos/proteus.png",
-    "official_url": "https://www.labcenter.com",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Embedded Systems & Firmware Development",
-      "Automotive Mechatronics & Sensor Nodes",
-      "Medical Diagnostic Hardware",
-      "University Embedded Engineering Education",
-      "IoT Connected Device Prototyping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t204",
     "name": "Altium 365",
     "slug": "altium-365",
@@ -2741,48 +1533,6 @@
       "Consumer Hardware Product Teams",
       "Aerospace & Defense Electronics",
       "Contract Engineering Consultancies"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t205",
-    "name": "Altium CircuitMaker",
-    "slug": "circuitmaker",
-    "short_desc": "Altium’s free, community-driven PCB design tool powered by the Altium Designer layout engine for open-source hardware.",
-    "score": 4.4,
-    "logo_url": "/logos/circuitmaker.png",
-    "official_url": "https://www.altium.com/circuitmaker",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Open-Source Hardware Community",
-      "Maker & DIY Electronics",
-      "STEM & University Student Projects",
-      "Hardware Prototyping & Startups",
-      "Robotics Clubs & Hackerspaces"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t208",
-    "name": "CADWorx",
-    "slug": "cadworx",
-    "short_desc": "Hexagon’s AutoCAD and BricsCAD-based integrated plant design suite for intelligent 3D piping, structural framing, and equipment modeling.",
-    "score": 4.3,
-    "logo_url": "/logos/cadworx.png",
-    "official_url": "https://hexagon.com/products/cadworx-plant-professional",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Oil & Gas",
-      "Chemical Processing",
-      "Power Generation",
-      "Water Treatment",
-      "Pharmaceutical Plant Design"
     ],
     "features": [],
     "country": ""
@@ -2809,27 +1559,6 @@
     "country": ""
   },
   {
-    "id": "t210",
-    "name": "Bentley AutoPIPE",
-    "slug": "autopipe",
-    "short_desc": "Bentley’s comprehensive piping stress analysis software for calculating pipe stresses, loads, and deflections under static and dynamic conditions.",
-    "score": 4.4,
-    "logo_url": "/logos/autopipe.png",
-    "official_url": "https://www.bentley.com/software/autopipe/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Nuclear Energy Facilities",
-      "Power Generation",
-      "Petrochemical Plants",
-      "Water & Wastewater Infrastructure",
-      "EPC Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t211",
     "name": "PV Elite",
     "slug": "pv-elite",
@@ -2846,27 +1575,6 @@
       "Oil Refining & Gas Processing",
       "Heat Exchanger Manufacturing",
       "Power Plants"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t212",
-    "name": "AspenTech Aspen HYSYS",
-    "slug": "aspen-hysys",
-    "short_desc": "AspenTech’s market-leading process simulation software for oil and gas, refining, and chemical plant optimization.",
-    "score": 4.6,
-    "logo_url": "/logos/aspen-hysys.png",
-    "official_url": "https://www.aspentech.com/en/products/engineering/aspen-hysys",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Oil & Gas Production",
-      "Refining & Petrochemicals",
-      "LNG Processing",
-      "Chemical Manufacturing",
-      "Clean Energy Engineering"
     ],
     "features": [],
     "country": ""
@@ -2935,48 +1643,6 @@
     "country": ""
   },
   {
-    "id": "t216",
-    "name": "Simplify3D",
-    "slug": "simplify3d",
-    "short_desc": "Commercial 3D printing slicer renowned for customizable support structures, multi-extruder control, and high-precision G-code simulation.",
-    "score": 4.5,
-    "logo_url": "/logos/simplify3d.png",
-    "official_url": "https://www.simplify3d.com",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Commercial Additive Manufacturing Service Bureaus",
-      "Industrial Rapid Tooling & Jigs",
-      "Product Design Prototyping Labs",
-      "Aerospace & Defense Additive Research",
-      "Custom Medical Equipment Prototyping"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t217",
-    "name": "Autodesk Netfabb",
-    "slug": "autodesk-netfabb",
-    "short_desc": "Autodesk’s industrial additive manufacturing, mesh repair, lattice generation, and metal powder bed fusion simulation software.",
-    "score": 4.7,
-    "logo_url": "/logos/netfabb.png",
-    "official_url": "https://www.autodesk.com/products/netfabb/overview",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Aerospace Additive Manufacturing & Turbomachinery",
-      "Medical Implants & Orthopedic Devices",
-      "Automotive Lightweighting & Motorsport",
-      "Commercial Additive Service Bureaus",
-      "Defense & High-Strength Tooling Fabrication"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t222",
     "name": "Marvelous Designer",
     "slug": "marvelous-designer",
@@ -2993,27 +1659,6 @@
       "3D Animation & Cinematic Trailers",
       "Metaverse & Virtual Human Avatars",
       "Digital Fashion Concept Art"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t225",
-    "name": "D5 Render",
-    "slug": "d5-render",
-    "short_desc": "Real-time ray-tracing architectural rendering software powered by deep learning super sampling and direct CAD synchronization.",
-    "score": 4.8,
-    "logo_url": "/logos/d5-render.png",
-    "official_url": "https://www.d5render.com",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Architectural Design & Visual Presentation",
-      "Commercial Interior Design & Staging",
-      "Landscape Architecture & Urban Planning",
-      "Real Estate Marketing & Property Renderings",
-      "BIM Construction Sequencing Visuals"
     ],
     "features": [],
     "country": ""
@@ -3084,216 +1729,6 @@
     "country": ""
   },
   {
-    "id": "t229",
-    "name": "Autodesk Construction Cloud",
-    "slug": "autodesk-construction-cloud",
-    "short_desc": "Autodesk’s unified construction management platform connecting project teams, 2D/3D BIM data, and field operations from design to handover.",
-    "score": 4.5,
-    "logo_url": "/logos/autodesk-construction-cloud.png",
-    "official_url": "https://construction.autodesk.com",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "General Contracting",
-      "Commercial Construction",
-      "Architecture & BIM",
-      "Civil & Heavy Infrastructure",
-      "Facility Management"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t230",
-    "name": "Trimble Connect",
-    "slug": "trimble-connect",
-    "short_desc": "Trimble’s open BIM collaboration environment and cloud platform for connecting multidisciplinary project data, models, and field workflows.",
-    "score": 4.4,
-    "logo_url": "/logos/trimble-connect.png",
-    "official_url": "https://www.trimble.com/en/products/trimble-connect",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Structural Steel Fabrication",
-      "Precast Concrete",
-      "General Contracting",
-      "Architecture & Engineering",
-      "MEP Contracting"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t231",
-    "name": "BIMcollab",
-    "slug": "bimcollab",
-    "short_desc": "KUBUS’s issue management and model validation ecosystem designed around open BIM standards and the BCF communication protocol.",
-    "score": 4.5,
-    "logo_url": "/logos/bimcollab.png",
-    "official_url": "https://www.bimcollab.com",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Architecture & Design",
-      "Structural Engineering",
-      "MEP Engineering",
-      "General Contracting",
-      "BIM Coordination Consulting"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t232",
-    "name": "Autodesk Dynamo",
-    "slug": "autodesk-dynamo",
-    "short_desc": "Open-source visual programming platform for computational design, Revit BIM workflow automation, and generative geometry exploration.",
-    "score": 4.5,
-    "logo_url": "/logos/autodesk-dynamo.png",
-    "official_url": "https://dynamobim.org",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Computational Architecture",
-      "BIM Management & Automation",
-      "Structural Engineering",
-      "Civil Infrastructure",
-      "Facade Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t233",
-    "name": "CSI SAP2000",
-    "slug": "sap2000",
-    "short_desc": "CSI’s general-purpose structural finite element analysis and design software for bridges, dams, industrial structures, and towers.",
-    "score": 4.6,
-    "logo_url": "/logos/sap2000.png",
-    "official_url": "https://www.csiamerica.com/products/sap2000",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Civil Infrastructure",
-      "Bridge & Dam Engineering",
-      "Industrial Towers & Plants",
-      "Sports Stadiums",
-      "General Structural Design"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t234",
-    "name": "CSI ETABS",
-    "slug": "etabs",
-    "short_desc": "CSI’s premier integrated structural analysis and design software engineered specifically for multi-story residential and commercial buildings.",
-    "score": 4.7,
-    "logo_url": "/logos/etabs.png",
-    "official_url": "https://www.csiamerica.com/products/etabs",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "High-Rise Building Design",
-      "Commercial Real Estate",
-      "Residential Towers",
-      "Seismic Engineering",
-      "Structural Consultancies"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t235",
-    "name": "Bentley STAAD.Pro",
-    "slug": "staad-pro",
-    "short_desc": "Bentley’s comprehensive 3D structural analysis and design software supporting over 90 international design codes for steel, concrete, and timber.",
-    "score": 4.4,
-    "logo_url": "/logos/staad-pro.png",
-    "official_url": "https://www.bentley.com/software/staad-pro/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Industrial Plant Framing",
-      "Civil Infrastructure",
-      "Power Transmission Towers",
-      "Commercial Steel Structures",
-      "Offshore Platforms"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t236",
-    "name": "Tekla Tedds",
-    "slug": "tekla-tedds",
-    "short_desc": "Trimble’s engineering software for automating everyday structural calculations and producing audit-ready calculation documents.",
-    "score": 4.5,
-    "logo_url": "/logos/tekla-tedds.png",
-    "official_url": "https://www.tekla.com/products/tekla-tedds",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Consulting Structural Engineers",
-      "Building Component Design",
-      "Municipal Peer Review",
-      "Architectural Engineering",
-      "Residential Framing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t239",
-    "name": "Carlson Survey",
-    "slug": "carlson-survey",
-    "short_desc": "Carlson Software’s comprehensive land surveying, field-to-finish, and boundary drafting software running on AutoCAD or embedded IntelliCAD.",
-    "score": 4.7,
-    "logo_url": "/logos/carlson.png",
-    "official_url": "https://www.carlsonsw.com/products/survey/",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Professional Land Surveying & Boundary Mapping",
-      "ALTA/NSPS Land Title Surveys",
-      "Construction Staking & Earthwork Volume Verification",
-      "Municipal Public Works & Right-of-Way Engineering",
-      "Mining & Geodetic Network Control Surveys"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t240",
-    "name": "Trimble Business Center",
-    "slug": "trimble-business-center",
-    "short_desc": "Trimble’s field-to-finish geospatial office software connecting GNSS, optical total stations, point clouds, and construction machine control.",
-    "score": 4.8,
-    "logo_url": "/logos/trimble.png",
-    "official_url": "https://geospatial.trimble.com/en/products/software/trimble-business-center",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Heavy Civil Construction & Earthmoving",
-      "Geodetic & Land Surveying Consultancies",
-      "Highway, Rail & Bridge Infrastructure",
-      "Mobile Mapping & Aerial Drone Photogrammetry",
-      "Mining & Quarry Volumetric Auditing"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "t242",
     "name": "Autodesk Robot Structural Analysis",
     "slug": "autodesk-robot",
@@ -3310,133 +1745,6 @@
       "Complex Stadium Shells",
       "Infrastructure Framing",
       "Multi-Disciplinary AEC"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t243",
-    "name": "IDEA StatiCa",
-    "slug": "idea-statica",
-    "short_desc": "The global standard for component-based finite element design and code compliance of structural steel connections, concrete details, and prestressed members.",
-    "score": 4.8,
-    "logo_url": "/logos/idea-statica.png",
-    "official_url": "https://www.ideastatica.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Structural Steel Fabrication",
-      "Connection Engineering",
-      "Precast & Prestressed Concrete",
-      "BIM Detailing",
-      "Consulting Engineering"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t244",
-    "name": "RISA-3D",
-    "slug": "risa-3d",
-    "short_desc": "Nemetschek’s popular general-purpose 3D structural analysis and design software engineered for fast modeling and multi-material engineering.",
-    "score": 4.5,
-    "logo_url": "/logos/risa-3d.png",
-    "official_url": "https://risa.com/products/risa-3d",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Commercial Structural Engineering",
-      "Industrial Warehouses",
-      "Cold-Formed Framing",
-      "Timber & Masonry Design",
-      "North American Consultancies"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t247",
-    "name": "CAMWorks",
-    "slug": "camworks",
-    "short_desc": "HCL’s feature-based CAM system integrated with SolidWorks and Solid Edge, utilizing Automatic Feature Recognition and TechDB knowledge bases.",
-    "score": 4.5,
-    "logo_url": "/logos/camworks.png",
-    "official_url": "https://camworks.com/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Production CNC Job Shops",
-      "Industrial Equipment Manufacturing",
-      "Automotive Parts Subcontracting",
-      "Aerospace Precision Components",
-      "Medical Device Manufacturing"
-    ],
-    "features": [
-      "integrated-cam"
-    ],
-    "country": ""
-  },
-  {
-    "id": "t248",
-    "name": "Accelygen",
-    "slug": "accelygen",
-    "short_desc": "Cloud-native computational design and automated geometry generation platform for biochemical engineering and molecular structures.",
-    "score": 4.4,
-    "logo_url": "/logos/accelygen.svg",
-    "official_url": "https://www.accelygen.com",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Biotechnology & Drug Discovery R&D",
-      "Nanotechnology & Synthetic Biology",
-      "Academic Chemistry & Molecular Research",
-      "Computational Material Science"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t249",
-    "name": "NestForge",
-    "slug": "nestforge",
-    "short_desc": "Browser-based 2D true-shape sheet nesting software for laser, plasma, waterjet, and CNC router cutting.",
-    "score": 4.5,
-    "logo_url": "/logos/nestforge.svg",
-    "official_url": "https://madegrain.com/nestforge/",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Laser & Plasma Metal Cutting",
-      "CNC Router Woodworking & Cabinetry",
-      "Signmaking & Acrylic Fabrication",
-      "Waterjet Cutting Services",
-      "Custom Sheet Metal Job Shops"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t250",
-    "name": "DXF Medic",
-    "slug": "dxf-medic",
-    "short_desc": "Specialized CAD file repair utility for diagnosing, cleaning, repairing, and optimizing damaged or unclosed DXF and DWG vector drawings.",
-    "score": 4.3,
-    "logo_url": "/logos/dxf-medic.svg",
-    "official_url": "https://madegrain.com/dxfmedic/",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Laser & Plasma CNC Cutting",
-      "Sheet Metal Fabrication",
-      "Woodworking & CNC Routing",
-      "Mechanical Reverse Engineering",
-      "CAD Data Recovery"
     ],
     "features": [],
     "country": ""
@@ -3505,27 +1813,6 @@
     "country": "Singapore"
   },
   {
-    "id": "t255",
-    "name": "3Dstudio.co Web Tools",
-    "slug": "3dstudio-web-tools",
-    "short_desc": "Free in-browser 3D, CAD, and BIM utilities for viewing, inspecting, measuring, and converting 18 file formats locally.",
-    "score": 4.5,
-    "logo_url": "/logos/3dstudio-web-tools.svg",
-    "official_url": "https://3dstudio.co/tools/",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Architecture & BIM",
-      "Mechanical Engineering",
-      "3D Printing & Additive Manufacturing",
-      "Industrial Design",
-      "Construction Management"
-    ],
-    "features": [],
-    "country": "Estonia"
-  },
-  {
     "id": "t258",
     "name": "RVT Converter",
     "slug": "rvt-convert",
@@ -3548,69 +1835,6 @@
       "cloud-collaboration"
     ],
     "country": ""
-  },
-  {
-    "id": "t260",
-    "name": "Engineering on Web",
-    "slug": "engineering-on-web",
-    "short_desc": "Free in-browser suite combining parametric 3D CAD, multi-physics FEA, and industrial quality control statistics.",
-    "score": 4.4,
-    "logo_url": "/logos/engineering-on-web.svg",
-    "official_url": "https://engineeringonweb.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Mechanical Engineering Education",
-      "Prototyping & Maker Workshops",
-      "Industrial Quality Engineering",
-      "Academic STEM Classrooms",
-      "Independent Product Inventors"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t261",
-    "name": "3D House Planner",
-    "slug": "3d-house-planner",
-    "short_desc": "Intuitive web and desktop interior planning and residential floor plan design software for homeowners, real estate agents, and remodeling pros.",
-    "score": 4.4,
-    "logo_url": "/logos/3d-house-planner.svg",
-    "official_url": "https://www.3dhouseplanner.com",
-    "category_id": "c3",
-    "category_name": "BIM",
-    "aliases": [],
-    "industries": [
-      "Residential Interior Design",
-      "Real Estate Marketing",
-      "Home Remodeling & Staging",
-      "DIY Home Planning",
-      "Property Management"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t262",
-    "name": "Core Links Engineering Tools",
-    "slug": "core-links-engineering-tools",
-    "short_desc": "Free browser-based mechanical design suite with PDF/image to DXF conversion, kinematics visualizations, engineering calculators, materials database, and 2D/3D CAD viewer.",
-    "score": 0,
-    "logo_url": "/logos/corelinks.png",
-    "official_url": "https://tools.corelinks.co.jp/en/tools",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Mechanical Machinery & Automation Design",
-      "Sheet Metal Fabrication & Laser Cutting",
-      "Precision Tooling & Fixture Engineering",
-      "Robotics & Mechatronics Prototyping",
-      "Academic Engineering & Technical Education"
-    ],
-    "features": [],
-    "country": "Japan"
   },
   {
     "id": "t263",
@@ -3713,50 +1937,6 @@
       "Code Compliance & Permitting",
       "General Contracting",
       "Owner & Facility Management"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "t268",
-    "name": "MeshLab",
-    "slug": "meshlab",
-    "short_desc": "Open-source system for the processing, editing, cleaning, healing, inspecting, rendering, and converting of large unstructured 3D triangular meshes.",
-    "score": 4.4,
-    "logo_url": "/logos/meshlab.png",
-    "official_url": "https://www.meshlab.net",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "3D Scanning & Metrology",
-      "Archaeology & Cultural Heritage",
-      "Reverse Engineering",
-      "Additive Manufacturing (3D Printing)",
-      "Scientific & Academic Research"
-    ],
-    "features": [
-      "mesh-modeling"
-    ],
-    "country": ""
-  },
-  {
-    "id": "t269",
-    "name": "Recap Pro",
-    "slug": "recap-pro",
-    "short_desc": "Autodesk’s reality capture software for turning laser scans and drone photographs into 3D point clouds and textured meshes.",
-    "score": 4.4,
-    "logo_url": "/logos/recap-pro.svg",
-    "official_url": "https://www.autodesk.com/products/recap/overview",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Reality Capture & Land Surveying",
-      "Scan-to-BIM Architecture",
-      "Historical Preservation & Heritage",
-      "Industrial Plant As-Built Modeling",
-      "Civil & Highway Earthworks"
     ],
     "features": [],
     "country": ""
@@ -3877,29 +2057,6 @@
     "country": ""
   },
   {
-    "id": "t275",
-    "name": "nTop",
-    "slug": "ntop",
-    "short_desc": "Computational engineering software using implicit modeling for generative design, complex TPMS lattices, and additive manufacturing.",
-    "score": 4.6,
-    "logo_url": "/logos/ntop.png",
-    "official_url": "https://www.ntop.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Aerospace & Defense Lightweighting",
-      "Metal Additive Manufacturing",
-      "Medical Implants & Orthopedics",
-      "Advanced Heat Exchangers",
-      "Automotive Performance Engineering"
-    ],
-    "features": [
-      "generative-design"
-    ],
-    "country": ""
-  },
-  {
     "id": "t276",
     "name": "SolidCAM",
     "slug": "solidcam",
@@ -3920,27 +2077,6 @@
     "features": [
       "integrated-cam"
     ],
-    "country": ""
-  },
-  {
-    "id": "t277",
-    "name": "Magics",
-    "slug": "magics",
-    "short_desc": "Materialise’s industry-standard data preparation and STL editing software for industrial 3D printing and additive manufacturing.",
-    "score": 4.6,
-    "logo_url": "/logos/magics.png",
-    "official_url": "https://www.materialise.com",
-    "category_id": "c5",
-    "category_name": "CAE/CAM",
-    "aliases": [],
-    "industries": [
-      "Industrial 3D Printing Bureaus",
-      "Aerospace Additive Manufacturing",
-      "Medical Implants & Dental Devices",
-      "Automotive Prototyping",
-      "Tooling & Rapid Prototyping"
-    ],
-    "features": [],
     "country": ""
   },
   {
@@ -3988,27 +2124,6 @@
     "country": ""
   },
   {
-    "id": "ext-infraworks",
-    "name": "Autodesk InfraWorks",
-    "slug": "infraworks",
-    "short_desc": "Autodesk’s conceptual infrastructure design and contextual modeling software for civil engineers, planners, and transportation authorities.",
-    "score": 4.6,
-    "logo_url": "/logos/infraworks.png",
-    "official_url": "https://www.autodesk.com/products/infraworks/overview",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Transportation & Highway Engineering",
-      "Urban Planning & Municipal Public Works",
-      "Bridge & Civil Infrastructure Engineering",
-      "Land Development & Site Planning",
-      "Environmental Impact Assessment Consultancies"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
     "id": "ext-3ds-max",
     "name": "3ds Max",
     "slug": "3ds-max",
@@ -4031,48 +2146,6 @@
       "subdivision-modeling",
       "mesh-modeling"
     ],
-    "country": ""
-  },
-  {
-    "id": "ext-zbrush",
-    "name": "ZBrush",
-    "slug": "zbrush",
-    "short_desc": "Maxon’s industry-standard digital sculpting, 3D character modeling, and high-density organic surface design software.",
-    "score": 4.9,
-    "logo_url": "/logos/zbrush.png",
-    "official_url": "https://www.maxon.net/en/zbrush",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Film VFX & Creature Concept Design",
-      "Video Game Character & Prop Production",
-      "Collectibles, Toy Design & 3D Print Prototyping",
-      "Custom Jewelry & Luxury Watch Reliefs",
-      "Medical Prosthetics & Dental Restoration"
-    ],
-    "features": [],
-    "country": ""
-  },
-  {
-    "id": "ext-keyshot",
-    "name": "KeyShot",
-    "slug": "keyshot",
-    "short_desc": "Luxion’s real-time ray-tracing and 3D rendering software engineered specifically for industrial designers and product marketing.",
-    "score": 4.7,
-    "logo_url": "/logos/keyshot.png",
-    "official_url": "https://www.keyshot.com",
-    "category_id": "c7",
-    "category_name": "Specialized",
-    "aliases": [],
-    "industries": [
-      "Industrial & Consumer Product Design",
-      "Automotive Staging & Wheel/Trim Visualization",
-      "Consumer Electronics & Smartphone Hardware",
-      "Cosmetics Packaging & Luxury Bottles",
-      "Medical Device Presentation & Engineering Marketing"
-    ],
-    "features": [],
     "country": ""
   },
   {
@@ -4183,65 +2256,5 @@
     ],
     "features": [],
     "country": "International (OSArch Community)"
-  },
-  {
-    "id": "t_os_mayo",
-    "name": "Mayo",
-    "slug": "mayo-cad-viewer",
-    "short_desc": "Open-source 3D CAD viewer and multi-format B-Rep / mesh converter powered by Open CASCADE and Qt.",
-    "score": 4.6,
-    "logo_url": "/logos/freecad.ico",
-    "official_url": "https://github.com/fougue/mayo",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Mechanical Engineering",
-      "Manufacturing",
-      "CNC Machining",
-      "3D Printing"
-    ],
-    "features": [],
-    "country": "France"
-  },
-  {
-    "id": "t_os_f3d",
-    "name": "F3D (Fast and Minimalist 3D Viewer)",
-    "slug": "f3d-viewer",
-    "short_desc": "Fast, minimalist open-source 3D viewer for CAD (STEP/IGES), scientific meshes (VTK), point clouds, and PBR glTF/USD assets.",
-    "score": 4.6,
-    "logo_url": "/logos/meshlab.png",
-    "official_url": "https://f3d.app",
-    "category_id": "c4",
-    "category_name": "Viewer",
-    "aliases": [],
-    "industries": [
-      "Mechanical Engineering",
-      "Scientific Visualization",
-      "3D Printing",
-      "Game & Digital Twin"
-    ],
-    "features": [],
-    "country": "France / International"
-  },
-  {
-    "id": "t_os_librepcb",
-    "name": "LibrePCB",
-    "slug": "librepcb",
-    "short_desc": "Modern open-source schematic capture and PCB layout EDA suite with Git-friendly human-readable file formats and integrated 3D STEP viewing.",
-    "score": 4.5,
-    "logo_url": "/logos/kicad.ico",
-    "official_url": "https://librepcb.org",
-    "category_id": "c6",
-    "category_name": "EDA",
-    "aliases": [],
-    "industries": [
-      "Electronics",
-      "Embedded Systems",
-      "IoT Hardware",
-      "Education"
-    ],
-    "features": [],
-    "country": "Switzerland"
   }
 ]

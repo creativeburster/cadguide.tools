@@ -163,6 +163,7 @@ const LIVE_ROUTES = new Set([
   '/tools',
   '/toolbox',
   '/convert',
+  '/convert/compress-cad-file',
   '/compare',
   '/deals',
   '/matchmaker',

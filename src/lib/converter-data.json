@@ -9718,6 +9718,183 @@
         "ifc-to-dwg",
         "rvt-to-dwg"
       ]
+    },
+    "rvt-to-nwd": {
+      "slug": "rvt-to-nwd",
+      "title": "Autodesk Revit RVT to Navisworks NWC / NWD Export Guide",
+      "h1Title": "Autodesk Revit (.rvt) to Navisworks (.nwc / .nwd) Export & Coordination Guide",
+      "metaTitle": "RVT to NWD / NWC Converter Guide — Revit to Navisworks Export (2027)",
+      "metaDescription": "Export Autodesk Revit RVT models to Navisworks NWC and NWD for clash detection and 4D coordination using the official Navisworks NWC Export Utility.",
+      "category": "bim-doc",
+      "categoryLabel": "BIM & 2D Documentation",
+      "conversionNature": "Parametric Revit BIM Project to Lightweight Navisworks Coordination Cache",
+      "difficulty": "Low (Official Free Autodesk NWC Export Utility + Navisworks Publish)",
+      "fromFormat": {
+        "ext": "RVT",
+        "name": "Autodesk Revit Project",
+        "category": "Parametric BIM Authoring Format",
+        "developer": "Autodesk",
+        "nature": "Proprietary OLE2 relational BIM database containing architectural, structural, and MEP parametric families, schedules, and views",
+        "colorMaterial": "Revit material assets, phase filters, and view-specific graphic overrides",
+        "pmi": "Element IDs, Type/Instance parameters, shared parameters, worksets, and rooms",
+        "typicalUse": "Building authoring, construction documentation, multi-discipline MEP and structural modeling",
+        "ecosystem": "Autodesk Revit, Autodesk Construction Cloud, Navisworks Manage/Simulate"
+      },
+      "toFormat": {
+        "ext": "NWD / NWC",
+        "name": "Autodesk Navisworks Document & Cache",
+        "category": "Federated BIM Coordination Format",
+        "developer": "Autodesk",
+        "nature": "Highly compressed read-only coordination container (.nwd) compiled from discipline cache files (.nwc) for clash detection and 4D simulation",
+        "colorMaterial": "Preserved Revit materials plus Appearance Profiler discipline color coding",
+        "pmi": "Element properties, Element IDs, room data, and clash detection metadata",
+        "typicalUse": "Multi-trade clash detection, 4D construction phasing, stakeholder review in free Navisworks Freedom",
+        "ecosystem": "Autodesk Navisworks Manage, Navisworks Simulate, Navisworks Freedom (Free Viewer)"
+      },
+      "keyParameters": [
+        {
+          "label": "Export View",
+          "value": "Dedicated 3D Navisworks View",
+          "hint": "Create a dedicated 3D view named \"Navisworks\" hiding grids, DWG links, and unneeded annotations before export"
+        },
+        {
+          "label": "Coordinates",
+          "value": "Shared Coordinates",
+          "hint": "Always select Shared Coordinates so Architectural, Structural, and MEP NWC files align automatically in Navisworks"
+        },
+        {
+          "label": "Faceting Factor",
+          "value": "1.0 (Standard) / 2.0 (Curved MEP)",
+          "hint": "Controls curved pipe and duct tessellation smoothness versus final NWD file size"
+        }
+      ],
+      "painPointDesc": "BIM coordinators need to distribute consolidated construction models as lightweight Navisworks NWD packages for clash detection and review in free Navisworks Freedom. Because RVT is a proprietary Autodesk database, browsers cannot directly compile RVT into NWD—the reliable path is exporting NWC from Revit via the official Navisworks NWC Export Utility and publishing NWD in Navisworks.",
+      "riskWarning": "Revit cannot directly write a standalone .nwd file without Navisworks Manage/Simulate. Revit exports an .nwc cache file via the free Autodesk Navisworks NWC Export Utility, which Navisworks then appends and publishes into a single self-contained .nwd deliverable.",
+      "technicalGuide": [
+        {
+          "title": "1. Install the Free Autodesk Navisworks NWC Export Utility",
+          "desc": "Download the official Navisworks NWC Export Utility matching your Revit release year. This adds File -> Export -> NWC directly inside Revit without requiring a full Navisworks seat on every modeling workstation."
+        },
+        {
+          "title": "2. Configure Shared Coordinates & Dedicated 3D Export View",
+          "desc": "In Revit, isolate only the geometry required for coordination in a dedicated 3D view. In Navisworks Settings, set Coordinates to Shared, enable Convert element properties, and disable Convert linked files if each trade exports its own NWC."
+        },
+        {
+          "title": "3. Append NWC Files and Publish NWD in Navisworks",
+          "desc": "Open Navisworks Manage or Simulate, Append all discipline .nwc files, save your working federation as .nwf, and use Output -> Publish NWD to generate a compressed read-only .nwd package for Navisworks Freedom."
+        }
+      ],
+      "recommendedTools": [
+        {
+          "name": "Autodesk Navisworks NWC Export Utility",
+          "badge": "Official Free Plugin",
+          "rating": 9.8,
+          "metrics": [
+            {
+              "name": "Property Fidelity",
+              "score": 5
+            },
+            {
+              "name": "Data Security",
+              "score": 5
+            },
+            {
+              "name": "Ease of Use",
+              "score": 4.8
+            }
+          ],
+          "pros": [
+            "Official free Autodesk add-in directly inside Revit with 100% Element ID and Shared Coordinate fidelity",
+            "Runs completely offline on your local workstation with zero file upload"
+          ],
+          "cons": [
+            "Outputs .nwc cache files; publishing a standalone .nwd requires Navisworks Manage/Simulate"
+          ],
+          "officialUrl": "https://www.autodesk.com/products/navisworks/3d-viewers",
+          "affiliateUrl": null,
+          "pricing": "Free Official Utility",
+          "verdict": "The standard AEC workflow for generating clean Navisworks cache files directly from Revit."
+        },
+        {
+          "name": "Autodesk Navisworks Manage / Freedom",
+          "badge": "Official Coordination Suite",
+          "rating": 9.6,
+          "metrics": [
+            {
+              "name": "Clash Detection",
+              "score": 5
+            },
+            {
+              "name": "NWD Publishing",
+              "score": 5
+            },
+            {
+              "name": "Large Model Speed",
+              "score": 5
+            }
+          ],
+          "pros": [
+            "Federates multi-gigabyte RVT, NWC, IFC, and DWG models into compressed .nwd review packages",
+            "Navisworks Freedom lets clients and site teams view published .nwd files for free"
+          ],
+          "cons": [
+            "Navisworks Manage requires a commercial Autodesk subscription (Windows only)"
+          ],
+          "officialUrl": "https://www.autodesk.com/products/navisworks/overview",
+          "affiliateUrl": null,
+          "pricing": "Commercial (Manage) / Free (Freedom Viewer)",
+          "verdict": "Required for compiling federated .nwf sessions into self-contained .nwd deliverables."
+        },
+        {
+          "name": "Autodesk Construction Cloud (Model Coordination)",
+          "badge": "Official Cloud Pipeline",
+          "rating": 9.4,
+          "metrics": [
+            {
+              "name": "Cloud Automation",
+              "score": 5
+            },
+            {
+              "name": "Browser Viewing",
+              "score": 4.9
+            },
+            {
+              "name": "Team Collaboration",
+              "score": 4.9
+            }
+          ],
+          "pros": [
+            "Automatically processes uploaded Revit cloud models for browser clash detection without manual NWD exports",
+            "Integrates directly with Revit Issues and Navisworks Coordination Issues add-in"
+          ],
+          "cons": [
+            "Requires an active Autodesk BIM Collaborate / ACC subscription"
+          ],
+          "officialUrl": "https://construction.autodesk.com/",
+          "affiliateUrl": null,
+          "pricing": "Commercial Subscription",
+          "verdict": "Best choice for teams already collaborating in Autodesk Construction Cloud."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I convert a Revit RVT file to NWD directly in a web browser?",
+          "answer": "No. RVT is a proprietary Autodesk database format that browser JavaScript cannot parse or compile into NWD. Use the free Autodesk Navisworks NWC Export Utility in Revit (or open the RVT directly in Navisworks Manage/Simulate) to publish an NWD file."
+        },
+        {
+          "question": "What is the difference between NWC, NWF, and NWD files?",
+          "answer": "NWC is a single-discipline cache exported from Revit or CAD. NWF is a lightweight working index file that links multiple live NWC files without duplicating geometry. NWD is a self-contained, compressed snapshot containing all federated geometry and viewpoints for sharing and viewing in Navisworks Freedom."
+        },
+        {
+          "question": "Why are my Revit models misaligned after exporting to Navisworks?",
+          "answer": "Misalignment happens when one discipline exports using Project Internal coordinates while another uses Shared Coordinates. Confirm every trade exports NWC with Coordinates set to Shared."
+        }
+      ],
+      "relatedSlugs": [
+        "revit-to-ifc",
+        "nwd-to-ifc",
+        "rvt-to-dwg"
+      ]
     }
   }
 }

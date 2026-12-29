@@ -28,6 +28,7 @@ export async function GET() {
     { url: '/tools', priority: 0.95, changefreq: 'daily' },
     { url: '/toolbox', priority: 0.90, changefreq: 'daily' },
     { url: '/convert', priority: 0.90, changefreq: 'daily' },
+    { url: '/convert/compress-cad-file', priority: 0.85, changefreq: 'weekly' },
     { url: '/all-tools', priority: 0.70, changefreq: 'weekly' },
     { url: '/matchmaker', priority: 0.85, changefreq: 'monthly' },
     { url: '/compare', priority: 0.85, changefreq: 'monthly' },
