@@ -279,8 +279,8 @@ function CompareContent({ initialEditorPicks = [], initialAllPairs = [] }: Compa
                             </button>
                             <ToolLogo slug={tool.slug} src={tool.logo_url} websiteUrl={tool.official_url} name={tool.name} className="w-14 h-14 lg:w-20 lg:h-20 mx-auto mb-5 lg:mb-8 rounded-2xl lg:rounded-3xl shadow-xl border border-slate-50" />
                             <h3 className="text-lg lg:text-2xl font-black text-slate-900 mb-2 lg:mb-3 tracking-tight">{tool.name}</h3>
-                            <div className="inline-flex items-center gap-2 bg-yellow-50 px-3 lg:px-4 py-1 lg:py-1.5 rounded-lg lg:rounded-xl border border-yellow-100">
-                              <span className="text-yellow-600 font-black text-base lg:text-lg">★ {tool.score}</span>
+                            <div className="inline-flex items-center gap-2 bg-slate-50 px-3 lg:px-4 py-1 lg:py-1.5 rounded-lg lg:rounded-xl border border-slate-200">
+                              <span className="text-slate-600 font-bold text-xs uppercase tracking-wider">{tool.pricing_type}</span>
                             </div>
                           </div>
                         ) : (

@@ -7829,141 +7829,148 @@ export const c2Tools: Tool[] = [
     "name": "MECHCAD",
     "slug": "mechcad",
     "logo_url": "/logos/mechcad.svg",
-    "short_desc": "Streamlined mechanical 2D/3D CAD software optimized for machine layout drafting, tooling sketches, and standard mechanical parts.",
-    "description": "MECHCAD is a streamlined computer-aided design (CAD) software platform engineered for mechanical engineers, machine fabrication shops, and tooling designers. Offering an efficient balance between parametric 3D conceptual modeling and high-precision 2D mechanical drafting, MECHCAD provides automated dimensioning, mechanical fastener libraries, tolerance calculations, and DXF/DWG/STEP translation with minimal hardware requirements and perpetual buyout licensing.",
+    "short_desc": "3D parametric CAD/CAM software for machine design by Mechatronics Designed Co., Ltd. (MET), covering parts, large assemblies, drawings, robot simulation, and CNC toolpaths.",
+    "description": "MECHCAD is a 3D parametric mechanical CAD/CAM platform developed in Thailand by Mechatronics Designed Co., Ltd. (MET) from real industrial machine-design workflows. Combining parametric part modeling, large assemblies, 2D engineering drawings, robot simulation, and CNC G-code toolpaths in a single installer, MECHCAD opens STEP, SolidWorks, and Alibre files as editable solids and exports STEP, SAT, STL, OBJ, 3MF, and 3D PDF. Offered in Lite, Standard, Expert, and Premium editions with perpetual or annual subscription licensing.",
     "pricing_tiers": [
       {
-        "name": "MECHCAD Standard",
+        "name": "MECHCAD Lite",
         "price": "Official Store",
-        "period": "perpetual buyout license",
+        "period": "annual subscription",
         "features": [
-          "Complete 2D Mechanical Drafting and Annotation System",
-          "Automated Geometric Dimensioning and Tolerancing (GD&T)",
-          "Standard Fasteners, Bearings, and Shaft Component Catalogs",
-          "Bi-Directional DXF and DWG Vector CAD File Translation"
+          "Parametric Part Design, Sketching & Unlimited-Part Assemblies",
+          "Basic 2D Drawings, Threads, 3D Section Views & Reference Image Tracing",
+          "Opens SolidWorks & Alibre Files as Solids; Exports STEP, SAT, STL, OBJ, 3MF & 3D PDF",
+          "Designed for Personal Projects, Makers & Small Businesses"
         ],
         "is_popular": false
       },
       {
-        "name": "MECHCAD 3D Pro",
+        "name": "MECHCAD Standard",
         "price": "Official Store",
-        "period": "perpetual buyout license",
+        "period": "perpetual or annual subscription",
         "features": [
-          "Includes All Standard 2D Mechanical Drafting Capabilities",
-          "Parametric 3D Solid Part and Mechanical Assembly Modeling",
-          "High-Precision STEP and IGES Neutral 3D CAD Translation",
-          "Automatic 2D Technical Drawing Projection from 3D Models",
-          "Perpetual License with Zero Required Annual Maintenance"
+          "Commercial 3D Parametric Part, Assembly & Engineering Drawing Suite",
+          "Perpetual License (with First-Year Maintenance) or Annual Subscription",
+          "Same Unified Installer with Difference-Only Edition Upgrades",
+          "Native SolidWorks, Alibre & Neutral STEP/SAT Interoperability"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "MECHCAD Expert",
+        "price": "Official Store",
+        "period": "perpetual or annual subscription",
+        "features": [
+          "Includes All Standard Capabilities Plus Advanced Machine Design Modules",
+          "Large Assembly Design & Industrial Automation Workflows",
+          "Perpetual License (with First-Year Maintenance) or Annual Subscription",
+          "Upgrade Later by Paying Only the Edition Price Difference"
         ],
         "is_popular": true
+      },
+      {
+        "name": "MECHCAD Premium",
+        "price": "Official Store",
+        "period": "perpetual or annual subscription",
+        "features": [
+          "Complete 3D Parametric CAD/CAM Suite from Part to Machine to G-Code",
+          "Integrated Robot Simulation and CNC Toolpath Generation",
+          "Full Multi-CAD Interoperability and Production Documentation",
+          "Available as Perpetual License or Annual Subscription"
+        ],
+        "is_popular": false
       }
     ],
     "detailed_features": [
       {
-        "category": "Mechanical Drafting & Standard Parts",
+        "category": "3D Parametric Parts & Machine Assemblies",
         "items": [
           {
-            "name": "High-Precision 2D Mechanical Layout Sketching and Dimensioning Tools",
+            "name": "Parametric 3D Part Design, Sketching, Threads & 3D Section Views",
             "status": true
           },
           {
-            "name": "Extensive Standard Mechanical Component Catalog (ANSI, DIN, ISO Fasteners)",
+            "name": "Large Machine Assembly Modeling with No Arbitrary Part-Count Limit",
             "status": true
           },
           {
-            "name": "Automated Fit and Tolerance Calculator (H7/g6 and Press Fits)",
+            "name": "Associative 2D Technical Drawings Projected from 3D Models",
             "status": true
           },
           {
-            "name": "Associative Bill of Materials (BOM) Generation and Excel Export",
-            "status": true
-          },
-          {
-            "name": "Layer Management and Mechanical Symbol Libraries (Welds, Surface Finish)",
+            "name": "Reference Image Tracing for Reverse-Engineering & Concept Layout",
             "status": true
           }
         ]
       },
       {
-        "category": "3D Conceptual Modeling & Export",
+        "category": "Multi-CAD Interoperability",
         "items": [
           {
-            "name": "Parametric 3D Solid Modeling Extrusions, Revolutions, and Chamfers",
+            "name": "Open and Edit SolidWorks and Alibre Design Files as Solid Geometry",
             "status": true
           },
           {
-            "name": "Assembly Layout Placement with Dynamic Clearance Inspection",
-            "status": true
-          },
-          {
-            "name": "Watertight STL and 3MF Export for Rapid 3D Printing Prototyping",
-            "status": true
-          },
-          {
-            "name": "Direct STEP AP203/AP214 and IGES CAD Translation",
+            "name": "Export Neutral 3D & Additive Formats (STEP, SAT, STL, OBJ, 3MF, 3D PDF)",
             "status": true
           }
         ]
       },
       {
-        "category": "Performance & Deployment",
+        "category": "Simulation, CAM & Licensing",
         "items": [
           {
-            "name": "Ultra-Fast Application Startup Requiring Minimal Memory Footprint",
+            "name": "Machine Motion & Robot Simulation Inside the CAD Environment",
             "status": true
           },
           {
-            "name": "Permanent Perpetual Buyout License with Zero Mandatory Recurring Fees",
+            "name": "Integrated CNC CAM Toolpath & G-Code Generation for Machine Shops",
             "status": true
           },
           {
-            "name": "Local Air-Gapped Workstation Operation Requiring Zero Cloud Accounts",
-            "status": true
-          },
-          {
-            "name": "Straightforward Windows Installation with Automated Administrative Deployment",
+            "name": "Unified Windows 10/11 64-bit Installer with Perpetual or Annual Licensing",
             "status": true
           }
         ]
       }
     ],
     "alternatives": [
-      "qcad",
       "alibre-design",
-      "nanocad"
+      "solidworks",
+      "fusion-360"
     ],
-    "country": "Germany",
+    "country": "Thailand",
     "category_id": "c2",
-    "pricing_type": "Freemium",
-    "starting_price": 590,
+    "pricing_type": "Subscription / Perpetual",
+    "starting_price": 990,
     "price_period": "one-time",
     "platforms": [
-      "Windows"
+      "Windows",
+      "Web"
     ],
     "industries": [
-      "General Mechanical Engineering",
-      "Tool and Die Fabrication",
-      "Machine Assembly Shops",
-      "Pneumatics & Hydraulics",
-      "Job Shop Prototyping"
+      "Custom Machinery",
+      "Industrial Automation & Robotics",
+      "Machine Shops & CNC Manufacturing",
+      "Mechanical Engineering",
+      "Product Prototyping"
     ],
     "core_features": [
-      "Streamlined 2D/3D Mechanical CAD Modeling & Drafting",
-      "Comprehensive ANSI/DIN/ISO Fastener & Bearing Library",
-      "Automated Mechanical Fit & Tolerance Calculation",
-      "Native DWG, DXF & STEP Neutral CAD Interoperability",
-      "Permanent Perpetual Buyout Ownership (No Subscriptions)",
-      "Watertight Mesh Export (STL, 3MF) for 3D Printing",
-      "Ultra-Lightweight Desktop Overhead & Rapid Execution"
+      "3D Parametric Parts, Large Assemblies & 2D Drawings",
+      "Opens STEP, SolidWorks & Alibre Files as Solids",
+      "Integrated Robot & Machine Motion Simulation",
+      "Built-In CNC CAM Toolpath & G-Code Output",
+      "Exports STEP, SAT, STL, OBJ, 3MF & 3D PDF",
+      "Perpetual License & Annual Subscription Options (Lite / Standard / Expert / Premium)"
     ],
     "user_scales": [
       "Individual",
       "SMB",
-      "Job Shops"
+      "Machine Builders"
     ],
-    "official_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
-    "pricing_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
-    "trial_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
+    "official_url": "https://www.mechdesigned.com/en/software/mechcad/",
+    "pricing_url": "https://www.mechdesigned.com/en/software/mechcad/pricing/",
+    "trial_url": "https://www.mechdesigned.com/en/software/mechcad/",
     "affiliate_url": null,
     "score": 4.3,
     "external_ratings": [],
@@ -7971,79 +7978,85 @@ export const c2Tools: Tool[] = [
       {
         "label": "CAD File Format Converters",
         "href": "/convert"
+      },
+      {
+        "label": "STEP to STL Guide",
+        "href": "/convert/step-to-stl"
       }
     ],
     "pros": [
-      "Cost-effective perpetual buyout software designed specifically for mechanical drafters and fabrication machine shops.",
-      "Comprehensive standard mechanical component library eliminates repetitive modeling of bolts, screws, and bearings.",
-      "Built-in mechanical fit and tolerance calculators streamline engineering drafting to international standards.",
-      "Extremely light on system resources, running with rapid responsiveness on standard office laptops.",
-      "Full native DWG and DXF interoperability ensures seamless sharing with legacy drafting archives.",
-      "Straightforward user interface that experienced draftsmen can pick up without weeks of formal training."
+      "Combines 3D parametric CAD, large assemblies, robot simulation, and CNC CAM in one installer built by a real machinery manufacturer.",
+      "Opens SolidWorks and Alibre files directly as solids alongside STEP, lowering migration barriers for machine shops.",
+      "Transparent perpetual licensing (with first-year maintenance) and annual subscription tiers, with difference-only edition upgrades.",
+      "Includes a Lite annual tier for makers and small businesses under the eligibility threshold.",
+      "Exports clean STEP, SAT, STL, OBJ, 3MF, and 3D PDF deliverables for fabrication and 3D printing."
     ],
     "cons": [
-      "Not designed for massive complex enterprise assemblies with tens of thousands of components.",
-      "Lacks advanced engineering simulation workbenches (such as non-linear FEA, CFD, or kinematics solvers).",
-      "Surfacing capabilities are tailored for prismatic mechanical parts rather than freeform organic styling.",
-      "Runs exclusively on 64-bit Microsoft Windows; no native installation for macOS or Linux workstations.",
-      "Smaller global user community compared to industry giants like AutoCAD or SolidWorks.",
-      "Customer support is handled via direct ticketing and email documentation."
+      "Desktop application targets 64-bit Windows 10/11 (browser access is offered separately via MECHCAD Web); no native macOS or Linux desktop build.",
+      "Smaller third-party add-in ecosystem and user community than entrenched suites like SolidWorks or Inventor.",
+      "Advanced robotics simulation and CNC CAM features require higher-tier editions (Expert/Premium).",
+      "Fewer public third-party aggregator review profiles compared to long-established CAD vendors."
     ],
     "faqs": [
       {
         "q": "What is MECHCAD designed for?",
-        "a": "MECHCAD is a lightweight mechanical CAD application available through the Microsoft Store for Windows. Check current features and licensing details on the [Microsoft Store Listing](https://apps.microsoft.com/detail/9nt9ltp36984)."
+        "a": "MECHCAD is a 3D parametric CAD/CAM software suite developed in Thailand by Mechatronics Designed Co., Ltd. (MET) for machine design, combining parametric parts, large assemblies, drawings, robot simulation, and CNC toolpaths. Explore full details on the [Official MECHCAD Product Page](https://www.mechdesigned.com/en/software/mechcad/)."
       },
       {
-        "q": "Does MECHCAD offer perpetual licensing?",
-        "a": "Yes. MECHCAD is available as a perpetual buyout license where you own the software permanently with zero mandatory recurring subscriptions."
+        "q": "Which editions and licensing options does MECHCAD offer?",
+        "a": "MECHCAD is offered in four editions (Lite, Standard, Expert, and Premium) from one unified installer, with perpetual licenses (including first-year maintenance) and annual subscriptions. Check current pricing on the [Official MECHCAD Pricing Page](https://www.mechdesigned.com/en/software/mechcad/pricing/)."
       },
       {
-        "q": "Can MECHCAD open DWG and STEP files?",
-        "a": "Yes. MECHCAD provides bidirectional translation for DWG, DXF, STEP (AP203/AP214), IGES, and STL formats."
+        "q": "Can MECHCAD open SolidWorks, Alibre, and STEP files?",
+        "a": "Yes. MECHCAD opens STEP, SolidWorks, and Alibre files as solid geometry and exports STEP, SAT, STL, OBJ, 3MF, and 3D PDF."
       },
       {
         "q": "What operating systems are supported by MECHCAD?",
-        "a": "MECHCAD runs on 64-bit Microsoft Windows 11 and Windows 10. Hardware requirements are lightweight, requiring an Intel/AMD dual-core CPU and 4 GB RAM."
+        "a": "MECHCAD Desktop runs on 64-bit Microsoft Windows 10 and Windows 11. MET also offers MECHCAD Web for browser-based 3D design."
       },
       {
-        "q": "Can MECHCAD export files for 3D printing?",
-        "a": "Yes. MECHCAD exports clean, watertight STL and 3MF files ready for all standard 3D printing slicers."
+        "q": "Does MECHCAD offer a free trial?",
+        "a": "Yes. MET provides an official free trial so engineers can evaluate full Premium capabilities before purchasing. Download the trial from the [Official MECHCAD Page](https://www.mechdesigned.com/en/software/mechcad/)."
       }
     ],
     "tech_specs": {
-      "engine": "Lightweight Parametric Mechanical Drafting Engine",
-      "multicore": "Multi-threaded 2D drafting regeneration & STEP geometry parsing",
-      "gpu_optimization": "DirectX hardware-accelerated mechanical drawing viewport",
+      "engine": "MECHCAD 3D Parametric Solid & CAM Engine",
+      "multicore": "64-bit Windows Desktop & Web Execution",
+      "gpu_optimization": "Hardware-Accelerated 3D Machine Assembly Viewport",
       "standards": [
-        "DWG",
-        "DXF",
-        "STEP (AP203/AP214)",
-        "IGES",
+        "STEP",
+        "SAT",
         "STL",
-        "PDF"
+        "OBJ",
+        "3MF",
+        "3D PDF",
+        "G-Code"
       ]
     },
-    "expert_verdict": "MECHCAD is an honest, hardworking mechanical CAD tool for machine shops and fabrication engineers who need dependable 2D drafting, standard parts, and 3D prototyping without subscription lock-in.",
+    "expert_verdict": "MECHCAD by Mechatronics Designed Co., Ltd. (MET) is a practical 3D parametric CAD/CAM platform tailored to machine builders and small-to-midsize fabrication shops that want SolidWorks/STEP compatibility, motion and robot simulation, and perpetual licensing without enterprise lock-in.",
     "file_formats_in": [
-      "DWG",
-      "DXF",
       "STEP",
       "STP",
-      "IGES",
-      "STL"
-    ],
-    "file_formats_out": [
-      "DWG",
-      "DXF",
-      "STEP",
-      "STP",
+      "SLDPRT",
+      "SLDASM",
+      "SAT",
       "IGES",
       "STL",
-      "PDF"
+      "OBJ"
+    ],
+    "file_formats_out": [
+      "STEP",
+      "STP",
+      "SAT",
+      "STL",
+      "OBJ",
+      "3MF",
+      "PDF",
+      "GCODE"
     ],
     "license_types": [
       "Perpetual",
+      "Subscription",
       "Commercial"
     ],
     "security_compliance": [
@@ -8052,18 +8065,22 @@ export const c2Tools: Tool[] = [
     ],
     "languages": [
       "English",
-      "German"
+      "Thai"
     ],
     "api_sdk": {
-      "has_api": true,
+      "has_api": false,
       "has_sdk": false
     },
     "support_channels": [
       "Email",
       "Documentation",
-      "Knowledge Base"
+      "Community"
     ],
-    "verified": false
+    "verified": true,
+    "deployment_options": [
+      "Desktop",
+      "Web"
+    ]
   },
   {
     "id": "t45",

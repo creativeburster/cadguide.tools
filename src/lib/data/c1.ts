@@ -4838,85 +4838,82 @@ export const c1Tools: Tool[] = [
     "name": "MCAD",
     "slug": "mcad",
     "logo_url": "/logos/mcad.svg",
-    "short_desc": "Lightweight 2D mechanical drafting and fabrication CAD software with native DWG compatibility, wiring schematics, and CNC G-code generation.",
-    "description": "MCAD is a lightweight, high-speed 2D computer-aided design (CAD) software program developed for mechanical drafting, workshop fabrication, electrical schematics, and CNC toolpath planning. Built around native DWG and DXF interoperability, MCAD provides an uncluttered drafting environment with over 230 standard commands, layer control, and smart dimensioning. It features an integrated electrical library with automated wiring schematics, true-shape sheet metal nesting, and direct CNC G-code toolpath export, available through both perpetual desktop licenses and modern cloud browser access.",
+    "short_desc": "2D CAD and native DWG/DXF drafting software by Mechatronics Designed Co., Ltd. (MET) for machine drawings, factory layouts, and electrical schematics.",
+    "description": "MCAD is a 2D computer-aided design (CAD) and native DWG/DXF editor developed in Thailand by Mechatronics Designed Co., Ltd. (MET) for machine drawings, factory layouts, and electrical schematics. Built with a classic dark CAD interface, Tool Sets panel, command line, and Properties editor, MCAD opens, edits, and saves DWG and DXF files directly without converters and includes familiar aliases, smart dimensioning, layers, blocks, electrical symbols, and wiring tools. Available as a Windows 10/11 64-bit perpetual desktop license or browser-based MCAD Web subscription.",
     "pricing_tiers": [
       {
-        "name": "Discontinued / Unverified Legacy Listing",
-        "price": "Discontinued",
-        "period": "no active storefront",
+        "name": "MCAD Desktop (Perpetual License)",
+        "price": "Official Store",
+        "period": "one-time perpetual license",
         "features": [
-          "The legacy mcadonline.com domain no longer hosts this 2D CAD product",
-          "No active official storefront or verified commercial download portal is available",
-          "Consider maintained 2D DWG/DXF alternatives such as QCAD, LibreCAD, DraftSight, or AutoCAD LT"
+          "Native DWG and DXF Open, Edit, and Save with No Converter",
+          "One Full Edition with All Drafting Commands, Smart Dimension, Layers & Blocks",
+          "Electrical Symbols and Wiring Diagram Tools",
+          "Windows 10/11 64-bit Desktop App (Works Offline After Activation)"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "MCAD Web",
+        "price": "Official Store",
+        "period": "monthly or annual subscription",
+        "features": [
+          "Runs Directly in Modern Web Browsers with Nothing to Install",
+          "Open and Save Native DWG and DXF Drawings Online",
+          "Includes Smart Dimension, Layers, Blocks, and Electrical Symbols",
+          "Flexible Monthly or Annual Subscription with Official Web Trial"
         ],
         "is_popular": false
       }
     ],
     "detailed_features": [
       {
-        "category": "2D Mechanical Drafting & Precision Tools",
+        "category": "2D Drafting & Native DWG Editing",
         "items": [
           {
-            "name": "Precision 2D Geometry Creation with 230+ AutoCAD-Style Commands",
+            "name": "Open, Edit, and Save Native DWG and DXF Files Without External Converters",
             "status": true
           },
           {
-            "name": "Smart Dimensioning, Angular, Radial & Tolerance Annotations",
+            "name": "Classic Dark CAD Interface with Command Line, Familiar Aliases & Properties Panel",
             "status": true
           },
           {
-            "name": "Hierarchical Layer Management with Color & Lineweight Controls",
+            "name": "Smart Dimensioning, Layers, Blocks, Hatching, Fillet, Chamfer & Explode",
             "status": true
           },
           {
-            "name": "Drawing Compare Tool for Revision Inspection",
-            "status": true
-          },
-          {
-            "name": "Native DWG and DXF File Read and Write Interoperability",
+            "name": "Machine Drawings, Factory Layouts & Sample Drawings Included",
             "status": true
           }
         ]
       },
       {
-        "category": "Electrical Schematics & CNC Fabrication",
+        "category": "Electrical Drawings & Symbols",
         "items": [
           {
-            "name": "540+ Electrical Schematic Symbols (Switches, Relays, Motors, Terminals)",
+            "name": "Built-In Electrical Schematic Symbols for Control and Factory Diagrams",
             "status": true
           },
           {
-            "name": "Automated Wire Routing Wizard & Terminal Numbering",
-            "status": true
-          },
-          {
-            "name": "True-Shape 2D Sheet Nesting for Waste Optimization",
-            "status": true
-          },
-          {
-            "name": "Direct CNC G-Code Toolpath Output for Cutting & Routing",
+            "name": "Wiring and Circuit Documentation Workflow Inside the Same 2D Environment",
             "status": true
           }
         ]
       },
       {
-        "category": "Deployment & Macro Automation",
+        "category": "Deployment & Licensing",
         "items": [
           {
-            "name": "Fast-Loading Desktop Workstation Engine for Windows",
+            "name": "Windows 10/11 64-bit Desktop Installer and Microsoft Store Distribution",
             "status": true
           },
           {
-            "name": "MCAD Web Browser Cloud Application for Cross-Platform Access",
+            "name": "MCAD Web Browser Edition for Installation-Free Cross-Platform Drafting",
             "status": true
           },
           {
-            "name": "Macro Automation Engine for Repetitive Drawing Tasks",
-            "status": true
-          },
-          {
-            "name": "One-Time Perpetual License Option with No Recurring Lock-In",
+            "name": "Perpetual Desktop Buyout Option Works Offline Once Activated",
             "status": true
           }
         ]
@@ -4927,7 +4924,7 @@ export const c1Tools: Tool[] = [
       "autocad-lt",
       "librecad"
     ],
-    "country": "USA",
+    "country": "Thailand",
     "category_id": "c1",
     "pricing_type": "Subscription / Perpetual",
     "starting_price": 49,
@@ -4940,21 +4937,20 @@ export const c1Tools: Tool[] = [
       "Mechanical Engineering",
       "Manufacturing",
       "Electrical",
-      "Fabrication"
+      "Factory Layout"
     ],
     "core_features": [
-      "Native .DWG & .DXF Bi-Directional Support",
-      "230+ Fast 2D Drafting Commands & Aliases",
-      "Integrated Electrical Schematic Library (540+ Symbols)",
-      "True-Shape Sheet Nesting & CNC G-Code Export",
-      "Lightweight High-Speed Desktop & Cloud Web Access",
-      "Perpetual Desktop License & Web Subscription Options"
+      "Native .DWG & .DXF Open, Edit, and Save",
+      "Classic Command-Line 2D Drafting with Familiar Aliases",
+      "Smart Dimensioning, Layers & Blocks",
+      "Built-In Electrical Symbols & Wiring Tools",
+      "Windows 64-bit Perpetual Desktop & MCAD Web Browser Edition"
     ],
     "user_scales": [
       "Individual",
       "SMB"
     ],
-    "official_url": "https://www.mcadonline.com/",
+    "official_url": "https://www.mechdesigned.com/en/software/mcad/",
     "affiliate_url": null,
     "score": 4.1,
     "external_ratings": [],
@@ -4977,77 +4973,61 @@ export const c1Tools: Tool[] = [
       }
     ],
     "pros": [
-      "Lightweight, snappy performance with instant launch times and low hardware footprint on Windows PCs.",
-      "Integrated electrical schematic tools and symbol library avoid needing a separate electrical design application.",
-      "Built-in 2D nesting and CNC G-code toolpath generation streamline handoffs to laser, plasma, and routing machines.",
-      "High native DWG and DXF interoperability ensures smooth drawing exchange with AutoCAD clients.",
-      "Perpetual desktop buyout option provides long-term utility without recurring software subscriptions.",
-      "MCAD Web option offers browser-based 2D CAD editing without software installation."
+      "Opens, edits, and saves native DWG and DXF files directly without requiring intermediate conversion tools.",
+      "Familiar dark CAD workspace with command line, standard command aliases, and direct Properties editing shortens onboarding for AutoCAD users.",
+      "Single full-featured desktop edition includes machine drafting, factory layout, and electrical schematic symbols without tiered add-on lock-in.",
+      "Offers a perpetual Windows desktop license that works offline after activation alongside a browser-based MCAD Web subscription.",
+      "Developed by machinery builder Mechatronics Designed Co., Ltd. (MET) with practical focus on industrial drawings."
     ],
     "cons": [
-      "Strictly 2D drafting and fabrication; does not support 3D solid or surface parametric modeling.",
-      "Third-party plugin market is minimal compared to major commercial ecosystems like AutoCAD or SolidWorks.",
-      "Desktop version is available only for Microsoft Windows, with no native macOS or Linux desktop applications (use MCAD Web).",
-      "Lacks AutoLISP or ObjectARX binary API compatibility, requiring native macros for customization.",
-      "User interface is functional but traditional, lacking modern contextual UI widgets.",
-      "Customer support is primarily ticket and online knowledge base driven."
+      "Dedicated to 2D drafting; users needing parametric 3D solid modeling or CNC CAM should look at MECHCAD or another 3D CAD suite.",
+      "Native desktop installer targets Windows 10/11 64-bit; macOS and Linux users rely on the browser-based MCAD Web edition.",
+      "Smaller third-party plugin ecosystem compared to legacy enterprise platforms like AutoCAD.",
+      "Newer product ecosystem with fewer public third-party review profiles than long-established incumbents."
     ],
     "faqs": [
       {
         "q": "What is MCAD used for?",
-        "a": "According to official documentation, MCAD is a 2D mechanical drafting and fabrication software solution used for technical drawing, electrical wiring diagrams, sheet metal nesting, and CNC G-code toolpath creation with native DWG compatibility. Explore details on the [Official MCAD Overview](https://www.mcadonline.com/)."
+        "a": "MCAD is a 2D CAD and native DWG/DXF editor developed by Mechatronics Designed Co., Ltd. (MET) in Thailand for machine drawings, factory layouts, and electrical schematics. Visit the [Official MCAD Product Page](https://www.mechdesigned.com/en/software/mcad/) for full specifications and documentation."
       },
       {
-        "q": "Does MCAD support AutoCAD DWG files?",
-        "a": "Yes. MCAD natively reads, edits, and writes standard AutoCAD .DWG and .DXF file formats, preserving layers, linetypes, text formatting, and block structures."
+        "q": "Does MCAD support AutoCAD DWG and DXF files?",
+        "a": "Yes. MCAD opens, edits, and saves native DWG and DXF files directly without a separate converter, supporting layers, blocks, smart dimensions, and familiar CAD aliases."
       },
       {
-        "q": "How does MCAD handle CNC fabrication?",
-        "a": "MCAD includes true-shape part nesting to optimize raw sheet stock and directly exports standard CNC G-code toolpaths for 2D laser cutters, plasma tables, waterjets, and CNC routers."
+        "q": "How is MCAD licensed and where can I check current pricing?",
+        "a": "MCAD is offered as a one-time perpetual desktop license for Windows 10/11 64-bit or as a monthly/yearly MCAD Web browser subscription. Check live regional pricing and payment options on the [Official MCAD Pricing Page](https://www.mechdesigned.com/en/software/mcad/pricing/)."
       },
       {
-        "q": "Is MCAD still available for purchase?",
-        "a": "No active storefront is currently available at the legacy mcadonline.com domain (which redirects to an unrelated corporate site and returns 404 for pricing). Users seeking active 2D DWG/DXF drafting tools should evaluate QCAD, LibreCAD, DraftSight, or AutoCAD LT."
+        "q": "Does MCAD offer a free trial?",
+        "a": "Yes. You can download the desktop installer or evaluate MCAD Web via an official trial directly from the [Official MCAD Page](https://www.mechdesigned.com/en/software/mcad/)."
       },
       {
         "q": "What operating systems does MCAD support?",
-        "a": "The MCAD Desktop edition runs on Microsoft Windows 11/10 (64-bit and 32-bit). In addition, MCAD Web runs inside any modern web browser across Windows, macOS, Linux, and Chromebooks."
-      },
-      {
-        "q": "Which file formats does MCAD support?",
-        "a": "MCAD supports AutoCAD .DWG, .DXF, vector PDF, and exports CNC G-code (.NC, .TAP) and raster images."
-      },
-      {
-        "q": "What are the best alternatives to MCAD?",
-        "a": "The closest 2D alternatives to MCAD are QCAD, AutoCAD LT, LibreCAD, and DraftSight."
+        "a": "MCAD Desktop runs natively on 64-bit Windows 10 and Windows 11 and works offline after license activation. MCAD Web runs directly in modern web browsers across operating systems with no local installation."
       }
     ],
     "tech_specs": {
-      "engine": "MCAD Fast 2D Core (DWG-native)",
-      "multicore": "Multi-threaded display regeneration",
-      "gpu_optimization": "DirectX & GDI+ Hardware Acceleration",
+      "engine": "MCAD Native 2D DWG/DXF Drafting Engine",
+      "multicore": "Desktop 64-bit Windows & Web Browser Execution",
+      "gpu_optimization": "Hardware-Accelerated 2D Viewport",
       "standards": [
         "DWG (Native)",
-        "DXF",
-        "G-Code",
-        "PDF"
+        "DXF"
       ]
     },
-    "expert_verdict": "MCAD is a practical, no-nonsense 2D CAD solution tailored specifically for fabrication shops, electrical panel designers, and machine operators. Combining fast native DWG drafting with built-in sheet nesting and CNC G-code generation, it eliminates the need for expensive multi-software toolchains in technical workshops.",
+    "expert_verdict": "MCAD by Mechatronics Designed Co., Ltd. (MET) is a focused 2D DWG/DXF drafting tool built around practical machine drawing, factory layout, and electrical schematic workflows, offering both an offline Windows perpetual license and a browser-based web edition.",
     "file_formats_in": [
       "DWG",
-      "DXF",
-      "PDF"
+      "DXF"
     ],
     "file_formats_out": [
       "DWG",
-      "DXF",
-      "PDF",
-      "GCODE",
-      "BMP"
+      "DXF"
     ],
     "languages": [
-      "English"
+      "English",
+      "Thai"
     ],
     "deployment_options": [
       "Desktop",
@@ -5058,15 +5038,16 @@ export const c1Tools: Tool[] = [
       "Subscription"
     ],
     "api_sdk": {
-      "has_api": true,
+      "has_api": false,
       "has_sdk": false
     },
     "support_channels": [
       "Email",
-      "Documentation"
+      "Documentation",
+      "Community"
     ],
-    "verified": false,
-    "discontinued": true,
-    "discontinued_note": "The legacy mcadonline.com domain no longer hosts this CAD product (redirects to Informa corporate site) and its pricing page returns 404."
+    "verified": true,
+    "pricing_url": "https://www.mechdesigned.com/en/software/mcad/pricing/",
+    "trial_url": "https://www.mechdesigned.com/en/software/mcad/"
   }
 ];

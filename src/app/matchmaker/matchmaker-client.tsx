@@ -406,9 +406,6 @@ export default function MatchmakerPage({ validCompareSlugs = [] }: { validCompar
                         <div className="text-center w-full">
                           <div className="text-3xl font-black text-blue-600">{tool.matchPercentage}%</div>
                           <div className="text-[10px] text-slate-400 uppercase font-black tracking-widest">Match Strength</div>
-                          <div className="mt-2 text-xs font-bold text-amber-500 bg-amber-50 rounded-full py-1 px-2.5 inline-flex items-center gap-1 border border-amber-100">
-                            ★ {tool.score.toFixed(1)}
-                          </div>
                         </div>
                       </div>
                       

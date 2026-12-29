@@ -341,10 +341,10 @@
     "id": "t16",
     "name": "MCAD",
     "slug": "mcad",
-    "short_desc": "Lightweight 2D mechanical drafting and fabrication CAD software with native DWG compatibility, wiring schematics, and CNC G-code generation.",
+    "short_desc": "2D CAD and native DWG/DXF drafting software by Mechatronics Designed Co., Ltd. (MET) for machine drawings, factory layouts, and electrical schematics.",
     "score": 4.1,
     "logo_url": "/logos/mcad.svg",
-    "official_url": "https://www.mcadonline.com/",
+    "official_url": "https://www.mechdesigned.com/en/software/mcad/",
     "category_id": "c1",
     "category_name": "2D CAD",
     "aliases": [],
@@ -352,13 +352,13 @@
       "Mechanical Engineering",
       "Manufacturing",
       "Electrical",
-      "Fabrication"
+      "Factory Layout"
     ],
     "features": [
       "drafting-detailing",
       "sheet-metal"
     ],
-    "country": "USA"
+    "country": "Thailand"
   },
   {
     "id": "t17",
@@ -1012,19 +1012,19 @@
     "id": "t44",
     "name": "MECHCAD",
     "slug": "mechcad",
-    "short_desc": "Streamlined mechanical 2D/3D CAD software optimized for machine layout drafting, tooling sketches, and standard mechanical parts.",
+    "short_desc": "3D parametric CAD/CAM software for machine design by Mechatronics Designed Co., Ltd. (MET), covering parts, large assemblies, drawings, robot simulation, and CNC toolpaths.",
     "score": 4.3,
     "logo_url": "/logos/mechcad.svg",
-    "official_url": "https://apps.microsoft.com/detail/9nt9ltp36984",
+    "official_url": "https://www.mechdesigned.com/en/software/mechcad/",
     "category_id": "c2",
     "category_name": "3D Modeling",
     "aliases": [],
     "industries": [
-      "General Mechanical Engineering",
-      "Tool and Die Fabrication",
-      "Machine Assembly Shops",
-      "Pneumatics & Hydraulics",
-      "Job Shop Prototyping"
+      "Custom Machinery",
+      "Industrial Automation & Robotics",
+      "Machine Shops & CNC Manufacturing",
+      "Mechanical Engineering",
+      "Product Prototyping"
     ],
     "features": [
       "parametric-modeling",
@@ -1032,7 +1032,7 @@
       "simulation-fea",
       "sheet-metal"
     ],
-    "country": "Germany"
+    "country": "Thailand"
   },
   {
     "id": "t45",
