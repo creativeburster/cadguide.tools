@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import WindLoadCalculatorClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: "Wind Load Pressure Calculator ASCE 7",
-  description: "Calculate wind pressure on structures using ASCE 7 parameters.",
+  title: "Wind Velocity & External Pressure Calculator",
+  description: "Calculate aerodynamic wind velocity pressure q_z and external surface pressure p from basic wind speed and exposure, gust, and pressure coefficients.",
   path: '/toolbox/wind-load-calculator',
 });
 
@@ -13,7 +13,7 @@ export default function WindLoadCalculatorPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: "Wind Load Pressure Calculator ASCE 7", path: '/toolbox/wind-load-calculator' },
+    { name: "Wind Velocity & External Pressure Calculator", path: '/toolbox/wind-load-calculator' },
   ]);
 
   return (
@@ -29,10 +29,10 @@ export default function WindLoadCalculatorPage() {
               Structural
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Wind Load Pressure Calculator ASCE <span className="text-orange-400">7</span>
+              Wind Load <span className="text-orange-400">Pressure</span> Calculator
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Calculate wind pressure on structures using ASCE 7 parameters.
+              Calculate aerodynamic wind velocity pressure and external surface pressure from wind speed and exposure factors.
             </p>
           </div>
         </section>

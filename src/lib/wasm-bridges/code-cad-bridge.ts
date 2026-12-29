@@ -68,11 +68,11 @@ export interface CodeCadCompileResult {
 export const CODE_CAD_TEMPLATES: CodeCadTemplate[] = [
   {
     id: 'spur-gear',
-    name: 'ISO 21771 Involute Spur Gear',
+    name: 'Involute Spur Gear',
     category: 'Power Transmission',
     description: 'Parametric involute spur gear with pressure angle, root fillet clearance, and center shaft bore.',
     code: `// ============================================================
-// CADGuide Code-CAD Studio — ISO 21771 Involute Spur Gear
+// CADGuide Code-CAD Studio — Involute Spur Gear
 // Modify @param sliders on the right or edit this script live!
 // ============================================================
 
@@ -91,7 +91,7 @@ let thickness = 15;
 // @param(name="bore_dia", label="Shaft Bore Diameter", unit="mm", min=4, max=40, step=1, default=16)
 let bore_dia = 16;
 
-// Derived ISO 21771 gear geometry
+// Derived involute gear geometry
 let pitch_dia = module_mm * teeth;
 let base_dia = pitch_dia * cos(pressure_angle);
 let tip_dia = pitch_dia + 2.0 * module_mm;
@@ -107,7 +107,7 @@ export(main);`,
   },
   {
     id: 'pipe-flange',
-    name: 'ASME B16.5 / DIN Bolted Pipe Flange',
+    name: 'Bolted Pipe Flange',
     category: 'Piping & Pressure Vessels',
     description: 'Circular weld-neck/slip-on flange with parametric bolt circle pattern (BCD) and central bore.',
     code: `// ============================================================

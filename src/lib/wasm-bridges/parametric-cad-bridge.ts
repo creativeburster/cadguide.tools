@@ -113,10 +113,10 @@ export interface EngineeringMaterial {
 
 export const ENGINEERING_MATERIALS: EngineeringMaterial[] = [
   { id: 'al-6061', name: 'Aluminum 6061-T6', densityGPerCm3: 2.70, youngsModulusGPa: 68.9 },
-  { id: 'ss-304', name: 'Stainless Steel AISI 304', densityGPerCm3: 8.00, youngsModulusGPa: 193.0 },
-  { id: 'steel-1045', name: 'Carbon Steel AISI 1045', densityGPerCm3: 7.85, youngsModulusGPa: 205.0 },
-  { id: 'ti-6al4v', name: 'Titanium Ti-6Al-4V (Grade 5)', densityGPerCm3: 4.43, youngsModulusGPa: 113.8 },
-  { id: 'brass-c360', name: 'Free-Cutting Brass C36000', densityGPerCm3: 8.50, youngsModulusGPa: 97.0 },
+  { id: 'ss-304', name: 'Stainless Steel (8.00 g/cm³)', densityGPerCm3: 8.00, youngsModulusGPa: 193.0 },
+  { id: 'steel-1045', name: 'Carbon Steel (7.85 g/cm³)', densityGPerCm3: 7.85, youngsModulusGPa: 205.0 },
+  { id: 'ti-6al4v', name: 'Titanium Alloy (4.43 g/cm³)', densityGPerCm3: 4.43, youngsModulusGPa: 113.8 },
+  { id: 'brass-c360', name: 'Brass Alloy (8.50 g/cm³)', densityGPerCm3: 8.50, youngsModulusGPa: 97.0 },
   { id: 'abs-polymer', name: 'ABS / PLA 3D Print Polymer', densityGPerCm3: 1.24, youngsModulusGPa: 2.3 },
 ];
 

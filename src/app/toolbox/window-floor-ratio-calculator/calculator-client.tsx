@@ -4,33 +4,9 @@ import { useState, useMemo } from 'react';
 import { RelatedTools } from '@/components/related-tools';
 import { Settings, Zap, Info, CheckCircle2, AlertTriangle } from 'lucide-react';
 
-interface CalculationOutput {
-  primary: { label: string; val: string; unit: string };
-  secondary: Array<{ label: string; val: string; unit: string }>;
-  status?: { pass: boolean; text: string };
-}
+const DEFAULT_INPUTS = ['28.0', '4.2', '8.0'];
 
-const computeFn: (vals: string[]) => CalculationOutput = (vals) => {
-      const floor = parseFloat(vals[0]) || 28.0;
-      const glass = parseFloat(vals[1]) || 4.2;
-      const room = vals[2] || 'habitable';
-      const wfr = (glass / Math.max(1, floor)) * 100;
-      const minRequired = room === 'institutional' ? 12.0 : room === 'office' ? 10.0 : 8.0;
-      const daylightFactorEst = (wfr * 0.18).toFixed(1);
-      return {
-        primary: { label: 'Window-to-Floor Ratio (WFR)', val: wfr.toFixed(1), unit: '%' },
-        secondary: [
-          { label: 'IBC / Building Code Minimum Required', val: `${minRequired.toFixed(1)}%`, unit: 'Code Min' },
-          { label: 'Estimated Daylight Factor (DF)', val: `${daylightFactorEst}%`, unit: '' },
-          { label: 'Effective Daylighting Floor Zone Area', val: `${Math.min(floor, (glass * 4.5)).toFixed(1)} m²`, unit: '' }
-        ],
-        status: { pass: wfr >= minRequired, text: wfr >= minRequired ? 'CODE DAYLIGHTING REQUIREMENT MET (PASS)' : 'GLAZING DEFICIENT FOR NATURAL LIGHT CODE' }
-      };
-    };
-
-const DEFAULT_INPUTS = ["28.0","4.2","habitable"];
-
-export default function CalculatorClient() {
+export default function WindowFloorRatioCalculatorClient() {
   const [inputs, setInputs] = useState<string[]>(DEFAULT_INPUTS);
 
   const updateInput = (idx: number, val: string) => {
@@ -40,157 +16,161 @@ export default function CalculatorClient() {
   };
 
   const result = useMemo(() => {
-    try {
-      return computeFn(inputs);
-    } catch {
-      return {
-        primary: { label: 'Calculation Error', val: '—', unit: '' },
-        secondary: [],
-        status: { pass: false, text: 'Invalid Input Values' }
-      };
+    const floor = Number.parseFloat(inputs[0]);
+    const glass = Number.parseFloat(inputs[1]);
+    const targetPct = Number.parseFloat(inputs[2]);
+
+    if (!Number.isFinite(floor) || !Number.isFinite(glass) || !Number.isFinite(targetPct)) {
+      return { valid: false as const, error: 'Enter valid numeric values for floor area, glazing area, and target WFR.' };
     }
+    if (floor <= 0) {
+      return { valid: false as const, error: 'Room floor area must be > 0.' };
+    }
+    if (glass < 0 || targetPct < 0) {
+      return { valid: false as const, error: 'Window glazing area and target WFR must be >= 0.' };
+    }
+
+    const wfrPct = (glass / floor) * 100;
+    const targetGlazingM2 = (floor * targetPct) / 100;
+    const marginM2 = glass - targetGlazingM2;
+    const meetsTarget = wfrPct >= targetPct;
+
+    return {
+      valid: true as const,
+      wfrPct,
+      targetGlazingM2,
+      marginM2,
+      meetsTarget,
+    };
   }, [inputs]);
+
+  const formatNum = (n: number, decimals = 2) => {
+    if (!Number.isFinite(n)) return '—';
+    return n.toFixed(decimals);
+  };
 
   return (
     <div className="space-y-8">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Left Column: Parameter Inputs */}
         <div className="lg:col-span-1 bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600">
               <Settings className="w-5 h-5" />
             </div>
-            <div>
-              <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs & Parameters</h2>
-              <p className="text-xs text-slate-500 font-medium">Adjust values to recalculate</p>
-            </div>
+            <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs</h2>
           </div>
 
-          <div className="space-y-4">
-          <div key="0">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Room Floor Area (m²)</label>
-            <input
-              type="number"
-              step="1.0"
-              value={inputs[0]}
-              onChange={(e) => updateInput(0, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
-            />
-          </div>
-          <div key="1">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Net Window Glazing Area (m²)</label>
-            <input
-              type="number"
-              step="0.2"
-              value={inputs[1]}
-              onChange={(e) => updateInput(1, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all"
-            />
-          </div>
-          <div key="2">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Room Habitation Purpose</label>
-            <select
-              value={inputs[2]}
-              onChange={(e) => updateInput(2, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-sm font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all cursor-pointer"
-            >
-              <option key="habitable" value="habitable">{"Habitable Living Space (Bedroom / Living Room)"}</option>
-              <option key="office" value="office">{"Commercial Office / Study Workstation"}</option>
-              <option key="institutional" value="institutional">{"School Classroom / Hospital Ward"}</option>
-            </select>
-          </div>
-          </div>
+          {[
+            { label: 'Room Floor Area A_floor (m²)', ph: '28.0' },
+            { label: 'Net Window Glazing Area A_glazing (m²)', ph: '4.2' },
+            { label: 'Target Minimum WFR Threshold (%)', ph: '8.0' },
+          ].map((f, idx) => (
+            <div key={idx}>
+              <label className="text-xs font-black text-slate-500 uppercase tracking-wider block mb-2">{f.label}</label>
+              <input
+                type="text"
+                inputMode="decimal"
+                data-testid={`input-wfr-${idx}`}
+                value={inputs[idx]}
+                onChange={(e) => updateInput(idx, e.target.value)}
+                placeholder={f.ph}
+                className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-200 text-base font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/10 focus:bg-white transition-all"
+              />
+            </div>
+          ))}
 
           <button
+            type="button"
+            data-testid="btn-reset"
             onClick={() => setInputs(DEFAULT_INPUTS)}
-            className="w-full py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all cursor-pointer"
+            className="w-full py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
           >
             Reset Defaults
           </button>
         </div>
 
-        {/* Right Column: Results & Engineering Metrics */}
         <div className="lg:col-span-2 space-y-6">
           <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3 flex-wrap">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
                   <Zap className="w-5 h-5" />
                 </div>
-                <h2 className="text-lg font-black text-slate-900 tracking-tight">Calculated Outputs</h2>
+                <h2 className="text-lg font-black text-slate-900 tracking-tight">Window-to-Floor Ratio Results</h2>
               </div>
-              {result.status && (
-                <div className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-black tracking-wide uppercase border ${
-                  result.status.pass
-                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                    : 'bg-amber-50 text-amber-700 border-amber-200'
-                }`}>
-                  {result.status.pass ? (
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  ) : (
-                    <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
-                  )}
-                  <span>{result.status.text}</span>
+              {result.valid && (
+                <div
+                  data-testid="badge-wfr-status"
+                  className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black uppercase border ${
+                    result.meetsTarget
+                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                      : 'bg-amber-50 text-amber-800 border-amber-200'
+                  }`}
+                >
+                  {result.meetsTarget ? <CheckCircle2 className="w-3.5 h-3.5" /> : <AlertTriangle className="w-3.5 h-3.5" />}
+                  <span>{result.meetsTarget ? 'Meets Target WFR' : 'Below Target WFR'}</span>
                 </div>
               )}
             </div>
 
-            {/* Primary Result Banner */}
-            <div className="bg-gradient-to-br from-blue-50 to-indigo-50/40 rounded-2xl p-6 border border-blue-100">
-              <div className="text-xs font-black text-blue-500 uppercase tracking-wider mb-2">
-                {result.primary.label}
-              </div>
-              <div className="flex items-baseline gap-2">
-                <span className="text-4xl sm:text-5xl font-black text-blue-900 tracking-tight">
-                  {result.primary.val}
-                </span>
-                {result.primary.unit && (
-                  <span className="text-lg font-bold text-blue-600">
-                    {result.primary.unit}
-                  </span>
-                )}
-              </div>
-            </div>
-
-            {/* Secondary Metrics Grid */}
-            {result.secondary && result.secondary.length > 0 && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                {result.secondary.map((metric, idx) => (
-                  <div key={idx} className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-                    <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1 line-clamp-1">
-                      {metric.label}
-                    </div>
-                    <div className="text-xl font-black text-slate-900">
-                      {metric.val}
-                      {metric.unit && <span className="text-xs font-medium text-slate-500 ml-1.5">{metric.unit}</span>}
-                    </div>
-                  </div>
-                ))}
+            {!result.valid && (
+              <div
+                data-testid="validation-error"
+                className="rounded-2xl bg-amber-50 border border-amber-200 p-4 flex items-center gap-2.5 text-sm font-bold text-amber-900"
+              >
+                <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>{result.error}</span>
               </div>
             )}
-          </div>
 
-          {/* Engineering Methodology & Formula Card */}
-          <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-slate-600">
-                <Info className="w-5 h-5" />
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="bg-blue-50 rounded-2xl p-6 border border-blue-100">
+                <div className="text-xs font-black text-blue-600 uppercase tracking-wider mb-2">
+                  Window-to-Floor Ratio (WFR)
+                </div>
+                <div className="text-3xl font-black text-blue-900">
+                  <span data-testid="result-wfr-pct">{result.valid ? formatNum(result.wfrPct, 2) : '—'}</span>
+                  <span className="text-lg text-blue-600"> %</span>
+                </div>
               </div>
-              <div>
-                <h3 className="text-base font-black text-slate-900 tracking-tight">Governing Engineering Formula & Standards</h3>
-                <p className="text-xs text-slate-500 font-medium">Standardized calculation procedure</p>
+
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                <div className="text-xs font-black text-slate-600 uppercase tracking-wider mb-2">
+                  Target Minimum Glazing
+                </div>
+                <div className="text-3xl font-black text-slate-800">
+                  <span data-testid="result-target-glazing">{result.valid ? formatNum(result.targetGlazingM2, 2) : '—'}</span>
+                  <span className="text-base text-slate-500"> m²</span>
+                </div>
+              </div>
+
+              <div className="bg-green-50 rounded-2xl p-6 border border-green-100">
+                <div className="text-xs font-black text-green-600 uppercase tracking-wider mb-2">
+                  Glazing Surplus / Deficit
+                </div>
+                <div className="text-3xl font-black text-green-800">
+                  <span data-testid="result-margin-m2">
+                    {result.valid ? `${result.marginM2 >= 0 ? '+' : ''}${formatNum(result.marginM2, 2)}` : '—'}
+                  </span>
+                  <span className="text-base text-green-600"> m²</span>
+                </div>
               </div>
             </div>
-            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-              <p className="text-xs sm:text-sm text-slate-700 font-mono font-medium leading-relaxed block break-words">
-                {"WFR = (A_glazing / A_floor) × 100% • IBC Section 1205.2: Minimum 8% Glazing for Habitable Spaces"}
+
+            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 space-y-1 text-sm text-slate-600 font-medium">
+              <div className="flex items-center gap-2 font-bold text-slate-700">
+                <Info className="w-4 h-4 text-slate-500 shrink-0" />
+                <span>WFR = (A_glazing / A_floor) × 100% • Target Glazing = A_floor × (Target% / 100)</span>
+              </div>
+              <p className="text-xs text-slate-500">
+                Geometric area ratio only. Set the target WFR threshold according to your applicable local building and daylighting code.
               </p>
             </div>
           </div>
+
+          <RelatedTools />
         </div>
       </div>
-
-      <RelatedTools />
     </div>
   );
 }

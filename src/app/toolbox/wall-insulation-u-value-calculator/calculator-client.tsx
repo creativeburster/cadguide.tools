@@ -2,41 +2,11 @@
 
 import { useState, useMemo } from 'react';
 import { RelatedTools } from '@/components/related-tools';
-import { Settings, Zap, Info, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { Settings, Zap, Info, AlertTriangle } from 'lucide-react';
 
-interface CalculationOutput {
-  primary: { label: string; val: string; unit: string };
-  secondary: Array<{ label: string; val: string; unit: string }>;
-  status?: { pass: boolean; text: string };
-}
+const DEFAULT_INPUTS = ['0.13', '0.08', '3.3', '1.1', '15', '1.8', '0.04'];
 
-const computeFn: (vals: string[]) => CalculationOutput = (vals) => {
-      const clad = vals[0] || 'brick';
-      const ext = vals[1] || 'eps50';
-      const cav = vals[2] || 'r19';
-      let rClad = clad === 'brick' ? 0.8 : clad === 'siding' ? 0.5 : 0.2;
-      let rExt = ext === 'none' ? 0 : ext === 'eps25' ? 6.0 : 10.0;
-      let rCav = cav === 'r13' ? 13.0 : cav === 'r19' ? 19.0 : 21.0;
-      // Parallel path framing factor for wood stud 16" o.c. ~ 25% framing
-      const rEffCavity = 1 / ((0.25 / 4.5) + (0.75 / rCav));
-      const rAirInsideOutside = 0.68 + 0.17;
-      const rTotal = rClad + rExt + rEffCavity + 0.45 + rAirInsideOutside; // +0.45 for 1/2" drywall
-      const uValueIp = 1 / rTotal; // BTU/h·ft2·°F
-      const uValueMetric = uValueIp * 5.67826; // W/m2·K
-      return {
-        primary: { label: 'Overall Wall Assembly U-Factor', val: uValueMetric.toFixed(3), unit: 'W/m²·K' },
-        secondary: [
-          { label: 'Total Thermal Resistance (Imperial R)', val: `R-${rTotal.toFixed(1)}`, unit: 'h·ft²·°F/BTU' },
-          { label: 'Effective Cavity Resistance (Framing Adjusted)', val: `R-${rEffCavity.toFixed(1)}`, unit: '' },
-          { label: 'ASHRAE 90.1 Climate Zone 4 Max U-Factor', val: '0.363 W/m²·K', unit: '' }
-        ],
-        status: { pass: uValueMetric <= 0.363, text: uValueMetric <= 0.363 ? 'COMPLIES WITH ASHRAE 90.1 / IECC ENERGY CODE' : 'INSUFFICIENT THERMAL ENVELOPE' }
-      };
-    };
-
-const DEFAULT_INPUTS = ["brick","eps50","r19"];
-
-export default function CalculatorClient() {
+export default function WallInsulationUValueCalculatorClient() {
   const [inputs, setInputs] = useState<string[]>(DEFAULT_INPUTS);
 
   const updateInput = (idx: number, val: string) => {
@@ -46,161 +16,165 @@ export default function CalculatorClient() {
   };
 
   const result = useMemo(() => {
-    try {
-      return computeFn(inputs);
-    } catch {
-      return {
-        primary: { label: 'Calculation Error', val: '—', unit: '' },
-        secondary: [],
-        status: { pass: false, text: 'Invalid Input Values' }
-      };
+    const rSi = Number.parseFloat(inputs[0]);
+    const rInt = Number.parseFloat(inputs[1]);
+    const rIns = Number.parseFloat(inputs[2]);
+    const rStud = Number.parseFloat(inputs[3]);
+    const fStudPct = Number.parseFloat(inputs[4]);
+    const rExt = Number.parseFloat(inputs[5]);
+    const rSe = Number.parseFloat(inputs[6]);
+
+    if (
+      !Number.isFinite(rSi) ||
+      !Number.isFinite(rInt) ||
+      !Number.isFinite(rIns) ||
+      !Number.isFinite(rStud) ||
+      !Number.isFinite(fStudPct) ||
+      !Number.isFinite(rExt) ||
+      !Number.isFinite(rSe)
+    ) {
+      return { valid: false as const, error: 'Enter valid numeric thermal resistance and framing values.' };
     }
+    if (rSi < 0 || rInt < 0 || rExt < 0 || rSe < 0) {
+      return { valid: false as const, error: 'Surface and continuous layer resistances must be >= 0.' };
+    }
+    if (rIns <= 0 || rStud <= 0) {
+      return { valid: false as const, error: 'Cavity insulation resistance (R_ins) and stud resistance (R_stud) must be > 0.' };
+    }
+    if (fStudPct < 0 || fStudPct > 100) {
+      return { valid: false as const, error: 'Framing fraction must be between 0% and 100%.' };
+    }
+
+    const fStud = fStudPct / 100;
+    const fCav = 1 - fStud;
+    const rCavityEff = 1 / (fStud / rStud + fCav / rIns);
+    const rTotal = rSi + rInt + rCavityEff + rExt + rSe;
+    if (rTotal <= 0) {
+      return { valid: false as const, error: 'Total thermal resistance must be > 0.' };
+    }
+    const uValue = 1 / rTotal;
+
+    return { valid: true as const, rCavityEff, rTotal, uValue };
   }, [inputs]);
+
+  const formatNum = (n: number, decimals = 4) => {
+    if (!Number.isFinite(n)) return '—';
+    return n.toFixed(decimals);
+  };
+
+  const fields = [
+    { label: 'Interior Surface Film R_si (m²·K/W)', ph: '0.13' },
+    { label: 'Interior Lining / Drywall R_int (m²·K/W)', ph: '0.08' },
+    { label: 'Cavity Insulation R_ins (m²·K/W)', ph: '3.3' },
+    { label: 'Framing Stud Layer R_stud (m²·K/W)', ph: '1.1' },
+    { label: 'Framing Area Fraction (%)', ph: '15' },
+    { label: 'Continuous Exterior Insulation R_ext (m²·K/W)', ph: '1.8' },
+    { label: 'Exterior Surface Film R_se (m²·K/W)', ph: '0.04' },
+  ];
 
   return (
     <div className="space-y-8">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Left Column: Parameter Inputs */}
-        <div className="lg:col-span-1 bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
+        <div className="lg:col-span-1 bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-5">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-purple-50 rounded-xl flex items-center justify-center text-purple-600">
               <Settings className="w-5 h-5" />
             </div>
-            <div>
-              <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs & Parameters</h2>
-              <p className="text-xs text-slate-500 font-medium">Adjust values to recalculate</p>
-            </div>
+            <h2 className="text-lg font-black text-slate-900 tracking-tight">Layer R-Values (SI)</h2>
           </div>
 
-          <div className="space-y-4">
-          <div key="0">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Exterior Wall Cladding</label>
-            <select
-              value={inputs[0]}
-              onChange={(e) => updateInput(0, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-sm font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all cursor-pointer"
-            >
-              <option key="brick" value="brick">{"Exterior Face Brick Veneer (R-0.8)"}</option>
-              <option key="siding" value="siding">{"Fiber Cement Siding (R-0.5)"}</option>
-              <option key="stucco" value="stucco">{"Portland Cement Stucco (R-0.2)"}</option>
-            </select>
-          </div>
-          <div key="1">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Continuous Exterior Foam Insulation</label>
-            <select
-              value={inputs[1]}
-              onChange={(e) => updateInput(1, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-sm font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all cursor-pointer"
-            >
-              <option key="none" value="none">{"None (No Continuous Insulation R-0)"}</option>
-              <option key="eps25" value="eps25">{"25 mm Continuous Polyiso (R-6.0)"}</option>
-              <option key="eps50" value="eps50">{"50 mm Continuous XPS (R-10.0)"}</option>
-            </select>
-          </div>
-          <div key="2">
-            <label className="text-xs font-black text-slate-400 uppercase tracking-wider block mb-2">Stud Cavity Batt Insulation</label>
-            <select
-              value={inputs[2]}
-              onChange={(e) => updateInput(2, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-sm font-bold text-slate-800 focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all cursor-pointer"
-            >
-              <option key="r13" value="r13">{"R-13 Fiberglass Batt (89mm / 2x4 stud)"}</option>
-              <option key="r19" value="r19">{"R-19 Mineral Wool Batt (140mm / 2x6 stud)"}</option>
-              <option key="r21" value="r21">{"R-21 High-Density Batt (140mm stud)"}</option>
-            </select>
-          </div>
-          </div>
+          {fields.map((f, idx) => (
+            <div key={idx}>
+              <label className="text-xs font-black text-slate-500 uppercase tracking-wider block mb-1.5">
+                {f.label}
+              </label>
+              <input
+                type="text"
+                inputMode="decimal"
+                data-testid={`input-wall-r-${idx}`}
+                value={inputs[idx]}
+                onChange={(e) => updateInput(idx, e.target.value)}
+                placeholder={f.ph}
+                className="w-full h-11 px-3.5 rounded-xl bg-slate-50 border border-slate-200 text-base font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/10 focus:bg-white transition-all"
+              />
+            </div>
+          ))}
 
           <button
+            type="button"
+            data-testid="btn-reset"
             onClick={() => setInputs(DEFAULT_INPUTS)}
-            className="w-full py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all cursor-pointer"
+            className="w-full py-3 rounded-xl text-sm font-black bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
           >
             Reset Defaults
           </button>
         </div>
 
-        {/* Right Column: Results & Engineering Metrics */}
         <div className="lg:col-span-2 space-y-6">
           <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
-                  <Zap className="w-5 h-5" />
-                </div>
-                <h2 className="text-lg font-black text-slate-900 tracking-tight">Calculated Outputs</h2>
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+                <Zap className="w-5 h-5" />
               </div>
-              {result.status && (
-                <div className={`flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-black tracking-wide uppercase border ${
-                  result.status.pass
-                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                    : 'bg-amber-50 text-amber-700 border-amber-200'
-                }`}>
-                  {result.status.pass ? (
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  ) : (
-                    <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
-                  )}
-                  <span>{result.status.text}</span>
-                </div>
-              )}
+              <h2 className="text-lg font-black text-slate-900 tracking-tight">Parallel-Path Thermal Outputs</h2>
             </div>
 
-            {/* Primary Result Banner */}
-            <div className="bg-gradient-to-br from-blue-50 to-indigo-50/40 rounded-2xl p-6 border border-blue-100">
-              <div className="text-xs font-black text-blue-500 uppercase tracking-wider mb-2">
-                {result.primary.label}
-              </div>
-              <div className="flex items-baseline gap-2">
-                <span className="text-4xl sm:text-5xl font-black text-blue-900 tracking-tight">
-                  {result.primary.val}
-                </span>
-                {result.primary.unit && (
-                  <span className="text-lg font-bold text-blue-600">
-                    {result.primary.unit}
-                  </span>
-                )}
-              </div>
-            </div>
-
-            {/* Secondary Metrics Grid */}
-            {result.secondary && result.secondary.length > 0 && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                {result.secondary.map((metric, idx) => (
-                  <div key={idx} className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-                    <div className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1 line-clamp-1">
-                      {metric.label}
-                    </div>
-                    <div className="text-xl font-black text-slate-900">
-                      {metric.val}
-                      {metric.unit && <span className="text-xs font-medium text-slate-500 ml-1.5">{metric.unit}</span>}
-                    </div>
-                  </div>
-                ))}
+            {!result.valid && (
+              <div
+                data-testid="validation-error"
+                className="rounded-2xl bg-amber-50 border border-amber-200 p-4 flex items-center gap-2.5 text-sm font-bold text-amber-900"
+              >
+                <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>{result.error}</span>
               </div>
             )}
-          </div>
 
-          {/* Engineering Methodology & Formula Card */}
-          <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-slate-600">
-                <Info className="w-5 h-5" />
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="bg-blue-50 rounded-2xl p-6 border border-blue-100">
+                <div className="text-xs font-black text-blue-600 uppercase tracking-wider mb-2">
+                  Overall Thermal Transmittance (U-Value)
+                </div>
+                <div className="text-3xl font-black text-blue-900">
+                  <span data-testid="result-u-value">{result.valid ? formatNum(result.uValue, 4) : '—'}</span>
+                  <span className="text-base text-blue-600"> W/m²·K</span>
+                </div>
               </div>
-              <div>
-                <h3 className="text-base font-black text-slate-900 tracking-tight">Governing Engineering Formula & Standards</h3>
-                <p className="text-xs text-slate-500 font-medium">Standardized calculation procedure</p>
+
+              <div className="bg-green-50 rounded-2xl p-6 border border-green-100">
+                <div className="text-xs font-black text-green-600 uppercase tracking-wider mb-2">
+                  Total Thermal Resistance (R_total)
+                </div>
+                <div className="text-3xl font-black text-green-800">
+                  <span data-testid="result-r-total">{result.valid ? formatNum(result.rTotal, 3) : '—'}</span>
+                  <span className="text-base text-green-600"> m²·K/W</span>
+                </div>
+              </div>
+
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                <div className="text-xs font-black text-slate-600 uppercase tracking-wider mb-2">
+                  Effective Cavity Layer (R_cav)
+                </div>
+                <div className="text-3xl font-black text-slate-800">
+                  <span data-testid="result-r-cav">{result.valid ? formatNum(result.rCavityEff, 3) : '—'}</span>
+                  <span className="text-base text-slate-500"> m²·K/W</span>
+                </div>
               </div>
             </div>
-            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100">
-              <p className="text-xs sm:text-sm text-slate-700 font-mono font-medium leading-relaxed block break-words">
-                {"U = 1 / Σ R_components • R_cavity_eff = 1 / [(f_stud/R_stud) + (f_cav/R_ins)] (ASHRAE 90.1 Parallel-Path Method)"}
+
+            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 space-y-1 text-sm text-slate-600 font-medium">
+              <div className="flex items-center gap-2 font-bold text-slate-700">
+                <Info className="w-4 h-4 text-slate-500 shrink-0" />
+                <span>R_cav = 1 / (f_stud / R_stud + (1 − f_stud) / R_ins) • R_total = R_si + R_int + R_cav + R_ext + R_se • U = 1 / R_total</span>
+              </div>
+              <p className="text-xs text-slate-500">
+                1D steady-state series-parallel thermal resistance model. Does not account for 2D/3D point thermal bridges, fasteners, or air infiltration; verify envelope code compliance locally.
               </p>
             </div>
           </div>
+
+          <RelatedTools />
         </div>
       </div>
-
-      <RelatedTools />
     </div>
   );
 }

@@ -304,13 +304,13 @@ export default function NestingCamApp() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Left Column: DIN 6935 Sheet Metal Unfolding + NFP Nesting Part List */}
         <div className="lg:col-span-5 space-y-6">
-          {/* 1. DIN 6935 Sheet Metal Unfolding Engine */}
+          {/* 1. Sheet Metal Unfolding Engine */}
           <div className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-sm space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
                 <Scissors className="w-4 h-4 text-blue-600" />
                 <h2 className="text-base font-black text-slate-900">
-                  DIN 6935 Sheet Metal Unfolding Engine
+                  Sheet Metal Unfolding Engine
                 </h2>
               </div>
               <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full">
@@ -325,7 +325,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-thickness"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={0.2}
                   max={25}
                   step={0.1}
@@ -348,7 +348,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-radius"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={0.2}
                   max={50}
                   step={0.1}
@@ -371,7 +371,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-angle"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={5}
                   max={175}
                   step={1}
@@ -394,7 +394,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-kfactor"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={0.25}
                   max={0.5}
                   step={0.01}
@@ -417,7 +417,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-leg1"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={5}
                   max={1000}
                   step={1}
@@ -440,7 +440,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sm-leg2"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={5}
                   max={1000}
                   step={1}
@@ -463,25 +463,25 @@ export default function NestingCamApp() {
               <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
                 <div className="text-[10px] font-bold text-slate-500 uppercase">Bend Allowance (BA)</div>
                 <div data-testid="unfold-ba-mm" className="text-sm font-black text-blue-700 mt-0.5">
-                  {isBendInputValid ? `${evaluation.unfold.bendAllowanceMm.toFixed(2)} mm` : '—'}
+                  {isBendInputValid ? `${evaluation.unfold.bendAllowanceMm.toFixed(3)} mm` : '—'}
                 </div>
               </div>
               <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
                 <div className="text-[10px] font-bold text-slate-500 uppercase">Outside Setback</div>
                 <div data-testid="unfold-ossb-mm" className="text-sm font-black text-slate-900 mt-0.5">
-                  {isBendInputValid ? `${evaluation.unfold.outsideSetbackMm.toFixed(2)} mm` : '—'}
+                  {isBendInputValid ? `${evaluation.unfold.outsideSetbackMm.toFixed(3)} mm` : '—'}
                 </div>
               </div>
               <div className="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
                 <div className="text-[10px] font-bold text-slate-500 uppercase">Bend Deduction (BD)</div>
                 <div data-testid="unfold-bd-mm" className="text-sm font-black text-amber-700 mt-0.5">
-                  {isBendInputValid ? `${evaluation.unfold.bendDeductionMm.toFixed(2)} mm` : '—'}
+                  {isBendInputValid ? `${evaluation.unfold.bendDeductionMm.toFixed(3)} mm` : '—'}
                 </div>
               </div>
               <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
                 <div className="text-[10px] font-bold text-emerald-700 uppercase">Flat Length Lflat</div>
                 <div data-testid="unfold-flat-mm" className="text-sm font-black text-emerald-900 mt-0.5">
-                  {isBendInputValid ? `${evaluation.unfold.singleBendFlatLengthMm.toFixed(2)} mm` : '—'}
+                  {isBendInputValid ? `${evaluation.unfold.singleBendFlatLengthMm.toFixed(3)} mm` : '—'}
                 </div>
               </div>
             </div>
@@ -516,7 +516,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sheet-width"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={200}
                   max={6000}
                   value={nestingCfg.sheetWidthMm}
@@ -533,7 +533,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sheet-height"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={200}
                   max={3000}
                   value={nestingCfg.sheetHeightMm}
@@ -550,7 +550,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="sheet-kerf"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={0}
                   max={25}
                   step={0.5}
@@ -568,7 +568,7 @@ export default function NestingCamApp() {
                 </label>
                 <input
                   id="laser-feed"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={100}
                   max={15000}
                   step={100}
@@ -610,7 +610,7 @@ export default function NestingCamApp() {
 
                   <div className="flex items-center gap-1.5">
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       aria-label={`${part.name} Width`}
                       value={part.widthMm}
                       onChange={(e) =>
@@ -620,7 +620,7 @@ export default function NestingCamApp() {
                     />
                     <span className="text-slate-400">×</span>
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       aria-label={`${part.name} Height`}
                       value={part.heightMm}
                       onChange={(e) =>
@@ -630,7 +630,7 @@ export default function NestingCamApp() {
                     />
                     <span className="text-slate-500">Qty</span>
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       aria-label={`${part.name} Quantity`}
                       min={0}
                       max={50}
@@ -756,16 +756,16 @@ export default function NestingCamApp() {
                 Backplot: {backplotPct}%
               </span>
               <input
-                type="range"
-                min={0}
-                max={100}
+                type="text"
+                inputMode="decimal"
                 value={backplotPct}
                 onChange={(e) => {
+                  const v = Number.parseFloat(e.target.value);
                   setIsPlaying(false);
-                  setBackplotPct(Number(e.target.value));
+                  if (Number.isFinite(v)) setBackplotPct(Math.max(0, Math.min(100, Math.round(v))));
                 }}
                 aria-label="Laser Backplotter Simulation Progress"
-                className="w-full accent-rose-500"
+                className="w-16 px-2 py-1 rounded bg-slate-800 border border-slate-700 text-white font-mono text-xs"
               />
             </div>
 
@@ -791,7 +791,7 @@ export default function NestingCamApp() {
               <div className="flex items-center gap-2">
                 <FileCode className="w-4 h-4 text-rose-600" />
                 <h3 className="text-sm font-black text-slate-900">
-                  Generated ISO 6983 / Fanuc / Grbl Laser G-Code ({evaluation.toolpathMoves.length} Motion Blocks)
+                  Generated Fanuc / Grbl Laser G-Code ({evaluation.toolpathMoves.length} Motion Blocks)
                 </h3>
               </div>
               <span className="text-xs font-mono text-slate-500">

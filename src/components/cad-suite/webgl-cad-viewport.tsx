@@ -398,29 +398,35 @@ export function WebGlCadViewport({
       {/* Bottom Dynamic Clipping Plane & Orbit Controls Bar */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3 px-4 py-2.5 bg-slate-900/95 border-t border-slate-800 text-xs text-slate-300">
         <label className="flex items-center gap-2">
-          <span className="font-semibold text-slate-400 shrink-0">Yaw ({yaw.toFixed(0)}°)</span>
+          <span className="font-semibold text-slate-400 shrink-0">Yaw (°):</span>
           <input
-            type="range"
-            min={0}
-            max={360}
-            value={yaw}
-            onChange={(e) => setYaw(Number(e.target.value))}
+            type="text"
+            inputMode="decimal"
+            value={Math.round(yaw)}
+            onChange={(e) => {
+              const v = Number.parseFloat(e.target.value);
+              if (Number.isFinite(v)) setYaw(((v % 360) + 360) % 360);
+            }}
             aria-label="Viewport Yaw Angle"
-            className="w-full accent-blue-500"
+            className="w-16 px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-white font-mono text-xs"
           />
+          <button type="button" onClick={() => setYaw((y) => (y + 30) % 360)} className="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold cursor-pointer">+30°</button>
         </label>
 
         <label className="flex items-center gap-2">
-          <span className="font-semibold text-slate-400 shrink-0">Pitch ({pitch.toFixed(0)}°)</span>
+          <span className="font-semibold text-slate-400 shrink-0">Pitch (°):</span>
           <input
-            type="range"
-            min={-80}
-            max={80}
-            value={pitch}
-            onChange={(e) => setPitch(Number(e.target.value))}
+            type="text"
+            inputMode="decimal"
+            value={Math.round(pitch)}
+            onChange={(e) => {
+              const v = Number.parseFloat(e.target.value);
+              if (Number.isFinite(v)) setPitch(Math.max(-80, Math.min(80, v)));
+            }}
             aria-label="Viewport Pitch Angle"
-            className="w-full accent-blue-500"
+            className="w-16 px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-white font-mono text-xs"
           />
+          <button type="button" onClick={() => setPitch((p) => Math.max(-80, Math.min(80, p + 15)))} className="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold cursor-pointer">+15°</button>
         </label>
 
         <div className="flex items-center gap-2">
@@ -431,7 +437,7 @@ export function WebGlCadViewport({
               key={ax}
               type="button"
               onClick={() => setClipAxis(ax)}
-              className={`px-2 py-0.5 rounded uppercase font-bold text-[10px] ${
+              className={`px-2 py-0.5 rounded uppercase font-bold text-[10px] cursor-pointer ${
                 clipAxis === ax
                   ? 'bg-amber-500 text-slate-950'
                   : 'bg-slate-800 text-slate-300 hover:bg-slate-700'
@@ -442,14 +448,15 @@ export function WebGlCadViewport({
           ))}
           {clipAxis !== 'none' && (
             <input
-              type="range"
-              min={0.1}
-              max={0.95}
-              step={0.05}
+              type="text"
+              inputMode="decimal"
               value={clipRatio}
-              onChange={(e) => setClipRatio(Number(e.target.value))}
+              onChange={(e) => {
+                const v = Number.parseFloat(e.target.value);
+                if (Number.isFinite(v)) setClipRatio(Math.max(0.1, Math.min(0.95, v)));
+              }}
               aria-label="Section Plane Offset"
-              className="w-20 accent-amber-400"
+              className="w-14 px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-white font-mono text-xs"
             />
           )}
         </div>

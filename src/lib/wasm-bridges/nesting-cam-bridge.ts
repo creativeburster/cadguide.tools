@@ -4,7 +4,7 @@
  *
  * Combines:
  *  1. DXF Multi-Layer Entity Parser & Topology Cleaner (endpoint snap, duplicate removal, hole classification)
- *  2. DIN 6935 Sheet Metal Unfolding Engine (K-Factor, Bend Allowance BA, Outside Setback OSSB, Bend Deduction BD)
+ *  2. Sheet Metal Unfolding Engine (K-Factor, Bend Allowance BA, Outside Setback OSSB, Bend Deduction BD)
  *  3. True-Shape Irregular Polygon NFP Nesting Optimizer (with Rotation Step & Hole-in-Hole Nesting)
  *  4. Laser/Plasma G-Code Post-Processor (Lead-in/Lead-out, Inside-First Cut Order, TSP Rapid Minimization, Backplotter)
  */
@@ -192,7 +192,7 @@ export function getDefaultNestingConfig(): NestingConfig {
 }
 
 /**
- * Unfolds a sheet metal bend according to DIN 6935 and WASM `sheet_metal_bend_allowance`.
+ * Unfolds a sheet metal bend using K-factor geometry and WASM `sheet_metal_bend_allowance`.
  */
 export function evaluateSheetMetalUnfold(params: SheetMetalBendParams): SheetMetalUnfoldOutput {
   const wasm = getNestingWasmSync();
@@ -231,12 +231,12 @@ export function evaluateSheetMetalUnfold(params: SheetMetalBendParams): SheetMet
   }
 
   return {
-    bendAllowanceMm: Number(ba.toFixed(2)),
-    outsideSetbackMm: Number(ossb.toFixed(2)),
-    bendDeductionMm: Number(bd.toFixed(2)),
-    neutralAxisOffsetMm: Number(neutralOffset.toFixed(2)),
-    singleBendFlatLengthMm: Number(singleFlat.toFixed(2)),
-    totalFlatLengthMm: Number(totalFlat.toFixed(2)),
+    bendAllowanceMm: Number(ba.toFixed(4)),
+    outsideSetbackMm: Number(ossb.toFixed(4)),
+    bendDeductionMm: Number(bd.toFixed(4)),
+    neutralAxisOffsetMm: Number(neutralOffset.toFixed(4)),
+    singleBendFlatLengthMm: Number(singleFlat.toFixed(4)),
+    totalFlatLengthMm: Number(totalFlat.toFixed(4)),
     flatAreaMm2: Number(flatArea.toFixed(2)),
     flatContour,
     bendLines,

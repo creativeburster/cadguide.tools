@@ -1536,8 +1536,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     slug: 'wind-load-calculator',
-    title: 'Wind Load Pressure Calculator ASCE 7',
-    description: 'Calculate wind pressure on structures using ASCE 7 parameters. Free browser-based engineering calculator.',
+    title: 'Wind Velocity & External Pressure Calculator',
+    description: 'Calculate aerodynamic wind velocity pressure q_z and external surface pressure p from wind speed and exposure factors.',
     detailDesc: 'qz=0.613*Kz*Kzt*Kd*V^2, p=qz*G*Cp',
     category: 'calculator',
     status: 'released',
@@ -6404,8 +6404,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   {
     "slug": "web-cad-sheetmetal-nesting",
     "title": "Web 2D Sheet Metal Unfolding, True-Shape NFP Nesting & Laser G-Code CAM Studio",
-    "description": "Compute DIN 6935 sheet metal flat patterns (K-Factor, BA, BD), optimize true-shape polygon & hole-in-hole nesting at 80%+ utilization, and generate laser/plasma G-code with live toolpath backplotting.",
-    "detailDesc": "An integrated client-side 2D sheet metal unfolding, irregular polygon nesting, and CNC laser/plasma CAM workbench powered by Rust & WebAssembly. Automatically heals DXF contour gaps, computes K-Factor bend allowance and bend deduction, nests parts including inside large inner bores, and outputs ISO 6983 G-code (G00/G01/G02/G03/M03/M05) with lead-in/lead-out and interactive simulation.",
+    "description": "Compute sheet metal flat patterns (K-Factor, BA, BD), optimize true-shape polygon & hole-in-hole nesting, and generate laser/plasma G-code with live toolpath backplotting.",
+    "detailDesc": "An integrated client-side 2D sheet metal unfolding, irregular polygon nesting, and CNC laser/plasma CAM workbench powered by Rust & WebAssembly. Automatically heals DXF contour gaps, computes K-Factor bend allowance and bend deduction, nests parts including inside large inner bores, and outputs Fanuc/Grbl G-code (G00/G01/G02/G03/M03/M05) with lead-in/lead-out and interactive simulation.",
     "category": "generator",
     "status": "released",
     "origin": "native",
@@ -6414,15 +6414,15 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
       "sheet metal unfolding nesting online",
       "true shape nfp nesting tool",
       "laser cutting gcode generator browser",
-      "din 6935 bend deduction calculator dxf",
+      "sheet metal bend deduction calculator dxf",
       "hole in hole nesting cam"
     ]
   },
   {
     "slug": "web-cad-code-studio",
     "title": "Web Procedural Code-CAD & Algorithmic Parametric Modeling Studio",
-    "description": "Write declarative Code-CAD scripts with @param annotations to auto-generate interactive UI sliders, compile 3D B-Rep solids in milliseconds via Rust/WASM, and export STEP AP214, STL, OBJ, and DXF.",
-    "detailDesc": "A browser-native algorithmic Code-CAD workbench combining declarative script modeling with bidirectional UI parameter sliders. Includes built-in parametric templates for ISO 21771 involute spur gears, ASME/DIN bolted pipe flanges, extruded heatsink arrays, and PCB enclosures, with instant STEP AP214, Binary STL, OBJ, and 2D DXF export.",
+    "description": "Write declarative Code-CAD scripts with @param annotations to auto-generate interactive UI controls, compile 3D B-Rep solids in milliseconds via Rust/WASM, and export STEP AP214, STL, OBJ, and DXF.",
+    "detailDesc": "A browser-native algorithmic Code-CAD workbench combining declarative script modeling with bidirectional UI parameter controls. Includes built-in parametric templates for involute spur gears, bolted pipe flanges, extruded heatsink arrays, and PCB enclosures, with instant STEP AP214, Binary STL, OBJ, and 2D DXF export.",
     "category": "generator",
     "status": "released",
     "origin": "native",

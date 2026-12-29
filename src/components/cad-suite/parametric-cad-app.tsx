@@ -339,7 +339,7 @@ export default function ParametricCadApp() {
                 </label>
                 <input
                   id="param-outer-dia"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={10}
                   max={500}
                   step={1}
@@ -368,7 +368,7 @@ export default function ParametricCadApp() {
                 </label>
                 <input
                   id="param-extrude-height"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={1}
                   max={300}
                   step="any"
@@ -394,7 +394,7 @@ export default function ParametricCadApp() {
                 </label>
                 <input
                   id="param-hole-dia"
-                  type="number"
+                  type="text" inputMode="decimal"
                   min={0}
                   max={400}
                   step={1}
@@ -445,7 +445,7 @@ export default function ParametricCadApp() {
                     Block Width W (mm)
                   </label>
                   <input
-                    type="number"
+                    type="text" inputMode="decimal"
                     min={10}
                     max={500}
                     value={baseFeature.params.widthMm ?? 80}
@@ -460,7 +460,7 @@ export default function ParametricCadApp() {
                     Block Length L (mm)
                   </label>
                   <input
-                    type="number"
+                    type="text" inputMode="decimal"
                     min={10}
                     max={500}
                     value={baseFeature.params.lengthMm ?? 60}
@@ -550,7 +550,7 @@ export default function ParametricCadApp() {
                   <label className="block">
                     <span className="text-slate-300 block mb-1">Constant Fillet Radius R (mm)</span>
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       min={0.5}
                       max={15}
                       step={0.5}
@@ -567,7 +567,7 @@ export default function ParametricCadApp() {
                   <label className="block">
                     <span className="text-slate-300 block mb-1">Chamfer Bevel Distance d (mm)</span>
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       min={0.5}
                       max={15}
                       step={0.5}
@@ -584,7 +584,7 @@ export default function ParametricCadApp() {
                   <label className="block">
                     <span className="text-slate-300 block mb-1">Shell Wall Thickness t (mm)</span>
                     <input
-                      type="number"
+                      type="text" inputMode="decimal"
                       min={1}
                       max={20}
                       step={0.5}
@@ -620,7 +620,7 @@ export default function ParametricCadApp() {
                     <label>
                       <span className="text-slate-300 block mb-1">Tool Size (mm)</span>
                       <input
-                        type="number"
+                        type="text" inputMode="decimal"
                         min={2}
                         max={60}
                         value={booleanFeature.params.toolSizeMm ?? 10}
@@ -638,7 +638,7 @@ export default function ParametricCadApp() {
                     <label>
                       <span className="text-slate-300 block mb-1">Bolt Count N</span>
                       <input
-                        type="number"
+                        type="text" inputMode="decimal"
                         min={2}
                         max={24}
                         value={boltPatternFeature.params.holePatternCount ?? 4}
@@ -651,7 +651,7 @@ export default function ParametricCadApp() {
                     <label>
                       <span className="text-slate-300 block mb-1">BCD Ø (mm)</span>
                       <input
-                        type="number"
+                        type="text" inputMode="decimal"
                         min={16}
                         max={300}
                         value={boltPatternFeature.params.holeBoltCircleDiaMm ?? 56}
@@ -730,7 +730,7 @@ export default function ParametricCadApp() {
 
               {['distance', 'radius', 'angle'].includes(newConstraintType) && (
                 <input
-                  type="number"
+                  type="text" inputMode="decimal"
                   aria-label="Constraint Target Value"
                   value={newConstraintValue}
                   onChange={(e) => setNewConstraintValue(Math.max(1, Number(e.target.value) || 10))}

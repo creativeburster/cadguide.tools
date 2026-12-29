@@ -6,7 +6,7 @@ import NestingCamApp from '@/components/cad-suite/nesting-cam-app';
 export const metadata: Metadata = pageMetadata({
   title: 'Web 2D Sheet Metal Unfolding, True-Shape NFP Nesting & Laser G-Code CAM | CADGuide.tools',
   description:
-    'Browser-local 2D sheet metal DIN 6935 unfolding (K-Factor, BA, BD), true-shape NFP & hole-in-hole nesting optimizer, and laser/plasma CNC G-code generator with live backplotter.',
+    'Browser-local 2D sheet metal unfolding (K-Factor, BA, BD), true-shape NFP & hole-in-hole nesting optimizer, and laser/plasma CNC G-code generator with live backplotter.',
   path: '/toolbox/web-cad-sheetmetal-nesting',
 });
 
@@ -40,7 +40,7 @@ export default function WebCadSheetMetalNestingPage() {
               Web 2D Sheet Metal Unfolding, True-Shape Nesting &amp; Laser CAM
             </h1>
             <p className="text-base md:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto font-medium">
-              Compute DIN 6935 bend allowance &amp; bend deduction, pack irregular polygons with hole-in-hole nesting at 80%+ sheet utilization, and generate ISO 6983 Fanuc/Grbl laser G-code with lead-in/lead-out and toolpath simulation.
+              Compute bend allowance &amp; bend deduction, pack irregular polygons with hole-in-hole nesting, and generate Fanuc/Grbl laser G-code with lead-in/lead-out and toolpath simulation.
             </p>
           </div>
         </section>

@@ -6,7 +6,7 @@ import WeldStrengthClient from './calculator-client';
 export const metadata: Metadata = pageMetadata({
   title: 'Fillet Weld Strength & Load Capacity Calculator | CADGuide.tools',
   description:
-    'Calculate structural fillet weld throat thickness, effective length, and allowable shear/tension load limits under AISC and GB 50017 steel design standards.',
+    'Calculate equal-leg 45° fillet weld theoretical throat thickness, effective length, allowable load capacity, and throat shear stress utilization.',
   path: '/toolbox/weld-strength-calculator',
 });
 
@@ -37,7 +37,7 @@ export default function WeldStrengthPage() {
               Fillet Weld Strength & <span className="text-blue-400">Load Capacity</span> Calculator
             </h1>
             <p className="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Ensure structural joint integrity. Instantly verify effective throat limits, weld sizes, and maximum joint capacity under AISC specifications.
+              Calculate theoretical throat thickness, effective weld length, and allowable fillet weld capacity from user-specified throat shear stress.
             </p>
           </div>
         </section>

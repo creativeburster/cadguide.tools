@@ -224,10 +224,8 @@ export default function CodeCadApp() {
                     <div className="flex items-center gap-1">
                       <input
                         id={`code-param-${p.name}`}
-                        type="number"
-                        min={p.min}
-                        max={p.max * 4}
-                        step={p.step}
+                        type="text"
+                        inputMode="decimal"
                         value={p.value}
                         onChange={(e) => {
                           if (e.target.value.trim() === '') return;
@@ -247,16 +245,25 @@ export default function CodeCadApp() {
                     </div>
                   </div>
 
-                  <input
-                    type="range"
-                    aria-label={`${p.label} Slider`}
-                    min={p.min}
-                    max={p.max}
-                    step={p.step}
-                    value={Math.min(p.max, Math.max(p.min, p.value))}
-                    onChange={(e) => handleParamChange(p.name, Number(e.target.value))}
-                    className="w-full accent-purple-600"
-                  />
+                  <div className="flex items-center justify-between text-[11px] text-slate-500">
+                    <span>Range: {p.min}–{p.max} {p.unit}</span>
+                    <div className="flex items-center gap-1">
+                      <button
+                        type="button"
+                        onClick={() => handleParamChange(p.name, Math.max(p.min, Number((p.value - p.step).toFixed(4))))}
+                        className="px-2 py-0.5 rounded bg-white border border-slate-200 hover:bg-slate-100 font-bold text-slate-700 cursor-pointer"
+                      >
+                        −
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleParamChange(p.name, Math.min(p.max * 4, Number((p.value + p.step).toFixed(4))))}
+                        className="px-2 py-0.5 rounded bg-white border border-slate-200 hover:bg-slate-100 font-bold text-slate-700 cursor-pointer"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
                 </div>
               ))}
             </div>

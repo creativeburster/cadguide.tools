@@ -2,27 +2,66 @@
 
 import { useState, useMemo } from 'react';
 import { RelatedTools } from '@/components/related-tools';
-import { Settings, Zap, Info } from 'lucide-react';
+import { Settings, Zap, Info, ArrowLeftRight, AlertTriangle } from 'lucide-react';
+
+type VolUnitKey = 'm3' | 'l' | 'ml' | 'cm3' | 'mm3' | 'in3' | 'ft3' | 'gal' | 'impgal' | 'bbl';
+
+interface VolUnitDef {
+  key: VolUnitKey;
+  label: string;
+  symbol: string;
+  // Exact conversion factor to cubic meters (m³)
+  toM3: number;
+}
+
+const VOLUME_UNITS: Record<VolUnitKey, VolUnitDef> = {
+  m3: { key: 'm3', label: 'Cubic Meter (m³)', symbol: 'm³', toM3: 1 },
+  l: { key: 'l', label: 'Liter (L)', symbol: 'L', toM3: 0.001 },
+  ml: { key: 'ml', label: 'Milliliter (mL)', symbol: 'mL', toM3: 1e-6 },
+  cm3: { key: 'cm3', label: 'Cubic Centimeter (cm³)', symbol: 'cm³', toM3: 1e-6 },
+  mm3: { key: 'mm3', label: 'Cubic Millimeter (mm³)', symbol: 'mm³', toM3: 1e-9 },
+  in3: { key: 'in3', label: 'Cubic Inch (in³)', symbol: 'in³', toM3: 0.000016387064 },
+  ft3: { key: 'ft3', label: 'Cubic Foot (ft³)', symbol: 'ft³', toM3: 0.028316846592 },
+  gal: { key: 'gal', label: 'US Liquid Gallon (US gal)', symbol: 'US gal', toM3: 0.003785411784 },
+  impgal: { key: 'impgal', label: 'Imperial Gallon (Imp gal)', symbol: 'Imp gal', toM3: 0.00454609 },
+  bbl: { key: 'bbl', label: 'Oil Barrel (42 US gal)', symbol: 'bbl', toM3: 0.158987294928 },
+};
+
+const UNIT_KEYS: VolUnitKey[] = ['m3', 'l', 'ml', 'cm3', 'mm3', 'in3', 'ft3', 'gal', 'impgal', 'bbl'];
 
 export default function VolumeUnitConverterClient() {
-  const [inputs, setInputs] = useState(["1","m3","gallon"]);
+  const [valInput, setValInput] = useState('1');
+  const [fromUnit, setFromUnit] = useState<VolUnitKey>('m3');
+  const [toUnit, setToUnit] = useState<VolUnitKey>('gal');
 
-  const updateInput = (idx: number, val: string) => {
-    const next = [...inputs];
-    next[idx] = val;
-    setInputs(next);
-  };
+  const fromDef = VOLUME_UNITS[fromUnit];
+  const toDef = VOLUME_UNITS[toUnit];
 
   const result = useMemo(() => {
-    const val=parseFloat(inputs[0]),from=inputs[1].toLowerCase(),to=inputs[2].toLowerCase();const toM3={'m3':1,'l':0.001,'ml':0.000001,'ft3':0.02832,'in3':0.00001639,'gallon':0.003785,'barrel':0.15899,'cm3':0.000001} as Record<string, number>;const m3=val*(toM3[from]||1);const result=m3/(toM3[to]||1);return{result};
-  }, [inputs]);
+    const val = Number.parseFloat(valInput);
+    if (!Number.isFinite(val)) {
+      return { valid: false as const, error: 'Enter a valid numeric volume value.' };
+    }
+    const m3 = val * fromDef.toM3;
+    const converted = m3 / toDef.toM3;
+    if (!Number.isFinite(converted)) {
+      return { valid: false as const, error: 'Converted value is out of numeric range.' };
+    }
+    return { valid: true as const, value: converted };
+  }, [valInput, fromDef, toDef]);
 
   const formatNum = (n: number) => {
-    if (isNaN(n) || !isFinite(n)) return '—';
-    if (Math.abs(n) >= 10000) return n.toFixed(0);
-    if (Math.abs(n) >= 100) return n.toFixed(2);
-    if (Math.abs(n) >= 1) return n.toFixed(3);
+    if (!Number.isFinite(n)) return '—';
+    const abs = Math.abs(n);
+    if (abs === 0) return '0';
+    if (abs >= 10000) return n.toFixed(2);
+    if (abs >= 1) return n.toFixed(4);
     return n.toFixed(6);
+  };
+
+  const handleSwap = () => {
+    setFromUnit(toUnit);
+    setToUnit(fromUnit);
   };
 
   return (
@@ -36,53 +75,124 @@ export default function VolumeUnitConverterClient() {
             <h2 className="text-lg font-black text-slate-900 tracking-tight">Inputs</h2>
           </div>
 
-          <div key="0">
-            <label className="text-base font-black text-slate-400 uppercase tracking-wider block mb-2">Value</label>
-            <input type="text" value={inputs[0]} onChange={e => updateInput(0, e.target.value)} placeholder="1"
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-lg font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all" />
+          <div>
+            <label htmlFor="vol-val" className="text-base font-black text-slate-500 uppercase tracking-wider block mb-2">
+              Volume Value
+            </label>
+            <input
+              id="vol-val"
+              data-testid="input-volume"
+              type="text"
+              inputMode="decimal"
+              value={valInput}
+              onChange={(e) => setValInput(e.target.value)}
+              placeholder="1"
+              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-200 text-lg font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/10 focus:bg-white transition-all"
+            />
           </div>
-          <div key="1">
-            <label className="text-base font-black text-slate-400 uppercase tracking-wider block mb-2">From</label>
-            <select value={inputs[1]} onChange={e => updateInput(1, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-lg font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all">
-              <option value="m3">m3</option><option value="l">l</option><option value="ml">ml</option><option value="cm3">cm3</option><option value="mm3">mm3</option><option value="in3">in3</option><option value="ft3">ft3</option><option value="gal">gal</option>
-            </select>
-          </div>
-          <div key="2">
-            <label className="text-base font-black text-slate-400 uppercase tracking-wider block mb-2">To</label>
-            <select value={inputs[2]} onChange={e => updateInput(2, e.target.value)}
-              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-100 text-lg font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/5 focus:bg-white transition-all">
-              <option value="m3">m3</option><option value="l">l</option><option value="ml">ml</option><option value="cm3">cm3</option><option value="mm3">mm3</option><option value="in3">in3</option><option value="ft3">ft3</option><option value="gal">gal</option>
+
+          <div>
+            <label htmlFor="vol-from" className="text-base font-black text-slate-500 uppercase tracking-wider block mb-2">
+              From Unit
+            </label>
+            <select
+              id="vol-from"
+              aria-label="From volume unit"
+              data-testid="select-from-unit"
+              value={fromUnit}
+              onChange={(e) => setFromUnit(e.target.value as VolUnitKey)}
+              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-200 text-base font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/10 focus:bg-white transition-all"
+            >
+              {UNIT_KEYS.map((k) => (
+                <option key={k} value={k}>
+                  {VOLUME_UNITS[k].label}
+                </option>
+              ))}
             </select>
           </div>
 
-          <button onClick={() => setInputs(["1","m3","gallon"])}
-            className="w-full py-3 rounded-xl text-base font-black bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">
-            Reset
+          <button
+            type="button"
+            data-testid="btn-swap"
+            onClick={handleSwap}
+            className="w-full py-2.5 rounded-xl text-sm font-black bg-purple-50 text-purple-700 hover:bg-purple-100 border border-purple-200 transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <ArrowLeftRight className="w-4 h-4" /> Swap Units
+          </button>
+
+          <div>
+            <label htmlFor="vol-to" className="text-base font-black text-slate-500 uppercase tracking-wider block mb-2">
+              To Unit
+            </label>
+            <select
+              id="vol-to"
+              aria-label="To volume unit"
+              data-testid="select-to-unit"
+              value={toUnit}
+              onChange={(e) => setToUnit(e.target.value as VolUnitKey)}
+              className="w-full h-12 px-4 rounded-2xl bg-slate-50 border border-slate-200 text-base font-bold focus:outline-none focus:ring-4 focus:ring-purple-600/10 focus:bg-white transition-all"
+            >
+              {UNIT_KEYS.map((k) => (
+                <option key={k} value={k}>
+                  {VOLUME_UNITS[k].label}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <button
+            type="button"
+            data-testid="btn-reset"
+            onClick={() => {
+              setValInput('1');
+              setFromUnit('m3');
+              setToUnit('gal');
+            }}
+            className="w-full py-3 rounded-xl text-base font-black bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer"
+          >
+            Reset Defaults
           </button>
         </div>
 
         <div className="lg:col-span-2 space-y-6">
-          <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm">
-            <div className="flex items-center gap-3 mb-6">
+          <div className="bg-white rounded-3xl border border-slate-100 p-8 shadow-sm space-y-6">
+            <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center text-green-600">
                 <Zap className="w-5 h-5" />
               </div>
-              <h2 className="text-lg font-black text-slate-900 tracking-tight">Results</h2>
+              <h2 className="text-lg font-black text-slate-900 tracking-tight">Conversion Result</h2>
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
+            {!result.valid && (
+              <div
+                data-testid="validation-error"
+                className="rounded-2xl bg-amber-50 border border-amber-200 p-4 flex items-center gap-2.5 text-sm font-bold text-amber-900"
+              >
+                <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>{result.error}</span>
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 gap-4">
               <div className="bg-blue-50 rounded-2xl p-6 border border-blue-100">
-                <div className="text-base font-black text-blue-400 uppercase tracking-wider mb-2">Result</div>
-                <div className="text-3xl font-black text-blue-700">{formatNum(result.result)}</div>
+                <div className="text-sm font-black text-blue-600 uppercase tracking-wider mb-2">
+                  Converted Volume ({toDef.symbol})
+                </div>
+                <div className="text-3xl font-black text-blue-800">
+                  <span data-testid="result-volume">{result.valid ? formatNum(result.value) : '—'}</span>
+                  <span className="text-lg text-blue-500"> {toDef.symbol}</span>
+                </div>
               </div>
             </div>
 
-            <div className="mt-6 bg-slate-50 rounded-2xl p-4 border border-slate-100">
-              <div className="flex items-center gap-2 text-base text-slate-500 font-medium">
-                <Info className="w-4 h-4 text-slate-400" />
-                1 m3 = 1000L = 35.315 ft3 = 264.17 gal
+            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 space-y-1 text-sm text-slate-600 font-medium">
+              <div className="flex items-center gap-2 font-bold text-slate-700">
+                <Info className="w-4 h-4 text-slate-500 shrink-0" />
+                <span>1 m³ = 1,000 L = 10⁹ mm³ = 35.3147 ft³ = 264.1721 US gal</span>
               </div>
+              <p className="text-xs text-slate-500">
+                Uses exact international definitions: 1 in = 0.0254 m (exact), 1 US gal = 231 in³ = 0.003785411784 m³ (exact), 1 Imp gal = 0.00454609 m³ (exact).
+              </p>
             </div>
           </div>
 

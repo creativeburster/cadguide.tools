@@ -13542,727 +13542,641 @@
   },
   "vibration-isolation-calculator": {
     "title": "Vibration Isolation Efficiency Calculator",
-    "description": "Calculate vibration isolation efficiency and transmissibility for machine mounts.",
-    "discipline": "Solid Mechanics, Fatigue & Pressure Vessel Analysis",
-    "standards": "ASME Boiler & Pressure Vessel Code (BPVC Section VIII Div. 1), EN 13906 (Cylindrical Helical Springs), ASTM E8 / ISO 6892-1, FKM Analytical Strength Guideline",
-    "cadContext": "Cross-validate analytical closed-form stress results against finite element analysis (FEA) mesh convergence studies, paying special attention to boundary constraint stiffness and local fillet singularities.",
-    "formula": "T = 1/((f/fn)^2-1), iso% = (1-T)*100",
+    "description": "Compute single-degree-of-freedom (SDOF) viscous-damped vibration transmissibility and isolation efficiency.",
+    "discipline": "Mechanical Vibrations & Machine Dynamics",
+    "standards": "Classical SDOF Harmonic Forced Vibration Theory (viscous-damped force and base-motion transmissibility)",
+    "cadContext": "Used during machinery baseplate and elastomer/spring mount sizing in MCAD assemblies to verify isolation margin (r = f/fn > √2).",
+    "formula": "r = f / fn • T = √(1 + (2ζr)²) / √((1 − r²)² + (2ζr)²) • Isolation% = (1 − T) × 100",
     "inputs": [
       {
-        "label": "Disturbing Freq (Hz)",
-        "val": "30"
+        "label": "Disturbing Frequency f",
+        "val": "30 Hz"
       },
       {
-        "label": "Natural Freq (Hz)",
-        "val": "5"
+        "label": "Natural Frequency fn",
+        "val": "5 Hz"
       },
       {
-        "label": "Damping zeta",
+        "label": "Damping Ratio ζ",
         "val": "0.05"
       }
     ],
     "outputs": [
       {
-        "label": "Transmissibility",
-        "val": "0.028567"
+        "label": "Transmissibility (T)",
+        "val": "0.033315"
       },
       {
-        "label": "Isolation Eff",
-        "val": "97.143 %"
+        "label": "Isolation Efficiency",
+        "val": "96.669 %"
       },
       {
-        "label": "Frequency Ratio",
+        "label": "Frequency Ratio (r)",
         "val": "6.000"
       }
     ]
   },
   "viewport-scale-factor-converter": {
     "title": "Viewport Scale Factor & XP Converter",
-    "description": "Calculate the exact AutoCAD Zoom XP command multiplier and scale factors based on model space units and sheet print scales. Includes an interactive layout preview.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Standardized parametric evaluation for Viewport Scale Factor & XP Converter",
+    "description": "Compute AutoCAD layout viewport ZOOM nXP scale factors from model units, paper sheet units, and target print scales.",
+    "discipline": "2D CAD Plotting & Paper Space Layout",
+    "standards": "Autodesk AutoCAD 2026 ZOOM (Command) Documentation: https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-66E7DB72-B2A7-4166-9970-9E19CC06F739.htm",
+    "cadContext": "Converts drafting model-space units (mm, cm, m, in, ft) to layout paper-space units (mm, in) for exact ZOOM Scale nXP viewport scaling.",
+    "formula": "XP = (Model_Unit_in_Paper_Units) / Print_Scale_Denominator • Paper_Representation = Print_Scale_Denominator / Conversion_Factor",
     "inputs": [
       {
-        "label": "Model Space Unit (Drafting unit)",
-        "val": "Nominal"
+        "label": "Model Space Unit",
+        "val": "Meters (m)"
       },
       {
-        "label": "Layout Sheet Unit (Paper unit)",
-        "val": "Nominal"
+        "label": "Layout Sheet Unit",
+        "val": "Millimeters (mm)"
       },
       {
-        "label": "Target Print Scale (1:X)",
-        "val": "Nominal"
-      }
-    ],
-    "outputs": []
-  },
-  "viscosity-unit-converter": {
-    "title": "Viscosity Unit Converter",
-    "description": "Convert between cP, Pa.s, Poise, lb/ft.s, and cSt.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "1 Pa.s = 1000 cP = 10 Poise",
-    "inputs": [
-      {
-        "label": "Value",
-        "val": "1"
+        "label": "Target Print Scale",
+        "val": "1 : 100"
       }
     ],
     "outputs": [
       {
-        "label": "Result",
-        "val": "0.001000"
+        "label": "AutoCAD ZOOM Scale Factor",
+        "val": "10XP"
+      },
+      {
+        "label": "Paper Space Representation",
+        "val": "1 mm = 0.1000 m"
+      }
+    ]
+  },
+  "viscosity-unit-converter": {
+    "title": "Viscosity Unit Converter",
+    "description": "Convert between dynamic viscosity (cP, Pa·s, Poise, lb/(ft·s)) and kinematic viscosity (cSt, St, m²/s) using fluid density.",
+    "discipline": "Fluid Mechanics & Unit Conversion",
+    "standards": "Exact SI and International Yard/Pound Definitions (1 lb = 0.45359237 kg, 1 ft = 0.3048 m, ν = μ / ρ)",
+    "cadContext": "Converts fluid viscosity inputs between datasheet units before setting up CFD or piping pressure-drop simulations.",
+    "formula": "1 Pa·s = 1000 cP = 10 P • 1 m²/s = 10⁶ cSt • ν = μ / ρ",
+    "inputs": [
+      {
+        "label": "Viscosity Value",
+        "val": "1 cP"
+      },
+      {
+        "label": "Fluid Density ρ",
+        "val": "1000 kg/m³"
+      },
+      {
+        "label": "Target Unit",
+        "val": "Pa·s"
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Converted Viscosity",
+        "val": "0.001000 Pa·s"
       }
     ]
   },
   "voltage-drop-calculator": {
     "title": "Voltage Drop Calculator",
-    "description": "Calculate voltage drop in electrical cables from load current, distance, and wire gauge.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "Vd = 2*I*L*R/1000",
+    "description": "Calculate single-phase and three-phase resistive cable voltage drop from load current, one-way length, conductor resistance, and system voltage.",
+    "discipline": "Electrical Distribution & Circuit Sizing",
+    "standards": "Ohm’s Law Resistive Voltage Drop Model (unity power factor; excludes inductive reactance)",
+    "cadContext": "Preliminary resistive voltage-drop check when documenting circuit runs on electrical single-line diagrams and panel schedules.",
+    "formula": "Single-Phase: ΔV = 2·I·L·R / 1000 • Three-Phase: ΔV = √3·I·L·R / 1000 • ΔV% = (ΔV / V) × 100",
     "inputs": [
       {
-        "label": "Current (A)",
-        "val": "15"
+        "label": "System Phase",
+        "val": "Single-Phase (2×)"
       },
       {
-        "label": "Distance (m)",
-        "val": "30"
+        "label": "Current I",
+        "val": "15 A"
       },
       {
-        "label": "Wire Resistance (ohm/km)",
-        "val": "5.21"
+        "label": "One-Way Distance L",
+        "val": "30 m"
       },
       {
-        "label": "Voltage (V)",
-        "val": "230"
+        "label": "Conductor Resistance R",
+        "val": "5.21 Ω/km"
       },
       {
-        "label": "Phase",
-        "val": "Single Phase (2-wire, 2.0x)"
+        "label": "System Voltage V",
+        "val": "230 V"
       }
     ],
     "outputs": [
       {
-        "label": "Voltage Drop",
+        "label": "Voltage Drop (ΔV)",
         "val": "4.689 V"
       },
       {
-        "label": "Drop Percentage",
+        "label": "Voltage Drop Percentage",
         "val": "2.039 %"
       }
     ]
   },
   "volume-unit-converter": {
     "title": "Volume Unit Converter",
-    "description": "Convert between m3, L, mL, ft3, in3, gallon, barrel, and cm3.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "1 m3 = 1000L = 35.315 ft3 = 264.17 gal",
+    "description": "Convert accurately between m³, L, mL, cm³, mm³, in³, ft³, US gal, Imperial gal, and oil barrels using exact international definitions.",
+    "discipline": "Engineering Unit Conversion",
+    "standards": "Exact International Length & Volume Definitions (1 in = 0.0254 m, 1 US gal = 231 in³ = 0.003785411784 m³)",
+    "cadContext": "Converts CAD solid part volumes (mm³, cm³, in³) into fluid tank capacities (L, m³, US gal, ft³).",
+    "formula": "V_m3 = V_in × Factor_from • V_out = V_m3 / Factor_to",
     "inputs": [
       {
-        "label": "Value",
-        "val": "1"
+        "label": "Volume Value",
+        "val": "1 m³"
       },
       {
-        "label": "From",
-        "val": "m3"
+        "label": "Target Unit",
+        "val": "US Liquid Gallon (US gal)"
       }
     ],
     "outputs": [
       {
-        "label": "Result",
-        "val": "264.20"
+        "label": "Converted Volume",
+        "val": "264.1721 US gal"
       }
     ]
   },
   "von-mises-stress-calculator": {
-    "title": "Von Mises Stress Calculator",
-    "description": "Calculate von Mises equivalent stress from 3D principal stresses.",
-    "discipline": "Solid Mechanics, Fatigue & Pressure Vessel Analysis",
-    "standards": "ASME Boiler & Pressure Vessel Code (BPVC Section VIII Div. 1), EN 13906 (Cylindrical Helical Springs), ASTM E8 / ISO 6892-1, FKM Analytical Strength Guideline",
-    "cadContext": "Cross-validate analytical closed-form stress results against finite element analysis (FEA) mesh convergence studies, paying special attention to boundary constraint stiffness and local fillet singularities.",
-    "formula": "svm = sqrt(0.5*((s1-s2)^2+(s2-s3)^2+(s3-s1)^2))",
+    "title": "Von Mises Equivalent Stress Calculator",
+    "description": "Compute Hencky–von Mises equivalent stress and static yield safety factor from 3D principal stresses or 2D plane stress components.",
+    "discipline": "Mechanics of Materials & Stress Analysis",
+    "standards": "Maximum Distortion Energy (Hencky–von Mises) Yield Criterion for isotropic ductile solids",
+    "cadContext": "Hand-checks principal or 2D plane stress tensor readouts extracted from FEA probes against material yield strength Sy.",
+    "formula": "3D: σ_vm = √(0.5·[(σ₁−σ₂)² + (σ₂−σ₃)² + (σ₃−σ₁)²]) • 2D: σ_vm = √(σₓ² − σₓσᵧ + σᵧ² + 3τₓᵧ²) • SF = Sy / σ_vm",
     "inputs": [
       {
-        "label": "Sigma 1 (MPa)",
-        "val": "100"
+        "label": "Stress Mode",
+        "val": "Principal Stresses (σ₁ = 100, σ₂ = 50, σ₃ = 0 MPa)"
       },
       {
-        "label": "Sigma 2 (MPa)",
-        "val": "50"
-      },
-      {
-        "label": "Sigma 3 (MPa)",
-        "val": "0"
+        "label": "Yield Strength Sy",
+        "val": "250 MPa"
       }
     ],
     "outputs": [
       {
-        "label": "Von Mises",
+        "label": "Von Mises Equivalent Stress",
         "val": "86.603 MPa"
       },
       {
-        "label": "Safety Factor",
+        "label": "Safety Factor (Sy / σ_vm)",
         "val": "2.887"
       }
     ]
   },
   "wall-finish-quantity-calculator": {
-    "title": "Wall Finish Material Quantity Calculator",
-    "description": "Calculate paint, tile, plaster, and wallpaper quantities from wall dimensions.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Area minus openings, add waste factor",
+    "title": "Wall Finish & Paint Quantity Calculator",
+    "description": "Estimate net wall surface area after deducting door and window openings, waste-adjusted material area, and two-coat paint volume.",
+    "discipline": "Architectural Quantity Takeoff",
+    "standards": "Geometric Surface Area Takeoff & Two-Coat Nominal Coverage Model (10 m²/L per coat)",
+    "cadContext": "Quick room elevation finish takeoff cross-checked against architectural wall schedules and opening areas.",
+    "formula": "A_net = L·H − A_door − A_window • A_qty = A_net·(1 + Waste%) • Paint (2 coats) = 2·A_qty / 10",
     "inputs": [
       {
-        "label": "Wall Length (m)",
-        "val": "10"
+        "label": "Wall Dimensions",
+        "val": "L = 10 m, H = 3 m"
       },
       {
-        "label": "Wall Height (m)",
-        "val": "3"
+        "label": "Openings",
+        "val": "Door = 2 m², Window = 3 m²"
       },
       {
-        "label": "Door Area (m2)",
-        "val": "2"
-      },
-      {
-        "label": "Window Area (m2)",
-        "val": "3"
-      },
-      {
-        "label": "Waste Factor (%)",
-        "val": "10"
+        "label": "Waste Factor",
+        "val": "10 %"
       }
     ],
     "outputs": [
       {
-        "label": "Net Area",
-        "val": "25.000 m2"
+        "label": "Net Wall Area",
+        "val": "25.00 m²"
       },
       {
-        "label": "Material Qty",
-        "val": "27.500 m2"
+        "label": "Material Area (incl. Waste)",
+        "val": "27.50 m²"
       },
       {
-        "label": "Paint Liters",
-        "val": "2.750 L"
+        "label": "Paint Required (2 coats)",
+        "val": "5.50 L"
       }
     ]
   },
   "wall-insulation-u-value-calculator": {
-    "title": "Wall Insulation U-Value Calculator (Composite Assembly)",
-    "description": "Calculate overall U-value and R-value for multi-layer wall assemblies including thermal bridging.",
-    "discipline": "HVAC, Psychrometrics & Building Thermal Systems",
-    "standards": "ASHRAE Handbook — Fundamentals & HVAC Systems and Equipment, SMACNA HVAC Duct Construction Standards, ISO 6946, ASHRAE Standard 62.1 & 90.1",
-    "cadContext": "Coordinate ductwork aspect ratios, acoustic lining thickness, and ceiling plenum clearances within your federated MEP BIM model to avoid field routing clashes and excessive static pressure drops.",
-    "formula": "U = 1 / Σ R_components • R_cavity_eff = 1 / [(f_stud/R_stud) + (f_cav/R_ins)] (ASHRAE 90.1 Parallel-Path Method)",
+    "title": "Wall Assembly Thermal Transmittance (U-Value) Calculator",
+    "description": "Calculate overall wall U-value and total thermal resistance using a 1D series-parallel framing and cavity resistance model.",
+    "discipline": "Building Thermal Physics",
+    "standards": "1D Steady-State Series-Parallel Thermal Resistance Network Model (R-value / U-value)",
+    "cadContext": "Evaluates wall section thermal buildup from CAD architectural wall assemblies by combining continuous layers and framed cavity paths.",
+    "formula": "R_cav = 1 / (f_stud/R_stud + (1 − f_stud)/R_ins) • R_total = R_si + R_int + R_cav + R_ext + R_se • U = 1 / R_total",
     "inputs": [
       {
-        "label": "Exterior Wall Cladding",
-        "val": "Exterior Face Brick Veneer (R-0.8)"
+        "label": "Continuous Layers (SI)",
+        "val": "R_si = 0.13, R_int = 0.08, R_ext = 1.8, R_se = 0.04 m²·K/W"
       },
       {
-        "label": "Continuous Exterior Foam Insulation",
-        "val": "50 mm Continuous XPS (R-10.0)"
-      },
-      {
-        "label": "Stud Cavity Batt Insulation",
-        "val": "R-19 Mineral Wool Batt (140mm / 2x6 stud)"
+        "label": "Framed Cavity Layer",
+        "val": "R_ins = 3.3, R_stud = 1.1 m²·K/W, Framing = 15%"
       }
     ],
     "outputs": [
       {
-        "label": "Overall Wall Assembly U-Factor",
-        "val": "0.251 W/m²·K"
+        "label": "Total Thermal Resistance (R_total)",
+        "val": "4.588 m²·K/W"
       },
       {
-        "label": "Total Thermal Resistance (Imperial R)",
-        "val": "R-22.6 h·ft²·°F/BTU"
-      },
-      {
-        "label": "Effective Cavity Resistance (Framing Adjusted)",
-        "val": "R-10.5"
-      },
-      {
-        "label": "ASHRAE 90.1 Climate Zone 4 Max U-Factor",
-        "val": "0.363 W/m²·K"
+        "label": "Overall Thermal Transmittance (U-Value)",
+        "val": "0.2179 W/m²·K"
       }
     ]
   },
   "water-flow-pipe-calculator": {
-    "title": "Water Flow Rate in Pipe Calculator",
-    "description": "Calculate water flow rate and velocity in pipes from diameter and head.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "Q = A*v, v = sqrt(2*g*H/(1+f*L/D))",
+    "title": "Water Pipe Flow & Head Loss Calculator",
+    "description": "Solve pipe head loss from flow rate or solve flow rate from available head using Darcy–Weisbach and iterative Colebrook–White friction.",
+    "discipline": "Internal Pipe Hydraulics",
+    "standards": "Darcy–Weisbach Equation & Colebrook–White Implicit Friction Factor Relation (g = 9.80665 m/s²)",
+    "cadContext": "Checks velocity, Reynolds number, and total head loss for water piping runs routed in MEP/plant CAD layouts.",
+    "formula": "v = 4Q / (πD²) • 1/√f = −2·log₁₀(ε/(3.7D) + 2.51/(Re·√f)) • h_total = (f·L/D + ΣK)·(v² / 2g)",
     "inputs": [
       {
-        "label": "Pipe Dia (mm)",
-        "val": "50"
+        "label": "Mode & Flow Rate",
+        "val": "Head Loss from Flow, Q = 10 L/s"
       },
       {
-        "label": "Head (m)",
-        "val": "10"
-      },
-      {
-        "label": "Pipe Length (m)",
-        "val": "50"
-      },
-      {
-        "label": "Friction f",
-        "val": "0.02"
+        "label": "Pipe Geometry & Roughness",
+        "val": "D = 100 mm, L = 100 m, ε = 0.045 mm, ΣK = 1.0"
       }
     ],
     "outputs": [
       {
-        "label": "Flow Rate",
-        "val": "6.002 L/s"
+        "label": "Flow Velocity (v)",
+        "val": "1.2732 m/s"
       },
       {
-        "label": "Velocity",
-        "val": "3.057 m/s"
+        "label": "Darcy Friction Factor (f)",
+        "val": "0.019511"
       },
       {
-        "label": "Reynolds",
-        "val": "152830"
+        "label": "Total Head Loss (h_total)",
+        "val": "1.6954 m"
+      },
+      {
+        "label": "Total Pressure Drop (ΔP)",
+        "val": "16.6260 kPa"
       }
     ]
   },
   "water-hammer-calculator": {
-    "title": "Water Hammer Pressure Calculator",
-    "description": "Calculate water hammer pressure surge from flow velocity and valve closure time.",
-    "discipline": "Environmental Process, Hydrology & Open-Channel Hydraulics",
-    "standards": "WEF Manual of Practice No. 8 (MOP 8), Metcalf & Eddy Wastewater Engineering, ASCE/EWRI Urban Drainage Guidelines, International Plumbing Code (IPC)",
-    "cadContext": "Check hydraulic grade line (HGL), invert elevations, freeboard clearances, and peak diurnal flow peaking factors across all connected P&ID and civil site utility profiles.",
-    "formula": "Joukowsky Law: ΔP = ρ·a·v (Rapid) • Michaud: ΔP_slow = ΔP·(2L / a·tc) = 2·ρ·L·v / tc (Slow)",
+    "title": "Water Hammer Surge Pressure Calculator",
+    "description": "Calculate elastic-pipe acoustic wave speed, critical valve closure time, and Joukowsky / Michaud surge pressure and head.",
+    "discipline": "Transient Pipe Hydraulics",
+    "standards": "Korteweg Elastic Wave Speed, Joukowsky Instantaneous Surge, and Michaud Slow-Closure Equations (g = 9.80665 m/s²)",
+    "cadContext": "Estimates transient pressure spikes from sudden valve closure when specifying pipe wall thickness and surge arrestors in piping models.",
+    "formula": "a = √(K/ρ) / √(1 + K·D/(E·e)) • t_crit = 2L/a • Rapid (tc ≤ t_crit): ΔP = ρ·a·v • Slow (tc > t_crit): ΔP = 2·ρ·L·v / tc",
     "inputs": [
       {
-        "label": "Flow Velocity (m/s)",
-        "val": "2"
+        "label": "Flow & Closure",
+        "val": "v = 2 m/s, L = 500 m, tc = 0.5 s"
       },
       {
-        "label": "Pipe Length (m)",
-        "val": "500"
-      },
-      {
-        "label": "Valve Close Time (s)",
-        "val": "1"
-      },
-      {
-        "label": "Bulk Modulus K (GPa)",
-        "val": "2.2"
-      },
-      {
-        "label": "Density (kg/m3)",
-        "val": "1000"
+        "label": "Pipe & Fluid",
+        "val": "D = 200 mm, e = 8 mm, E = 200 GPa, K = 2.15 GPa, ρ = 1000 kg/m³"
       }
     ],
     "outputs": [
       {
-        "label": "Effective Surge (ΔP)",
-        "val": "2000.00 kPa"
-      },
-      {
-        "label": "Equivalent Surge Head",
-        "val": "203.94 m"
-      },
-      {
         "label": "Acoustic Wave Speed (a)",
-        "val": "1483.24 m/s"
+        "val": "1300.70 m/s"
       },
       {
-        "label": "Critical Closure Time (2L/a)",
-        "val": "0.674200 s"
+        "label": "Effective Surge Pressure (ΔP)",
+        "val": "2601.40 kPa"
+      },
+      {
+        "label": "Equivalent Surge Head (ΔH)",
+        "val": "265.27 m"
       }
     ]
   },
   "water-pipe-sizing-calculator": {
     "title": "Water Pipe Sizing Calculator",
-    "description": "Calculate minimum pipe diameter from flow rate and maximum velocity.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "D = sqrt(4*Q/(pi*v_max))",
+    "description": "Calculate minimum pipe inside diameter from design flow rate and velocity limit, plus Darcy–Weisbach friction head loss.",
+    "discipline": "Pipe Sizing & Hydraulics",
+    "standards": "Continuity Equation & Darcy–Weisbach Friction Head Loss (g = 9.80665 m/s²)",
+    "cadContext": "Establishes minimum pipe bore before selecting commercial schedule pipe diameters in plant and building MEP routing.",
+    "formula": "D_min = √(4Q / (π·v_max)) • v = 4Q / (π·D²) • h_f = f·(L/D)·(v² / 2g)",
     "inputs": [
       {
-        "label": "Flow Rate (L/s)",
-        "val": "10"
+        "label": "Design Flow & Velocity Limit",
+        "val": "Q = 10 L/s, v_max = 1.5 m/s"
       },
       {
-        "label": "Max Velocity (m/s)",
-        "val": "2"
-      },
-      {
-        "label": "Pipe Material",
-        "val": "PVC Pipe (Smooth f=0.015)"
-      },
-      {
-        "label": "Pipe Length (m)",
-        "val": "50"
+        "label": "Pipe Length & Friction",
+        "val": "L = 50 m, f = 0.02"
       }
     ],
     "outputs": [
       {
-        "label": "Min Diameter",
-        "val": "79.788 mm"
+        "label": "Minimum Inside Diameter (D_min)",
+        "val": "92.13 mm"
       },
       {
-        "label": "Head Loss",
-        "val": "0.619701 m"
+        "label": "Actual Velocity (v)",
+        "val": "1.500 m/s"
       },
       {
-        "label": "Recommended Dia",
-        "val": "100.00 mm"
+        "label": "Darcy Friction Head Loss (h_f)",
+        "val": "1.245 m"
       }
     ]
   },
   "weir-flow-calculator": {
-    "title": "Weir Flow Rate Calculator",
-    "description": "Calculate flow rate over rectangular and V-notch weirs.",
-    "discipline": "Environmental Process, Hydrology & Open-Channel Hydraulics",
-    "standards": "WEF Manual of Practice No. 8 (MOP 8), Metcalf & Eddy Wastewater Engineering, ASCE/EWRI Urban Drainage Guidelines, International Plumbing Code (IPC)",
-    "cadContext": "Check hydraulic grade line (HGL), invert elevations, freeboard clearances, and peak diurnal flow peaking factors across all connected P&ID and civil site utility profiles.",
-    "formula": "Rect: Q=2/3*Cd*b*sqrt(2g)*H^1.5, V: Q=8/15*Cd*tan(a/2)*sqrt(2g)*H^2.5",
+    "title": "Sharp-Crested Weir Flow Calculator",
+    "description": "Calculate open-channel discharge over rectangular and triangular V-notch sharp-crested weirs.",
+    "discipline": "Open-Channel Hydraulics",
+    "standards": "Classical Sharp-Crested Rectangular and V-Notch Weir Discharge Equations (g = 9.80665 m/s²)",
+    "cadContext": "Sizes overflow weir crests and notches in stormwater detention basins, flumes, and civil drainage drawings.",
+    "formula": "Rectangular: Q = (2/3)·Cd·b·√(2g)·H^(3/2) • V-Notch: Q = (8/15)·Cd·tan(θ/2)·√(2g)·H^(5/2)",
     "inputs": [
       {
-        "label": "Weir Type",
-        "val": "Rectangular Sharp-Crested Weir"
+        "label": "Weir Geometry",
+        "val": "Rectangular, b = 1.0 m, H = 0.25 m"
       },
       {
-        "label": "Crest Length b (m)",
-        "val": "1"
-      },
-      {
-        "label": "Head H (m)",
-        "val": "0.3"
-      },
-      {
-        "label": "V Angle (deg)",
-        "val": "90"
-      },
-      {
-        "label": "Cd",
-        "val": "0.62"
+        "label": "Discharge Coefficient",
+        "val": "Cd = 0.62"
       }
     ],
     "outputs": [
       {
-        "label": "Flow Rate",
-        "val": "300.84 L/s"
+        "label": "Discharge Flow Rate (Q)",
+        "val": "228.82 L/s"
+      },
+      {
+        "label": "Volumetric Discharge",
+        "val": "0.22882 m³/s"
       }
     ]
   },
   "weld-strength-calculator": {
-    "title": "Fillet Weld Strength & Load Capacity Calculator",
-    "description": "Calculate structural fillet weld throat thickness, effective length, and allowable shear/tension load limits under AISC and GB 50017 steel design standards.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "P_allow = 0.707 × t_throat × L_weld × τ_allow (Fillet Weld Shear, AWS D1.1 Clause 2 / Eurocode 3 EN 1993-1-8)",
+    "title": "Fillet Weld Throat Shear Strength Calculator",
+    "description": "Calculate equal-leg 45° fillet weld theoretical throat thickness, effective length, allowable load capacity, and stress utilization.",
+    "discipline": "Welded Joint Structural Mechanics",
+    "standards": "Equal-Leg 45° Fillet Weld Theoretical Throat Shear Model (a = hf / √2)",
+    "cadContext": "Sizes equal-leg fillet welds on structural steel CAD details using user-entered allowable throat shear stress fw.",
+    "formula": "a = hf / √2 • Le = L − 2·hf (when craters deducted) • P_allow = a·Le·fw / 1000 [kN]",
     "inputs": [
       {
-        "label": "1. Weld Electrode and Structural Steel Specification Strength (Weld Electrode)",
-        "val": "GB E43 / Q235 (China National Standard Grade)"
+        "label": "Weld Geometry",
+        "val": "hf = 8 mm, L = 150 mm (deduct 2×hf craters -> Le = 134 mm)"
+      },
+      {
+        "label": "Allowable Stress & Load",
+        "val": "fw = 145 MPa, Applied Load P = 50 kN"
       }
     ],
-    "outputs": []
+    "outputs": [
+      {
+        "label": "Effective Throat (a)",
+        "val": "5.657 mm"
+      },
+      {
+        "label": "Allowable Load (P_allow)",
+        "val": "109.91 kN"
+      },
+      {
+        "label": "Stress Utilization",
+        "val": "45.5 %"
+      }
+    ]
   },
   "welding-heat-input-calculator": {
-    "title": "Welding Heat Input Calculator",
-    "description": "Calculate heat input for arc welding from voltage, current, and travel speed.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "H = V*I*60/(v*1000) kJ/mm",
+    "title": "Welding Heat Input & Arc Energy Calculator",
+    "description": "Compute both gross arc energy (kJ/mm, J/mm) and thermal-efficiency-adjusted net heat input (kJ/mm) from voltage, current, and travel speed.",
+    "discipline": "Welding Metallurgy & Process Engineering",
+    "standards": "Arc Welding Energy Balance (Gross Arc Energy E & Net Heat Input Q = k·E)",
+    "cadContext": "Verifies welding procedure specification (WPS) heat input windows to control heat-affected zone (HAZ) microstructure and distortion.",
+    "formula": "E_gross = (60·V·I) / (1000·v) [kJ/mm] • Q_net = k·E_gross",
     "inputs": [
       {
-        "label": "Voltage (V)",
-        "val": "25"
+        "label": "Arc Parameters",
+        "val": "V = 25 V, I = 200 A, v = 300 mm/min"
       },
       {
-        "label": "Current (A)",
-        "val": "200"
-      },
-      {
-        "label": "Travel Speed (mm/min)",
-        "val": "300"
-      },
-      {
-        "label": "Efficiency",
+        "label": "Thermal Efficiency Factor k",
         "val": "0.8"
       }
     ],
     "outputs": [
       {
-        "label": "Net Heat Input",
-        "val": "0.800000 kJ/mm"
+        "label": "Net Heat Input (Q)",
+        "val": "0.800 kJ/mm"
       },
       {
-        "label": "Gross Energy Input",
-        "val": "800.00 J/mm"
+        "label": "Gross Arc Energy (E)",
+        "val": "1.000 kJ/mm (1000.0 J/mm)"
       }
     ]
   },
   "welding-wire-consumption-calculator": {
-    "title": "Welding Wire Consumption Calculator",
-    "description": "Calculate welding wire consumption and cost from joint length and deposition rate.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "W = L * A * rho * (1+waste)",
+    "title": "Welding Wire & Filler Consumption Calculator",
+    "description": "Estimate net deposited weld metal mass, waste-adjusted filler wire weight, and consumable cost from weld length and cross-section area.",
+    "discipline": "Fabrication Costing & Welding Estimation",
+    "standards": "Volumetric Mass Conservation (W = L · A · ρ · (1 + Waste%))",
+    "cadContext": "Estimates MIG/MAG/TIG/stick filler consumption directly from CAD weld bead cross-section areas and seam lengths.",
+    "formula": "W_net = L × (A / 10⁶) × (ρ × 1000) • W_total = W_net × (1 + Waste%) • Cost = W_total × $/kg",
     "inputs": [
       {
-        "label": "Weld Length (m)",
-        "val": "10"
+        "label": "Weld Geometry & Density",
+        "val": "L = 10 m, A = 50 mm², ρ = 7.85 g/cm³"
       },
       {
-        "label": "Weld Area (mm2)",
-        "val": "50"
-      },
-      {
-        "label": "Wire Density (g/cm3)",
-        "val": "7.85"
-      },
-      {
-        "label": "Waste Factor (%)",
-        "val": "15"
-      },
-      {
-        "label": "Wire Cost ($/kg)",
-        "val": "5"
+        "label": "Waste & Cost",
+        "val": "Waste = 15%, Unit Cost = $5/kg"
       }
     ],
     "outputs": [
       {
-        "label": "Wire Weight",
+        "label": "Net Deposited Metal",
+        "val": "3.925 kg"
+      },
+      {
+        "label": "Total Wire Required",
         "val": "4.514 kg"
       },
       {
-        "label": "Wire Cost",
-        "val": "22.569 $"
+        "label": "Estimated Wire Cost",
+        "val": "22.57 $"
       }
     ]
   },
   "wind-load-calculator": {
-    "title": "Wind Load Pressure Calculator ASCE 7",
-    "description": "Calculate wind pressure on structures using ASCE 7 parameters.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "qz=0.613*Kz*Kzt*Kd*V^2, p=qz*G*Cp",
+    "title": "Wind Velocity & External Pressure Calculator",
+    "description": "Compute aerodynamic wind velocity pressure q_z and external surface pressure p from basic wind speed and exposure/gust/pressure factors.",
+    "discipline": "Structural Wind Engineering",
+    "standards": "Standard Sea-Level Aerodynamic Dynamic Pressure Model (0.5 · ρ_air · V² with ρ_air = 1.226 kg/m³)",
+    "cadContext": "Generates preliminary external wind pressure loads for facade, cladding, and structural frame finite-element models.",
+    "formula": "q_z = 0.613 × Kz × Kzt × Kd × V² [Pa] • p = q_z × G × Cp",
     "inputs": [
       {
-        "label": "Wind Speed (m/s)",
-        "val": "40"
+        "label": "Wind Speed & Exposure",
+        "val": "V = 40 m/s, Kz = 1.0, Kzt = 1.0, Kd = 0.85"
       },
       {
-        "label": "Kz",
-        "val": "1.0"
-      },
-      {
-        "label": "Kzt",
-        "val": "1.0"
-      },
-      {
-        "label": "Kd",
-        "val": "0.85"
-      },
-      {
-        "label": "Gust G",
-        "val": "0.85"
-      },
-      {
-        "label": "Cp",
-        "val": "0.8"
+        "label": "Gust & External Cp",
+        "val": "G = 0.85, Cp = 0.8"
       }
     ],
     "outputs": [
       {
-        "label": "Velocity Pressure",
+        "label": "Velocity Pressure (q_z)",
         "val": "833.68 Pa"
       },
       {
-        "label": "Design Pressure",
-        "val": "566.90 Pa"
+        "label": "External Pressure (p)",
+        "val": "566.90 Pa (0.5669 kPa)"
       }
     ]
   },
   "window-floor-ratio-calculator": {
-    "title": "Window-to-Floor Area Ratio Calculator",
-    "description": "Calculate window-to-floor area ratio for daylighting compliance per building codes and LEED.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "WFR = (A_glazing / A_floor) × 100% • IBC Section 1205.2: Minimum 8% Glazing for Habitable Spaces",
+    "title": "Window-to-Floor Ratio (WFR) Calculator",
+    "description": "Calculate room window-to-floor glazing percentage and glazing surplus or deficit against a user-defined target threshold.",
+    "discipline": "Architectural Area & Daylighting Checks",
+    "standards": "Geometric Glazing-to-Floor Area Ratio (WFR = A_glazing / A_floor × 100%)",
+    "cadContext": "Cross-checks room area schedules and window opening areas extracted from BIM/CAD floor plans against project glazing targets.",
+    "formula": "WFR = (A_glazing / A_floor) × 100% • Target_Glazing = A_floor × (Target% / 100) • Margin = A_glazing − Target_Glazing",
     "inputs": [
       {
-        "label": "Room Floor Area (m²)",
-        "val": "28.0"
+        "label": "Room Floor Area",
+        "val": "28.0 m²"
       },
       {
-        "label": "Net Window Glazing Area (m²)",
-        "val": "4.2"
+        "label": "Net Window Glazing Area",
+        "val": "4.2 m²"
       },
       {
-        "label": "Room Habitation Purpose",
-        "val": "Habitable Living Space (Bedroom / Living Room)"
+        "label": "Target Minimum WFR",
+        "val": "8.0 %"
       }
     ],
     "outputs": [
       {
         "label": "Window-to-Floor Ratio (WFR)",
-        "val": "15.0 %"
+        "val": "15.00 %"
       },
       {
-        "label": "IBC / Building Code Minimum Required",
-        "val": "8.0% Code Min"
+        "label": "Target Minimum Glazing",
+        "val": "2.24 m²"
       },
       {
-        "label": "Estimated Daylight Factor (DF)",
-        "val": "2.7%"
-      },
-      {
-        "label": "Effective Daylighting Floor Zone Area",
-        "val": "18.9 m²"
+        "label": "Glazing Surplus / Deficit",
+        "val": "+1.96 m²"
       }
     ]
   },
   "wire-gauge-awg-calculator": {
-    "title": "Wire Gauge AWG Calculator",
-    "description": "Convert AWG wire gauge to diameter, cross-sectional area, and resistance per length. Includes ampacity ratings for copper and aluminum conductors.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "{'AWG: American Wire Gauge. Smaller number = thicker wire. Each 3 AWG decrease doubles area. Each 6 AWG decrease doubles diameter. Ampacity values are approximate for 60°C rated insulation in free air — consult NEC for specific installations.'}",
+    "title": "AWG Wire Gauge Diameter, Area & DC Resistance Calculator",
+    "description": "Compute exact solid round AWG conductor diameter, cross-sectional area (mm² and cmil), and 20 °C DC resistance (Ω/km and Ω/1000 ft).",
+    "discipline": "Electrical Conductor Geometry",
+    "standards": "Geometric American Wire Gauge Definition (D = 0.127 × 92^((36 − n)/39) mm) & 20 °C Copper/Aluminum DC Resistivity",
+    "cadContext": "Converts AWG conductor sizes into exact metric cross-sections and resistance values for wiring harness and electrical CAD schematics.",
+    "formula": "D = 0.127 × 92^((36 − n)/39) mm • A = π·D²/4 • R = (ρ / A) × 1000 Ω/km • Ω/1000 ft = Ω/km × 0.3048",
     "inputs": [
       {
         "label": "AWG Size",
-        "val": "AWG"
+        "val": "AWG 12 (n = 12)"
+      },
+      {
+        "label": "Conductor Material",
+        "val": "Annealed Copper (ρ = 0.017241 Ω·mm²/m at 20 °C)"
       }
     ],
     "outputs": [
       {
-        "label": "Diameter",
-        "val": "2.053 mm"
+        "label": "Conductor Diameter",
+        "val": "2.053 mm (0.0808 in)"
       },
       {
-        "label": "Cross-Section Area",
-        "val": "3.310 mm²"
+        "label": "Cross-Sectional Area",
+        "val": "3.309 mm² (6530 cmil)"
       },
       {
-        "label": "Resistance",
-        "val": "5.2080 Ω/km"
-      },
-      {
-        "label": "Ampacity (60°C)",
-        "val": "30 A"
+        "label": "DC Resistance (20 °C)",
+        "val": "5.2107 Ω/km (1.5882 Ω/1000 ft)"
       }
     ]
   },
   "wood-beam-calculator": {
-    "title": "Wood Beam Span Calculator",
-    "description": "Calculate allowable span and deflection for wood beams.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "M_allow = Fb*S, check deflection L/360",
+    "title": "Rectangular Wood Beam Bending & Deflection Calculator",
+    "description": "Calculate simply-supported rectangular timber beam bending moment capacity, bending-limited span, mid-span deflection, and L/360 deflection-limited span.",
+    "discipline": "Structural Timber Mechanics",
+    "standards": "Euler–Bernoulli Simply-Supported Uniform-Load Beam Bending & Deflection Equations",
+    "cadContext": "Preliminary timber joist and beam sizing before detailing framing members in architectural/structural CAD plans.",
+    "formula": "S = b·d²/6 • I = b·d³/12 • M_allow = Fb·S • L_strength = √(8M/w) • δ = 5wL⁴/(384EI) • L_360 = (384EI / (1800w))^(1/3)",
     "inputs": [
       {
-        "label": "Beam Width (mm)",
-        "val": "50"
+        "label": "Actual Cross-Section",
+        "val": "b = 50 mm, d = 200 mm"
       },
       {
-        "label": "Beam Depth (mm)",
-        "val": "200"
-      },
-      {
-        "label": "Bending Fb (MPa)",
-        "val": "10"
-      },
-      {
-        "label": "Youngs E (GPa)",
-        "val": "11"
-      },
-      {
-        "label": "Load (kN/m)",
-        "val": "3"
+        "label": "Material & Uniform Load",
+        "val": "Fb = 10 MPa, E = 11 GPa, w = 3 kN/m"
       }
     ],
     "outputs": [
       {
-        "label": "Moment Capacity",
-        "val": "3333.33 Nm"
+        "label": "Bending Moment Capacity (M_allow)",
+        "val": "3333.33 N·m"
       },
       {
-        "label": "Max Span",
+        "label": "Max Bending Span (L_strength)",
         "val": "2.981 m"
       },
       {
-        "label": "Deflection",
-        "val": "8.418 mm"
+        "label": "Deflection at L_strength (δ)",
+        "val": "8.43 mm"
+      },
+      {
+        "label": "L/360 Deflection-Limited Span",
+        "val": "2.963 m"
       }
     ]
   },
   "worm-gear-calculator": {
-    "title": "Worm Gear Ratio & Efficiency Calculator",
-    "description": "Calculate worm gear ratio, output speed, torque, and efficiency.",
-    "discipline": "Mechanical Power Transmission & Kinematics",
-    "standards": "ISO 6336 / AGMA 2001-D04 (Gear Rating), ISO 4183 / RMA IP-20 (Belt Drives), ISO 606 / ASME B29.1 (Roller Chains), ISO 3408 (Ball Screws)",
-    "cadContext": "Maintain exact center-to-center distance tolerances, backlash allowances, and shaft parallelism in your parametric CAD assembly layout to prevent premature tooth or belt wear.",
-    "formula": "i=z2/z1, n2=n1/i, eta=tan(g)*(cos(a)-u*sin(g))/(cos(a)*u+tan(g))",
+    "title": "Worm Gear Ratio, Torque & Mesh Efficiency Calculator",
+    "description": "Calculate worm drive reduction ratio, output speed, exact sliding mesh efficiency, output torque, and static self-locking check.",
+    "discipline": "Power Transmission & Gear Kinematics",
+    "standards": "Classical Worm-Driving Helical Thread Friction Efficiency Model",
+    "cadContext": "Verifies speed reduction, torque multiplication, and back-drivability when specifying worm gearboxes in mechanical assemblies.",
+    "formula": "i = z₂ / z₁ • n₂ = n₁ / i • η = tan(γ)·(cos α_n − μ·tan γ) / (cos α_n·tan γ + μ) • T₂ = T₁·i·η",
     "inputs": [
       {
-        "label": "Worm Threads",
-        "val": "2"
+        "label": "Gear Teeth & Input",
+        "val": "z₁ = 2, z₂ = 40, n₁ = 1500 RPM, T₁ = 10 N·m"
       },
       {
-        "label": "Wheel Teeth",
-        "val": "40"
-      },
-      {
-        "label": "Input Speed (RPM)",
-        "val": "1500"
-      },
-      {
-        "label": "Input Torque (Nm)",
-        "val": "10"
-      },
-      {
-        "label": "Lead Angle (deg)",
-        "val": "10"
-      },
-      {
-        "label": "Friction",
-        "val": "0.05"
+        "label": "Lead Angle, Friction & Pressure Angle",
+        "val": "γ = 10°, μ = 0.05, α_n = 20°"
       }
     ],
     "outputs": [
       {
-        "label": "Gear Ratio",
-        "val": "20.000 :1"
+        "label": "Gear Reduction Ratio (i)",
+        "val": "20.00 : 1"
       },
       {
-        "label": "Output Speed",
-        "val": "75.000 RPM"
+        "label": "Wheel Output Speed (n₂)",
+        "val": "75.00 RPM"
       },
       {
-        "label": "Output Torque",
-        "val": "147.03 Nm"
+        "label": "Mesh Efficiency (η)",
+        "val": "76.10 %"
       },
       {
-        "label": "Efficiency",
-        "val": "73.513 %"
+        "label": "Wheel Output Torque (T₂)",
+        "val": "152.20 N·m"
       }
     ]
   },
@@ -18478,153 +18392,85 @@
   },
   "web-cad-parametric": {
     "title": "Web Interactive 3D Parametric Mechanical CAD",
-    "description": "Evaluate 2D geometric sketch constraints and ordered 3D B-Rep feature operations (extrude, revolve, hole, fillet, chamfer, shell, boolean) with exact mass properties and STEP AP214 export.",
-    "discipline": "Mechanical Engineering, Solid B-Rep Modeling & CNC/Additive Manufacturing",
-    "standards": "ISO 10303-21 (STEP AP214 Automotive & Mechanical Design), ASME Y14.5 (Dimensioning & Tolerancing), ISO 2768-mK (General Geometrical Tolerances)",
-    "cadContext": "Exported ISO 10303-21 STEP AP214 solids and watertight Binary STL meshes can be imported directly into FreeCAD, SolidWorks, AutoCAD, Fusion, or 3D print slicers without server round-trips.",
-    "formula": "V = π × (Ro² - Ri²) × H • A_total = 2π(Ro² - Ri²) + 2π(Ro + Ri)H • Mass = (V / 1000) × ρ",
+    "description": "Build browser-local 3D parametric solids with 2D sketch constraints, mass properties, and STEP AP214 / Binary STL / DXF export.",
+    "discipline": "Parametric 3D Mechanical CAD",
+    "standards": "ISO 10303-21 (STEP AP214) & Analytical Hollow Cylinder Mass Properties",
+    "cadContext": "Client-side feature-tree CAD workbench computing exact analytical volume, surface area, and mass from nominal material densities.",
+    "formula": "V = π·(R_outer² − R_inner²)·H • A = 2π·(R_outer² − R_inner²) + 2π·(R_outer + R_inner)·H • m = (V / 1000)·ρ",
     "inputs": [
       {
-        "label": "Outer Boss Diameter Do (mm)",
-        "val": "80"
+        "label": "Base Hollow Cylinder",
+        "val": "OD = 80 mm (R = 40), ID = 30 mm (r = 15), H = 25 mm"
       },
       {
-        "label": "Center Bore Hole Di (mm)",
-        "val": "30"
-      },
-      {
-        "label": "Extrusion Height H (mm)",
-        "val": "25"
-      },
-      {
-        "label": "Engineering Material (6061-T6 Al)",
-        "val": "2.70 g/cm³"
+        "label": "Material Density",
+        "val": "2.70 g/cm³ (Aluminum)"
       }
     ],
     "outputs": [
       {
-        "label": "Net Solid Volume",
-        "val": "107992.25 mm³ (107.99 cm³)"
+        "label": "Solid Volume",
+        "val": "107,992.25 mm³"
       },
       {
-        "label": "Total Surface Area",
-        "val": "17278.76 mm² (172.79 cm²)"
+        "label": "Surface Area",
+        "val": "17,278.76 mm²"
       },
       {
-        "label": "Estimated Part Mass",
+        "label": "Estimated Mass",
         "val": "291.58 g"
-      },
-      {
-        "label": "Center of Gravity (Xc, Yc, Zc)",
-        "val": "(0.00, 0.00, 12.50) mm"
       }
     ]
   },
   "web-cad-sheetmetal-nesting": {
-    "title": "Web 2D Sheet Metal Unfolding, True-Shape Nesting & Laser CAM",
-    "description": "Compute DIN 6935 sheet metal bend allowance, outside setback, and bend deduction, optimize multi-part true-shape & hole-in-hole nesting, and compile ISO 6983 laser G-code.",
-    "discipline": "Sheet Metal Fabrication, Nesting Optimization & CNC Laser/Plasma CAM",
-    "standards": "DIN 6935 (Cold Bending of Flat Steel Products), ISO 6983-1 / RS-274D (CNC G-Code Programming), Machinery's Handbook (Neutral Axis K-Factor Formulation)",
-    "cadContext": "Unfolded flat patterns and nested multi-part sheets export cleanly to AC1027 DXF for press-brake tooling verification and ISO 6983 G-code (G00/G01/G03/M03/M05) with inside-first hole cutting and lead-in/lead-out vectors.",
-    "formula": "BA = (π/180) × θ × (R + K×T) • OSSB = tan(θ/2) × (R + T) • BD = 2×OSSB - BA • L_flat = L1 + L2 - BD",
+    "title": "Web 2D Sheet Metal Unfolding, Nesting & Laser CAM",
+    "description": "Compute sheet metal bend allowance, bend deduction, flat blank length, 2D polygon nesting, and pure-ASCII laser G-code locally.",
+    "discipline": "Sheet Metal Fabrication & 2D Laser CAM",
+    "standards": "Classical Neutral-Axis K-Factor Bend Geometry (BA, OSSB, BD) & Standard G21/G01/M05 Laser G-Code",
+    "cadContext": "Unfolds bent sheet-metal flanges into flat-pattern blanks, nests 2D profiles onto stock sheets, and previews CNC laser toolpaths.",
+    "formula": "BA = (π/180)·θ·(R + K·t) • OSSB = tan(θ/2)·(R + t) • BD = 2·OSSB − BA • L_flat = Leg1 + Leg2 − BD",
     "inputs": [
       {
-        "label": "Sheet Thickness T (mm)",
-        "val": "2.0"
-      },
-      {
-        "label": "Inside Bend Radius R (mm)",
-        "val": "2.0"
-      },
-      {
-        "label": "Bend Angle θ (°)",
-        "val": "90"
-      },
-      {
-        "label": "K-Factor (K)",
-        "val": "0.44"
-      },
-      {
-        "label": "Flange Legs L1 / L2 (mm)",
-        "val": "60 / 40"
-      },
-      {
-        "label": "Raw Sheet Dimensions (mm)",
-        "val": "1000 × 500"
+        "label": "Default 90° Bend",
+        "val": "t = 2 mm, R = 2 mm, K = 0.44, θ = 90°, Leg1 = 60 mm, Leg2 = 40 mm"
       }
     ],
     "outputs": [
       {
         "label": "Bend Allowance (BA)",
-        "val": "4.52 mm"
+        "val": "4.524 mm"
       },
       {
         "label": "Outside Setback (OSSB)",
-        "val": "4.00 mm"
+        "val": "4.000 mm"
       },
       {
         "label": "Bend Deduction (BD)",
-        "val": "3.48 mm"
+        "val": "3.476 mm"
       },
       {
-        "label": "Unfolded Flat Length (Lflat)",
-        "val": "96.52 mm"
-      },
-      {
-        "label": "Nested Sheet Utilization (22 Parts)",
-        "val": "96.22%"
+        "label": "Flat Blank Length (L_flat)",
+        "val": "96.524 mm"
       }
     ]
   },
   "web-cad-code-studio": {
     "title": "Web Procedural Code-CAD & Algorithmic Modeling Studio",
-    "description": "Compile declarative Code-CAD scripts with bidirectional @param slider annotations into 3D B-Rep geometry and ISO 10303-21 STEP AP214 / STL / DXF engineering files.",
-    "discipline": "Algorithmic Parametric CAD, Gear Kinematics & Generative Mechanical Design",
-    "standards": "ISO 21771 (Cylindrical Involute Gears & Geometry), ASME B16.5 (Pipe Flanges & Bolted Fittings), ISO 10303-21 (STEP AP214 Solid Exchange)",
-    "cadContext": "Code-driven parametric models eliminate manual sketch rebuilding across part families; @param annotations synchronize UI sliders directly with let-bindings in the script AST.",
-    "formula": "d = m × Z • db = d × cos(α) • da = d + 2m • df = d - 2.5m • p = π × m",
+    "description": "Write parametric part scripts with @param controls in-browser and export pure-ASCII STEP AP214, Binary STL, and 2D DXF.",
+    "discipline": "Procedural CAD & Algorithmic Geometry",
+    "standards": "ISO 10303-21 (STEP AP214) & Binary STL (84 + 50×N bytes) client-side mesh/B-Rep export",
+    "cadContext": "Compiles declarative parametric geometry scripts into interactive 3D previews and neutral CAD exchange files locally in the browser.",
+    "formula": "Parametric gear pitch diameter d = m × z • Binary STL bytes = 84 + 50 × N_triangles",
     "inputs": [
       {
-        "label": "Gear Module m (mm)",
-        "val": "2.5"
-      },
-      {
-        "label": "Teeth Count Z",
-        "val": "24"
-      },
-      {
-        "label": "Pressure Angle α (°)",
-        "val": "20"
-      },
-      {
-        "label": "Face Width b (mm)",
-        "val": "15"
-      },
-      {
-        "label": "Shaft Bore Diameter (mm)",
-        "val": "16"
+        "label": "Default Template",
+        "val": "Involute Spur Gear (24 teeth)"
       }
     ],
     "outputs": [
       {
-        "label": "Pitch Diameter (d = m·Z)",
-        "val": "60.00 mm"
-      },
-      {
-        "label": "Base Circle Diameter (db)",
-        "val": "56.38 mm"
-      },
-      {
-        "label": "Tip (da) / Root (df) Diameter",
-        "val": "65.00 / 53.75 mm"
-      },
-      {
-        "label": "Circular Pitch (p = π·m)",
-        "val": "7.85 mm"
-      },
-      {
-        "label": "Net Solid Volume",
-        "val": "39395.57 mm³ (39.40 cm³)"
+        "label": "Export Formats",
+        "val": "Pure-ASCII STEP AP214, Binary STL, 2D DXF, .cad.json"
       }
     ]
   },
