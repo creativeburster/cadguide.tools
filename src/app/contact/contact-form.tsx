@@ -9,15 +9,18 @@ export function ContactBody() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [subject, setSubject] = useState('');
+  const [message, setMessage] = useState('');
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const params = new URLSearchParams(window.location.search);
-      const urlSubject = params.get('subject');
-      if (urlSubject) {
-        setSubject(urlSubject);
-      }
-    }
+    const params = new URLSearchParams(window.location.search);
+    const urlSubject = params.get('subject');
+    const urlMessage = params.get('message');
+    if (!urlSubject && !urlMessage) return;
+    const rafId = window.requestAnimationFrame(() => {
+      if (urlSubject) setSubject(urlSubject);
+      if (urlMessage) setMessage(urlMessage);
+    });
+    return () => window.cancelAnimationFrame(rafId);
   }, []);
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -137,9 +140,9 @@ export function ContactBody() {
               <div className="flex items-start gap-6">
                 <div className="w-12 h-12 bg-yellow-100 rounded-2xl flex items-center justify-center shrink-0 text-xl">🤝</div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1 text-lg">Partnerships</h3>
-                  <p className="text-slate-600">Interested in advertising or a featured listing?</p>
-                  <p className="text-blue-600 font-medium">partners@cadguide.tools</p>
+                  <h3 className="font-bold text-slate-900 mb-1 text-lg">Partnerships &amp; Listings</h3>
+                  <p className="text-slate-600">Interested in fast-track listing or sponsoring a category?</p>
+                  <p className="text-blue-600 font-medium">support@cadguide.tools</p>
                 </div>
               </div>
             </div>
@@ -174,7 +177,9 @@ export function ContactBody() {
                 <label className="text-sm font-bold text-slate-700 ml-1">Message</label>
                 <textarea 
                   name="message"
-                  className="w-full min-h-[150px] p-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
+                  className="w-full min-h-[180px] p-4 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
                   placeholder="How can we help you?"
                   required
                 ></textarea>
