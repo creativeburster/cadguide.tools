@@ -859,7 +859,7 @@ const REFERENCE_DATASETS: Record<string, {
     note: 'Calculated for 90° air bending on cold-rolled mild steel (V = 8×T rule): BA = (π/2)·(R + K·T), BD = 2·(R + T) - BA.'
   },
   'cad-hardware-workstation-spec-builder': {
-    headers: ['CAD / BIM Software & Workload', 'Primary Bottleneck', 'Recommended CPU (2027)', 'System RAM (ECC / DDR5)', 'Workstation GPU (ISV Certified)', 'NVMe Storage & Scratch Disk'],
+    headers: ['CAD / BIM Software & Workload', 'Primary Bottleneck', 'Recommended CPU Tier', 'System RAM (ECC / DDR5)', 'Workstation GPU (ISV Certified)', 'NVMe Storage & Scratch Disk'],
     rows: [
       ['AutoCAD / BricsCAD / ZWCAD (2D Drafting)', 'Single-Core GHz & 2D Regen', 'Intel Core Ultra 7 / i7-14700K or Ryzen 7 9700X (5.5+ GHz)', '32 GB DDR5-6000', 'NVIDIA RTX A1000 / RTX 2000 Ada (8GB)', '1 TB PCIe 4.0 NVMe SSD'],
       ['SolidWorks / Inventor (< 1,000 Parts)', 'Single-Thread Parametric Rebuild', 'Intel Core Ultra 9 285K / i9-14900K (5.8+ GHz Turbo)', '64 GB DDR5', 'NVIDIA RTX 2000 Ada (16GB) or RTX A2000', '2 TB PCIe 4.0 NVMe (OS + PDM Local Cache)'],
@@ -888,17 +888,17 @@ const REFERENCE_DATASETS: Record<string, {
     note: 'Cross-ecosystem command and feature terminology mapping for engineers migrating between 2D/3D CAD platforms.'
   },
   'perpetual-cad-migration-compatibility-matrix': {
-    headers: ['Platform Name', 'License Model (2027)', 'One-Time Buyout Price (Est.)', '5-Year Total Cost (TCO)', 'Native File Kernel', 'LISP / VBA / API Support', 'Best Migration Target For'],
+    headers: ['Platform Name', 'License Model', 'Pricing Reference', 'Native File Kernel', 'LISP / VBA / API Support', 'Best Migration Target For'],
     rows: [
-      ['AutoCAD (Subscription Ref)', 'Annual Rental Only', 'N/A ($2,030 / yr)', '~$10,150 / seat', 'TrustedDWG (AC1032)', 'AutoLISP, VBA, .NET, ObjectARX', 'Baseline reference (Zero ownership after cancel)'],
-      ['ZWCAD Professional', 'Perpetual Buyout (Optional Maint.)', '~$899 – $1,199 one-time', '~$1,199 / seat (Saves 88%)', 'Native DWG (R14 to 2025+)', 'Full AutoLISP, VLISP, VBA, ZRX', 'Heavy 2D/3D AutoCAD drafting & LISP-dependent teams'],
-      ['BricsCAD Pro / BIM / Mech', 'Perpetual Buyout or Sub', '~$1,060 – $1,550 one-time', '~$1,550 / seat (Saves 84%)', 'Native DWG + ACIS 3D Kernel', 'Fast LISP (OpenLISP), BRX, .NET', 'Power users needing 2D DWG + parametric 3D/Sheet Metal'],
-      ['GStarCAD Professional', 'Perpetual Buyout', '~$799 – $990 one-time', '~$990 / seat (Saves 90%)', 'Native DWG (AC1032)', 'VLISP, VBA, GRX, .NET', 'High-speed large DWG opening & dynamic block editing'],
-      ['progeCAD Professional', 'Perpetual Buyout (No Dongle Lock)', '~$399 – $490 one-time', '~$490 / seat (Saves 95%)', 'IntelliCAD / ODA DWG', 'AutoLISP, SDS, COM, .NET', 'Small/medium firms seeking lowest cost per perpetual seat'],
-      ['DWG FastView Pro (Web/Mobile/PC)', 'Free Tier / Low-Cost VIP', '~$0 – $49 / yr', '~$195 / 5-yrs (Saves 98%)', 'Fast Cloud & Local DWG/3D', 'Markup, Measure, Layer, PDF/Print', 'Offloading 70% of non-drafting review, shop-floor & site seats'],
-      ['FreeCAD 1.0+', 'Open-Source (LGPLv2+)', '$0 Forever', '$0 / seat (Saves 100%)', 'OpenCASCADE (OCCT) B-Rep', 'Full Python 3 API & Macros', 'Zero-budget parametric 3D mechanical, FEM & CAM workflows']
+      ['AutoCAD (Subscription Ref)', 'Annual Subscription', 'Official Autodesk Pricing', 'TrustedDWG (AC1032)', 'AutoLISP, VBA, .NET, ObjectARX', 'Baseline reference for full Autodesk ecosystem workflows'],
+      ['ZWCAD Professional', 'Perpetual Buyout (Optional Maint.)', 'Official ZWSOFT Pricing', 'Native DWG (R14 to AC1032)', 'AutoLISP, VLISP, VBA, ZRX', '2D/3D DWG drafting & LISP-dependent teams'],
+      ['BricsCAD Pro / BIM / Mech', 'Perpetual Buyout or Subscription', 'Official Bricsys Pricing', 'Native DWG + ACIS 3D Kernel', 'OpenLISP, BRX, .NET', 'Power users needing 2D DWG + parametric 3D/Sheet Metal'],
+      ['GstarCAD Professional', 'Perpetual Buyout', 'Official Gstarsoft Pricing', 'Native DWG (AC1032)', 'VLISP, VBA, GRX, .NET', 'High-speed large DWG opening & dynamic block editing'],
+      ['progeCAD Professional', 'Perpetual Buyout', 'Official progeSOFT Pricing', 'IntelliCAD / ODA DWG', 'AutoLISP, SDS, COM, .NET', 'Small/medium firms seeking perpetual DWG authoring seats'],
+      ['DWG FastView (Web/Mobile/PC)', 'Free Tier / Paid Plans', 'Official DWG FastView Site', 'Cloud & Local DWG/3D Viewer', 'Markup, Measure, Layer, PDF/Print', 'Offloading non-drafting review, shop-floor & site seats'],
+      ['FreeCAD 1.0+', 'Open-Source (LGPLv2+)', 'Free / Open-Source', 'OpenCASCADE (OCCT) B-Rep', 'Full Python 3 API & Macros', 'Zero-budget parametric 3D mechanical, FEM & CAM workflows']
     ],
-    note: '5-Year TCO calculated per single seat based on published MSRP. Pairing 2 perpetual authoring seats with 8 DWG FastView review seats cuts team licensing costs by up to 92%.'
+    note: 'Licensing terms and pricing vary by region and currency — check each vendor official pricing page and use our CAD License TCO Calculator (/toolbox/cad-license-tco-calculator) for custom multi-year modeling.'
   },
   'smartplant-3d-shortcuts-sheet': {
     headers: ['Key / Combination', 'SmartPlant 3D (SP3D / S3D) Command', 'Task Environment', 'Engineering Workflow Description'],
@@ -1374,12 +1374,36 @@ const TROUBLESHOOT_DATASETS: Record<string, {
   }
 };
 
-// Tool-specific starting inputs (real-unit defaults instead of the generic 100 / 25 / 1.5).
+// Tool-specific starting inputs (real-unit engineering defaults for every dynamic calculator & generator).
 const INITIAL_PARAMS: Record<string, [number, number, number]> = {
+  // Dynamic calculators (15) + calculation validator (1)
   'thread-engagement-length-checker': [10, 1.5, 1.0],
+  'truss-analysis-2d-calculator': [12, 1.5, 120],
+  'frame-analysis-2d-calculator': [50, 4.0, 25000],
+  'diaphragm-analysis-calculator': [12, 24, 12],
+  'rc-section-design-calculator': [120, 450, 300],
+  'moving-load-beam-calculator': [110, 12, 1.2],
+  'principal-stress-transformation-calculator': [120, 40, 50],
+  'slab-load-distribution-calculator': [12, 4.5, 1.4],
+  'braced-excavation-analysis-calculator': [8, 19, 0.33],
+  'anchored-excavation-analysis-calculator': [250, 7, 120],
+  'tunnel-settlement-calculator': [6.5, 18, 1.0],
+  'tunnel-rmr-support-calculator': [75, 24, 22],
+  'pipe-jacking-force-calculator': [120, 1.5, 3.0],
+  'formwork-design-calculator': [4.0, 20, 1.5],
+  'scaffold-design-calculator': [18, 4.5, 2.0],
+  'bal-fire-risk-assessment-calculator': [25, 5, 1.0],
+  // Dynamic generators (10)
   'cam-profile-generator': [40, 15, 120],
-  'cad-subscription-vs-perpetual-roi-calculator': [10, 2030, 899],
-  'cad-floating-license-seat-calculator': [35, 3.0, 2200],
+  'involute-gear-dxf-generator': [20, 24, 2.0],
+  'fastener-profile-generator': [40, 10, 1.5],
+  'title-block-drawing-frame-generator': [841, 594, 10],
+  'cnc-2d-profile-toolpath-generator': [100, 60, 2.0],
+  'spring-flat-pattern-generator': [24, 8, 2.5],
+  'gcode-drilling-cycle-generator': [120, 20, 3.0],
+  'lisp-batch-purge-script-generator': [1, 3, 1],
+  'cad-custom-hatch-pat-generator': [45, 5, 6],
+  'thread-milling-gcode-generator': [120, 12, 1.75],
 };
 
 export default function GenericToolboxClient({ tool }: GenericToolboxClientProps) {
@@ -1574,15 +1598,15 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Truss Span Length L (m)',
         labelB: 'Truss Depth / Height h (m)',
-        labelC: 'Total Gravity Load Factor (×100 kN)',
-        formula: 'F_chord_max = (P_total · L) / (8 · h) • F_web_max = (P_total / 2) / sin(θ) (2D Pin-Jointed Truss Method of Sections)',
+        labelC: 'Total Gravity Load P_total (kN)',
+        formula: 'F_chord_max = (P_total · L) / (8 · h) • F_web_max = (P_total / 2) · √2 (2D Pin-Jointed Truss Method of Sections, 45° Web)',
         unit: 'kN',
         secondaryLabel: 'Max Web Diagonal Force & Span-to-Depth Ratio',
         desc: 'Maximum Top/Bottom Chord Axial Force & Web Diagonal Force',
         calc: (a: number, b: number, c: number) => {
-          const span = Math.max(2, a > 40 ? a / 5 : a);
-          const depth = Math.max(0.5, b > 10 ? b / 12.5 : b);
-          const pTotal = Math.max(10, c * 100);
+          const span = Math.max(0.5, Number.isFinite(a) ? a : 12);
+          const depth = Math.max(0.2, Number.isFinite(b) ? b : 1.5);
+          const pTotal = Math.max(0, Number.isFinite(c) ? c : 120);
           const fChord = (pTotal * span) / (8 * depth);
           const fWeb = (pTotal / 2) * Math.SQRT2;
           const ratio = span / depth;
@@ -1600,15 +1624,15 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Lateral Story Shear H (kN)',
         labelB: 'Column Clear Height h (m)',
-        labelC: 'Column Flexural Stiffness EI Factor',
+        labelC: 'Column Flexural Stiffness EI (kN·m²)',
         formula: 'M_col = (H · h) / 4 • Δ_sway = (H · h³) / (24 · EI) (2D Portal Frame Rigid-Joint Sway Analysis)',
         unit: 'kNm',
         secondaryLabel: 'Lateral Story Drift Δ_sway & Drift Ratio',
         desc: 'Maximum Column End Bending Moment & Lateral Story Drift',
         calc: (a: number, b: number, c: number) => {
-          const hLoad = Math.max(1, a);
-          const colH = Math.max(2, b > 12 ? b / 5 : b);
-          const ei = Math.max(5000, c * 25000);
+          const hLoad = Math.max(0, Number.isFinite(a) ? a : 50);
+          const colH = Math.max(0.5, Number.isFinite(b) ? b : 4.0);
+          const ei = Math.max(100, Number.isFinite(c) ? c : 25000);
           const mCol = (hLoad * colH) / 4;
           const driftMm = ((hLoad * Math.pow(colH, 3)) / (24 * ei)) * 1000;
           const driftLimit = (colH * 1000) / 400;
@@ -1626,15 +1650,15 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Distributed Lateral Load w_u (kN/m)',
         labelB: 'Diaphragm Span L (m)',
-        labelC: 'Diaphragm Chord Depth Factor (×10 m)',
-        formula: 'V_max = (w_u · L) / 2 • v_u = V_max / B • T_chord = (w_u · L²) / (8 · B) (ASCE 7 / SDPWS Diaphragm Mechanics)',
+        labelC: 'Diaphragm Depth B (m)',
+        formula: 'V_max = (w_u · L) / 2 • v_u = V_max / B • T_chord = (w_u · L²) / (8 · B) (Simple-Beam Diaphragm Mechanics)',
         unit: 'kN/m',
         secondaryLabel: 'Flange Chord Axial Force T_chord (kN)',
         desc: 'Maximum Unit Diaphragm Shear Demand v_u & Chord Tension/Compression',
         calc: (a: number, b: number, c: number) => {
-          const wu = Math.max(0.5, a > 30 ? a / 10 : a);
-          const spanL = Math.max(4, b);
-          const depthB = Math.max(3, c * 10);
+          const wu = Math.max(0, Number.isFinite(a) ? a : 12);
+          const spanL = Math.max(1, Number.isFinite(b) ? b : 24);
+          const depthB = Math.max(1, Number.isFinite(c) ? c : 12);
           const vMax = (wu * spanL) / 2;
           const unitShear = vMax / depthB;
           const tChord = (wu * Math.pow(spanL, 2)) / (8 * depthB);
@@ -1647,45 +1671,20 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       };
     }
 
-    // 6. 偏心荷载螺栓群应力校核计算器 (bolt-group-analysis-calculator)
-    if (s === 'bolt-group-analysis-calculator') {
-      return {
-        labelA: 'Eccentric Shear Load P (kN)',
-        labelB: 'Total Bolts in Group n',
-        labelC: 'Eccentricity Ratio e / r_max',
-        formula: 'R_d = P / n • R_t = (P · e · r_max) / Σr_i² • R_max = √(R_d² + R_t²) ≤ ϕR_n (AISC 360 Elastic Vector Method)',
-        unit: 'kN/bolt',
-        secondaryLabel: 'Safety Factor vs M20 Grade 8.8 (ϕR_n = 94.1 kN)',
-        desc: 'Maximum Resultant Shear Force on Critical Corner Bolt',
-        calc: (a: number, b: number, c: number) => {
-          const nBolts = Math.max(2, Math.min(24, b > 16 ? 8 : Math.round(b)));
-          const rDirect = a / nBolts;
-          const rTorsion = rDirect * Math.max(0.2, c);
-          const rMax = Math.sqrt(Math.pow(rDirect, 2) + Math.pow(rTorsion, 2) + rDirect * rTorsion);
-          const sf = 94.1 / Math.max(0.1, rMax);
-          return {
-            primary: rMax.toFixed(1),
-            secondary: `SF = ${sf.toFixed(2)} (R_direct = ${rDirect.toFixed(1)} kN)`,
-            pass: sf >= 1.25
-          };
-        }
-      };
-    }
-
     // 7. 钢筋混凝土矩形截面受弯配筋计算器 (rc-section-design-calculator)
     if (s === 'rc-section-design-calculator') {
       return {
         labelA: 'Factored Bending Moment M_u (kNm)',
         labelB: 'Effective Section Depth d (mm)',
-        labelC: 'Section Width Factor b (×200 mm)',
-        formula: 'A_s = M_u / (ϕ · f_y · 0.9d) • a = (A_s · f_y) / (0.85 · f\'c · b) (ACI 318-19 Ultimate Strength Design)',
+        labelC: 'Section Width b (mm)',
+        formula: 'A_s = M_u / (ϕ · f_y · 0.9d) • a = (A_s · f_y) / (0.85 · f\'c · b) (ACI 318-19 Ultimate Strength Estimate)',
         unit: 'mm²',
         secondaryLabel: 'Whitney Block Depth a & Reinforcement Ratio ρ',
-        desc: 'Required Tensile Steel Area A_s (f_y = 420 MPa, f\'c = 30 MPa)',
+        desc: 'Required Tensile Steel Area A_s (ϕ = 0.9, f_y = 420 MPa, f\'c = 30 MPa)',
         calc: (a: number, b: number, c: number) => {
-          const mu = Math.max(5, a);
-          const dEff = Math.max(150, b < 100 ? b * 18 : b);
-          const widthB = Math.max(150, c * 200);
+          const mu = Math.max(0, Number.isFinite(a) ? a : 120);
+          const dEff = Math.max(50, Number.isFinite(b) ? b : 450);
+          const widthB = Math.max(100, Number.isFinite(c) ? c : 300);
           const fy = 420;
           const fc = 30;
           const asReq = (mu * 1e6) / (0.9 * fy * (0.9 * dEff));
@@ -1706,14 +1705,14 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
         labelA: 'Tandem Axle Load P_axle (kN)',
         labelB: 'Girder Span Length L (m)',
         labelC: 'Axle Spacing s (m)',
-        formula: 'M_abs_max = (P · (L - s/2)²) / (2 · L) • V_max = P · (2 - s/L) (AASHTO LRFD / Muller-Breslau Theorem)',
+        formula: 'M_abs_max = (P · (L - s/2)²) / (2 · L) • V_max = P · (2 - s/L) (Equal-Load Tandem Moving Load Envelope)',
         unit: 'kNm',
         secondaryLabel: 'Maximum Support Shear Envelope V_max (kN)',
         desc: 'Absolute Maximum Bending Moment Under Moving Tandem Axle Load',
         calc: (a: number, b: number, c: number) => {
-          const pAxle = Math.max(5, a);
-          const span = Math.max(4, b);
-          const spacing = Math.min(span * 0.8, Math.max(0.5, c));
+          const pAxle = Math.max(0, Number.isFinite(a) ? a : 110);
+          const span = Math.max(1, Number.isFinite(b) ? b : 12);
+          const spacing = Math.min(span * 0.9, Math.max(0, Number.isFinite(c) ? c : 1.2));
           const mAbs = (pAxle * Math.pow(span - spacing / 2, 2)) / (2 * span);
           const vMax = pAxle * (2 - spacing / span);
           return {
@@ -1730,20 +1729,20 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Normal Stress σ_x (MPa)',
         labelB: 'Normal Stress σ_y (MPa)',
-        labelC: 'Shear Stress Factor τ_xy (×40 MPa)',
+        labelC: 'In-Plane Shear Stress τ_xy (MPa)',
         formula: 'σ_1,2 = (σ_x+σ_y)/2 ± √[((σ_x-σ_y)/2)² + τ_xy²] • σ_vm = √(σ_1² - σ_1σ_2 + σ_2²) (Mohr\'s Stress Circle)',
         unit: 'MPa',
         secondaryLabel: 'Minor Principal Stress σ₂ & Von Mises Stress',
         desc: 'Major Principal Stress σ₁ & Maximum In-Plane Shear Transformation',
         calc: (a: number, b: number, c: number) => {
-          const sx = a;
-          const sy = b;
-          const txy = c * 40;
+          const sx = Number.isFinite(a) ? a : 120;
+          const sy = Number.isFinite(b) ? b : 40;
+          const txy = Number.isFinite(c) ? c : 50;
           const avg = (sx + sy) / 2;
           const radius = Math.sqrt(Math.pow((sx - sy) / 2, 2) + Math.pow(txy, 2));
           const s1 = avg + radius;
           const s2 = avg - radius;
-          const vm = Math.sqrt(s1 * s1 - s1 * s2 + s2 * s2);
+          const vm = Math.sqrt(Math.max(0, s1 * s1 - s1 * s2 + s2 * s2));
           return {
             primary: s1.toFixed(1),
             secondary: `σ₂ = ${s2.toFixed(1)} MPa • σ_vm = ${vm.toFixed(1)} MPa`,
@@ -1758,15 +1757,15 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Factored Slab Surface Load w_u (kN/m²)',
         labelB: 'Short Span Length L_x (m)',
-        labelC: 'Aspect Ratio m = L_y / L_x (1.0–2.0)',
+        labelC: 'Aspect Ratio m = L_y / L_x (1.0–3.0)',
         formula: 'α_x = m⁴ / (1 + m⁴) • w_x = α_x · w_u • M_x = (w_x · L_x²) / 8 (Rankine-Grashoff Two-Way Slab Theory)',
         unit: 'kNm/m',
         secondaryLabel: 'Short-Span Load Share α_x & Behavior Mode',
         desc: 'Short-Span Strip Bending Moment Per Meter Width M_x',
         calc: (a: number, b: number, c: number) => {
-          const wu = Math.max(1, a > 30 ? a / 8 : a);
-          const lx = Math.max(2, b > 12 ? b / 5 : b);
-          const mRatio = Math.max(1.0, Math.min(3.0, c));
+          const wu = Math.max(0, Number.isFinite(a) ? a : 12);
+          const lx = Math.max(0.5, Number.isFinite(b) ? b : 4.5);
+          const mRatio = Math.max(1.0, Math.min(5.0, Number.isFinite(c) ? c : 1.4));
           const alphaX = Math.pow(mRatio, 4) / (1 + Math.pow(mRatio, 4));
           const wx = alphaX * wu;
           const mx = (wx * Math.pow(lx, 2)) / 8;
@@ -1780,41 +1779,20 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       };
     }
 
-    // 11. ACI 混凝土配合比与水灰比计算 (concrete-mix-design-aci-calculator)
-    if (s.includes('concrete-mix') || s.includes('cement') || s.includes('grout')) {
-      return {
-        labelA: 'Target Batch Volume V (m³)',
-        labelB: 'Cement Content per m³ (kg/m³)',
-        labelC: 'Water-Cement Ratio w/c (0.35–0.65)',
-        formula: 'W_water = V · C · (w/c) • f\'c_est ≈ 96 · (w/c)^(-1.5) (ACI 211.1 Concrete Mix Proportioning)',
-        unit: 'kg Cement',
-        secondaryLabel: 'Mixing Water / Est. 28-Day Strength',
-        desc: 'Total Cement Mass & Required Mixing Water',
-        calc: (a: number, b: number, c: number) => {
-          const effVol = a > 20 ? a / 10 : Math.max(0.1, a);
-          const cementKg = effVol * Math.max(250, b * 14);
-          const wc = c > 1 ? 0.45 : Math.max(0.25, c);
-          const waterL = cementKg * wc;
-          const fcEst = 22 / Math.pow(wc, 1.3);
-          return { primary: cementKg.toFixed(0), secondary: `${waterL.toFixed(0)} L H₂O (~${fcEst.toFixed(0)} MPa)`, pass: wc <= 0.55 };
-        }
-      };
-    }
-
     // 12. 内支撑基坑开挖土压力与支撑轴力计算器 (braced-excavation-analysis-calculator)
     if (s === 'braced-excavation-analysis-calculator') {
       return {
         labelA: 'Excavation Depth H (m)',
         labelB: 'Soil Unit Weight γ (kN/m³)',
-        labelC: 'Active Pressure Coefficient K_a (0.25–0.50)',
-        formula: 'p_a = 0.65 · K_a · γ · H • P_total = p_a · H (Terzaghi-Peck Apparent Earth Pressure Diagram)',
+        labelC: 'Active Pressure Coefficient K_a (0.15–0.65)',
+        formula: 'p_a = 0.65 · K_a · γ · H • P_total = p_a · H (Terzaghi-Peck Apparent Earth Pressure in Sand)',
         unit: 'kN/m',
         secondaryLabel: 'Apparent Envelope Pressure p_a (kPa)',
         desc: 'Total Lateral Strut Thrust Per Meter of Braced Excavation Wall',
         calc: (a: number, b: number, c: number) => {
-          const depthH = Math.max(2, a > 25 ? a / 10 : a);
-          const gamma = Math.max(14, Math.min(24, b > 24 ? 19 : b));
-          const ka = c > 1 ? 0.33 : Math.max(0.15, c);
+          const depthH = Math.max(0.5, Number.isFinite(a) ? a : 8);
+          const gamma = Math.max(10, Math.min(26, Number.isFinite(b) ? b : 19));
+          const ka = Math.max(0.1, Math.min(1.0, Number.isFinite(c) ? c : 0.33));
           const pa = 0.65 * ka * gamma * depthH;
           const pTotal = pa * depthH;
           return {
@@ -1831,15 +1809,15 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       return {
         labelA: 'Design Anchor Pull Force T_d (kN)',
         labelB: 'Fixed Bond Zone Length L_bond (m)',
-        labelC: 'Ultimate Grout-Soil Bond Stress Factor (×100 kPa)',
-        formula: 'R_ult = π · D_bh · L_bond · τ_bond • FS = R_ult / T_d ≥ 1.50 (FHWA-IF-99-015 / BS 8081 Ground Anchors)',
+        labelC: 'Ultimate Grout-Soil Bond Stress τ_bond (kPa)',
+        formula: 'R_ult = π · D_bh · L_bond · τ_bond • FS = R_ult / T_d ≥ 1.50 (D_bh = 0.15 m Borehole Ground Anchor)',
         unit: 'kN',
         secondaryLabel: 'Anchor Pullout Safety Factor FS (D_bh = 150 mm)',
         desc: 'Ultimate Anchor Grout-Ground Bond Pullout Capacity R_ult',
         calc: (a: number, b: number, c: number) => {
-          const tDesign = Math.max(10, a);
-          const lBond = Math.max(3, b > 20 ? b / 3 : b);
-          const tauBond = Math.max(50, c * 120);
+          const tDesign = Math.max(1, Number.isFinite(a) ? a : 250);
+          const lBond = Math.max(1, Number.isFinite(b) ? b : 7);
+          const tauBond = Math.max(10, Number.isFinite(c) ? c : 120);
           const dBh = 0.15;
           const rUlt = Math.PI * dBh * lBond * tauBond;
           const fs = rUlt / tDesign;
@@ -1856,16 +1834,16 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     if (s === 'tunnel-settlement-calculator') {
       return {
         labelA: 'Tunnel Excavation Diameter D (m)',
-        labelB: 'Crown Overburden Depth z_0 (m)',
+        labelB: 'Axis Depth z_0 (m)',
         labelC: 'Ground Volume Loss Ratio V_L (%)',
-        formula: 'i = 0.5 · z_0 • S_max = (0.313 · V_L · D²) / i (Peck 1969 Gaussian Surface Settlement Trough)',
+        formula: 'i = 0.5 · z_0 • S_max = (0.313 · (V_L/100) · D²) / i (Peck 1969 Gaussian Surface Settlement Trough)',
         unit: 'mm',
         secondaryLabel: 'Trough Inflection Width i (m) & Limit Check',
         desc: 'Maximum Centerline Surface Settlement S_max Above Shield Tunnel',
         calc: (a: number, b: number, c: number) => {
-          const diaD = Math.max(2, a > 18 ? 6.5 : a);
-          const z0 = Math.max(4, b);
-          const vlPct = Math.max(0.1, c);
+          const diaD = Math.max(0.5, Number.isFinite(a) ? a : 6.5);
+          const z0 = Math.max(1, Number.isFinite(b) ? b : 18);
+          const vlPct = Math.max(0, Number.isFinite(c) ? c : 1.0);
           const iWidth = 0.5 * z0;
           const sMaxMm = ((0.313 * (vlPct / 100) * Math.pow(diaD, 2)) / iWidth) * 1000;
           return {
@@ -1881,17 +1859,18 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     if (s === 'tunnel-rmr-support-calculator') {
       return {
         labelA: 'Rock Quality Designation RQD (%)',
-        labelB: 'UCS + Joint Spacing Rating (0–40)',
-        labelC: 'Joint Condition & Groundwater Factor (0.5–2.0)',
-        formula: 'RMR_89 = R_UCS + R_RQD + R_spacing + R_cond + R_GW • Q ≈ e^((RMR-44)/9) (Bieniawski 1989 RMR Classification)',
+        labelB: 'UCS + Joint Spacing Sub-Rating (0–40)',
+        labelC: 'Joint Condition + Groundwater Sub-Rating (0–40)',
+        formula: 'RMR_89 = R_RQD + R_(UCS+spacing) + R_(cond+GW) (Bieniawski 1989 RMR Classification, 0–100 Scale)',
         unit: 'RMR Points',
         secondaryLabel: 'Rock Mass Class & Stand-Up Support Grade',
         desc: 'Bieniawski Rock Mass Rating (RMR89) & Tunnel Support Class',
         calc: (a: number, b: number, c: number) => {
-          const rqdScore = Math.min(20, Math.max(3, Math.round(Math.min(100, a) * 0.2)));
-          const baseScore = Math.min(40, Math.max(5, b));
-          const condScore = Math.min(40, Math.max(5, Math.round(c * 20)));
-          const rmr = Math.min(100, Math.max(10, rqdScore + baseScore + condScore));
+          const rqdPct = Math.min(100, Math.max(0, Number.isFinite(a) ? a : 75));
+          const rqdScore = Math.min(20, Math.max(3, Math.round(rqdPct * 0.2)));
+          const baseScore = Math.min(40, Math.max(0, Number.isFinite(b) ? b : 24));
+          const condScore = Math.min(40, Math.max(0, Number.isFinite(c) ? c : 22));
+          const rmr = Math.min(100, Math.max(0, rqdScore + baseScore + condScore));
           const rockClass = rmr >= 81 ? 'Class I (Very Good)' : rmr >= 61 ? 'Class II (Good)' : rmr >= 41 ? 'Class III (Fair)' : rmr >= 21 ? 'Class IV (Poor)' : 'Class V (Very Poor)';
           return {
             primary: rmr.toFixed(0),
@@ -1908,14 +1887,14 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
         labelA: 'Jacking Drive Length L (m)',
         labelB: 'Outer Pipe Diameter D_e (m)',
         labelC: 'Lubricated Skin Friction f_s (kPa)',
-        formula: 'F_skin = π · D_e · L · f_s • F_total = F_face + F_skin (ATV-A 161 / PJA Microtunnelling Jacking Model)',
+        formula: 'F_skin = π · D_e · L · f_s • F_face = (π · D_e² / 4) · 180 kPa • F_total = F_face + F_skin',
         unit: 'kN',
         secondaryLabel: 'Frictional Component F_skin & Face Pressure',
         desc: 'Total Required Hydraulic Jacking Thrust Force F_total',
         calc: (a: number, b: number, c: number) => {
-          const lenL = Math.max(10, a);
-          const diaDe = Math.max(0.4, b > 5 ? b / 12.5 : b);
-          const fs = Math.max(0.5, c * 2.5);
+          const lenL = Math.max(1, Number.isFinite(a) ? a : 120);
+          const diaDe = Math.max(0.2, Number.isFinite(b) ? b : 1.5);
+          const fs = Math.max(0, Number.isFinite(c) ? c : 3.0);
           const fSkin = Math.PI * diaDe * lenL * fs;
           const fFace = (Math.PI * Math.pow(diaDe, 2) / 4) * 180;
           const fTotal = fSkin + fFace;
@@ -1934,14 +1913,14 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
         labelA: 'Concrete Pour Height H_pour (m)',
         labelB: 'Placement Temperature T (°C)',
         labelC: 'Vertical Pour Rate R (m/h)',
-        formula: 'P_max = C_w · C_c · [7.2 + (785 · R) / (T + 17.8)] ≤ ρ·g·H (ACI 347R-14 Formwork Lateral Pressure)',
+        formula: 'P_max = min(24·H, max(30, 7.2 + 785·R / (T + 17.8))) kPa (ACI 347R-14 Wall Formwork Pressure)',
         unit: 'kPa',
         secondaryLabel: 'Hydrostatic Limit P_hydro & Governing Tie Load',
         desc: 'Maximum Fresh Concrete Lateral Pressure on Wall/Column Formwork',
         calc: (a: number, b: number, c: number) => {
-          const hPour = Math.max(1, a > 15 ? a / 20 : a);
-          const tempC = Math.max(5, Math.min(40, b));
-          const rateR = Math.max(0.3, c);
+          const hPour = Math.max(0.5, Number.isFinite(a) ? a : 4.0);
+          const tempC = Math.max(0, Math.min(50, Number.isFinite(b) ? b : 20));
+          const rateR = Math.max(0.1, Number.isFinite(c) ? c : 1.5);
           const pFormula = 7.2 + (785 * rateR) / (tempC + 17.8);
           const pHydro = 24.0 * hPour;
           const pMax = Math.min(pHydro, Math.max(30, pFormula));
@@ -1958,16 +1937,16 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     if (s === 'scaffold-design-calculator') {
       return {
         labelA: 'Total Scaffold Height H_scaff (m)',
-        labelB: 'Bay Length × Width Area Factor (×0.1 m²)',
+        labelB: 'Tributary Platform Bay Area A (m²)',
         labelC: 'Platform Duty Live Load q_L (kN/m²)',
-        formula: 'N_ed = 1.35 · G_k + 1.50 · Q_k • N_b,Rd = χ · A · f_y / γ_M1 (EN 12811-1 / OSHA 1926.451 Scaffold Design)',
+        formula: 'G_k = (H/2)·0.45 • Q_k = A·q_L • N_ed = 1.35·G_k + 1.50·Q_k ≤ 30.5 kN (EN 12811-1 Load Combination)',
         unit: 'kN/leg',
         secondaryLabel: 'Buckling Utilization vs Ø48.3×3.2 Standard (30.5 kN)',
         desc: 'Factored Axial Compression Load Per Scaffold Standard Leg N_ed',
         calc: (a: number, b: number, c: number) => {
-          const height = Math.max(2, a > 40 ? 24 : a);
-          const bayArea = Math.max(1.5, b * 0.15);
-          const liveQ = Math.max(0.75, c * 1.5);
+          const height = Math.max(1, Number.isFinite(a) ? a : 18);
+          const bayArea = Math.max(0.5, Number.isFinite(b) ? b : 4.5);
+          const liveQ = Math.max(0, Number.isFinite(c) ? c : 2.0);
           const deadLoad = (height / 2) * 0.45;
           const liveLoad = bayArea * liveQ;
           const nEd = 1.35 * deadLoad + 1.5 * liveLoad;
@@ -1987,14 +1966,14 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
         labelA: 'Defendable Space Distance d (m)',
         labelB: 'Effective Downslope Angle θ (deg)',
         labelC: 'Vegetation Fuel Factor (1.0 = Forest, 0.5 = Woodland)',
-        formula: 'q_rad = (1050 · F_veg · e^(0.06·θ)) / d^1.15 → BAL-LOW / 12.5 / 19 / 29 / 40 / FZ (AS 3959:2018 Method 1 & 2)',
+        formula: 'q_rad = (420 · F_veg · e^(0.055·θ)) / d^1.12 → BAL-LOW / 12.5 / 19 / 29 / 40 / FZ (Screening Estimate)',
         unit: 'kW/m²',
-        secondaryLabel: 'AS 3959 Bushfire Attack Level (BAL) Rating',
-        desc: 'Peak Radiant Heat Flux & Mandatory Bushfire Construction Standard',
+        secondaryLabel: 'Estimated Bushfire Attack Level (BAL) Rating',
+        desc: 'Screening Radiant Heat Flux & Indicative BAL Construction Band',
         calc: (a: number, b: number, c: number) => {
-          const dist = Math.max(2, a > 100 ? 25 : a);
-          const slope = Math.max(0, Math.min(30, b > 30 ? 10 : b));
-          const veg = Math.max(0.3, c);
+          const dist = Math.max(1, Number.isFinite(a) ? a : 25);
+          const slope = Math.max(0, Math.min(30, Number.isFinite(b) ? b : 5));
+          const veg = Math.max(0.1, Number.isFinite(c) ? c : 1.0);
           const qRad = (420 * veg * Math.exp(0.055 * slope)) / Math.pow(dist, 1.12);
           const bal = qRad > 40 ? 'BAL-FZ (Flame Zone)' : qRad > 29 ? 'BAL-40' : qRad > 19 ? 'BAL-29' : qRad > 12.5 ? 'BAL-19' : qRad > 4 ? 'BAL-12.5' : 'BAL-LOW';
           return {
@@ -2147,19 +2126,20 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     }
 
     if (s.includes('lisp') || s.includes('purge')) {
+      const passes = Math.max(1, Math.min(5, Math.round(paramB)));
       const ext = '.lsp';
       const code = `;; ============================================================================
 ;; CADGuide Automated Batch Purge & Database Audit Routine (${tool.title})
 ;; Target: AutoCAD / BricsCAD / ZWCAD / GstarCAD LISP Engine
-;; Parameters: Audit Fix=${paramA > 0 ? 'YES' : 'NO'}, Purge Depth=${Math.max(1, Math.round(paramB))}, RegApp Limit=${Math.round(paramC * 100)}
+;; Parameters: Audit Fix=${paramA > 0 ? 'YES' : 'NO'}, Purge Passes=${passes}, Purge RegApps=${paramC > 0 ? 'YES' : 'NO'}
 ;; ============================================================================
 (defun c:CG_BATCH_CLEAN ( / doc)
   (vl-load-com)
   (setvar "CMDECHO" 0)
   (princ "\\n[CADGuide] Starting deep DWG database purge and RegApp cleanup...")
-  (repeat ${Math.max(1, Math.min(5, Math.round(paramB / 10)))}
+  (repeat ${passes}
     (command "_.-PURGE" "_All" "*" "_No")
-    (command "_.-PURGE" "_Regapps" "*" "_No")
+    ${paramC > 0 ? '(command "_.-PURGE" "_Regapps" "*" "_No")' : '; RegApps purge disabled'}
     (command "_.-PURGE" "_Zero" "_No")
     (command "_.-PURGE" "_Empty" "_No")
   )
@@ -2171,8 +2151,8 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
 )`;
       return {
         labelA: 'Enable Database AUDIT (1=Yes, 0=No)',
-        labelB: 'Recursive Purge Passes (x10)',
-        labelC: 'RegApp Threshold Factor',
+        labelB: 'Recursive Purge Passes (1–5)',
+        labelC: 'Purge RegApps (1=Yes, 0=No)',
         ext,
         filename: `${tool.slug}${ext}`,
         lang: 'AutoLISP (.LSP)',
@@ -2180,10 +2160,10 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
       };
     }
 
-    if (s.includes('hatch') || s.includes('pat')) {
-      const spacing = Math.max(1, paramB);
+    if (s.includes('hatch') || s.includes('-pat-') || s.endsWith('-pat')) {
+      const spacing = Math.max(0.5, paramB);
       const angle = paramA % 360;
-      const dash = Math.max(1, paramC * 10);
+      const dash = Math.max(0.5, paramC);
       const ext = '.pat';
       const code = `; ============================================================================
 ; CADGuide Custom Hatch Pattern Definition (ISO / ASME Standard .PAT)
@@ -2197,7 +2177,7 @@ ${((angle + 90) % 360).toFixed(2)}, 0, 0, ${ (spacing / 2).toFixed(3) }, ${spaci
       return {
         labelA: 'Primary Hatch Angle (deg)',
         labelB: 'Line Pitch Spacing (mm)',
-        labelC: 'Cross-Dash Ratio Factor',
+        labelC: 'Cross-Dash Length (mm)',
         ext,
         filename: `custom-hatch${ext}`,
         lang: 'AutoCAD Hatch (.PAT)',
@@ -2206,9 +2186,9 @@ ${((angle + 90) % 360).toFixed(2)}, 0, 0, ${ (spacing / 2).toFixed(3) }, ${spaci
     }
 
     if (s.includes('layer') || s.includes('title-block') || s.includes('frame')) {
-      const sheetW = Math.max(210, paramA * 8.41);
-      const sheetH = Math.max(297, paramB * 23.76);
-      const margin = Math.max(5, paramC * 10);
+      const sheetW = Math.max(210, paramA);
+      const sheetH = Math.max(210, paramB);
+      const margin = Math.max(5, Math.min(40, paramC));
       const ext = '.scr';
       const code = `; ============================================================================
 ; CADGuide ISO 13567 / ISO 5457 Standardized Layer & Title Block Script (.SCR)
@@ -2229,9 +2209,9 @@ RECTANG ${(sheetW - margin - 180).toFixed(1)},${margin.toFixed(1)} ${(sheetW - m
 ZOOM Extents
 `;
       return {
-        labelA: 'Sheet Width Factor (100 = ISO A1 841mm)',
-        labelB: 'Sheet Height Factor (25 = ISO A1 594mm)',
-        labelC: 'Border Margin Factor (x10 mm)',
+        labelA: 'Sheet Width (mm, e.g. 841 for ISO A1)',
+        labelB: 'Sheet Height (mm, e.g. 594 for ISO A1)',
+        labelC: 'Border Margin (mm)',
         ext,
         filename: `${tool.slug}${ext}`,
         lang: 'CAD Command Script (.SCR)',
@@ -2240,8 +2220,8 @@ ZOOM Extents
     }
 
     if (s.includes('thread-milling')) {
-      const majorDia = Math.max(6, paramB);
-      const cutterDia = Math.max(3, majorDia * 0.65);
+      const majorDia = Math.max(4, paramB);
+      const cutterDia = Math.max(2, majorDia * 0.65);
       const pitchP = Math.max(0.5, paramC);
       const pathRadius = (majorDia - cutterDia) / 2;
       const halfRadius = pathRadius / 2;
@@ -2269,7 +2249,7 @@ G28 G91 Z0.0
 M30
 %`;
       return {
-        labelA: 'Surface Speed Factor (m/min)',
+        labelA: 'Surface Speed V_c (m/min)',
         labelB: 'Nominal Thread Major Dia D (mm)',
         labelC: 'Thread Pitch P (mm)',
         ext,
@@ -2280,17 +2260,17 @@ M30
     }
 
     if (s.includes('cnc-2d-profile') || s.includes('cnc-facing-pocket')) {
-      const widthX = Math.max(20, paramA);
-      const lengthY = Math.max(20, paramB * 3);
-      const stepdownZ = -Math.max(0.5, paramC * 2);
-      const feedF = Math.max(150, paramA * 6);
+      const widthX = Math.max(10, paramA);
+      const lengthY = Math.max(10, paramB);
+      const stepdownZ = -Math.max(0.2, paramC);
+      const feedF = Math.max(150, widthX * 6);
       const ext = '.nc';
       const code = `%
 O1003 (${tool.title.toUpperCase()} - 2.5D MILLING TOOLPATH)
 (WORKPIECE ENVELOPE: ${widthX.toFixed(1)} X ${lengthY.toFixed(1)} MM | AXIAL DOC Z: ${stepdownZ.toFixed(2)} MM)
 G21 G17 G40 G49 G80 G90
 T03 M06 (FLAT END MILL Ø12.0 MM)
-G00 G90 G54 X-10.000 Y-10.000 S${Math.round(paramA * 45)} M03
+G00 G90 G54 X-10.000 Y-10.000 S${Math.round(Math.max(1200, widthX * 45))} M03
 G43 H03 Z20.000 M08
 G00 Z2.000
 G01 Z${stepdownZ.toFixed(3)} F${(feedF * 0.35).toFixed(1)}
@@ -2307,8 +2287,8 @@ M30
 %`;
       return {
         labelA: 'Profile Width X (mm)',
-        labelB: 'Profile Length Y Factor (×3 mm)',
-        labelC: 'Axial Depth of Cut Factor (×2 mm)',
+        labelB: 'Profile Length Y (mm)',
+        labelC: 'Axial Depth of Cut DOC (mm)',
         ext,
         filename: `${tool.slug}${ext}`,
         lang: 'ISO Milling G-Code (.NC)',
@@ -2318,15 +2298,15 @@ M30
 
     if (s.includes('gcode') || s.includes('drilling') || s.includes('svg-to-gcode')) {
       const depthZ = -Math.abs(paramB);
-      const peckQ = Math.max(0.5, paramC * 2);
+      const peckQ = Math.max(0.5, paramC);
       const feedF = Math.max(10, paramA * 2.5);
       const ext = '.nc';
       const code = `%
 O1001 (${tool.title.toUpperCase()} - FANUC / HAAS ISO G-CODE)
-(DATE: 2026-10-16 | UNITS: METRIC MM | SAFE Z: 15.0 MM)
+(UNITS: METRIC MM | SAFE Z: 15.0 MM)
 G21 G17 G40 G49 G80 G90
 T01 M06 (SPOT / PECK DRILL TOOL)
-G00 G90 G54 X0.000 Y0.000 S${Math.round(paramA * 18)} M03
+G00 G90 G54 X0.000 Y0.000 S${Math.round(Math.max(500, paramA * 18))} M03
 G43 H01 Z15.000 M08
 (G83 DEEP HOLE PECK DRILLING CYCLE)
 G98 G83 X25.000 Y25.000 Z${depthZ.toFixed(3)} R2.000 Q${peckQ.toFixed(3)} F${feedF.toFixed(1)}
@@ -2340,9 +2320,9 @@ G28 G91 Z0.0
 M30
 %`;
       return {
-        labelA: 'Cutting Speed / Feed Base (m/min)',
-        labelB: 'Target Z Drilling / Cut Depth (mm)',
-        labelC: 'Peck Depth Q / Stepdown Factor',
+        labelA: 'Cutting Speed V_c (m/min)',
+        labelB: 'Target Z Drilling Depth (mm)',
+        labelC: 'Peck Depth Q (mm)',
         ext,
         filename: `${tool.slug}${ext}`,
         lang: 'ISO RS-274D G-Code (.NC)',
@@ -2350,58 +2330,16 @@ M30
       };
     }
 
-    if (s.includes('naca') || s.includes('airfoil')) {
-      const chord = Math.max(10, paramA);
-      const thicknessPct = Math.max(4, Math.min(30, paramB / 2));
-      const ext = '.dat';
-      const pts = [0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0].map(x => {
-        const yt = 5 * (thicknessPct / 100) * (0.2969 * Math.sqrt(x) - 0.1260 * x - 0.3516 * Math.pow(x, 2) + 0.2843 * Math.pow(x, 3) - 0.1015 * Math.pow(x, 4));
-        return `${(x * chord).toFixed(4)}   ${(yt * chord).toFixed(4)}   0.0000`;
-      });
-      const code = `# ${tool.title} — Precision Coordinate / Geometry Point Table
-# Chord / Scale: ${chord.toFixed(1)} mm | Thickness / Pitch Parameter: ${thicknessPct.toFixed(1)}% | Factor: ${paramC}
-# Format: X (mm)      Y (mm)      Z (mm)
-${pts.join('\n')}`;
-      return {
-        labelA: 'Chord Length / Base Pitch (mm)',
-        labelB: 'Profile Thickness / Lift (mm)',
-        labelC: 'Tolerance / Fillet Factor',
-        ext,
-        filename: `${tool.slug}${ext}`,
-        lang: 'CAD Coordinate Table (.DAT)',
-        code,
-      };
-    }
-
-    if (s.includes('bom-extractor')) {
-      const ext = '.csv';
-      const qtyBase = Math.max(1, Math.round(paramB / 5));
-      const code = `ITEM_NO,PART_NUMBER,BLOCK_NAME,LAYER,QUANTITY,UNIT_MASS_KG,TOTAL_MASS_KG
-1,ISO-4017-M10X40,HEX_BOLT_M10,M-FAST-HARDWARE,${qtyBase * 4},${(0.032 * paramC).toFixed(3)},${(qtyBase * 4 * 0.032 * paramC).toFixed(3)}
-2,ISO-7089-10,WASHER_PLAIN_10,M-FAST-HARDWARE,${qtyBase * 8},${(0.004 * paramC).toFixed(3)},${(qtyBase * 8 * 0.004 * paramC).toFixed(3)}
-3,ISO-4032-M10,HEX_NUT_M10,M-FAST-HARDWARE,${qtyBase * 4},${(0.011 * paramC).toFixed(3)},${(qtyBase * 4 * 0.011 * paramC).toFixed(3)}
-4,BRKT-BASE-${Math.round(paramA)},MOUNTING_PLATE,M-PART-STEEL,${qtyBase},${(1.85 * paramC).toFixed(3)},${(qtyBase * 1.85 * paramC).toFixed(3)}`;
-      return {
-        labelA: 'Assembly Series ID',
-        labelB: 'Sub-Assembly Multiplier (x5)',
-        labelC: 'Material Density Scale Factor',
-        ext,
-        filename: `${tool.slug}${ext}`,
-        lang: 'Structured BOM Export (.CSV)',
-        code,
-      };
-    }
-
     if (s.includes('fastener-profile')) {
-      const shankDia = Math.max(4, Math.round(paramB / 2));
-      const boltLen = Math.max(16, paramA / 2);
+      const shankDia = Math.max(3, Math.round(paramB));
+      const boltLen = Math.max(8, paramA);
       const headW = shankDia * 1.65;
       const headH = shankDia * 0.65;
       const ext = '.dxf';
       const code = `0\nSECTION\n2\nHEADER\n9\n$INSUNITS\n70\n4\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nISO_HEX_HEAD\n10\n-${(headW / 2).toFixed(3)}\n20\n0.0\n11\n${(headW / 2).toFixed(3)}\n21\n0.0\n0\nLINE\n8\nISO_HEX_HEAD\n10\n-${(headW / 2).toFixed(3)}\n20\n${headH.toFixed(3)}\n11\n${(headW / 2).toFixed(3)}\n21\n${headH.toFixed(3)}\n0\nLINE\n8\nISO_SHANK_M${shankDia}\n10\n-${(shankDia / 2).toFixed(3)}\n20\n0.0\n11\n-${(shankDia / 2).toFixed(3)}\n21\n-${boltLen.toFixed(3)}\n0\nLINE\n8\nISO_SHANK_M${shankDia}\n10\n${(shankDia / 2).toFixed(3)}\n20\n0.0\n11\n${(shankDia / 2).toFixed(3)}\n21\n-${boltLen.toFixed(3)}\n0\nENDSEC\n0\nEOF`;
       return {
-        labelA: 'Nominal Bolt Length Factor (×0.5 mm)',
-        labelB: 'Nominal Thread Size Factor (×0.5 mm)',
+        labelA: 'Nominal Bolt Length L (mm)',
+        labelB: 'Nominal Thread Dia M (mm)',
         labelC: 'Thread Pitch p (mm)',
         ext,
         filename: `iso-4017-m${shankDia}x${Math.round(boltLen)}${ext}`,
@@ -2411,16 +2349,16 @@ ${pts.join('\n')}`;
     }
 
     if (s.includes('spring-flat-pattern')) {
-      const meanDia = Math.max(10, paramA / 2);
-      const activeCoils = Math.max(3, Math.round(paramB / 3));
-      const wireDia = Math.max(1.0, paramC * 2);
+      const meanDia = Math.max(4, paramA);
+      const activeCoils = Math.max(1, Math.round(paramB));
+      const wireDia = Math.max(0.4, paramC);
       const developedLen = Math.PI * meanDia * activeCoils;
       const ext = '.dxf';
       const code = `0\nSECTION\n2\nHEADER\n9\n$INSUNITS\n70\n4\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nCIRCLE\n8\nSPRING_MEAN_COIL_DIA\n10\n0.0\n20\n0.0\n40\n${(meanDia / 2).toFixed(3)}\n0\nCIRCLE\n8\nSPRING_OUTER_DIA\n10\n0.0\n20\n0.0\n40\n${((meanDia + wireDia) / 2).toFixed(3)}\n0\nLINE\n8\nDEVELOPED_WIRE_LENGTH\n10\n0.0\n20\n-${(meanDia + 15).toFixed(3)}\n11\n${developedLen.toFixed(3)}\n21\n-${(meanDia + 15).toFixed(3)}\n0\nENDSEC\n0\nEOF`;
       return {
-        labelA: 'Mean Coil Diameter Factor (×0.5 mm)',
-        labelB: 'Active Coils Factor (×3)',
-        labelC: 'Wire Diameter Factor (×2 mm)',
+        labelA: 'Mean Coil Diameter D (mm)',
+        labelB: 'Active Coils N_a',
+        labelC: 'Wire Diameter d (mm)',
         ext,
         filename: `${tool.slug}${ext}`,
         lang: 'Spring Coil & Unfolded Wire (.DXF)',
@@ -2431,7 +2369,7 @@ ${pts.join('\n')}`;
     // Default generator: True Mathematical Involute Spur Gear ASCII DXF Generator (ISO 53 / DIN 867)
     const z = Math.max(8, Math.min(120, Math.round(paramB)));
     const m = Math.max(0.5, Number(paramC) || 2);
-    const alphaDeg = Math.max(14.5, Math.min(25, (paramA / 100) * 20 || 20));
+    const alphaDeg = Math.max(14.5, Math.min(25, Number(paramA) || 20));
     const alpha = (alphaDeg * Math.PI) / 180;
     const rp = (m * z) / 2;
     const rb = rp * Math.cos(alpha);
@@ -2534,7 +2472,7 @@ ENDSEC
 0
 EOF`;
     return {
-      labelA: `Pressure Angle Factor (${alphaDeg.toFixed(1)}° Standard)`,
+      labelA: `Pressure Angle α (deg, ${alphaDeg.toFixed(1)}° Standard)`,
       labelB: 'Number of Teeth (Z)',
       labelC: 'Gear Module m (mm)',
       ext,
@@ -2624,7 +2562,7 @@ EOF`;
   const isCalcOverride = tool.slug === 'thread-engagement-length-checker';
   const isTroubleshoot = tool.category === 'troubleshoot';
   const isCheatsheetOrLib = tool.category === 'cheatsheet' || tool.category === 'library' || (tool.category === 'comparator' && (!!REFERENCE_DATASETS[tool.slug] || !!SLUG_TO_DATASET_MAP[tool.slug]));
-  const isGenerator = tool.category === 'generator';
+  const isGenerator = tool.category === 'generator' && !useWorkbench;
   const isDiffComparator = tool.category === 'comparator' && !isCheatsheetOrLib;
   const isCalculatorOrGen = tool.category === 'calculator' || isCalcOverride;
 
@@ -3166,7 +3104,7 @@ EOF`;
           <span>← Back to All Engineering Tools</span>
         </Link>
         <span className="text-xs font-bold text-slate-400">
-          Updated: Continuous Industrial Integration 2027
+          Browser-Local Engineering Reference &amp; Calculation Tool
         </span>
       </div>
     </div>

@@ -181,7 +181,7 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Purge orphaned DGN linetypes, RegApps, and proxy graphics from heavy site DWGs'
     },
     {
-      label: '2027 CAD Workstation Hardware Spec Builder',
+      label: 'CAD Workstation Hardware Spec Builder',
       href: '/toolbox/cad-hardware-workstation-spec-builder',
       badge: 'Hardware Guide',
       desc: 'Optimal single-core GHz CPU, RAM, and NVMe specs for Civil 3D LiDAR surfaces'
@@ -229,14 +229,14 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
   ],
   progecad: [
     {
-      label: '2027 Perpetual CAD Migration Matrix',
+      label: 'Perpetual CAD Migration Matrix',
       href: '/toolbox/perpetual-cad-migration-compatibility-matrix',
       badge: 'Perpetual Buyout',
-      desc: 'Compare progeCAD, ZWCAD, BricsCAD, and GStarCAD one-time buyout licensing & LISP support'
+      desc: 'Compare progeCAD, ZWCAD, BricsCAD, and GstarCAD one-time buyout licensing & LISP support'
     },
     {
       label: '5-Year Subscription vs. Perpetual TCO Calc',
-      href: '/toolbox/cad-subscription-vs-perpetual-roi-calculator',
+      href: '/toolbox/cad-license-tco-calculator',
       badge: 'ROI Calculator',
       desc: 'Calculate 5-year team license savings when switching from annual rental to perpetual CAD'
     },

@@ -2222,7 +2222,7 @@ export const c4Tools: Tool[] = [
       },
       {
         "label": "CAD Drawing Scale Calculator",
-        "href": "/toolbox/cad-drawing-scale-calculator"
+        "href": "/toolbox/viewport-scale-factor-converter"
       }
     ],
     "alternatives": [

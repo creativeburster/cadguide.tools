@@ -1029,17 +1029,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['aws welding symbols', 'a2.4 standard', 'weld symbol reference', 'groove weld symbol', 'fillet weld symbol', 'welding process codes', 'smaw gmaw gtaw', 'weld all around symbol', 'field weld symbol']
   },
   {
-    slug: 'surface-roughness-reference',
-    title: 'Surface Roughness N1-N12 Grades & Ra/Rt Values Reference',
-    description: 'Searchable surface roughness conversion table covering N1-N12 grade numbers, Ra (um/uin), RMS, CLA, and Rt values.',
-    detailDesc: 'Searchable surface roughness grade reference mapping N1-N12 roughness grades to Ra (um and uin), RMS (uin), CLA (uin), and Rt (um).',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-07-15',
-    origin: 'native',
-    keywords: ['surface roughness', 'ra value', 'rz value', 'n grade roughness', 'rt roughness', 'surface roughness table', 'ra uin conversion']
-  },
-  {
     slug: 'autolisp-function-reference',
     title: 'AutoLISP Function Quick Reference for AutoCAD',
     description: 'Complete AutoLISP function reference: math, geometry, entity access, selection sets, list manipulation, and command execution for AutoCAD scripting.',
@@ -1865,17 +1854,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["fan","hvac","calculator"]
   },
   {
-    slug: 'duct-sizing-calculator',
-    title: 'HVAC Duct Sizing Calculator',
-    description: 'Size circular and rectangular HVAC ducts from airflow and target velocity with Colebrook friction check.',
-    detailDesc: 'A = Q/v, D = sqrt(4*A/pi), Huebscher De and Colebrook dP/L',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["hvac","hvac","calculator"]
-  },
-  {
     slug: 'cooling-load-calculator',
     title: 'Cooling Load Calculator',
     description: 'Calculate sensible, latent, and total HVAC moist-air cooling load in kW and refrigeration tons (RT).',
@@ -2314,17 +2292,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["drywall","bim","calculator"]
-  },
-  {
-    slug: 'insulation-r-value-calculator',
-    title: 'Insulation R-Value Calculator',
-    description: 'Calculate total R-value for multi-layer wall assemblies and U-value. Free browser-based engineering calculator.',
-    detailDesc: 'R_total = sum(R_i), U = 1/R_total',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["insulation","bim","calculator"]
   },
   {
     slug: 'land-survey-area-calculator',
@@ -2910,17 +2877,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["septic","plumbing","calculator"]
   },
   {
-    slug: 'air-duct-pressure-calculator',
-    title: 'Air Duct Pressure Drop Calculator',
-    description: 'Calculate pressure drop in HVAC ducts from friction and dynamic losses.',
-    detailDesc: 'dP = f*(L/D)*0.5*rho*v^2 (Swamee-Jain explicit Colebrook-White friction) + sum(K*0.5*rho*v^2)',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["air","hvac","calculator"]
-  },
-  {
     slug: 'chiller-load-calculator',
     title: 'Chiller Tonnage Calculator',
     description: 'Calculate chiller cooling capacity and tonnage from flow rate and temperature difference.',
@@ -3239,28 +3195,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["Calculate","bearing","static","load","rating","and","equivalent","static","load."]
-  },
-  {
-    slug: 'v-belt-length-calculator',
-    title: 'V-Belt Length Calculator',
-    description: 'Calculate V-belt length from pulley diameters and center distance. Free browser-based engineering calculator.',
-    detailDesc: 'L = 2C + pi*(D+d)/2 + (D-d)^2/(4C)',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["Calculate","V-belt","length","from","pulley","diameters","and","center","distance."]
-  },
-  {
-    slug: 'water-flow-pipe-calculator',
-    title: 'Water Flow Rate in Pipe Calculator',
-    description: 'Calculate water flow rate and velocity in pipes from diameter and head.',
-    detailDesc: 'Q = A*v, v = sqrt(2*g*H/(1+f*L/D))',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["Calculate","water","flow","rate","and","velocity","in","pipes","from","diameter"]
   },
   {
     slug: 'hydrostatic-pressure-calculator',
@@ -4259,50 +4193,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   // ==================== BATCH 2: Engineering Reference Cheatsheets ====================
 
   {
-    slug: 'gdt-symbols-cheatsheet',
-    title: 'GD&T Symbols Quick Reference Chart (ASME Y14.5)',
-    description: 'Complete interactive reference for all 14 ASME Y14.5 Geometric Dimensioning & Tolerancing symbols with tolerance zones and usage examples.',
-    detailDesc: 'Searchable chart of all GD&T symbols: form (straightness, flatness, circularity, cylindricity), profile (line, surface), orientation (parallelism, perpendicularity, angularity), location (position, concentricity, symmetry), runout (circular, total), and datum reference frames. Includes material condition modifiers (MMC, LMC, RFS) and bonus tolerance calculations.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['gdt symbols', 'geometric dimensioning and tolerancing', 'asme y14.5', 'gd&t chart', 'tolerance symbols', 'datum reference frame', 'mmc lmc rfs', 'bonus tolerance', 'profile tolerance', 'position tolerance']
-  },
-  {
-    slug: 'welding-symbols-cheatsheet',
-    title: 'Welding Symbols Quick Reference Chart (AWS A2.4 & ISO 2553)',
-    description: 'Interactive guide to AWS A2.4 and ISO 2553 welding symbols including fillet, groove, plug, slot, and surfacing welds with supplementary symbols.',
-    detailDesc: 'Complete welding symbol reference: basic weld types (fillet, square, V, bevel, U, J, flare-V, flare-bevel groove), plug and slot welds, surfacing and backing welds. Supplementary symbols (field weld, all-around, melt-through, backing, spacer). AWS vs ISO symbol comparison side-by-side. Includes weld size, length, pitch, and angle notation rules.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['welding symbols', 'aws a2.4', 'iso 2553', 'weld symbol chart', 'fillet weld symbol', 'groove weld symbol', 'welding notation', 'weld callout', 'welding blueprint reading', 'supplementary weld symbols']
-  },
-  {
-    slug: 'iso-286-tolerance-table',
-    title: 'ISO 286 Limits & Fits Tolerance Grade Reference Table',
-    description: 'Interactive lookup for ISO 286 standard tolerance grades (IT01-IT18) and fundamental deviations for shaft and hole fits.',
-    detailDesc: 'ISO 286-1/2 reference: tolerance grades IT01 through IT18 for nominal sizes 0-3150mm. Fundamental deviations for shafts (a-z) and holes (A-Z). Fit types: clearance (H/h, G/g, F/f), transition (J/j, K/k, N/n), interference (P/p, R/r, S/s). Interactive calculator: enter nominal size and fit designation to get upper/lower deviation limits.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['iso 286', 'limits and fits', 'tolerance grade', 'it01 it18', 'fundamental deviation', 'shaft tolerance', 'hole tolerance', 'clearance fit', 'interference fit', 'transition fit', 'iso limits fits table']
-  },
-  {
-    slug: 'metric-thread-spec-table',
-    title: 'Metric & Imperial Thread Specification Reference Table',
-    description: 'Complete thread data for ISO metric, UNF, UNC, BSW, and NPT threads including pitch, major/minor diameter, tap drill size, and tensile stress area.',
-    detailDesc: 'Thread specification reference: ISO metric coarse (M1-M68) and fine pitches, UNC (1/4-20 to 4-4), UNF (1/4-28 to 1-12), BSW, BSF, NPT, and NPTF. For each thread: major diameter, minor diameter, pitch, threads per inch, tap drill size, tensile stress area, and thread engagement length recommendations. Includes thread class (6g/6h, 2A/2B/3A/3B) tolerances.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['metric thread table', 'iso thread specification', 'unc unf thread', 'npt thread chart', 'tap drill size', 'thread pitch', 'minor diameter', 'tensile stress area', 'thread engagement', 'bsw bsf thread', 'thread class tolerance']
-  },
-  {
     slug: 'steel-section-properties-table',
     title: 'Steel Section Properties Reference Table (I-Beam, Channel, Angle, Tube)',
     description: 'Interactive lookup for standard steel section dimensions, area, moment of inertia, section modulus, and radius of gyration.',
@@ -4312,17 +4202,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['steel section properties', 'i-beam properties', 'aisc steel shapes', 'ipe heb section', 'hss tube properties', 'channel properties', 'angle iron properties', 'moment of inertia steel', 'section modulus table', 'radius of gyration']
-  },
-  {
-    slug: 'pipe-schedule-reference-table',
-    title: 'Pipe Schedule & Dimensions Reference Table (NPS, DN, Sch 10-160)',
-    description: 'Complete pipe schedule reference with NPS, DN, OD, wall thickness, inside diameter, and weight for steel, stainless, and PVC pipes.',
-    detailDesc: 'Pipe schedule reference: NPS 1/8 through 48, DN 6 through 1200. For each size and schedule (Sch 10, 20, 30, 40, 60, 80, 100, 120, 140, 160, XXS): outside diameter, wall thickness, inside diameter, plain-end weight, and hydrostatic test pressure. Includes ASME B36.10M (carbon steel) and B36.19M (stainless steel) data. PVC and CPVC schedule comparisons included.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['pipe schedule chart', 'nps pipe sizes', 'dn pipe dimensions', 'pipe wall thickness', 'schedule 40 80 pipe', 'asme b36.10', 'pipe inside diameter', 'pipe weight chart', 'stainless pipe schedule', 'pvc pipe dimensions']
   },
   {
     slug: 'cad-file-format-guide',
@@ -4484,72 +4363,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 
   // ==================== BATCH 4: Troubleshooting Wizards ====================
 
-  {
-    slug: 'dwg-file-size-optimizer-wizard',
-    title: 'DWG File Size Optimizer & Cleanup Wizard',
-    description: 'Decision tree for diagnosing and fixing bloated DWG files: purge nested blocks, remove orphan data, compress, and audit.',
-    detailDesc: 'Step-by-step diagnostic wizard for oversized DWG files. Checks: unreferenced blocks/named objects (PURGE with nested option), orphan DVIEW data, excess annotative scales (SCALELISTEDIT), hidden proxy objects, embedded images/OLE objects, Wipeout frames, dense hatch patterns, unused layers/blocks/linetypes. Recommends commands: PURGE, -PURGE (Regapps), AUDIT, RECOVER, OVERKILL, WBLOCK cleanup, and QSAVE with ISAVEPERCENT tuning.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['dwg file too large', 'autocad file size bloat', 'purge dwg', 'reduce dwg size', 'overkill autocad', 'wblock cleanup', 'dwg optimization', 'autocad performance tuning', 'scalelistedit', 'audit recover dwg']
-  },
-  {
-    slug: 'ctb-stb-print-style-troubleshooter',
-    title: 'CTB / STB Print Style Troubleshooter',
-    description: 'Decision tree for diagnosing plot style table issues: missing CTB/STB, wrong line weights, color-mapped vs named styles.',
-    detailDesc: 'Diagnostic wizard for AutoCAD plot style problems. Covers: CTB (color-dependent) vs STB (named) style conflicts, missing plot style table files, line weight not matching CTB settings, page setup override issues, monochrome vs grayscale output, plot style conversion (CONVERTCTB, CONVERTPSTYLES), and CTB file path resolution. Includes troubleshooting for network-shared CTB/STB files and page setup manager conflicts.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['ctb print style', 'stb plot style', 'autocad plot style problem', 'ctb missing', 'convertctb', 'convertpstyles', 'line weight not printing', 'plot style table error', 'color dependent vs named plot style', 'autocad printing troubleshoot']
-  },
-  {
-    slug: 'xref-binding-troubleshooter',
-    title: 'XREF External Reference Binding Troubleshooter',
-    description: 'Decision tree for resolving XREF attachment, binding, and path issues in AutoCAD drawings.',
-    detailDesc: 'Step-by-step diagnostic for XREF problems: unresolved references (file not found), relative vs absolute path issues (RELPATH), nested XREFs, XREF binding errors (BIND vs INSERT vs XBIND), circular references, XCLIP boundary issues, XREF layer visibility overrides, and XREF detach/refuse errors. Covers XREF palette (XREF command), XREFNOTIFY system variable, and PROJECTNAME path resolution.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['xref problem autocad', 'external reference binding', 'xref not found', 'xref path issue', 'bind xref autocad', 'xbind vs bind', 'nested xref', 'xref unresolved', 'xref detach error', 'relative path xref']
-  },
-  {
-    slug: 'layer-property-troubleshooter',
-    title: 'AutoCAD Layer Property Troubleshooter',
-    description: 'Decision tree for diagnosing layer visibility, color, linetype, and property override issues.',
-    detailDesc: 'Diagnostic wizard for layer property problems: layers not displaying (frozen/off/locked), color overrides not applying (CECOLOR, BYLAYER vs BYBLOCK), linetype scale issues (LTSCALE, PSLTSCALE, CELTSCALE), lineweight not showing (LWDISPLAY), layer transparency not plotting (PLOTTRANSPARENCYOVERRIDE), viewport layer overrides (VP freeze, VP color), and layer filter issues. Includes LAYISO, LAYUNISO, LAYWALK, and LAYMRG troubleshooting.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad layer problem', 'layer not showing', 'layer frozen off locked', 'bylayer vs byblock', 'linetype scale issue', 'ltscale psltscale', 'viewport layer override', 'layer color override', 'layiso layuniso', 'autocad layer troubleshoot']
-  },
-  {
-    slug: 'cad-license-error-diagnostic',
-    title: 'CAD License Error Diagnostic Wizard',
-    description: 'Decision tree for diagnosing AutoCAD, Revit, and SolidWorks license errors: network, standalone, and subscription issues.',
-    detailDesc: 'Step-by-step license error diagnostic covering: Autodesk single-user sign-in failures (AdSSO, Autodesk Account), network license server timeout (LMTOOLS, FLEXlm, LMGRD), license borrowing errors, SolidWorks SolidNetWork license issues, expired or mismatched serial numbers, product key errors, "License manager not functioning" (LMGRD not running), port 2080 firewall blocking, and license transfer/deactivation problems. Includes registry key locations and LMUTIL diagnostics.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad license error', 'network license timeout', 'lmtools flexlm', 'autodesk sign in error', 'solidworks license problem', 'license manager not functioning', 'lmgrd not running', 'autodesk license diagnostic', 'flexlm port 2080', 'license borrowing error']
-  },
-  {
-    slug: 'autocad-performance-slowdown-wizard',
-    title: 'AutoCAD Performance Slowdown Diagnostic Wizard',
-    description: 'Decision tree for diagnosing and fixing AutoCAD slowdowns: hardware, drawing corruption, system variables, and display settings.',
-    detailDesc: 'Performance diagnostic wizard covering: hardware acceleration (GEOMAP, HARDWAREACCELERATION, GFXDX11), display performance (WHIPARC, DRAGMODE, RENDERQUALITY), drawing corruption (AUDIT, RECOVER), excessive snap markers (OSMODE, APERTURE), regen slowdowns (REGENMODE, VIEWRES), large coordinate values (UCS follow), annotation scale buildup (SCALELISTEDIT), and system resource checks (memory, disk space, page file). Includes recommended system variable resets and GRAPHICSCONFIG settings.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad slow performance', 'autocad lag fix', 'hardware acceleration autocad', 'autocad regen slow', 'osmode performance', 'viewres autocad', 'graphicsconfig autocad', 'autocad speed optimization', 'autocad drawing slow', 'autocad performance tuning']
-  },
 
   // ==================== BATCH 5: Competitor Research — Additional Converters ====================
 
@@ -4623,17 +4436,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['diaphragm analysis', 'flexible diaphragm', 'shear distribution', 'lateral force distribution', 'shear wall force', 'center of rigidity', 'torsional shear', 'diaphragm calculator', 'seismic force distribution', 'wind load distribution']
   },
   {
-    slug: 'bolt-group-analysis-calculator',
-    title: 'Steel Bolt Group Load Analysis Calculator',
-    description: 'Analyze bolt group connections for maximum bolt force under eccentric loading per AISC methodology.',
-    detailDesc: 'Bolt group analysis per AISC 360: calculates force distribution in bolt patterns (rectangular, circular, staggered) under eccentric shear and moment loads. Uses elastic method (neutral axis) and instantaneous center of rotation method (IC). Inputs: bolt pattern coordinates, bolt diameter/strength, applied load (magnitude, eccentricity). Outputs: maximum bolt shear force, critical bolt force vector, and connection capacity check. Includes bolt shear and bearing strength checks per AISC J3.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['bolt group analysis', 'bolt pattern calculator', 'eccentric bolt load', 'aisc bolt analysis', 'bolt shear distribution', 'instantaneous center', 'bolt connection design', 'bolt group force', 'steel bolt calculator', 'bolt capacity check']
-  },
-  {
     slug: 'rc-section-design-calculator',
     title: 'Reinforced Concrete Section Design Calculator',
     description: 'Design and verify RC beam and column sections for flexural and axial capacity per ACI 318 or Eurocode 2.',
@@ -4676,17 +4478,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['slab load distribution', 'one way slab', 'two way slab', 'slab to beam load', 'tributary load slab', 'slab design calculator', 'triangular trapezoidal load', 'slab span ratio', 'slab load transfer', 'slab beam distribution']
-  },
-  {
-    slug: 'concrete-mix-design-aci-calculator',
-    title: 'Concrete Mix Design Calculator (ACI 211 Method)',
-    description: 'Design concrete mix proportions per ACI 211.1 for target compressive strength, workability, and durability.',
-    detailDesc: 'ACI 211.1-91 mix design: calculates proportions for normal weight concrete. Inputs: target fc, slump, nominal max aggregate size, fineness modulus of sand, specific gravity of cement/coarse/fine aggregate, aggregate moisture content, and exposure condition. Outputs: water-cement ratio, cement content, coarse aggregate content, fine aggregate content, total water, and adjusted batch weights for field moisture. Includes durability checks for sulfate exposure and freeze-thaw.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['concrete mix design', 'aci 211', 'concrete proportioning', 'mix design calculator', 'water cement ratio', 'concrete batch weights', 'aci mix design', 'concrete strength design', 'mix ratio calculator', 'concrete mix proportions']
   },
   {
     slug: 'braced-excavation-analysis-calculator',
@@ -4775,28 +4566,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['bal calculator', 'bushfire attack level', 'as 3959', 'bushfire risk assessment', 'radiant heat flux', 'bal low to bal fz', 'bushfire construction standard', 'fire danger index', 'bushfire zone calculator', 'bal assessment tool']
-  },
-  {
-    slug: 'cad-drawing-scale-calculator',
-    title: 'CAD Drawing Scale & Ratio Calculator',
-    description: 'Convert real-world measurements to CAD drawing scales and find the closest standard architectural or engineering scale.',
-    detailDesc: 'Drawing scale calculator: converts between real-world dimensions and drawing dimensions for any scale ratio. Inputs: real-world measurement (with units), drawing measurement, or desired scale ratio. Supports standard architectural scales (1/16, 1/8, 1/4, 1/2, 3/8, 3/4, 1, 1.5, 3 inches per foot) and engineering scales (1:1, 1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, 1:500, 1:1000). Outputs: exact scale ratio, closest standard scale, scale factor for CAD (LTSCALE, DIMSCALE), viewport zoom factor for paper space, and text height recommendations for each scale.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['cad drawing scale', 'scale calculator cad', 'architectural scale converter', 'engineering scale calculator', 'drawing scale ratio', 'ltscale calculator', 'dimscale autocad', 'viewport scale factor', 'cad scale conversion', 'paper space scale']
-  },
-  {
-    slug: 'psychrometric-chart-calculator',
-    title: 'Psychrometric Chart & Air Properties Calculator',
-    description: 'Calculate moist air thermodynamic properties: humidity ratio, enthalpy, dew point, wet bulb, and specific volume.',
-    detailDesc: 'Psychrometric calculator for HVAC and building science: inputs dry-bulb temperature and one of (wet-bulb, relative humidity, dew point, humidity ratio). Calculates: humidity ratio (W, kg/kg), relative humidity (RH, %), enthalpy (h, kJ/kg), dew point temperature (Tdp), wet-bulb temperature (Twb), specific volume (v, m3/kg), vapor pressure (Pv), and saturation pressure (Psat). Supports both SI and IP units. Includes psychrometric process calculations: sensible heating/cooling, humidification, dehumidification, and mixing of two air streams.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['psychrometric calculator', 'air properties calculator', 'humidity ratio', 'wet bulb temperature', 'dew point calculator', 'enthalpy air', 'psychrometric chart', 'moist air properties', 'hvac psychrometric', 'specific volume air']
   },
 
   // ==================== BATCH 7A: Additional Cheatsheets & References ====================
@@ -4937,17 +4706,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   // ==================== BATCH 7B: Additional Troubleshooting Wizards ====================
 
   {
-    slug: 'autocad-install-error-wizard',
-    title: 'AutoCAD Installation Error Troubleshooting Wizard',
-    description: 'Step-by-step diagnostic wizard for resolving AutoCAD installation failures, stuck installers, and licensing setup errors.',
-    detailDesc: 'Interactive decision-tree wizard for AutoCAD installation problems. Covers: installer stuck on initializing (antivirus interference, corrupted OS, Windows update pending), installation rollback (insufficient disk space, prerequisite failure, .NET Framework version conflict), post-install crash on first launch (graphics driver incompatibility, corrupted user profile, missing Visual C++ redistributable), and licensing setup errors (network license timeout, FlexNet service stopped, product key mismatch). Each branch provides: symptom description, root cause analysis, step-by-step fix instructions, and verification steps. Includes Autodesk Install/Uninstall Tool and MS FixIt recommendations.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad installation error', 'autocad install stuck', 'autocad install wizard', 'autocad installation troubleshooting', 'autocad install rollback', 'autocad setup error', 'autocad install fix', 'autocad prerequisite error', 'autocad install failed', 'autodesk installation troubleshoot']
-  },
-  {
     slug: 'dwg-corruption-repair-wizard',
     title: 'DWG File Corruption Repair & Recovery Wizard',
     description: 'Diagnostic wizard for repairing corrupted DWG files: RECOVER, AUDIT, DRAWINGRECOVERY, WBLOCK, and manual recovery techniques.',
@@ -4959,28 +4717,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['dwg corruption repair', 'dwg file recovery', 'autocad recover command', 'dwg repair wizard', 'autocad audit fix', 'drawing recovery manager', 'dwg file fix', 'corrupted dwg repair', 'autocad bak file recovery', 'dwg autosave recovery']
   },
   {
-    slug: 'autocad-display-graphics-wizard',
-    title: 'AutoCAD Display & Graphics Issues Troubleshooting Wizard',
-    description: 'Resolve blank screens, flickering, ghosting, selection highlighting issues, and visual glitches in AutoCAD.',
-    detailDesc: 'AutoCAD display/graphics troubleshooting wizard. Covers: blank or black screen on launch (GRAPHICSCONFIG hardware acceleration toggle, graphics driver update, clean uninstall of GPU driver with DDU), flickering or ghosting (disable hardware acceleration, update to WHQL-certified driver, check for dual GPU conflicts), selection highlighting not working (SELECTIONEFFECT, SELECTIONPREVIEW settings), cursor lag/jumping (SNAPANG, APERTURE, PICKBOX, OSNAP settings, mouse driver conflict), ribbon/toolbar display issues (reset workspace, CUI load, MENUBAR), and hatch/gradient display problems (HPMAXLINES, HPMAXAREAS, FILLMODE). Includes recommended GPU drivers per AutoCAD version.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad display problem', 'autocad graphics issue', 'autocad blank screen', 'autocad flickering fix', 'autocad hardware acceleration', 'autocad cursor lag', 'autocad visual glitch', 'autocad graphics driver', 'autocad display troubleshooting', 'autocad screen fix']
-  },
-  {
-    slug: 'autocad-lisp-plugin-conflict-wizard',
-    title: 'AutoCAD LISP Routine & Plugin Conflict Troubleshooting Wizard',
-    description: 'Diagnose and resolve crashes, errors, and performance issues caused by LISP routines, custom plugins, and third-party add-ins.',
-    detailDesc: 'AutoCAD LISP/plugin conflict diagnostic wizard. Decision tree: AutoCAD crashes on startup (safe mode launch with /nossm, disable all LISP via LISPINIT=0, rename acaddoc.lsp/acaddoc.fas), LISP routine error on load (check VLISP debugger, verify function availability, check APPLOAD error log), third-party add-in causes instability (APPLOAD dialog to disable, check Demand Load registry keys, isolate via process of elimination), Express Tools missing (reinstall from deployment, check EXPRESSTOOLS system variable), and custom CUIX causes menu corruption (reset CUI to default, rebuild with CUI command). Includes LISP debugging tips and common error messages with solutions.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['autocad lisp error', 'autocad plugin conflict', 'autocad add-in crash', 'autocad lisp troubleshooting', 'autocad lisp debug', 'autocad plugin fix', 'autocad express tools missing', 'autocad cuix corruption', 'autocad safe mode', 'autocad appload error']
-  },
-  {
     slug: 'revit-file-corruption-recovery-wizard',
     title: 'Revit File Corruption Recovery & Repair Wizard',
     description: 'Step-by-step recovery wizard for corrupted Revit models: audit, compact, detach, rollback, and worksharing recovery.',
@@ -4990,50 +4726,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['revit file corruption', 'revit model recovery', 'revit audit repair', 'revit corrupt model fix', 'revit file recovery', 'revit detach from central', 'revit worksharing recovery', 'revit model crash fix', 'revit journal file recovery', 'revit backup recovery']
-  },
-  {
-    slug: 'revit-family-corruption-wizard',
-    title: 'Revit Family Corruption Diagnostic & Repair Wizard',
-    description: 'Identify and fix corrupted Revit families causing model crashes, missing geometry, and performance degradation.',
-    detailDesc: 'Revit family corruption diagnostic wizard. Covers: family causes model crash on load (identify via journal file, test family in blank project, recreate from catalog), family displays missing geometry (check visibility/graphics overrides, subcategory visibility, detail level, phase filter), family parameters broken (check formula errors, delete and recreate parameters, verify shared parameter file), family type catalog errors (verify CSV format, check parameter order, validate units), and in-place family corruption (explode and recreate as loadable family). Includes family health check checklist and recommended family creation best practices to prevent corruption.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['revit family corruption', 'revit family crash', 'revit family fix', 'revit family repair', 'revit family missing geometry', 'revit family parameters broken', 'revit family diagnostic', 'revit family error fix', 'revit in place family corruption', 'revit family health check']
-  },
-  {
-    slug: 'revit-sync-c4r-wizard',
-    title: 'Revit Sync & Collaboration for Revit (C4R) Issue Wizard',
-    description: 'Troubleshoot Revit worksharing sync failures, BIM 360/ACC collaboration errors, and central model access problems.',
-    detailDesc: 'Revit sync and C4R collaboration troubleshooting wizard. Covers: sync fails with error message (check network connectivity, verify BIM 360/ACC project health, try Reload Latest then Sync), element borrow conflict (use Worksharing Monitor, identify borrower, request or force relinquish), central model inaccessible (check network path, verify permissions, recreate local file), BIM 360/ACC local cache corruption (clear %localappdata%\\Autodesk\\Revit\\CollaborationCache), model upgrade conflicts (all users must upgrade simultaneously, coordinate via BIM coordinator), and performance issues during sync (compact model, purge unused, reduce warnings). Includes C4R best practices and bandwidth requirements.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['revit sync error', 'revit c4r troubleshooting', 'revit worksharing sync', 'bim 360 revit error', 'revit central model access', 'revit collaboration cache', 'revit sync failed', 'revit relinquish conflict', 'revit bim 360 fix', 'revit worksharing monitor']
-  },
-  {
-    slug: 'revit-warnings-cleanup-wizard',
-    title: 'Revit Warnings Cleanup & Model Health Wizard',
-    description: 'Systematic wizard for resolving Revit model warnings that degrade performance and cause model instability.',
-    detailDesc: 'Revit warnings cleanup wizard. Covers: identifying warning types (Review Warnings dialog, Ideate BIMLink warning export, journal file warning count), common warning categories and fixes — unjoined geometry (use Join Geometry tool, check cut/join order), slightly off-axis lines (use Realign tool, check angle tolerance), room separation line issues (delete redundant separation lines, check room bounding), duplicate elements (use Select All Instances, delete duplicates), elements slightly out of plane (adjust elevation, check level offsets), and circular references in formulas (break formula chain, use intermediate parameters). Includes warning prioritization matrix and recommended model maintenance schedule.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['revit warnings cleanup', 'revit model health', 'revit warning fix', 'revit unjoined geometry', 'revit duplicate elements', 'revit model maintenance', 'revit warning review', 'revit performance warnings', 'revit model cleanup wizard', 'revit warning diagnostic']
-  },
-  {
-    slug: 'dwg-version-compatibility-wizard',
-    title: 'DWG Version Compatibility & Conversion Wizard',
-    description: 'Resolve DWG version mismatch errors, convert between AutoCAD versions, and ensure backward compatibility.',
-    detailDesc: 'DWG version compatibility wizard. Covers: "drawing file was created by a newer version" error (identify DWG version via file header, use DWG TrueView for free conversion, batch convert via ScriptPro), DWGSAVEAS command for version downgrade (AutoCAD 2018 -> 2013/2010/2007/2004/2000/R14), compatibility issues when downgrading (new entities like associative arrays, dynamic blocks, parametric constraints may lose functionality), mixed-version project management (establish project DWG version standard, use Sheet Set Manager for consistent publishing), and third-party DWG file compatibility (BricsCAD, GStarCAD, ZWCAD version mapping). Includes DWG version number reference (AC1032=2018, AC1027=2013, AC1024=2010, etc.).',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['dwg version compatibility', 'dwg version error', 'dwg convert to older version', 'autocad version mismatch', 'dwg trueview convert', 'dwgsaveas command', 'dwg version downgrade', 'dwg file version check', 'dwg batch convert', 'autocad backward compatibility']
   },
   {
     slug: 'solidworks-install-license-wizard',
@@ -5265,17 +4957,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['cnc machinability checker', 'cnc design check', 'dfm cnc checker', 'cnc manufacturability', 'internal corner radius check', 'tool access checker', 'cnc feature check', 'design for manufacturing cnc', 'dxf machinability', 'cnc feasibility check']
   },
   {
-    slug: 'stl-mesh-quality-checker',
-    title: 'STL Mesh Quality & Integrity Checker',
-    description: 'Analyze STL files for mesh errors: non-manifold edges, holes, reversed normals, self-intersections, and degenerate triangles.',
-    detailDesc: 'Client-side STL mesh quality analyzer. Performs comprehensive mesh integrity checks: manifold validation (identifies non-manifold edges — edges shared by more or fewer than 2 faces), hole detection (identifies boundary edges forming open holes in the mesh), normal consistency (detects faces with reversed or inconsistent normal directions), self-intersection detection (identifies triangles that intersect other triangles), degenerate triangle detection (zero-area triangles, collapsed vertices), duplicate vertex cleanup (identifies and merges coincident vertices within tolerance), and aspect ratio analysis (flags skinny triangles with poor aspect ratio for FEM/3D print). Outputs: issue count per category, 3D visualization with problem areas highlighted, and repair recommendations.',
-    category: 'validator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['stl mesh checker', 'stl quality check', 'mesh integrity checker', 'non-manifold detection', 'stl repair check', 'mesh validation', 'stl error checker', 'mesh analysis tool', 'stl normal check', '3d mesh quality']
-  },
-  {
     slug: 'drawing-scale-consistency-checker',
     title: 'Drawing Scale Consistency Checker',
     description: 'Verify that drawing scales are consistent across title block, viewport, dimensions, and annotation text in DXF files.',
@@ -5325,17 +5006,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 
   // ==================== PHASE 5: Libraries & Asset Stores ====================
 
-  {
-    slug: 'material-properties-database',
-    title: 'Engineering Material Properties Database',
-    description: 'Searchable database of 200+ engineering materials with mechanical, thermal, and electrical properties.',
-    detailDesc: 'Client-side material properties database. Covers 200+ materials across categories: metals (steel grades, aluminum alloys, copper, titanium, nickel, magnesium), polymers (ABS, PC, PTFE, PVC, Nylon, PEEK), ceramics (alumina, zirconia, silicon carbide), composites (CFRP, GFRP), and woods. Properties per material: density, Young modulus, Poisson ratio, yield strength, tensile strength, elongation, hardness (Brinell/Rockwell/Vickers), thermal conductivity, thermal expansion coefficient, specific heat, electrical conductivity, and melting point. Features: search by name/grade, filter by property range, comparison table (select up to 4 materials side-by-side), and export to CSV. Data sourced from ASM Handbook, MatWeb, and manufacturer datasheets.',
-    category: 'library',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['material properties database', 'material database', 'engineering materials', 'metal properties search', 'steel properties database', 'aluminum properties', 'material comparison', 'material selector', 'mechanical properties database', 'material data search']
-  },
   {
     slug: 'standard-fasteners-specification-library',
     title: 'Standard Fasteners Specification Library',
@@ -5671,23 +5341,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   ]
 },
   {
-  "slug": "non-manifold-mesh-checker",
-  "title": "3D Printing Non-Manifold Mesh & Topology Defect Checker",
-  "description": "Verify 3D meshes for self-intersections, zero-thickness walls, inverted face normals, and open boundary holes before 3D printing slicing.",
-  "detailDesc": "Non-manifold edges, T-junctions, and internal floating faces cause slicers (Bambu Studio, Cura, PrusaSlicer) to miscalculate solid infill or drop geometry entirely. Validates watertight mesh closure, calculates Euler characteristic, and pinpoints non-manifold coordinates.",
-  "category": "validator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "non manifold checker",
-    "watertight mesh check",
-    "3d printing mesh repair",
-    "slicer mesh errors fix",
-    "stl self intersection audit"
-  ]
-},
-  {
   "slug": "thread-engagement-length-checker",
   "title": "Thread Engagement Length & Pull-Out Safety Checker",
   "description": "Calculate minimum safe thread engagement depth and shear area for bolted joints across steel, cast iron, and aluminum substrates.",
@@ -5773,23 +5426,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   ]
 },
   {
-  "slug": "iso-layer-standard-template-generator",
-  "title": "ISO 13567 & AIA CAD Layer Standard Script Generator",
-  "description": "Generate standardized CAD layer structures, color indexes (ACI), and linetypes compliant with AIA CAD Guidelines and ISO 13567-2.",
-  "detailDesc": "Select architectural, structural, or MEP disciplines to generate an executable AutoLISP or SCR script that instantly instantiates all required standard layers (e.g. A-WALL-FULL, S-COLS, M-DUCT-SUPP) with exact corporate RGB colors, linetypes, and lineweights.",
-  "category": "generator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "cad layer standard generator",
-    "iso 13567 layer script",
-    "aia layer template autocad",
-    "automated layer setup script",
-    "standard cad lineweights"
-  ]
-},
-  {
   "slug": "thread-milling-gcode-generator",
   "title": "CNC Thread Milling Helical Interpolation (G02/G03) Generator",
   "description": "Calculate toolpaths and generate G-code for internal and external CNC thread milling with climb milling and arc lead-in/lead-out.",
@@ -5804,23 +5440,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     "internal thread milling program",
     "cnc thread milling lead in",
     "climb thread milling macro"
-  ]
-},
-  {
-  "slug": "cnc-facing-pocket-path-generator",
-  "title": "CNC Face Milling & Rectangular Pocket G-Code Generator",
-  "description": "Generate 2.5D face milling and pocket clearing CNC toolpath routines with stepover, depth-of-cut passes, and feed rate optimization.",
-  "detailDesc": "Parametric toolpath builder for squaring raw stock and clearing rectangular pockets on manual-CNC retrofits and shop floor mills. Specify tool diameter, stock dimensions, stepover percentage, and total depth to output complete ready-to-run G-code programs.",
-  "category": "generator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "cnc face milling generator",
-    "rectangular pocket gcode",
-    "fly cutting toolpath gcode",
-    "2.5d pocket roughing macro",
-    "shop floor quick gcode"
   ]
 },
   {
@@ -5875,23 +5494,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   ]
 },
   {
-  "slug": "fdm-filament-selector-comparator",
-  "title": "3D Printing Filament Selection Matrix (PLA, PETG, ABS, TPU, PA-CF, PC)",
-  "description": "Engineering radar comparison of FDM 3D printing filaments: rigidity, impact strength, temperature resistance (HDT), and warping difficulty.",
-  "detailDesc": "Side-by-side selection guide for engineering prototypes. Compares flexural modulus, Izod impact toughness, heat deflection temperatures, UV weatherability, and printing chamber requirements per ISO test standards.",
-  "category": "comparator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "pla vs petg vs abs",
-    "3d printing filament comparison",
-    "pa cf vs pc filament",
-    "tpu 95a properties",
-    "filament selection radar chart"
-  ]
-},
-  {
   "slug": "iges-vs-step-comparator",
   "title": "IGES (.igs) vs STEP (.stp) Neutral CAD Format Comparison",
   "description": "Detailed analysis of IGES trimmed surface wireframes versus STEP solid B-Rep models: surface stitching errors, file size, and CAM toolpaths.",
@@ -5906,57 +5508,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     "step solid vs iges surface",
     "cad format translator choice",
     "why not use iges"
-  ]
-},
-  {
-  "slug": "aisc-steel-shapes-library",
-  "title": "AISC Standard Steel Shapes Structural Properties Library",
-  "description": "Comprehensive dimensional and structural property database for AISC wide-flange beams (W-Shapes), I-beams, channels, and angles.",
-  "detailDesc": "Searchable engineering database conforming to AISC 15th Edition. Look up depth (d), flange width (bf), cross-sectional area (A), elastic section modulus (Wx), and moment of inertia (Ix) for structural steel design.",
-  "category": "library",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "aisc steel shapes database",
-    "w shape beam properties",
-    "aisc wide flange dimensions",
-    "structural steel section modulus",
-    "astm a992 beam table"
-  ]
-},
-  {
-  "slug": "din-en-structural-sections-library",
-  "title": "Eurocode DIN / EN Structural Steel Profiles Library (IPE, HEA, HEB)",
-  "description": "Dimensional and geometric properties of European structural steel profiles: IPE beams, HEA/HEB wide-flange columns per EN 10034 / EN 10025.",
-  "detailDesc": "Standard structural engineering library for Eurocode 3 designs. Provides beam depth (h), flange width (b), web/flange thickness, cross-sectional area, and section modulus for European structural sections.",
-  "category": "library",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "ipe beam dimensions",
-    "hea column dimensions table",
-    "heb eurocode steel sections",
-    "en 10034 structural profiles",
-    "european steel section properties"
-  ]
-},
-  {
-  "slug": "iso-286-fit-tolerances-library",
-  "title": "ISO 286 Limits and Fits Engineering Tolerances Database (H7/g6, H7/p6)",
-  "description": "Standard metric limits and fits database per ISO 286: hole and shaft upper/lower deviations (μm) for clearance, transition, and press fits.",
-  "detailDesc": "Interactive engineering database for machine design. Look up upper and lower fundamental deviations in micrometers for standard hole tolerance zones (H7, H8) and shaft tolerance zones (g6, h6, p6) across all diameter steps.",
-  "category": "library",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "iso 286 fits table",
-    "h7 g6 tolerance chart",
-    "h7 p6 press fit deviation",
-    "metric limits and fits database",
-    "machining tolerance lookup"
   ]
 },
   {
@@ -5994,144 +5545,8 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   ]
 },
   {
-  "slug": "ansi-b1-1-unified-screw-threads-library",
-  "title": "ANSI / ASME B1.1 Unified Inch Screw Threads (UNC / UNF) Database",
-  "description": "Standard dimensions for Unified inch fasteners: major diameter, TPI, pitch diameter, minor diameter, and recommended tap drill sizes.",
-  "detailDesc": "Comprehensive reference catalog for American inch fasteners per ASME B1.1. Includes coarse threads (UNC) and fine threads (UNF) from #4 up to 1/2\", with exact decimal dimensions and 75% thread tap drill selections.",
-  "category": "library",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "unc unf thread dimensions table",
-    "1 4 20 unc tap drill",
-    "asme b1 1 thread database",
-    "unified inch screw thread chart",
-    "pitch diameter unc unf"
-  ]
-},
-  {
-  "slug": "autocad-fatal-error-0xc0000005-wizard",
-  "title": "AutoCAD Fatal Error: 0xC0000005 Access Violation Repair Wizard",
-  "description": "Step-by-step diagnostic guide to resolve AutoCAD crash error \"Fatal Error: Unhandled Access Violation Exception 0xC0000005\".",
-  "detailDesc": "Diagnoses memory access violations caused by corrupt .NET Framework runtimes, outdated DirectX drivers, or conflicting LISP third-party plugins. Walks engineers through safe mode launch, disabling hardware acceleration, and rebuilding corrupted user profile paths.",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "autocad fatal error 0xc0000005",
-    "unhandled access violation cad crash",
-    "autocad crash on startup fix",
-    "fatal error drawing recovery",
-    "clean profile reset autocad"
-  ]
-},
-  {
-  "slug": "missing-ctb-plot-style-resolver",
-  "title": "Missing CTB Plot Style Table & Color Plotting Fixer",
-  "description": "Troubleshoot missing monochrome.ctb or custom plot styles resulting in drawings printing with unexpected colors or hairline weights.",
-  "detailDesc": "Diagnoses plot style table lookup path failures in AutoCAD and GstarCAD. Explains differences between color-dependent (CTB) and named (STB) plot styles, providing commands (CONVERTPSTYLES, STYLESMANAGER) to restore missing monochrome plotting.",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "missing ctb plot style",
-    "monochrome ctb missing autocad",
-    "convertpstyles cad fix",
-    "plot style table search path",
-    "cad prints in color instead of black"
-  ]
-},
-  {
-  "slug": "cad-xref-unresolved-path-fixer",
-  "title": "External Reference (XREF) Unresolved Path & Red Cross Resolver",
-  "description": "Resolve missing external reference drawings (XREFs) displaying yellow exclamation marks or broken red crosses in drawing sheet sets.",
-  "detailDesc": "Step-by-step diagnostic wizard for fixing unlinked external references. Covers absolute versus relative path binding, automated REDIR directory search-and-replace, and batch path repointing when drawings move to cloud drives (SharePoint, Google Drive).",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "xref unresolved fix",
-    "missing external reference cad",
-    "xref path relative vs absolute",
-    "redir command autocad",
-    "bind xref without error"
-  ]
-},
-  {
-  "slug": "graphics-acceleration-black-screen-wizard",
-  "title": "CAD & SolidWorks Hardware Acceleration Black Screen Wizard",
-  "description": "Troubleshoot viewport freezes, black screens, and cursor tearing caused by GPU hardware acceleration and DirectX/OpenGL conflicts.",
-  "detailDesc": "Guides engineers experiencing graphics viewport stutter, missing crosshairs, or fatal crashes when rotating 3D models. Explains GRAPHICSCONFIG command settings, certified GPU driver rollbacks, and switching between DirectX 11 and DirectX 12 modes.",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "cad hardware acceleration black screen",
-    "graphicsconfig autocad crash",
-    "solidworks open gl viewport lag",
-    "gpu driver cad freezing",
-    "cursor tearing cad fix"
-  ]
-},
-  {
-  "slug": "license-manager-error-0-15-wizard",
-  "title": "FLEXlm Network License Error [-15.10.10061] Diagnostic Wizard",
-  "description": "Resolve network license checkout failures: \"Cannot connect to license server system [-15.10.10061]\" and TCP port blocking.",
-  "detailDesc": "System administrator diagnostic wizard for resolving floating license checkouts. Walks through verifying lmgrd TCP ports (27000-27009), adskflex vendor daemon port configuration, Windows Firewall inbound rules, and ADSKFLEX_LICENSE_FILE environment variables.",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "flexlm error 15 10 10061",
-    "license server connection refused",
-    "cannot checkout license autocad",
-    "lmgrd port 27000 firewall",
-    "adskflex license file environment variable"
-  ]
-},
-  {
-  "slug": "text-style-question-mark-font-fixer",
-  "title": "CAD Text Question Mark (?) & BigFont SHX Encoding Fixer",
-  "description": "Fix Asian, Cyrillic, and technical symbol characters appearing as question marks (?) due to missing BigFont or codepage mismatches.",
-  "detailDesc": "Comprehensive guide to solving font substitution errors in AutoCAD and BricsCAD. Explains how to map missing SHX font files (gbcbig.shx, bigfont.shx, chs.shx) using the FONTALT system variable, ACAD.FMP font mapping files, and TTF font substitutions.",
-  "category": "troubleshoot",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "cad text question mark fix",
-    "missing bigfont shx autocad",
-    "fontalt system variable",
-    "gbcbig shx substitute",
-    "asian characters cad question mark"
-  ]
-},
-  {
-  "slug": "cad-subscription-vs-perpetual-roi-calculator",
-  "title": "CAD Subscription vs. Perpetual License 5-Year TCO & ROI Calculator",
-  "description": "Compare 5-year cumulative software costs between Autodesk/SolidWorks annual subscriptions and one-time perpetual buyout alternatives.",
-  "detailDesc": "Built for engineering managers and IT procurement teams auditing annual SaaS rental inflation. Input your drafting and 3D modeling seat counts to calculate exact break-even months and 5-year net savings when switching to perpetual licenses (ZWCAD, BricsCAD, GStarCAD, progeCAD) paired with DWG FastView viewer seats.",
-  "category": "calculator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "cad perpetual license calculator",
-    "autocad subscription vs perpetual cost",
-    "cad 5 year tco calculator",
-    "one time purchase cad roi",
-    "replace autocad subscription savings"
-  ]
-},
-  {
   "slug": "cad-hardware-workstation-spec-builder",
-  "title": "CAD & BIM Workstation Hardware Spec Recommender (2027 Matrix)",
+  "title": "CAD & BIM Workstation Hardware Spec Recommender Matrix",
   "description": "Match your primary CAD/BIM software and assembly part count to optimal CPU single-core clock speeds, ECC RAM, and NVIDIA RTX workstation GPUs.",
   "detailDesc": "Stop wasting budget on 64-core processors for single-threaded parametric rebuilds. Provides verified hardware specifications across AutoCAD, SolidWorks, Revit, Siemens NX, Civil 3D, and CATIA—distinguishing between single-core GHz bottlenecks (modeling/drafting) and multi-core GPU/CPU scaling (FEA/CFD/Rendering).",
   "category": "comparator",
@@ -6140,7 +5555,7 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   "releasedDate": "2026-10-21",
   "keywords": [
     "cad workstation spec recommender",
-    "best cpu for solidworks revit 2027",
+    "best cpu for solidworks revit workstation",
     "single core vs multi core cad",
     "how much ram for large cad assemblies",
     "nvidia rtx workstation gpu cad matrix"
@@ -6161,23 +5576,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     "inventor vs solidworks terminology",
     "autocad to bricscad command mapping",
     "creo vs solidworks feature names"
-  ]
-},
-  {
-  "slug": "cad-floating-license-seat-calculator",
-  "title": "Floating Network License (FLEXlm) Concurrent Seat Ratio Calculator",
-  "description": "Estimate optimal floating network license seats required for multi-shift engineering teams and calculate savings from lightweight viewer offloading.",
-  "detailDesc": "Helps CAD administrators size floating license pools (SolidWorks SNL, BricsCAD Network, Siemens SPLM) without causing checkout denials. Computes optimal concurrent-to-total user ratios (typically 1:2.5 to 1:4) and models cost reductions achieved by moving review-only managers to DWG FastView.",
-  "category": "calculator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "floating license seat calculator",
-    "concurrent cad license ratio",
-    "flexlm license pool sizing",
-    "solidworks network license calculator",
-    "reduce cad license seat denials"
   ]
 },
   {
@@ -6301,9 +5699,9 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 },
   {
   "slug": "perpetual-cad-migration-compatibility-matrix",
-  "title": "2027 Perpetual License CAD Migration & Compatibility Matrix",
-  "description": "Side-by-side technical audit of perpetual buyout CAD software (ZWCAD, BricsCAD, GStarCAD, progeCAD) vs. AutoCAD & SolidWorks subscriptions.",
-  "detailDesc": "Comprehensive procurement benchmark for engineering firms replacing annual subscriptions with one-time perpetual licenses. Compares native AC1032 DWG read/write fidelity, AutoLISP/VLX/ObjectARX plugin compatibility, Dynamic Block editing, 3D Parasolid/ACIS modeling kernels, and 5-year total cost of ownership.",
+  "title": "Perpetual License CAD Migration & Compatibility Matrix",
+  "description": "Side-by-side technical audit of perpetual buyout CAD software (ZWCAD, BricsCAD, GstarCAD, progeCAD) vs. subscription CAD platforms.",
+  "detailDesc": "Technical compatibility benchmark for engineering firms comparing perpetual buyout CAD platforms with annual subscriptions. Compares native AC1032 DWG read/write fidelity, AutoLISP/VLX/ObjectARX plugin compatibility, Dynamic Block editing, and 3D Parasolid/ACIS modeling kernels.",
   "category": "comparator",
   "status": "released",
   "origin": "native",

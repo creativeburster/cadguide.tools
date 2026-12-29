@@ -681,14 +681,14 @@ function FormatQuickToolsHub({ slug, formatName }: { slug: string; formatName: s
   if (s === 'ifc' || s === 'rvt') {
     links.push(
       { title: 'Revit (.RVT) to IFC Conversion Guide', badge: 'Top BIM Workflow', href: '/convert/revit-to-ifc', desc: 'Convert native Revit projects to ISO 16739 IFC2x3 & IFC4 with verified export settings.' },
-      { title: 'Revit Warnings & Cleanup Wizard', badge: 'Model Health', href: '/toolbox/revit-warnings-cleanup-wizard', desc: 'Diagnose and clean oversized BIM models, duplicate elements, and slow views.' },
+      { title: 'Revit Warnings & Cleanup Wizard', badge: 'Model Health', href: '/toolbox/revit-performance-diagnostic-wizard', desc: 'Diagnose and clean oversized BIM models, duplicate elements, and slow views.' },
       { title: 'IFC-SPF Schema & Hierarchy Validator', badge: 'Browser Local', href: '/toolbox/online-ifc-viewer-validator', desc: 'Inspect IFC2x3/IFC4 FILE_SCHEMA headers, spatial hierarchy entities & entity counts locally.' }
     );
   } else if (s === '3mf' || s === 'stl' || s === 'obj') {
     links.push(
       { title: 'STL Mesh Integrity & Slicer Checker', badge: 'Mesh QA', href: '/toolbox/stl-mesh-checker', desc: 'Inspect triangle count, bounding box, watertight closure, and print readiness locally.' },
       { title: 'Inventor IPT to STL Conversion Guide', badge: '3D Print Ready', href: '/convert/ipt-to-stl', desc: 'Export parametric mechanical parts to watertight 3D print meshes.' },
-      { title: 'Non-Manifold Mesh Defect Checker', badge: 'Slicer QA', href: '/toolbox/non-manifold-mesh-checker', desc: 'Verify watertight closure & normal orientation before slicing.' }
+      { title: 'Non-Manifold Mesh Defect Checker', badge: 'Slicer QA', href: '/toolbox/stl-mesh-checker', desc: 'Verify watertight closure & normal orientation before slicing.' }
     );
   } else if (s === 'step' || s === 'iges' || s === 'sldprt' || s === 'catpart' || s === 'nxprt' || s === 'ipt') {
     links.push(

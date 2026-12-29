@@ -404,7 +404,7 @@ function PerpetualBreakEvenWidget() {
           </p>
           <div className="pt-3 border-t border-indigo-800/60 flex flex-wrap items-center gap-3">
             <Link
-              href="/toolbox/cad-subscription-vs-perpetual-roi-calculator"
+              href="/toolbox/cad-license-tco-calculator"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs shadow-sm transition-all"
             >
               <span>🧮 5-Year Subscription vs. Perpetual TCO Calculator →</span>
@@ -416,7 +416,7 @@ function PerpetualBreakEvenWidget() {
               <span>📊 2027 Perpetual CAD Migration Matrix →</span>
             </Link>
             <Link
-              href="/toolbox/cad-floating-license-seat-calculator"
+              href="/toolbox/flexlm-concurrent-seats-queue"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10 font-bold text-xs transition-all"
             >
               <span>🔑 Floating Network Seat Ratio Estimator →</span>

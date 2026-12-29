@@ -53,13 +53,13 @@ const TOOL_POOL: WorkflowToolItem[] = [
   {
     name: '5-Year CAD Subscription vs. Perpetual TCO',
     desc: 'Compare 5-year cumulative SaaS rental costs vs. one-time perpetual buyout CAD alternatives.',
-    link: '/toolbox/cad-subscription-vs-perpetual-roi-calculator',
+    link: '/toolbox/cad-license-tco-calculator',
     icon: Scale,
     tag: 'ROI & TCO',
     domain: 'general',
   },
   {
-    name: '2027 CAD Workstation Hardware Spec Matrix',
+    name: 'CAD Workstation Hardware Spec Matrix',
     desc: 'Match your CAD/BIM software and assembly size to optimal CPU single-core GHz, RAM & GPU.',
     link: '/toolbox/cad-hardware-workstation-spec-builder',
     icon: Cpu,
@@ -118,7 +118,7 @@ const TOOL_POOL: WorkflowToolItem[] = [
   },
   {
     name: 'SolidWorks vs Autodesk Fusion',
-    desc: 'Deep side-by-side comparison of parametric modeling, cloud PDM, CAM, and pricing in 2027.',
+    desc: 'Side-by-side comparison of parametric modeling, cloud PDM, CAM, and licensing options.',
     link: '/compare/fusion-360-vs-solidworks',
     icon: Scale,
     tag: 'Comparison',

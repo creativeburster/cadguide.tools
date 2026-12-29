@@ -381,58 +381,6 @@
       }
     ]
   },
-  "air-duct-pressure-calculator": {
-    "title": "Air Duct Pressure Drop Calculator",
-    "description": "Calculate pressure drop in HVAC ducts from Darcy-Weisbach friction and dynamic fitting losses.",
-    "discipline": "HVAC, Psychrometrics & Building Thermal Systems",
-    "standards": "ASHRAE Handbook — Fundamentals (Chapter 21 Duct Design), SMACNA HVAC Duct Construction Standards (Metal and Flexible), ISO 6946",
-    "cadContext": "Coordinate ductwork aspect ratios, turning vane radii, and branch takeoff pressure drops within Revit MEP federated models to balance static fan requirements.",
-    "formula": "ΔPf = f · (L / D) · 0.5·ρ·v² (Swamee-Jain explicit Colebrook-White friction) + ΣK · 0.5·ρ·v²",
-    "inputs": [
-      {
-        "label": "Duct Length (m)",
-        "val": "20"
-      },
-      {
-        "label": "Duct Internal Diameter (mm)",
-        "val": "300"
-      },
-      {
-        "label": "Air Velocity (m/s)",
-        "val": "5.0"
-      },
-      {
-        "label": "Duct Material",
-        "val": "Galvanized Sheet Steel (0.09 mm)"
-      },
-      {
-        "label": "Fitting Loss Coefficient ΣK",
-        "val": "2.0"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Total Pressure Loss (SI)",
-        "val": "49.7 Pa"
-      },
-      {
-        "label": "Total Pressure Loss (Imperial)",
-        "val": "0.200 in. w.g."
-      },
-      {
-        "label": "Friction Pressure Loss ΔPf",
-        "val": "19.6 Pa"
-      },
-      {
-        "label": "Dynamic Fitting Loss ΔPd",
-        "val": "30.1 Pa"
-      },
-      {
-        "label": "Reynolds Number (Re)",
-        "val": "98945"
-      }
-    ]
-  },
   "altium-shortcuts-sheet": {
     "title": "Altium Designer Shortcuts",
     "description": "Complete searchable list of Altium Designer keyboard shortcuts for schematic, PCB layout, routing, and navigation. Print as PDF.",
@@ -4454,46 +4402,6 @@
       }
     ]
   },
-  "duct-sizing-calculator": {
-    "title": "HVAC Duct Sizing Calculator",
-    "description": "Size circular and rectangular HVAC ducts from design airflow and target air velocity, with Colebrook friction loss check.",
-    "discipline": "HVAC Fluid Flow & Ductwork Hydraulics",
-    "standards": "Constant-Velocity Sizing, Huebscher Equivalent Diameter & Darcy-Weisbach / Colebrook Equations (d_205 / d_646 / d_1031)",
-    "cadContext": "Establish preliminary duct envelope dimensions from room CFM/m3h loads and maximum acoustic velocity limits before 3D MEP routing.",
-    "formula": "A_req = Q/v; D = sqrt(4*A_req/pi); de = 1.30*(a*b)^0.625/(a+b)^0.25; dP/L = lambda*rho*v_act^2/(2*Dh)",
-    "inputs": [
-      {
-        "label": "Airflow Q (m3/h)",
-        "val": "1800"
-      },
-      {
-        "label": "Target Velocity (m/s)",
-        "val": "5.0"
-      },
-      {
-        "label": "Duct Shape",
-        "val": "circular"
-      },
-      {
-        "label": "Wall Roughness k (mm)",
-        "val": "0.15"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Required Flow Area",
-        "val": "0.1000 m2"
-      },
-      {
-        "label": "Internal Diameter (D)",
-        "val": "356.82 mm"
-      },
-      {
-        "label": "Specific Friction Loss",
-        "val": "0.8246 Pa/m"
-      }
-    ]
-  },
   "dwg-version-checker": {
     "title": "AutoCAD DWG Version Checker",
     "description": "Inspect the 6-byte ASCII DWG header prefix (AC1009-AC1032) locally in your browser or look up official AutoCAD release codes.",
@@ -7653,34 +7561,6 @@
       {
         "label": "Total Area / L/t Ratio",
         "val": "432.00 cm2 / 72.73 : 1"
-      }
-    ]
-  },
-  "insulation-r-value-calculator": {
-    "title": "Wall & Roof Insulation R-Value Calculator",
-    "description": "Calculate series multi-layer thermal resistance (R-value), U-value, and steady-state heat flux.",
-    "discipline": "Steady-State Heat Transfer & Building Envelope Conduction",
-    "standards": "Fourier One-Dimensional Series Conduction & Surface Film Resistance",
-    "cadContext": "Assemble multi-layer wall or roof cross sections in mm and thermal conductivity W/mK to evaluate total R-value, U-value, and heat flux before thermal bridge detailing.",
-    "formula": "R_tot = R_si + sum(t_i / k_i) + R_se, U = 1 / R_tot, q = U * dT",
-    "inputs": [
-      {
-        "label": "Assembly Layers",
-        "val": "Gypsum 12.5mm (0.21), Mineral Wool 120mm (0.036), Brick 105mm (0.77)"
-      },
-      {
-        "label": "Surface Films R_si / R_se / dT",
-        "val": "0.13 / 0.04 m2K/W / 20 K"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Total R-Value (SI / US)",
-        "val": "3.699 m2K/W (R-21.01)"
-      },
-      {
-        "label": "U-Value / Heat Flux",
-        "val": "0.2703 W/m2K / 5.41 W/m2"
       }
     ]
   },
@@ -12622,16 +12502,6 @@
       }
     ]
   },
-  "surface-roughness-reference": {
-    "title": "Surface Roughness N1-N12 Grades & Ra/Rt Values Reference",
-    "description": "Searchable surface roughness table listing N1-N12 grade numbers with Ra (um/uin), RMS, CLA, and Rt values.",
-    "discipline": "Surface Metrology & Inspection Reference",
-    "standards": "N1-N12 Surface Roughness Conversion Table",
-    "cadContext": "Look up N1-N12 roughness grade equivalents across micrometer and microinch scales before finalizing part print specifications.",
-    "formula": "N12 (Ra = 50 um, 2000 uin) down to N1 (Ra = 0.025 um, 1 uin)",
-    "inputs": [],
-    "outputs": []
-  },
   "survey-stakeout-calculator": {
     "title": "Survey Stakeout Coordinate Calculator",
     "description": "Calculate 3D stakeout Easting, Northing, and Elevation coordinates from station E0/N0/Z0, azimuth, slope distance, and vertical angle.",
@@ -13394,38 +13264,6 @@
       }
     ]
   },
-  "v-belt-length-calculator": {
-    "title": "V-Belt Length Calculator",
-    "description": "Calculate open-belt pitch length and pulley wrap angles from center distance and pitch diameters with geometric interference validation.",
-    "discipline": "Belt Drive Kinematics & Power Transmission",
-    "standards": "Standard open-belt tangent geometry approximation L ≈ 2C + π·(D+d)/2 + (D−d)²/(4C).",
-    "cadContext": "Check shaft center distance adjustability range for belt tensioning and confirm |D−d| < 2C with clearance between pulley rims.",
-    "formula": "L = 2C + π·(D + d)/2 + (D − d)² / (4C) • θ_small = 180° − 2·arcsin(|D − d| / (2C))",
-    "inputs": [
-      {
-        "label": "Center Distance C (mm)",
-        "val": "500"
-      },
-      {
-        "label": "Large / Small Pulley Dia (mm)",
-        "val": "200 / 100"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Belt Pitch Length",
-        "val": "1476.24 mm"
-      },
-      {
-        "label": "Small Pulley Wrap Angle",
-        "val": "168.52 deg"
-      },
-      {
-        "label": "Large Pulley Wrap Angle",
-        "val": "191.48 deg"
-      }
-    ]
-  },
   "valve-cv-calculator": {
     "title": "Valve Cv & Kv Flow Coefficient Calculator",
     "description": "Calculate incompressible liquid flow coefficient Cv and metric flow factor Kv with exact US GPM / L/min / m³/h and bar / psi / kPa conversions.",
@@ -13792,42 +13630,6 @@
       }
     ]
   },
-  "water-flow-pipe-calculator": {
-    "title": "Water Pipe Flow & Head Loss Calculator",
-    "description": "Solve pipe head loss from flow rate or solve flow rate from available head using Darcy–Weisbach and iterative Colebrook–White friction.",
-    "discipline": "Internal Pipe Hydraulics",
-    "standards": "Darcy–Weisbach Equation & Colebrook–White Implicit Friction Factor Relation (g = 9.80665 m/s²)",
-    "cadContext": "Checks velocity, Reynolds number, and total head loss for water piping runs routed in MEP/plant CAD layouts.",
-    "formula": "v = 4Q / (πD²) • 1/√f = −2·log₁₀(ε/(3.7D) + 2.51/(Re·√f)) • h_total = (f·L/D + ΣK)·(v² / 2g)",
-    "inputs": [
-      {
-        "label": "Mode & Flow Rate",
-        "val": "Head Loss from Flow, Q = 10 L/s"
-      },
-      {
-        "label": "Pipe Geometry & Roughness",
-        "val": "D = 100 mm, L = 100 m, ε = 0.045 mm, ΣK = 1.0"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Flow Velocity (v)",
-        "val": "1.2732 m/s"
-      },
-      {
-        "label": "Darcy Friction Factor (f)",
-        "val": "0.019511"
-      },
-      {
-        "label": "Total Head Loss (h_total)",
-        "val": "1.6954 m"
-      },
-      {
-        "label": "Total Pressure Drop (ΔP)",
-        "val": "16.6260 kPa"
-      }
-    ]
-  },
   "water-hammer-calculator": {
     "title": "Water Hammer Surge Pressure Calculator",
     "description": "Calculate elastic-pipe acoustic wave speed, critical valve closure time, and Joukowsky / Michaud surge pressure and head.",
@@ -14190,118 +13992,6 @@
     "inputs": [],
     "outputs": []
   },
-  "gdt-symbols-cheatsheet": {
-    "title": "GD&T Symbols Quick Reference Chart (ASME Y14.5)",
-    "description": "Complete interactive reference for all 14 ASME Y14.5 Geometric Dimensioning & Tolerancing symbols with tolerance zones and usage examples.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "Complete interactive reference for all 14 ASME Y14.5 Geometric Dimensioning & Tolerancing symbols with tolerance zones and usage examples.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 286-1 / ASME B4.1 (Limits and Fits)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "welding-symbols-cheatsheet": {
-    "title": "Welding Symbols Quick Reference Chart (AWS A2.4 & ISO 2553)",
-    "description": "Interactive guide to AWS A2.4 and ISO 2553 welding symbols including fillet, groove, plug, slot, and surfacing welds with supplementary symbols.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "Interactive guide to AWS A2.4 and ISO 2553 welding symbols including fillet, groove, plug, slot, and surfacing welds with supplementary symbols.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "AISC 360-22 (Specification for Structural Steel Buildings)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "iso-286-tolerance-table": {
-    "title": "ISO 286 Limits & Fits Tolerance Grade Reference Table",
-    "description": "Interactive lookup for ISO 286 standard tolerance grades (IT01-IT18) and fundamental deviations for shaft and hole fits.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "Interactive lookup for ISO 286 standard tolerance grades (IT01-IT18) and fundamental deviations for shaft and hole fits.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 286-1 / ASME B4.1 (Limits and Fits)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "metric-thread-spec-table": {
-    "title": "Metric & Imperial Thread Specification Reference Table",
-    "description": "Complete thread data for ISO metric, UNF, UNC, BSW, and NPT threads including pitch, major/minor diameter, tap drill size, and tensile stress area.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "Complete thread data for ISO metric, UNF, UNC, BSW, and NPT threads including pitch, major/minor diameter, tap drill size, and tensile stress area.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "steel-section-properties-table": {
     "title": "Steel Section Properties Reference Table (I-Beam, Channel, Angle, Tube)",
     "description": "Interactive lookup for standard steel section dimensions, area, moment of inertia, section modulus, and radius of gyration.",
@@ -14317,34 +14007,6 @@
       {
         "label": "Verification Tolerance Standard",
         "val": "AISC 360-22 (Specification for Structural Steel Buildings)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "pipe-schedule-reference-table": {
-    "title": "Pipe Schedule & Dimensions Reference Table (NPS, DN, Sch 10-160)",
-    "description": "Complete pipe schedule reference with NPS, DN, OD, wall thickness, inside diameter, and weight for steel, stainless, and PVC pipes.",
-    "discipline": "Fluid Mechanics, Piping Systems & Fluid Power",
-    "standards": "Crane Technical Paper No. 410 (Flow of Fluids), ASME B31.3 (Process Piping), Hydraulic Institute ANSI/HI 9.6.1 (NPSH Margin), ISO 4413 / ISO 4414",
-    "cadContext": "Include equivalent lengths for all elbows, tees, isolation valves, and reducers extracted from your 3D piping isometric routing when evaluating total system head loss and NPSHa margin.",
-    "formula": "Complete pipe schedule reference with NPS, DN, OD, wall thickness, inside diameter, and weight for steel, stainless, and PVC pipes.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "Crane Technical Paper No. 410 (Flow of Fluids)"
       }
     ],
     "outputs": [
@@ -14526,174 +14188,6 @@
       }
     ]
   },
-  "dwg-file-size-optimizer-wizard": {
-    "title": "DWG File Size Optimizer & Cleanup Wizard",
-    "description": "Decision tree for diagnosing and fixing bloated DWG files: purge nested blocks, remove orphan data, compress, and audit.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Decision tree for diagnosing and fixing bloated DWG files: purge nested blocks, remove orphan data, compress, and audit.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "ctb-stb-print-style-troubleshooter": {
-    "title": "CTB / STB Print Style Troubleshooter",
-    "description": "Decision tree for diagnosing plot style table issues: missing CTB/STB, wrong line weights, color-mapped vs named styles.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Decision tree for diagnosing plot style table issues: missing CTB/STB, wrong line weights, color-mapped vs named styles.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "xref-binding-troubleshooter": {
-    "title": "XREF External Reference Binding Troubleshooter",
-    "description": "Decision tree for resolving XREF attachment, binding, and path issues in AutoCAD drawings.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Decision tree for resolving XREF attachment, binding, and path issues in AutoCAD drawings.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "layer-property-troubleshooter": {
-    "title": "AutoCAD Layer Property Troubleshooter",
-    "description": "Decision tree for diagnosing layer visibility, color, linetype, and property override issues.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Decision tree for diagnosing layer visibility, color, linetype, and property override issues.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cad-license-error-diagnostic": {
-    "title": "CAD License Error Diagnostic Wizard",
-    "description": "Decision tree for diagnosing AutoCAD, Revit, and SolidWorks license errors: network, standalone, and subscription issues.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Decision tree for diagnosing AutoCAD, Revit, and SolidWorks license errors: network, standalone, and subscription issues.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "autocad-performance-slowdown-wizard": {
-    "title": "AutoCAD Performance Slowdown Diagnostic Wizard",
-    "description": "Decision tree for diagnosing and fixing AutoCAD slowdowns: hardware, drawing corruption, system variables, and display settings.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Decision tree for diagnosing and fixing AutoCAD slowdowns: hardware, drawing corruption, system variables, and display settings.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "svg-to-pdf-converter": {
     "title": "SVG to PDF Vector Export Tool",
     "description": "Convert SVG vector files to PDF format entirely in your browser with no upload required.",
@@ -14862,34 +14356,6 @@
       }
     ]
   },
-  "bolt-group-analysis-calculator": {
-    "title": "Steel Bolt Group Load Analysis Calculator",
-    "description": "Analyze bolt group connections for maximum bolt force under eccentric loading per AISC methodology.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "Analyze bolt group connections for maximum bolt force under eccentric loading per AISC methodology.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "rc-section-design-calculator": {
     "title": "Reinforced Concrete Section Design Calculator",
     "description": "Design and verify RC beam and column sections for flexural and axial capacity per ACI 318 or Eurocode 2.",
@@ -14981,34 +14447,6 @@
     "standards": "ACI 318-19 (Building Code Requirements for Structural Concrete), Eurocode 2 (EN 1992-1-1), IBC 2024 / ASCE 7-22, ADA 2010 Standards for Accessible Design",
     "cadContext": "Verify clear concrete cover, rebar lap splice lengths, and dimensional construction tolerances directly on your BIM sheets and shop drawings before issuing for site fabrication.",
     "formula": "Calculate load distribution from one-way and two-way slabs to supporting beams based on span ratios and support conditions.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ACI 318-19 (Building Code Requirements for Structural Concrete)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "concrete-mix-design-aci-calculator": {
-    "title": "Concrete Mix Design Calculator (ACI 211 Method)",
-    "description": "Design concrete mix proportions per ACI 211.1 for target compressive strength, workability, and durability.",
-    "discipline": "Civil, Concrete & Architectural Building Engineering",
-    "standards": "ACI 318-19 (Building Code Requirements for Structural Concrete), Eurocode 2 (EN 1992-1-1), IBC 2024 / ASCE 7-22, ADA 2010 Standards for Accessible Design",
-    "cadContext": "Verify clear concrete cover, rebar lap splice lengths, and dimensional construction tolerances directly on your BIM sheets and shop drawings before issuing for site fabrication.",
-    "formula": "Design concrete mix proportions per ACI 211.1 for target compressive strength, workability, and durability.",
     "inputs": [
       {
         "label": "Input Geometry / Parameter Stream",
@@ -15241,62 +14679,6 @@
       {
         "label": "Verification Tolerance Standard",
         "val": "ACI 318-19 (Building Code Requirements for Structural Concrete)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cad-drawing-scale-calculator": {
-    "title": "CAD Drawing Scale & Ratio Calculator",
-    "description": "Convert real-world measurements to CAD drawing scales and find the closest standard architectural or engineering scale.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Convert real-world measurements to CAD drawing scales and find the closest standard architectural or engineering scale.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "psychrometric-chart-calculator": {
-    "title": "Psychrometric Chart & Air Properties Calculator",
-    "description": "Calculate moist air thermodynamic properties: humidity ratio, enthalpy, dew point, wet bulb, and specific volume.",
-    "discipline": "HVAC, Psychrometrics & Building Thermal Systems",
-    "standards": "ASHRAE Handbook — Fundamentals & HVAC Systems and Equipment, SMACNA HVAC Duct Construction Standards, ISO 6946, ASHRAE Standard 62.1 & 90.1",
-    "cadContext": "Coordinate ductwork aspect ratios, acoustic lining thickness, and ceiling plenum clearances within your federated MEP BIM model to avoid field routing clashes and excessive static pressure drops.",
-    "formula": "Calculate moist air thermodynamic properties: humidity ratio, enthalpy, dew point, wet bulb, and specific volume.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ASHRAE Handbook — Fundamentals & HVAC Systems and Equipment"
       }
     ],
     "outputs": [
@@ -15646,34 +15028,6 @@
       }
     ]
   },
-  "autocad-install-error-wizard": {
-    "title": "AutoCAD Installation Error Troubleshooting Wizard",
-    "description": "Step-by-step diagnostic wizard for resolving AutoCAD installation failures, stuck installers, and licensing setup errors.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Step-by-step diagnostic wizard for resolving AutoCAD installation failures, stuck installers, and licensing setup errors.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "dwg-corruption-repair-wizard": {
     "title": "DWG File Corruption Repair & Recovery Wizard",
     "description": "Diagnostic wizard for repairing corrupted DWG files: RECOVER, AUDIT, DRAWINGRECOVERY, WBLOCK, and manual recovery techniques.",
@@ -15702,62 +15056,6 @@
       }
     ]
   },
-  "autocad-display-graphics-wizard": {
-    "title": "AutoCAD Display & Graphics Issues Troubleshooting Wizard",
-    "description": "Resolve blank screens, flickering, ghosting, selection highlighting issues, and visual glitches in AutoCAD.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Resolve blank screens, flickering, ghosting, selection highlighting issues, and visual glitches in AutoCAD.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "autocad-lisp-plugin-conflict-wizard": {
-    "title": "AutoCAD LISP Routine & Plugin Conflict Troubleshooting Wizard",
-    "description": "Diagnose and resolve crashes, errors, and performance issues caused by LISP routines, custom plugins, and third-party add-ins.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Diagnose and resolve crashes, errors, and performance issues caused by LISP routines, custom plugins, and third-party add-ins.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "revit-file-corruption-recovery-wizard": {
     "title": "Revit File Corruption Recovery & Repair Wizard",
     "description": "Step-by-step recovery wizard for corrupted Revit models: audit, compact, detach, rollback, and worksharing recovery.",
@@ -15765,118 +15063,6 @@
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
     "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
     "formula": "Step-by-step recovery wizard for corrupted Revit models: audit, compact, detach, rollback, and worksharing recovery.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "revit-family-corruption-wizard": {
-    "title": "Revit Family Corruption Diagnostic & Repair Wizard",
-    "description": "Identify and fix corrupted Revit families causing model crashes, missing geometry, and performance degradation.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Identify and fix corrupted Revit families causing model crashes, missing geometry, and performance degradation.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "revit-sync-c4r-wizard": {
-    "title": "Revit Sync & Collaboration for Revit (C4R) Issue Wizard",
-    "description": "Troubleshoot Revit worksharing sync failures, BIM 360/ACC collaboration errors, and central model access problems.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Troubleshoot Revit worksharing sync failures, BIM 360/ACC collaboration errors, and central model access problems.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "revit-warnings-cleanup-wizard": {
-    "title": "Revit Warnings Cleanup & Model Health Wizard",
-    "description": "Systematic wizard for resolving Revit model warnings that degrade performance and cause model instability.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Systematic wizard for resolving Revit model warnings that degrade performance and cause model instability.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "dwg-version-compatibility-wizard": {
-    "title": "DWG Version Compatibility & Conversion Wizard",
-    "description": "Resolve DWG version mismatch errors, convert between AutoCAD versions, and ensure backward compatibility.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Resolve DWG version mismatch errors, convert between AutoCAD versions, and ensure backward compatibility.",
     "inputs": [
       {
         "label": "Input Geometry / Parameter Stream",
@@ -16458,34 +15644,6 @@
       }
     ]
   },
-  "stl-mesh-quality-checker": {
-    "title": "STL Mesh Quality & Integrity Checker",
-    "description": "Analyze STL files for mesh errors: non-manifold edges, holes, reversed normals, self-intersections, and degenerate triangles.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Analyze STL files for mesh errors: non-manifold edges, holes, reversed normals, self-intersections, and degenerate triangles.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "drawing-scale-consistency-checker": {
     "title": "Drawing Scale Consistency Checker",
     "description": "Verify that drawing scales are consistent across title block, viewport, dimensions, and annotation text in DXF files.",
@@ -16585,34 +15743,6 @@
       {
         "label": "Verification Tolerance Standard",
         "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "material-properties-database": {
-    "title": "Engineering Material Properties Database",
-    "description": "Searchable database of 200+ engineering materials with mechanical, thermal, and electrical properties.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Searchable database of 200+ engineering materials with mechanical, thermal, and electrical properties.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
       }
     ],
     "outputs": [
@@ -17326,34 +16456,6 @@
       }
     ]
   },
-  "non-manifold-mesh-checker": {
-    "title": "3D Printing Non-Manifold Mesh & Topology Defect Checker",
-    "description": "Verify 3D meshes for self-intersections, zero-thickness walls, inverted face normals, and open boundary holes before 3D printing slicing.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Verify 3D meshes for self-intersections, zero-thickness walls, inverted face normals, and open boundary holes before 3D printing slicing.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "thread-engagement-length-checker": {
     "title": "Thread Engagement Length & Pull-Out Safety Checker",
     "description": "Calculate minimum safe thread engagement depth and shear area for bolted joints across steel, cast iron, and aluminum substrates.",
@@ -17494,34 +16596,6 @@
       }
     ]
   },
-  "iso-layer-standard-template-generator": {
-    "title": "ISO 13567 & AIA CAD Layer Standard Script Generator",
-    "description": "Generate standardized CAD layer structures, color indexes (ACI), and linetypes compliant with AIA CAD Guidelines and ISO 13567-2.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "Generate standardized CAD layer structures, color indexes (ACI), and linetypes compliant with AIA CAD Guidelines and ISO 13567-2.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NFPA 70 (National Electrical Code / NEC)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "thread-milling-gcode-generator": {
     "title": "CNC Thread Milling Helical Interpolation (G02/G03) Generator",
     "description": "Calculate toolpaths and generate G-code for internal and external CNC thread milling with climb milling and arc lead-in/lead-out.",
@@ -17537,34 +16611,6 @@
       {
         "label": "Verification Tolerance Standard",
         "val": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cnc-facing-pocket-path-generator": {
-    "title": "CNC Face Milling & Rectangular Pocket G-Code Generator",
-    "description": "Generate 2.5D face milling and pocket clearing CNC toolpath routines with stepover, depth-of-cut passes, and feed rate optimization.",
-    "discipline": "Electrical Power Systems, NEC Compliance & Electronics",
-    "standards": "NFPA 70 (National Electrical Code / NEC), IEC 60364 / IEC 60909 (Short-Circuit Currents), IEEE Std 1584 (Arc-Flash Hazard), IPC-2221 / IPC-2152 (PCB Design)",
-    "cadContext": "Apply ambient temperature derating factors, conduit fill grouping adjustments, and continuous-load multipliers (125% per NEC) when documenting single-line diagrams and panel schedules.",
-    "formula": "Generate 2.5D face milling and pocket clearing CNC toolpath routines with stepover, depth-of-cut passes, and feed rate optimization.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NFPA 70 (National Electrical Code / NEC)"
       }
     ],
     "outputs": [
@@ -17662,34 +16708,6 @@
       }
     ]
   },
-  "fdm-filament-selector-comparator": {
-    "title": "3D Printing Filament Selection Matrix (PLA, PETG, ABS, TPU, PA-CF, PC)",
-    "description": "Engineering radar comparison of FDM 3D printing filaments: rigidity, impact strength, temperature resistance (HDT), and warping difficulty.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Engineering radar comparison of FDM 3D printing filaments: rigidity, impact strength, temperature resistance (HDT), and warping difficulty.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "iges-vs-step-comparator": {
     "title": "IGES (.igs) vs STEP (.stp) Neutral CAD Format Comparison",
     "description": "Detailed analysis of IGES trimmed surface wireframes versus STEP solid B-Rep models: surface stitching errors, file size, and CAM toolpaths.",
@@ -17705,90 +16723,6 @@
       {
         "label": "Verification Tolerance Standard",
         "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "aisc-steel-shapes-library": {
-    "title": "AISC Standard Steel Shapes Structural Properties Library",
-    "description": "Comprehensive dimensional and structural property database for AISC wide-flange beams (W-Shapes), I-beams, channels, and angles.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Comprehensive dimensional and structural property database for AISC wide-flange beams (W-Shapes), I-beams, channels, and angles.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "din-en-structural-sections-library": {
-    "title": "Eurocode DIN / EN Structural Steel Profiles Library (IPE, HEA, HEB)",
-    "description": "Dimensional and geometric properties of European structural steel profiles: IPE beams, HEA/HEB wide-flange columns per EN 10034 / EN 10025.",
-    "discipline": "Structural Steel, Beam Mechanics & Welding Engineering",
-    "standards": "AISC 360-22 (Specification for Structural Steel Buildings), Eurocode 3 (EN 1993-1-1 & EN 1993-1-8), AWS D1.1 / ISO 5817 (Structural Welding Code), ASME B30",
-    "cadContext": "Confirm that member end-connection rotational stiffness (pinned, semi-rigid, or fixed moment connections) modeled in your structural BIM/CAD framing plan matches the effective length factor (K) assumed in calculation.",
-    "formula": "Dimensional and geometric properties of European structural steel profiles: IPE beams, HEA/HEB wide-flange columns per EN 10034 / EN 10025.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "AISC 360-22 (Specification for Structural Steel Buildings)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "iso-286-fit-tolerances-library": {
-    "title": "ISO 286 Limits and Fits Engineering Tolerances Database (H7/g6, H7/p6)",
-    "description": "Standard metric limits and fits database per ISO 286: hole and shaft upper/lower deviations (μm) for clearance, transition, and press fits.",
-    "discipline": "CNC Machining, Sheet Metal Fabrication & Dimensional Metrology",
-    "standards": "ISO 286-1 / ASME B4.1 (Limits and Fits), ASME Y14.5-2018 / ISO 1101 (GD&T), DIN 6935 (Sheet Metal Cold Bending), ISO 2768 (General Tolerances)",
-    "cadContext": "Synchronize sheet metal K-factors, tool radius compensation registers (G41/G42), and GD&T datum reference frames between your 3D CAD master model, CAM post-processor, and CMM inspection plan.",
-    "formula": "Standard metric limits and fits database per ISO 286: hole and shaft upper/lower deviations (μm) for clearance, transition, and press fits.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 286-1 / ASME B4.1 (Limits and Fits)"
       }
     ],
     "outputs": [
@@ -17858,232 +16792,8 @@
       }
     ]
   },
-  "ansi-b1-1-unified-screw-threads-library": {
-    "title": "ANSI / ASME B1.1 Unified Inch Screw Threads (UNC / UNF) Database",
-    "description": "Standard dimensions for Unified inch fasteners: major diameter, TPI, pitch diameter, minor diameter, and recommended tap drill sizes.",
-    "discipline": "Fastener Engineering & Bolted Joint Mechanics",
-    "standards": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints), ISO 898-1 (Mechanical Properties of Carbon & Alloy Steel Fasteners), ASME B1.1 / ISO 68-1",
-    "cadContext": "Ensure clearance hole diameters conform to ISO 273 / ASME B18.2.8 medium fit series and verify minimum thread engagement length (typically 1.0×d in steel, 2.0×d in aluminum) in your assembly BOM.",
-    "formula": "Standard dimensions for Unified inch fasteners: major diameter, TPI, pitch diameter, minor diameter, and recommended tap drill sizes.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "VDI 2230 (Systematic Calculation of High Duty Bolted Joints)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "autocad-fatal-error-0xc0000005-wizard": {
-    "title": "AutoCAD Fatal Error: 0xC0000005 Access Violation Repair Wizard",
-    "description": "Step-by-step diagnostic guide to resolve AutoCAD crash error \"Fatal Error: Unhandled Access Violation Exception 0xC0000005\".",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Step-by-step diagnostic guide to resolve AutoCAD crash error \"Fatal Error: Unhandled Access Violation Exception 0xC0000005\".",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "missing-ctb-plot-style-resolver": {
-    "title": "Missing CTB Plot Style Table & Color Plotting Fixer",
-    "description": "Troubleshoot missing monochrome.ctb or custom plot styles resulting in drawings printing with unexpected colors or hairline weights.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Troubleshoot missing monochrome.ctb or custom plot styles resulting in drawings printing with unexpected colors or hairline weights.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cad-xref-unresolved-path-fixer": {
-    "title": "External Reference (XREF) Unresolved Path & Red Cross Resolver",
-    "description": "Resolve missing external reference drawings (XREFs) displaying yellow exclamation marks or broken red crosses in drawing sheet sets.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Resolve missing external reference drawings (XREFs) displaying yellow exclamation marks or broken red crosses in drawing sheet sets.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "graphics-acceleration-black-screen-wizard": {
-    "title": "CAD & SolidWorks Hardware Acceleration Black Screen Wizard",
-    "description": "Troubleshoot viewport freezes, black screens, and cursor tearing caused by GPU hardware acceleration and DirectX/OpenGL conflicts.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Troubleshoot viewport freezes, black screens, and cursor tearing caused by GPU hardware acceleration and DirectX/OpenGL conflicts.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "license-manager-error-0-15-wizard": {
-    "title": "FLEXlm Network License Error [-15.10.10061] Diagnostic Wizard",
-    "description": "Resolve network license checkout failures: \"Cannot connect to license server system [-15.10.10061]\" and TCP port blocking.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Resolve network license checkout failures: \"Cannot connect to license server system [-15.10.10061]\" and TCP port blocking.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "text-style-question-mark-font-fixer": {
-    "title": "CAD Text Question Mark (?) & BigFont SHX Encoding Fixer",
-    "description": "Fix Asian, Cyrillic, and technical symbol characters appearing as question marks (?) due to missing BigFont or codepage mismatches.",
-    "discipline": "Engineering Metrology, SI/Imperial Unit Conversion & Applied Physics",
-    "standards": "NIST Special Publication 811 (Guide for the Use of the International System of Units), ISO 80000-1 (Quantities and Units), BIPM SI Brochure (9th Edition)",
-    "cadContext": "Maintain full double-precision floating-point accuracy during intermediate engineering calculations and apply rounding only to final drawing callouts per ASME Y14.5 / ISO 80000 rules.",
-    "formula": "Fix Asian, Cyrillic, and technical symbol characters appearing as question marks (?) due to missing BigFont or codepage mismatches.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "NIST Special Publication 811 (Guide for the Use of the International System of Units)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cad-subscription-vs-perpetual-roi-calculator": {
-    "title": "CAD Subscription vs. Perpetual License 5-Year TCO & ROI Calculator",
-    "description": "Compare 5-year cumulative software costs between Autodesk/SolidWorks annual subscriptions and one-time perpetual buyout alternatives.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Compare 5-year cumulative software costs between Autodesk/SolidWorks annual subscriptions and one-time perpetual buyout alternatives.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
   "cad-hardware-workstation-spec-builder": {
-    "title": "CAD & BIM Workstation Hardware Spec Recommender (2027 Matrix)",
+    "title": "CAD & BIM Workstation Hardware Spec Recommender Matrix",
     "description": "Match your primary CAD/BIM software and assembly part count to optimal CPU single-core clock speeds, ECC RAM, and NVIDIA RTX workstation GPUs.",
     "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
@@ -18117,34 +16827,6 @@
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
     "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
     "formula": "Translate feature names, assembly mate terminology, and drafting commands when migrating between SolidWorks, Siemens NX, Inventor, Creo, and AutoCAD.",
-    "inputs": [
-      {
-        "label": "Input Geometry / Parameter Stream",
-        "val": "Client-Side CAD / Numeric Input"
-      },
-      {
-        "label": "Verification Tolerance Standard",
-        "val": "ISO 10303-21 (STEP AP214/AP242)"
-      }
-    ],
-    "outputs": [
-      {
-        "label": "Diagnostic & Compliance Verdict",
-        "val": "100% Standards-Verified Output"
-      },
-      {
-        "label": "Downstream CAD/CAM Readiness",
-        "val": "Production-Ready"
-      }
-    ]
-  },
-  "cad-floating-license-seat-calculator": {
-    "title": "Floating Network License (FLEXlm) Concurrent Seat Ratio Calculator",
-    "description": "Estimate optimal floating network license seats required for multi-shift engineering teams and calculate savings from lightweight viewer offloading.",
-    "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
-    "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",
-    "cadContext": "Validate unit system headers ($INSUNITS in DWG/DXF, FILE_SCHEMA in STEP/IFC) and enforce watertight manifold topology before dispatching files to downstream CAM, 3D printing, or BIM coordination.",
-    "formula": "Estimate optimal floating network license seats required for multi-shift engineering teams and calculate savings from lightweight viewer offloading.",
     "inputs": [
       {
         "label": "Input Geometry / Parameter Stream",
@@ -18363,7 +17045,7 @@
     ]
   },
   "perpetual-cad-migration-compatibility-matrix": {
-    "title": "2027 Perpetual License CAD Migration & Compatibility Matrix",
+    "title": "Perpetual License CAD Migration & Compatibility Matrix",
     "description": "Side-by-side technical audit of perpetual buyout CAD software (ZWCAD, BricsCAD, GStarCAD, progeCAD) vs. AutoCAD & SolidWorks subscriptions.",
     "discipline": "CAD Interoperability, Additive Manufacturing & BIM Standards",
     "standards": "ISO 10303-21 (STEP AP214/AP242), ISO 16739-1 (IFC4 OpenBIM), ISO/ASTM 52900 (Additive Manufacturing), AIA CAD Layer Guidelines / ISO 19650",

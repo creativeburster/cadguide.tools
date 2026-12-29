@@ -80,7 +80,7 @@ const WORKFLOW_CHAINS: Record<
   fastener_thread: {
     pipelineTitle: 'Threaded Fastener & Bolted Joint Pipeline',
     upstream: {
-      slug: 'metric-thread-spec-table',
+      slug: 'iso-metric-thread-reference',
       stage: '1. Thread Geometry',
       label: 'ISO Metric Thread Pitch & Spec Table',
       desc: 'Look up coarse/fine pitch, major diameter, and basic pitch diameter.',
@@ -103,7 +103,7 @@ const WORKFLOW_CHAINS: Record<
   gdt_tolerance: {
     pipelineTitle: 'GD&T & Dimensional Tolerance Stackup Pipeline',
     upstream: {
-      slug: 'iso-286-tolerance-table',
+      slug: 'iso-286-limits-fits-reference',
       stage: '1. Hole / Shaft Fit',
       label: 'ISO 286 Hole & Shaft Tolerance Table (H7/g6)',
       desc: 'Select standard clearance, transition, or interference fit limits.',

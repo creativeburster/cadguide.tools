@@ -596,8 +596,6 @@ export type ValidatorInput = 'dxf' | 'mesh' | 'bim';
 
 export const VALIDATOR_SPECS: Record<string, { input: ValidatorInput; accept: string; hint: string }> = {
   '3d-print-manufacturability-checker': { input: 'mesh', accept: '.stl,.obj', hint: 'STL (ASCII/Binary) or OBJ mesh, units assumed mm' },
-  'stl-mesh-quality-checker': { input: 'mesh', accept: '.stl,.obj', hint: 'STL (ASCII/Binary) or OBJ mesh' },
-  'non-manifold-mesh-checker': { input: 'mesh', accept: '.stl,.obj', hint: 'STL (ASCII/Binary) or OBJ mesh' },
   'dxf-drawing-standards-checker': { input: 'dxf', accept: '.dxf', hint: 'ASCII DXF (save DWG as DXF first)' },
   'gdt-annotation-completeness-checker': { input: 'dxf', accept: '.dxf', hint: 'ASCII DXF with dimensions and feature control frames' },
   'cnc-machinability-checker': { input: 'dxf', accept: '.dxf', hint: 'ASCII DXF part profile (model space)' },

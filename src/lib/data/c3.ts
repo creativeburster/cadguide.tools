@@ -186,7 +186,7 @@ export const c3Tools: Tool[] = [
       },
       {
         "label": "Air Duct Pressure Calculator",
-        "href": "/toolbox/air-duct-pressure-calculator"
+        "href": "/toolbox/duct-pressure-loss-calculator"
       },
       {
         "label": "Beam Deflection Calculator",
@@ -2696,7 +2696,7 @@ export const c3Tools: Tool[] = [
     "related_links": [
       {
         "label": "Air Duct Pressure Calculator",
-        "href": "/toolbox/air-duct-pressure-calculator"
+        "href": "/toolbox/duct-pressure-loss-calculator"
       },
       {
         "label": "Revit Shortcuts Sheet",

@@ -6,8 +6,8 @@ import { autocadFatalErrorWizard } from '@/lib/wizard-data/autocadFatalErrorWiza
 import { EmbedSnippet } from '@/components/embed-snippet';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'AutoCAD Fatal Error Diagnostic Wizard — Unhandled Access Violation Fixes',
-  description: 'Interactive decision tree for AutoCAD "FATAL ERROR: Unhandled Access Violation": drawing corruption, startup crashes, plot crashes, plugin conflicts, and graphics-driver causes — each fix sourced from Autodesk KB.',
+  title: 'AutoCAD Fatal Error (0xC0000005) Diagnostic Wizard — Access Violation Fixes',
+  description: 'Interactive decision tree for AutoCAD "FATAL ERROR: Unhandled Access Violation (0xC0000005)": drawing corruption, startup crashes, plot crashes, plugin conflicts, and graphics-driver causes — each fix sourced from Autodesk KB.',
   path: '/toolbox/autocad-fatal-error-wizard',
 });
 
