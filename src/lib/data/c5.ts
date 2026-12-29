@@ -3391,5 +3391,336 @@ export const c5Tools: Tool[] = [
     ],
     "verified": true,
     "country": "Romania"
+  },
+  {
+    "id": "t249",
+    "name": "NestForge",
+    "slug": "nestforge",
+    "logo_url": "/logos/nestforge.svg",
+    "short_desc": "Browser-based 2D true-shape sheet nesting software for laser, plasma, waterjet, and CNC router cutting.",
+    "description": "NestForge (developed by Madegrain) is an in-browser true-shape sheet nesting and cutting layout optimization application designed for fabricators, signmakers, and CNC shops. Featuring client-side computational geometry solvers, NestForge arranges complex SVG and DXF vector parts onto sheet materials while honoring spacing tolerances, rotational steps, and grain-direction constraints. Because all polygon nesting algorithms execute locally within the user's web browser, part files and intellectual property never leave the local workstation.",
+    "pricing_tiers": [
+      {
+        "name": "NestForge Free",
+        "price": "Free",
+        "period": "lifetime browser nesting",
+        "features": [
+          "True-shape 2D nesting and full sheet preview for jobs of any size",
+          "Calculates sheet count, raw material area, and utilization percentages",
+          "Client-side processing where vector files remain on your device",
+          "Export up to 10 nested parts per sheet in DXF, SVG, or PDF"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "NestForge Pro Lifetime",
+        "price": "Official Store",
+        "period": "one-time lifetime license",
+        "features": [
+          "Unlimited part and multi-sheet nesting exports without caps",
+          "Automated grain-direction enforcement and lead-in clearance controls",
+          "One-time perpetual purchase with offline license activation key",
+          "No recurring monthly or annual cloud subscription fees"
+        ],
+        "is_popular": true
+      }
+    ],
+    "pricing_type": "Freemium",
+    "starting_price": 0,
+    "price_period": "one-time",
+    "license_types": [
+      "Free",
+      "Perpetual",
+      "Commercial"
+    ],
+    "official_url": "https://madegrain.com/nestforge/",
+    "trial_url": "https://madegrain.com/nestforge/",
+    "pricing_url": "https://madegrain.com/nestforge/#pricing",
+    "support_channels": [
+      "Email",
+      "Documentation",
+      "Knowledge Base"
+    ],
+    "core_features": [
+      "In-Browser 2D True-Shape Nesting",
+      "Complete Local Client-Side Calculation",
+      "Grain Direction & Spacing Controls",
+      "SVG & DXF Direct Geometry Import",
+      "Multi-Sheet Cutting Optimization",
+      "Zero Cloud File Upload Privacy"
+    ],
+    "detailed_features": [
+      {
+        "category": "True-Shape Nesting Engine",
+        "items": [
+          {
+            "name": "No-Fit Polygon (NFP) and genetic placement algorithms nesting irregular contours tightly into interior holes and voids",
+            "status": true
+          },
+          {
+            "name": "Rotational Increments and grain-direction lock preventing parts from misaligning on brushed metals or patterned woods",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Privacy & Production Export",
+        "items": [
+          {
+            "name": "Local Browser Execution running calculations via client-side Web Workers without uploading CAD files to remote servers",
+            "status": true
+          },
+          {
+            "name": "Vector Export producing cleanly joined DXF, SVG, and printable PDF shop sheets with part counts and remnant statistics",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "NestForge 2D True-Shape Combinatorial Packing Engine",
+      "multicore": "Client-side Web Workers multi-threaded genetic algorithm for rapid polygon packing",
+      "gpu_optimization": "HTML5 Canvas and WebGL client-side hardware rendering for real-time nested part preview",
+      "standards": [
+        "SVG",
+        "DXF",
+        "PDF"
+      ]
+    },
+    "file_formats_in": [
+      "SVG",
+      "DXF"
+    ],
+    "file_formats_out": [
+      "SVG",
+      "DXF",
+      "PDF"
+    ],
+    "category_id": "c5",
+    "affiliate_url": null,
+    "platforms": [
+      "Web"
+    ],
+    "external_ratings": [],
+    "industries": [
+      "Laser & Plasma Metal Cutting",
+      "CNC Router Woodworking & Cabinetry",
+      "Signmaking & Acrylic Fabrication",
+      "Waterjet Cutting Services",
+      "Custom Sheet Metal Job Shops"
+    ],
+    "user_scales": [
+      "Solo Makers",
+      "SMB Job Shops"
+    ],
+    "score": 4.5,
+    "expert_verdict": "NestForge provides rapid in-browser 2D true-shape sheet nesting with complete data privacy, ideal for CNC router and laser cutting shops wanting a lifetime tool.",
+    "pros": [
+      "Runs completely client-side in the web browser, guaranteeing confidential CAD files and proprietary profiles never touch an external server.",
+      "Cost-effective one-time lifetime license option eliminates burdensome recurring monthly software subscriptions.",
+      "Handles both SVG vector graphics and CAD-standard DXF files smoothly with automatic duplicate line removal.",
+      "Free version calculates complete layout solutions and material utilization metrics for unlimited part quantities.",
+      "Respects material grain direction and rotational step increments to maintain cosmetic surface requirements."
+    ],
+    "cons": [
+      "Focused exclusively on 2D flat sheet cutting; does not support 3D multi-axis tube or structural profile nesting.",
+      "Free plan restricts file export to 10 parts per sheet, requiring the Pro license for high-volume nested production runs.",
+      "Does not include native CNC G-code toolpath generation, requiring output DXF files to be loaded into external CAM software.",
+      "Runs within modern desktop web browsers rather than as an offline standalone native desktop installer."
+    ],
+    "faqs": [
+      {
+        "q": "What cutting processes is NestForge designed for?",
+        "a": "NestForge is designed for flat-sheet 2D cutting processes including CO2 and fiber laser cutters, CNC routers, plasma tables, and waterjet machines."
+      },
+      {
+        "q": "Do my DXF and SVG drawing files get uploaded to the cloud?",
+        "a": "No. NestForge executes all nesting optimization algorithms locally inside your web browser using Web Workers, ensuring files never leave your device."
+      },
+      {
+        "q": "Which file formats does NestForge support for import and export?",
+        "a": "NestForge imports SVG and DXF vector files, and exports nested layouts as DXF, SVG, and print-ready PDF documentation."
+      },
+      {
+        "q": "What operating systems can run NestForge?",
+        "a": "NestForge runs in modern web browsers across Windows, macOS, and Linux workstations."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      }
+    ],
+    "alternatives": [
+      "autocad",
+      "qcad",
+      "freecad",
+      "librecad"
+    ],
+    "verified": true,
+    "country": "International"
+  },
+  {
+    "id": "t260",
+    "name": "Engineering on Web",
+    "slug": "engineering-on-web",
+    "logo_url": "/logos/engineering-on-web.svg",
+    "short_desc": "Free in-browser suite combining parametric 3D CAD, multi-physics FEA, and industrial quality control statistics.",
+    "description": "Engineering on Web is a free, browser-native engineering workspace that integrates parametric 3D CAD modeling, multi-physics finite element analysis (FEA), and industrial statistical process control (SPC). Requiring no software installation or account creation, Engineering on Web enables engineers and technical students to sketch constrained 2D profiles, extrude 3D solid parts, conduct structural and thermal finite element simulations via WebGPU hardware acceleration, and generate quality control charts directly inside any modern web browser.",
+    "pricing_tiers": [
+      {
+        "name": "Engineering on Web Free Suite",
+        "price": "Free",
+        "period": "lifetime web access",
+        "features": [
+          "In-Browser Parametric 3D CAD & Assembly Modeling",
+          "Multi-Physics FEA (Structural, Thermal, Fluid, EM)",
+          "WebGPU Hardware-Accelerated Simulation Solvers",
+          "Industrial Statistical Process Control (SPC) Charts",
+          "Direct STEP, IGES, BREP & DXF Import/Export"
+        ],
+        "is_popular": true
+      }
+    ],
+    "pricing_type": "Free",
+    "starting_price": 0,
+    "price_period": "one-time",
+    "license_types": [
+      "Free"
+    ],
+    "official_url": "https://engineeringonweb.com",
+    "trial_url": "https://engineeringonweb.com",
+    "pricing_url": "https://engineeringonweb.com",
+    "support_channels": [
+      "Community",
+      "Documentation"
+    ],
+    "core_features": [
+      "Full In-Browser Parametric 3D CAD",
+      "Multi-Physics Finite Element Simulation",
+      "WebGPU Hardware Accelerated Solvers",
+      "Industrial SPC & DOE Quality Charts",
+      "Zero Installation & Instant Access",
+      "Native STEP & DXF Geometry Support"
+    ],
+    "detailed_features": [
+      {
+        "category": "In-Browser Parametric CAD",
+        "items": [
+          {
+            "name": "Geometric Constraint Engine solving dimensioned sketches, fillets, chamfers, and multi-part assemblies",
+            "status": true
+          },
+          {
+            "name": "Standard CAD Interoperability reading and writing neutral STEP, IGES, BREP, and DXF files directly in memory",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "WebGPU Simulation & Statistics",
+        "items": [
+          {
+            "name": "Multi-Physics FEA Solvers calculating stress distributions, heat flux, laminar fluids, and electrostatic fields",
+            "status": true
+          },
+          {
+            "name": "Statistical Quality Control modules providing control charts (X-bar, R, S), capability indices (Cpk), and ANOVA tables",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "In-Browser WebAssembly & WebGPU Engineering Kernel",
+      "multicore": "Web Workers parallel computing architecture executing finite element matrix decomposition in the browser",
+      "gpu_optimization": "WebGPU modern graphics API with WebGL fallback for 3D solid model rendering and interactive stress contours",
+      "standards": [
+        "STEP",
+        "IGES",
+        "BREP",
+        "DXF"
+      ]
+    },
+    "file_formats_in": [
+      "STEP",
+      "IGES",
+      "BREP",
+      "DXF"
+    ],
+    "file_formats_out": [
+      "STEP",
+      "IGES",
+      "STL",
+      "DXF",
+      "BREP",
+      "SVG",
+      "PDF"
+    ],
+    "category_id": "c5",
+    "affiliate_url": null,
+    "platforms": [
+      "Web"
+    ],
+    "external_ratings": [],
+    "industries": [
+      "Mechanical Engineering Education",
+      "Prototyping & Maker Workshops",
+      "Industrial Quality Engineering",
+      "Academic STEM Classrooms",
+      "Independent Product Inventors"
+    ],
+    "user_scales": [
+      "Students & Educators",
+      "Individual Engineers"
+    ],
+    "score": 4.4,
+    "expert_verdict": "Engineering on Web provides an impressive browser-native fusion of parametric CAD, multi-physics FEA, and industrial quality statistics with zero barriers to entry.",
+    "pros": [
+      "Zero installation, zero setup, and completely free without mandatory account registration or paywalls.",
+      "Integrates parametric solid modeling, multi-physics finite element analysis, and SPC statistical tools in one interface.",
+      "Leverages modern WebGPU acceleration for fast local 3D rendering and finite element calculations directly on the client machine.",
+      "Clean neutral CAD format support, importing and exporting standard STEP, IGES, and DXF models.",
+      "Accessible from any modern web browser across Windows, macOS, Linux, and Chromebook devices."
+    ],
+    "cons": [
+      "Complex multi-part assembly modeling and large million-element FEA meshes are constrained by browser memory ceilings.",
+      "Lacks advanced enterprise PLM collaboration, drawing revision control, and multi-user concurrent editing.",
+      "Cloud AI assistant integration requires internet connectivity and cautious handling of confidential IP.",
+      "Web-based application that requires an active browser runtime environment."
+    ],
+    "faqs": [
+      {
+        "q": "Is Engineering on Web really free?",
+        "a": "Yes, Engineering on Web is completely free to use directly in your browser with no subscription fee and no required user registration."
+      },
+      {
+        "q": "What simulation physics are included in the FEA module?",
+        "a": "The module includes structural mechanics (linear static, modal, buckling), steady-state and transient heat transfer, laminar fluid flow, and electrostatics."
+      },
+      {
+        "q": "Which file formats can Engineering on Web import and export?",
+        "a": "Engineering on Web imports STEP, IGES, BREP, and DXF files, and exports STEP, IGES, STL, DXF, BREP, SVG, and print-ready PDF files."
+      },
+      {
+        "q": "What platforms are supported by Engineering on Web?",
+        "a": "Engineering on Web operates in any modern web browser across Windows, macOS, Linux, and ChromeOS devices."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      }
+    ],
+    "alternatives": [
+      "onshape",
+      "freecad",
+      "fusion-360",
+      "ansys-mechanical"
+    ],
+    "verified": true,
+    "country": "Brazil"
   }
 ];

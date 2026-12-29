@@ -1879,5 +1879,357 @@ export const c4Tools: Tool[] = [
     "verified": true,
     "external_ratings": [],
     "country": "Turkey"
+  },
+  {
+    "id": "t250",
+    "name": "DXF Medic",
+    "slug": "dxf-medic",
+    "logo_url": "/logos/dxf-medic.svg",
+    "short_desc": "Specialized CAD file repair utility for diagnosing, cleaning, repairing, and optimizing damaged or unclosed DXF and DWG vector drawings.",
+    "description": "DXF Medic (developed by MADeGrain) is a specialized diagnostic and repair utility built for laser cutting, CNC machining, plasma profiling, and CAD data translation. When CAD files suffer from corrupt header blocks, unclosed polylines, overlapping duplicate lines, or micro-gap discontinuities, CNC machines and CAD software can fail to process toolpaths. DXF Medic inspects vector drawings in browser or desktop workflows, automatically identifying structural flaws, joining broken segments, cleaning duplicate vectors, and healing corrupted geometry into clean, production-ready DXF files.",
+    "pricing_tiers": [
+      {
+        "name": "DXF Medic Free Inspection",
+        "price": "Free",
+        "period": "free diagnostic tier",
+        "features": [
+          "Online Vector Geometry Health Diagnostic",
+          "Detection of Unclosed Polylines & Micro-Gaps",
+          "Identification of Duplicate & Overlapping Lines",
+          "Visual Inspection Canvas for Single Files"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "DXF Medic Pro Repair",
+        "price": "Official Store",
+        "period": "annual subscription or license",
+        "features": [
+          "Automated One-Click Polyline Auto-Closing",
+          "Duplicate Vector Elimination & Vertex Welding",
+          "Header Metadata Reconstruction for Damaged DXF Files",
+          "Batch Processing for Entire CNC Parts Directories",
+          "Clean Production-Ready DXF Export for Machine Toolpaths"
+        ],
+        "is_popular": true
+      }
+    ],
+    "pricing_type": "Freemium",
+    "starting_price": 0,
+    "price_period": "year",
+    "license_types": [
+      "Free",
+      "Subscription",
+      "Commercial"
+    ],
+    "official_url": "https://madegrain.com/dxfmedic/",
+    "trial_url": "https://madegrain.com/dxfmedic/",
+    "pricing_url": "https://madegrain.com/dxfmedic/",
+    "support_channels": [
+      "Email",
+      "Documentation"
+    ],
+    "core_features": [
+      "Automated Damaged DXF Diagnostic & Repair",
+      "Unclosed Polyline Detection & Gap Auto-Closing",
+      "Duplicate & Overlapping Vector Elimination",
+      "CNC Laser & Plasma Toolpath Optimization",
+      "Corrupted File Header Metadata Reconstruction",
+      "Browser & Desktop Dual Workflows"
+    ],
+    "detailed_features": [
+      {
+        "category": "Vector Diagnostic & Repair",
+        "items": [
+          {
+            "name": "Micro-Gap & Polyline Healing welding unjoined vertices to form closed cut contours",
+            "status": true
+          },
+          {
+            "name": "Duplicate Vector Purging removing overlapping zero-length entities that cause CNC double-cutting",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "CNC Optimization & Formatting",
+        "items": [
+          {
+            "name": "Contour Direction Optimization ensuring laser and plasma cutters execute lead-ins properly",
+            "status": true
+          },
+          {
+            "name": "Clean DXF Export generating standardized ASCII DXF files compatible with legacy machine controllers",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "MADeGrain Vector Diagnostic & Repair Kernel",
+      "multicore": "Multi-threaded batch vector processing engine",
+      "gpu_optimization": "Standard 2D vector display acceleration",
+      "standards": [
+        "AutoCAD DXF Release 12 through 2018",
+        "CNC G-Code Toolpath Standards"
+      ]
+    },
+    "file_formats_in": [
+      "DXF",
+      "DWG"
+    ],
+    "file_formats_out": [
+      "DXF",
+      "PDF"
+    ],
+    "platforms": [
+      "Web",
+      "Windows"
+    ],
+    "industries": [
+      "Laser & Plasma CNC Cutting",
+      "Sheet Metal Fabrication",
+      "Woodworking & CNC Routing",
+      "Mechanical Reverse Engineering",
+      "CAD Data Recovery"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB"
+    ],
+    "score": 4.3,
+    "expert_verdict": "DXF Medic is a targeted problem-solver for CNC operators and fabricators dealing with corrupt DXF drawings and unclosed cut contours.",
+    "pros": [
+      "Effectively solves common CNC laser cutting failures by automatically closing open polyline gaps.",
+      "Removes duplicate and overlapping line segments that cause toolpath errors and burned edges.",
+      "Reconstructs damaged DXF headers that prevent files from opening in standard CAD packages.",
+      "Lightweight, accessible browser-based workflow requires no heavy software installation.",
+      "Significantly reduces machine operator preparation time before sending parts to cutting tables."
+    ],
+    "cons": [
+      "Specialized utility focused exclusively on DXF file healing rather than general CAD drafting.",
+      "Cannot reconstruct geometry if file data corruption resulted in truncated binary content.",
+      "Advanced batch repair features require upgrading to paid subscription licenses.",
+      "Does not support 3D solid modeling or complex multi-sheet BIM coordination.",
+      "Very large multi-megabyte architectural plans can take several minutes to analyze."
+    ],
+    "external_ratings": [],
+    "faqs": [
+      {
+        "q": "Why do DXF files fail when sent to laser or CNC cutting machines?",
+        "a": "CNC cutters require continuous, closed boundary contours; micro-gaps between endpoints, unclosed polylines, or overlapping duplicate vectors cause machine controllers to reject toolpaths or burn parts twice."
+      },
+      {
+        "q": "Can DXF Medic fix unclosed polylines automatically?",
+        "a": "Yes, DXF Medic analyzes endpoint proximity and automatically welds open vertices within a customizable tolerance threshold."
+      },
+      {
+        "q": "Can I test my DXF file for free?",
+        "a": "Yes, DXF Medic provides a free online diagnostic health check that visualizes open loops and duplicate entities before repairing."
+      },
+      {
+        "q": "Which formats does DXF Medic support?",
+        "a": "DXF Medic inspects and repairs standard DXF and DWG vector drawings, outputting standardized clean DXF files."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      },
+      {
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
+      },
+      {
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
+      }
+    ],
+    "category_id": "c4",
+    "affiliate_url": null,
+    "alternatives": [
+      "dwg-trueview",
+      "qcad",
+      "librecad"
+    ],
+    "verified": true,
+    "country": "International"
+  },
+  {
+    "id": "t255",
+    "name": "3Dstudio.co Web Tools",
+    "slug": "3dstudio-web-tools",
+    "logo_url": "/logos/3dstudio-web-tools.svg",
+    "short_desc": "Free in-browser 3D, CAD, and BIM utilities for viewing, inspecting, measuring, and converting 18 file formats locally.",
+    "description": "3Dstudio.co Web Tools is a suite of free, privacy-first browser utilities developed by 3Dstudio.co in Estonia. Engineered to run client-side using WebAssembly and WebGL, the platform allows engineers, architects, 3D printing enthusiasts, and makers to open, inspect, measure, and convert 3D models directly in modern web browsers without registration or plugins. The suite includes an IFC/BIM property viewer, a STEP and IGES mechanical inspection tool, an STL/3MF 3D-printing mesh analyzer, a DWG-to-PDF layout converter, and an 18-to-8 format 3D model converter.",
+    "country": "Estonia",
+    "category_id": "c4",
+    "pricing_type": "Free",
+    "starting_price": 0,
+    "platforms": [
+      "Web"
+    ],
+    "industries": [
+      "Architecture & BIM",
+      "Mechanical Engineering",
+      "3D Printing & Additive Manufacturing",
+      "Industrial Design",
+      "Construction Management"
+    ],
+    "core_features": [
+      "Client-Side WebAssembly File Processing",
+      "Privacy-First Zero-Upload Local Architecture",
+      "OpenBIM IFC Viewer with Full Property Sets",
+      "Mechanical STEP & IGES Dimension Inspection",
+      "STL & 3MF Watertight Mesh Checker",
+      "18-to-8 Format Multi-Directional 3D Converter"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB",
+      "Mid-Market"
+    ],
+    "official_url": "https://3dstudio.co/tools/",
+    "trial_url": "https://3dstudio.co/tools/",
+    "pricing_url": "https://3dstudio.co/tools/",
+    "affiliate_url": null,
+    "score": 4.5,
+    "expert_verdict": "A privacy-first, zero-signup web toolkit that solves the everyday frustration of opening proprietary CAD, BIM, and 3D printing files without having to launch multi-gigabyte desktop software.",
+    "pricing_tiers": [
+      {
+        "name": "3Dstudio.co Free Web Suite",
+        "price": "Free",
+        "period": "free plan",
+        "features": [
+          "Free OpenBIM IFC Element & Property Set Viewer",
+          "Free Mechanical STEP & IGES Assembly Inspection & Measurement",
+          "Free STL & 3MF Watertight Mesh Verification & Weight Estimator",
+          "Free DWG to Vector PDF Layout Plotter",
+          "Client-Side Local Processing with Zero Server File Uploads"
+        ],
+        "is_popular": true
+      }
+    ],
+    "detailed_features": [
+      {
+        "category": "Client-Side Processing & Privacy",
+        "items": [
+          {
+            "name": "WebAssembly Local Processing keeping files safely inside the user's browser memory",
+            "status": true
+          },
+          {
+            "name": "OpenBIM IFC Inspection viewing IFC 2x3 and IFC4 element hierarchies and property trees",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "3D Printing & Format Translation",
+        "items": [
+          {
+            "name": "STL & 3MF Mesh Verification checking watertight manifolds and computing print weights",
+            "status": true
+          },
+          {
+            "name": "Multi-Format 3D Translation converting models across 18 formats into GLB, OBJ, and STL",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "Client-side WebAssembly CAD engines (Open Cascade, web-ifc)",
+      "multicore": "Browser Web Workers for client-side multi-threading",
+      "gpu_optimization": "Client WebGL 2.0 Hardware Acceleration",
+      "standards": [
+        "OpenBIM IFC4",
+        "STEP AP203/AP214",
+        "glTF 2.0",
+        "STL / 3MF"
+      ]
+    },
+    "file_formats_in": [
+      "IFC",
+      "STEP",
+      "STP",
+      "IGES",
+      "IGS",
+      "STL",
+      "3MF",
+      "OBJ",
+      "DWG",
+      "DXF",
+      "GLTF",
+      "GLB",
+      "FBX",
+      "3DS",
+      "3DM"
+    ],
+    "file_formats_out": [
+      "PDF",
+      "SVG",
+      "STL",
+      "STEP",
+      "GLB",
+      "OBJ",
+      "3MF",
+      "PLY",
+      "DXF"
+    ],
+    "pros": [
+      "Privacy-first architecture processes files locally in WebAssembly; drawings never leave your machine.",
+      "Completely free to use with zero registration, account creation, or software installation.",
+      "Reads both mechanical CAD (STEP, IGES) and architectural BIM (IFC) with detailed property inspection.",
+      "Built-in 3D printing checks verify watertight manifold geometry and calculate filament weights.",
+      "Converts between 18 3D formats with clean export to web-ready GLB, STL, OBJ, and PDF."
+    ],
+    "cons": [
+      "Browser memory limitations can slow down processing of extremely large multi-gigabyte models.",
+      "Strictly an inspection and conversion utility with no parametric CAD modeling capabilities.",
+      "Performance depends on client device CPU and browser WebAssembly execution speed.",
+      "Advanced complex rendering materials and textures may not translate into neutral output formats.",
+      "Complex nested assemblies with hundreds of sub-components can take time to parse client-side."
+    ],
+    "external_ratings": [],
+    "faqs": [
+      {
+        "q": "What are 3Dstudio.co Web Tools?",
+        "a": "3Dstudio.co Web Tools are a free suite of browser-based utilities developed in Estonia that allow users to inspect, measure, and convert IFC, STEP, STL, DWG, and 3D models directly in modern web browsers."
+      },
+      {
+        "q": "Are files uploaded to external servers?",
+        "a": "No, standard parsing, rendering, and conversion take place directly inside the user's browser using client-side WebAssembly, ensuring design files never leave your computer."
+      },
+      {
+        "q": "Which file formats are supported for 3D conversion?",
+        "a": "The converter reads formats including STEP, IFC, FBX, OBJ, STL, GLTF/GLB, 3DS, and 3DM, and can export to GLB, OBJ, STL, STEP, 3MF, PLY, and DXF."
+      },
+      {
+        "q": "Does 3Dstudio.co Web Tools cost anything?",
+        "a": "No, all tools in the suite are completely free to use without subscriptions, watermarks, or user account registration."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      },
+      {
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
+      },
+      {
+        "label": "CAD Drawing Scale Calculator",
+        "href": "/toolbox/cad-drawing-scale-calculator"
+      }
+    ],
+    "alternatives": [
+      "cadprops",
+      "step-file-viewer",
+      "dwg-fastview"
+    ],
+    "verified": true
   }
 ];

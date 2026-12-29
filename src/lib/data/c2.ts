@@ -6546,5 +6546,183 @@ export const c2Tools: Tool[] = [
       "SVG"
     ],
     "verified": true
+  },
+  {
+    "id": "t45",
+    "name": "FabRapid 3D",
+    "slug": "fabrapid-3d",
+    "logo_url": "/logos/fabrapid-3d.svg",
+    "short_desc": "Free browser-based 3D model converter and viewer by FabRapid for quick mesh and CAD file translation online.",
+    "description": "FabRapid 3D (hosted at 3d-tools.fabrapid.com by FabRapid) is a free browser-based 3D model conversion and inspection utility designed for rapid prototyping and manufacturing preparation. It runs directly in a web browser with no desktop installation required.",
+    "pricing_tiers": [
+      {
+        "name": "FabRapid 3D Browser Utility (Free)",
+        "price": "Free",
+        "period": "browser-based utility",
+        "features": [
+          "Browser-based 3D model conversion across major CAD and mesh formats",
+          "Interactive 3D viewer with exploded view inspection in the browser",
+          "3D mesh compression and Image-to-3D workflow tools",
+          "Local browser session processing with no desktop installation required"
+        ],
+        "is_popular": true
+      }
+    ],
+    "detailed_features": [
+      {
+        "category": "Browser-Based Conversion & Compression",
+        "items": [
+          {
+            "name": "Automatic source format detection for dropped CAD, mesh, and scene files",
+            "status": true
+          },
+          {
+            "name": "Multi-format conversion across STEP, IGES, STL, GLB, OBJ, FBX, and PLY workflows",
+            "status": true
+          },
+          {
+            "name": "Integrated 3D model compression and Image-to-3D utilities in one browser session",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "In-Browser Inspection",
+        "items": [
+          {
+            "name": "Interactive 3D browser viewer with exploded view drag inspection",
+            "status": true
+          },
+          {
+            "name": "Runs directly in modern web browsers without desktop installation",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "alternatives": [
+      "step-file-viewer",
+      "cadprops",
+      "freecad"
+    ],
+    "country": "International",
+    "category_id": "c2",
+    "pricing_type": "Free",
+    "starting_price": 0,
+    "price_period": "one-time",
+    "platforms": [
+      "Web"
+    ],
+    "industries": [
+      "Rapid Prototyping",
+      "3D Printing & Additive Manufacturing",
+      "Product Design",
+      "Maker Spaces"
+    ],
+    "core_features": [
+      "Free Browser-Based 3D Model Converter",
+      "STEP, IGES, STL, GLB, OBJ, FBX & PLY Format Support",
+      "Interactive Browser 3D Viewer with Exploded View",
+      "Built-In 3D Compression & Image-to-3D Tools",
+      "Local Browser Session Processing (Zero Install)"
+    ],
+    "user_scales": [
+      "Individual",
+      "Maker",
+      "Job Shops"
+    ],
+    "official_url": "https://3d-tools.fabrapid.com/",
+    "pricing_url": "https://3d-tools.fabrapid.com/",
+    "trial_url": "https://3d-tools.fabrapid.com/",
+    "affiliate_url": null,
+    "score": 4.3,
+    "external_ratings": [],
+    "related_links": [
+      {
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
+      },
+      {
+        "label": "3D Print Cost & Time Estimator",
+        "href": "/toolbox/3d-print-cost-time-estimator"
+      }
+    ],
+    "pros": [
+      "Runs directly inside a modern web browser with no desktop software installation required.",
+      "Combines 3D file conversion, mesh compression, and interactive viewing in a single workspace.",
+      "Broad format coverage across engineering CAD formats (STEP, IGES, DWG, DXF) and mesh/scene formats (STL, GLB, OBJ, FBX, PLY).",
+      "Automatic source format detection streamlines quick prototyping and 3D printing format handoffs."
+    ],
+    "cons": [
+      "Designed as a conversion, compression, and viewing utility rather than a full parametric CAD modeler.",
+      "Large multi-hundred-megabyte assemblies are bounded by browser memory and WebGL limits.",
+      "Lacks associative 2D drafting, GD&T drawings, or FEA/CAM engineering modules.",
+      "Limited third-party enterprise review history compared to established desktop CAD suites."
+    ],
+    "faqs": [
+      {
+        "q": "What is FabRapid 3D used for?",
+        "a": "FabRapid 3D is a free browser-based utility for converting, compressing, and inspecting 3D CAD and mesh files directly in a web browser. Visit [3d-tools.fabrapid.com](https://3d-tools.fabrapid.com/) for the supported format list."
+      },
+      {
+        "q": "Is FabRapid 3D free?",
+        "a": "Yes. FabRapid 3D provides free browser-based 3D model conversion, compression, and viewing without requiring desktop software installation."
+      },
+      {
+        "q": "Can FabRapid 3D import STEP and STL files?",
+        "a": "Yes. Per the official site, FabRapid 3D supports engineering CAD formats including STEP and IGES alongside mesh and scene formats such as STL, GLB, OBJ, FBX, and PLY."
+      },
+      {
+        "q": "What operating systems are supported by FabRapid 3D?",
+        "a": "FabRapid 3D runs as a browser-based web application on modern desktop browsers across Windows, macOS, and Linux."
+      }
+    ],
+    "tech_specs": {
+      "engine": "Browser-Based 3D Conversion & Inspection Pipeline",
+      "multicore": "Client-side browser session processing",
+      "gpu_optimization": "WebGL browser 3D viewport rendering",
+      "standards": [
+        "STEP",
+        "IGES",
+        "STL",
+        "GLB",
+        "OBJ",
+        "FBX"
+      ]
+    },
+    "expert_verdict": "FabRapid 3D is a convenient zero-install browser utility for quickly converting, compressing, and inspecting STEP, STL, GLB, and OBJ models online.",
+    "file_formats_in": [
+      "STEP",
+      "STP",
+      "IGES",
+      "STL",
+      "3MF"
+    ],
+    "file_formats_out": [
+      "STEP",
+      "STL",
+      "3MF",
+      "OBJ"
+    ],
+    "license_types": [
+      "Free",
+      "Commercial"
+    ],
+    "security_compliance": [
+      "Local Air-Gapped Operation",
+      "Zero Telemetry"
+    ],
+    "languages": [
+      "English"
+    ],
+    "api_sdk": {
+      "has_api": false,
+      "has_sdk": false
+    },
+    "support_channels": [
+      "Documentation",
+      "Community"
+    ],
+    "verified": true
   }
 ];

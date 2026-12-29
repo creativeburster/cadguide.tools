@@ -864,6 +864,26 @@
     "country": "Thailand"
   },
   {
+    "id": "t45",
+    "name": "FabRapid 3D",
+    "slug": "fabrapid-3d",
+    "short_desc": "Free browser-based 3D model converter and viewer by FabRapid for quick mesh and CAD file translation online.",
+    "score": 4.3,
+    "logo_url": "/logos/fabrapid-3d.svg",
+    "official_url": "https://3d-tools.fabrapid.com/",
+    "category_id": "c2",
+    "category_name": "3D Modeling",
+    "aliases": [],
+    "industries": [
+      "Rapid Prototyping",
+      "3D Printing & Additive Manufacturing",
+      "Product Design",
+      "Maker Spaces"
+    ],
+    "features": [],
+    "country": "International"
+  },
+  {
     "id": "t46",
     "name": "Revit",
     "slug": "revit",
@@ -1517,6 +1537,27 @@
     "country": "China"
   },
   {
+    "id": "t200",
+    "name": "DipTrace",
+    "slug": "diptrace",
+    "short_desc": "Intuitive, easy-to-learn PCB design software featuring schematic capture, shape-based autorouting, and real-time 3D board preview.",
+    "score": 4.6,
+    "logo_url": "/logos/diptrace.png",
+    "official_url": "https://diptrace.com",
+    "category_id": "c6",
+    "category_name": "EDA",
+    "aliases": [],
+    "industries": [
+      "Independent Hardware Consultants",
+      "Industrial Control Boards",
+      "Audio & Acoustic Equipment",
+      "Medical Device Startups",
+      "Aerospace & Defense Subcontractors"
+    ],
+    "features": [],
+    "country": "Ukraine"
+  },
+  {
     "id": "t204",
     "name": "Altium 365",
     "slug": "altium-365",
@@ -1750,6 +1791,68 @@
     "country": "United States"
   },
   {
+    "id": "t248",
+    "name": "Accelygen",
+    "slug": "accelygen",
+    "short_desc": "Cloud-native computational design and automated geometry generation platform for biochemical engineering and molecular structures.",
+    "score": 4.4,
+    "logo_url": "/logos/accelygen.svg",
+    "official_url": "https://www.accelygen.com",
+    "category_id": "c7",
+    "category_name": "Specialized",
+    "aliases": [],
+    "industries": [
+      "Biotechnology & Drug Discovery R&D",
+      "Nanotechnology & Synthetic Biology",
+      "Academic Chemistry & Molecular Research",
+      "Computational Material Science"
+    ],
+    "features": [],
+    "country": "Australia"
+  },
+  {
+    "id": "t249",
+    "name": "NestForge",
+    "slug": "nestforge",
+    "short_desc": "Browser-based 2D true-shape sheet nesting software for laser, plasma, waterjet, and CNC router cutting.",
+    "score": 4.5,
+    "logo_url": "/logos/nestforge.svg",
+    "official_url": "https://madegrain.com/nestforge/",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Laser & Plasma Metal Cutting",
+      "CNC Router Woodworking & Cabinetry",
+      "Signmaking & Acrylic Fabrication",
+      "Waterjet Cutting Services",
+      "Custom Sheet Metal Job Shops"
+    ],
+    "features": [],
+    "country": "International"
+  },
+  {
+    "id": "t250",
+    "name": "DXF Medic",
+    "slug": "dxf-medic",
+    "short_desc": "Specialized CAD file repair utility for diagnosing, cleaning, repairing, and optimizing damaged or unclosed DXF and DWG vector drawings.",
+    "score": 4.3,
+    "logo_url": "/logos/dxf-medic.svg",
+    "official_url": "https://madegrain.com/dxfmedic/",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Laser & Plasma CNC Cutting",
+      "Sheet Metal Fabrication",
+      "Woodworking & CNC Routing",
+      "Mechanical Reverse Engineering",
+      "CAD Data Recovery"
+    ],
+    "features": [],
+    "country": "International"
+  },
+  {
     "id": "t251",
     "name": "pic2CAD",
     "slug": "pic2cad",
@@ -1813,6 +1916,27 @@
     "country": "Singapore"
   },
   {
+    "id": "t255",
+    "name": "3Dstudio.co Web Tools",
+    "slug": "3dstudio-web-tools",
+    "short_desc": "Free in-browser 3D, CAD, and BIM utilities for viewing, inspecting, measuring, and converting 18 file formats locally.",
+    "score": 4.5,
+    "logo_url": "/logos/3dstudio-web-tools.svg",
+    "official_url": "https://3dstudio.co/tools/",
+    "category_id": "c4",
+    "category_name": "Viewer",
+    "aliases": [],
+    "industries": [
+      "Architecture & BIM",
+      "Mechanical Engineering",
+      "3D Printing & Additive Manufacturing",
+      "Industrial Design",
+      "Construction Management"
+    ],
+    "features": [],
+    "country": "Estonia"
+  },
+  {
     "id": "t258",
     "name": "RVT Converter",
     "slug": "rvt-convert",
@@ -1835,6 +1959,69 @@
       "cloud-collaboration"
     ],
     "country": "International"
+  },
+  {
+    "id": "t260",
+    "name": "Engineering on Web",
+    "slug": "engineering-on-web",
+    "short_desc": "Free in-browser suite combining parametric 3D CAD, multi-physics FEA, and industrial quality control statistics.",
+    "score": 4.4,
+    "logo_url": "/logos/engineering-on-web.svg",
+    "official_url": "https://engineeringonweb.com",
+    "category_id": "c5",
+    "category_name": "CAE/CAM",
+    "aliases": [],
+    "industries": [
+      "Mechanical Engineering Education",
+      "Prototyping & Maker Workshops",
+      "Industrial Quality Engineering",
+      "Academic STEM Classrooms",
+      "Independent Product Inventors"
+    ],
+    "features": [],
+    "country": "Brazil"
+  },
+  {
+    "id": "t261",
+    "name": "3D House Planner",
+    "slug": "3d-house-planner",
+    "short_desc": "Intuitive web and desktop interior planning and residential floor plan design software for homeowners, real estate agents, and remodeling pros.",
+    "score": 4.4,
+    "logo_url": "/logos/3d-house-planner.svg",
+    "official_url": "https://www.3dhouseplanner.com",
+    "category_id": "c3",
+    "category_name": "BIM",
+    "aliases": [],
+    "industries": [
+      "Residential Interior Design",
+      "Real Estate Marketing",
+      "Home Remodeling & Staging",
+      "DIY Home Planning",
+      "Property Management"
+    ],
+    "features": [],
+    "country": "Brazil"
+  },
+  {
+    "id": "t262",
+    "name": "Core Links Engineering Tools",
+    "slug": "core-links-engineering-tools",
+    "short_desc": "Free browser-based mechanical design suite with PDF/image to DXF conversion, kinematics visualizations, engineering calculators, materials database, and 2D/3D CAD viewer.",
+    "score": 0,
+    "logo_url": "/logos/corelinks.png",
+    "official_url": "https://tools.corelinks.co.jp/en/tools",
+    "category_id": "c7",
+    "category_name": "Specialized",
+    "aliases": [],
+    "industries": [
+      "Mechanical Machinery & Automation Design",
+      "Sheet Metal Fabrication & Laser Cutting",
+      "Precision Tooling & Fixture Engineering",
+      "Robotics & Mechatronics Prototyping",
+      "Academic Engineering & Technical Education"
+    ],
+    "features": [],
+    "country": "Japan"
   },
   {
     "id": "t263",

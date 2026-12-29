@@ -3392,5 +3392,184 @@ export const c3Tools: Tool[] = [
       "OBJ"
     ],
     "verified": true
+  },
+  {
+    "id": "t261",
+    "name": "3D House Planner",
+    "slug": "3d-house-planner",
+    "logo_url": "/logos/3d-house-planner.svg",
+    "short_desc": "Intuitive web and desktop interior planning and residential floor plan design software for homeowners, real estate agents, and remodeling pros.",
+    "description": "3D House Planner is an intuitive residential space planning and floor plan software designed for interior designers, home remodelers, real estate professionals, and homeowners. Operating in modern web browsers and across desktop systems, 3D House Planner enables users to draw 2D floor plans with accurate dimensions, populate spaces with an extensive catalog of furniture and fixtures, and explore layouts in real-time 3D walkthroughs or photorealistic panoramic renders without requiring complex CAD or BIM drafting expertise.",
+    "pricing_tiers": [
+      {
+        "name": "3D House Planner Free",
+        "price": "Free",
+        "period": "free plan",
+        "features": [
+          "Draw 2D Floor Plans with Intuitive Wall Tools",
+          "Access to Core Furniture & Appliance Catalog",
+          "Real-Time 3D Interactive Room Viewing",
+          "Standard Definition Image Snapshots"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "3D House Planner Pro",
+        "price": "Official Store",
+        "period": "annual user term",
+        "features": [
+          "High-Resolution 2D & 3D Floor Plan Printing",
+          "Photorealistic 3D Renders & 360-Degree Panoramas",
+          "Complete Access to Thousands of Brand-Name Furniture Items",
+          "Custom Material, Color & Texture Replacement",
+          "Scalable Print Layouts with Measurement Units"
+        ],
+        "is_popular": true
+      }
+    ],
+    "pricing_type": "Freemium",
+    "starting_price": 0,
+    "price_period": "year",
+    "license_types": [
+      "Free",
+      "Subscription",
+      "Commercial"
+    ],
+    "official_url": "https://www.3dhouseplanner.com",
+    "trial_url": "https://www.3dhouseplanner.com",
+    "pricing_url": "https://www.3dhouseplanner.com",
+    "support_channels": [
+      "Email",
+      "Knowledge Base",
+      "Documentation"
+    ],
+    "core_features": [
+      "Drag-and-Drop 2D Floor Plan Drawing",
+      "Instant First-Person 3D Walkthroughs",
+      "Photorealistic Cloud Rendering Engine",
+      "Parametric Brand Furniture Catalog",
+      "Dynamic Room Square Footage Dimensioning",
+      "Interactive Real Estate Presentation Views"
+    ],
+    "detailed_features": [
+      {
+        "category": "Floor Plan Drafting & 3D Viewing",
+        "items": [
+          {
+            "name": "Intuitive 2D Wall Drafting snapping walls, doors, and windows into place",
+            "status": true
+          },
+          {
+            "name": "Interactive 3D Walkthroughs switching instantly between 2D drafting and 3D camera exploration",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Furnishing & High-End Rendering",
+        "items": [
+          {
+            "name": "Extensive Furniture & Material Library placing parametric sofas and kitchen cabinetry",
+            "status": true
+          },
+          {
+            "name": "Photorealistic 360 Panoramas generating high-resolution marketing imagery",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "WebGL / HTML5 Interactive Spatial Planning Engine",
+      "multicore": "Cloud server-side batch rendering farms",
+      "gpu_optimization": "Standard WebGL graphics acceleration across browser tabs",
+      "standards": [
+        "HTML5",
+        "WebGL",
+        "Vector PDF"
+      ]
+    },
+    "file_formats_in": [
+      "DWG",
+      "PDF"
+    ],
+    "file_formats_out": [
+      "PDF",
+      "DWG"
+    ],
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS"
+    ],
+    "industries": [
+      "Residential Interior Design",
+      "Real Estate Marketing",
+      "Home Remodeling & Staging",
+      "DIY Home Planning",
+      "Property Management"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB"
+    ],
+    "score": 4.4,
+    "expert_verdict": "3D House Planner provides a welcoming, intuitive layout tool for interior designers and remodelers seeking fast floor plans without CAD overhead.",
+    "pros": [
+      "Zero learning curve allows homeowners, real estate agents, and remodelers to create polished floor plans in minutes.",
+      "Runs smoothly in modern web browsers without requiring high-end dedicated workstation hardware.",
+      "Instant 3D first-person camera mode helps non-technical clients visualize spatial volumes effectively.",
+      "Comprehensive furniture and finish library allows quick experimentation with interior color schemes.",
+      "Generates clear, professionally formatted 2D floor plans suitable for real estate listings."
+    ],
+    "cons": [
+      "Not designed for structural engineering, MEP calculations, or detailed construction documentation.",
+      "High-resolution photorealistic rendering requires paid subscription credits or pro tiers.",
+      "Custom freeform architectural geometry has limited flexibility.",
+      "Exporting to professional CAD formats (such as DWG) is restricted to premium subscription plans.",
+      "Internet connectivity is recommended for loading the full cloud library of furniture."
+    ],
+    "external_ratings": [],
+    "faqs": [
+      {
+        "q": "Is 3D House Planner free to use?",
+        "a": "Yes, 3D House Planner offers a free online tier for sketching 2D floor plans and viewing 3D layouts, with paid subscriptions unlocking high-resolution printing."
+      },
+      {
+        "q": "Can I use 3D House Planner on a Mac or PC?",
+        "a": "Yes, the software runs directly in any modern web browser on macOS and Windows 64-bit systems without requiring dedicated CAD installations."
+      },
+      {
+        "q": "Which file formats can I export from 3D House Planner?",
+        "a": "Professional plans allow exporting high-resolution print PDF floor plans as well as DWG drawing formats for CAD drafting coordination."
+      },
+      {
+        "q": "Can 3D House Planner replace professional CAD or BIM software?",
+        "a": "No, it is designed specifically for intuitive space planning, interior layout design, and real estate marketing rather than detailed structural blueprints."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      },
+      {
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
+      },
+      {
+        "label": "CAD License TCO Calculator",
+        "href": "/toolbox/cad-license-tco-calculator"
+      }
+    ],
+    "alternatives": [
+      "sketchup",
+      "chief-architect",
+      "vectorworks"
+    ],
+    "category_id": "c3",
+    "affiliate_url": null,
+    "verified": true,
+    "country": "Brazil"
   }
 ];

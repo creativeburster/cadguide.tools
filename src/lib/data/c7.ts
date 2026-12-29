@@ -2678,5 +2678,447 @@ export const c7Tools: Tool[] = [
     ],
     "verified": true,
     "country": "Spain"
+  },
+  {
+    "id": "t248",
+    "name": "Accelygen",
+    "slug": "accelygen",
+    "logo_url": "/logos/accelygen.svg",
+    "short_desc": "Cloud-native computational design and automated geometry generation platform for biochemical engineering and molecular structures.",
+    "description": "Accelygen is an innovative cloud-native computational design and molecular geometry simulation platform. Engineered to accelerate biochemical engineering, nanotechnology development, and biopolymer structural modeling, Accelygen provides researchers with algorithmic design environments, automated conformer generation, and scalable cloud computing to evaluate structural binding affinities and 3D molecular conformations with high efficiency.",
+    "pricing_tiers": [
+      {
+        "name": "Accelygen Researcher Tier",
+        "price": "Official Store",
+        "period": "annual researcher subscription",
+        "features": [
+          "Cloud-Native Molecular 3D Modeling & Conformation Generation",
+          "Automated Biochemical Structural Topology Optimization",
+          "Integrated Energy Minimization & Docking Algorithms",
+          "Standard PDB, SDF, and CIF Chemical Format Support"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "Accelygen Enterprise & Pharma Suite",
+        "price": "Contact Sales",
+        "period": "enterprise cloud licensing",
+        "features": [
+          "High-Throughput Cloud Distributed Cluster Execution",
+          "Custom API Integration for Computational Biology Pipelines",
+          "Enterprise Data Security & Strict SOC 2 Compliance",
+          "Dedicated Computational Chemistry Technical Consulting"
+        ],
+        "is_popular": false
+      }
+    ],
+    "pricing_type": "Subscription",
+    "starting_price": 1800,
+    "price_period": "year",
+    "license_types": [
+      "Subscription",
+      "Commercial",
+      "Educational"
+    ],
+    "official_url": "https://www.accelygen.com",
+    "trial_url": "https://www.accelygen.com",
+    "pricing_url": "https://www.accelygen.com",
+    "support_channels": [
+      "Email",
+      "Documentation",
+      "Knowledge Base"
+    ],
+    "core_features": [
+      "Cloud-Native Molecular 3D Geometric Modeling",
+      "Automated Biopolymer Conformer Generation",
+      "Distributed Cloud Cluster Simulation",
+      "Interactive 3D WebGL Molecular Visualizer",
+      "High-Throughput Ligand & Protein Structural Analysis",
+      "Python API Pipeline Interoperability"
+    ],
+    "detailed_features": [
+      {
+        "category": "Molecular Modeling & Cloud Geometry",
+        "items": [
+          {
+            "name": "Algorithmic Geometry Generator creating conformers and spatial molecular orientations based on force-field minimization",
+            "status": true
+          },
+          {
+            "name": "Cloud-Scale Distributed Compute offloading thousands of conformational search simulations to elastic cloud nodes simultaneously",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Interoperability & Data Pipelines",
+        "items": [
+          {
+            "name": "Chemical Format Interoperability reading and writing PDB, SDF, CIF, and MOL2 coordinate files directly in cloud workspaces",
+            "status": true
+          },
+          {
+            "name": "REST and Python APIs allowing computational chemistry pipelines to submit automated batch generation jobs programmatically",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "Accelygen Cloud Molecular Geometry & Conformer Engine",
+      "multicore": "Elastic cloud containerized multi-core distribution executing parallel force-field energy minimizations",
+      "gpu_optimization": "Client-side WebGL and server-side GPU acceleration for real-time 3D atomic surface rendering and electron density maps",
+      "standards": [
+        "PDB",
+        "SDF",
+        "CIF",
+        "JSON",
+        "STEP"
+      ]
+    },
+    "file_formats_in": [
+      "PDB",
+      "SDF",
+      "MOL2",
+      "CIF",
+      "JSON",
+      "STEP"
+    ],
+    "file_formats_out": [
+      "PDB",
+      "SDF",
+      "CIF",
+      "JSON",
+      "CSV",
+      "PDF"
+    ],
+    "category_id": "c7",
+    "affiliate_url": null,
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "external_ratings": [],
+    "industries": [
+      "Biotechnology & Drug Discovery R&D",
+      "Nanotechnology & Synthetic Biology",
+      "Academic Chemistry & Molecular Research",
+      "Computational Material Science"
+    ],
+    "user_scales": [
+      "Academic Researchers",
+      "Biotech Startups",
+      "Enterprise Pharmaceutical R&D"
+    ],
+    "score": 4.4,
+    "expert_verdict": "Accelygen delivers cloud-native computational geometry and conformation modeling tailored for modern biochemical engineering and molecular design.",
+    "pros": [
+      "Modern cloud-native architecture allows researchers to run intensive molecular geometry calculations without expensive local clusters.",
+      "Intuitive in-browser 3D molecular viewer with real-time atomic surface and electrostatic potential visualization.",
+      "Seamless support for standardized chemical and structural file formats (PDB, SDF, CIF, MOL2).",
+      "Python API enables smooth integration with automated AI/ML molecular screening pipelines.",
+      "Elastic cloud scaling handles thousands of parallel structural searches on demand."
+    ],
+    "cons": [
+      "Specialized niche focus on biochemical and molecular geometry rather than general mechanical or architectural CAD.",
+      "Cloud dependency requires an active, stable internet connection to run intensive calculations.",
+      "Enterprise pharmaceutical deployments require detailed compliance and data confidentiality verification.",
+      "Smaller community ecosystem compared to established legacy molecular suites."
+    ],
+    "faqs": [
+      {
+        "q": "What is the primary purpose of Accelygen?",
+        "a": "Accelygen is designed for computational molecular design, automated conformer generation, and cloud-scale structural simulation in biochemical and pharmaceutical engineering."
+      },
+      {
+        "q": "Does Accelygen require software installation?",
+        "a": "No. Accelygen is a cloud-native platform accessible directly through modern web browsers on Windows, macOS, and Linux."
+      },
+      {
+        "q": "Which molecular file formats are supported?",
+        "a": "Accelygen supports industry-standard formats including Protein Data Bank (PDB), Structure Data Files (SDF), Crystallographic Information Files (CIF), and MOL2."
+      },
+      {
+        "q": "What platforms are supported by Accelygen?",
+        "a": "Accelygen runs in web browsers across Windows, macOS, Linux, and cloud container environments."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      }
+    ],
+    "alternatives": [
+      "onshape",
+      "fusion-360",
+      "quantcad-hybrid"
+    ],
+    "verified": true,
+    "country": "Australia"
+  },
+  {
+    "id": "t262",
+    "name": "Core Links Engineering Tools",
+    "slug": "core-links-engineering-tools",
+    "logo_url": "/logos/corelinks.png",
+    "short_desc": "Free browser-based mechanical design suite with PDF/image to DXF conversion, kinematics visualizations, engineering calculators, materials database, and 2D/3D CAD viewer.",
+    "description": "Core Links Engineering Tools is a comprehensive suite of free, browser-based mechanical engineering utilities published by Core Links LLC in Kanagawa, Japan. Operating completely client-side without requiring software installation or user registration, the platform delivers high-precision PDF and raster image to vector DXF conversion (preserving drawing scale, hole spacing, and color boundaries), interactive mechanism kinematics (such as planetary gear trains and pulley transmissions), standard mechanical engineering calculators, a 206-grade industrial materials database, drawing revision comparison, and a 2D/3D CAD viewer supporting STEP, IGES, STL, and DXF files.",
+    "category_id": "c7",
+    "pricing_type": "Free",
+    "starting_price": 0,
+    "country": "Japan",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux",
+      "ChromeOS"
+    ],
+    "file_formats_in": [
+      "PDF",
+      "PNG",
+      "JPEG",
+      "DXF",
+      "DWG",
+      "STEP",
+      "STP",
+      "IGES",
+      "IGS",
+      "STL",
+      "OBJ",
+      "PLY",
+      "OFF",
+      "3MF",
+      "GLTF",
+      "GLB",
+      "SVG"
+    ],
+    "file_formats_out": [
+      "DXF",
+      "STEP",
+      "SVG",
+      "PNG"
+    ],
+    "official_url": "https://tools.corelinks.co.jp/en/tools",
+    "trial_url": "https://tools.corelinks.co.jp/en/tools",
+    "pricing_url": "https://tools.corelinks.co.jp/en/tools",
+    "affiliate_url": null,
+    "pricing_tiers": [
+      {
+        "name": "Core Links Standard Web Suite",
+        "price": "Free",
+        "period": "no registration or installation required",
+        "features": [
+          "Client-Side Processing (Drawings Never Uploaded to External Servers)",
+          "Vector PDF & Raster Image to DXF Conversion with Scale Retention",
+          "Interactive Mechanism Kinematics (Planetary Gears, Pulley Ratios)",
+          "Multi-Format 2D/3D CAD Viewer (STEP, IGES, STL, DXF, SVG)",
+          "Mechanical Design Calculators & 206-Grade Materials Database",
+          "Drawing & PDF Revision Comparison Tool"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "Custom Engineering & Prototyping Services",
+        "price": "Contact Sales",
+        "period": "professional design & consulting",
+        "features": [
+          "Custom In-House Calculation & Automation Tool Development",
+          "High-Precision 3D Optical Scanning (Keyence VL-800 System)",
+          "Mechanical Assembly Design, Prototyping & Fabrication Support",
+          "Specialized Machine Testing & Educational Experiment Kits"
+        ],
+        "is_popular": false
+      }
+    ],
+    "core_features": [
+      "#PDFtoDXF",
+      "#2D3DViewer",
+      "#PlanetaryGears",
+      "#EngineeringCalculators",
+      "#DrawingComparison",
+      "#MaterialsDatabase"
+    ],
+    "detailed_features": [
+      {
+        "category": "Vector & Document Conversion",
+        "items": [
+          {
+            "name": "PDF to Vector DXF Conversion with Hole Spacing Retention",
+            "status": true
+          },
+          {
+            "name": "Raster Image (PNG/JPEG) to DXF Outline & Centerline Tracing",
+            "status": true
+          },
+          {
+            "name": "Side-by-Side Drawing & PDF Revision Comparison Tool",
+            "status": true
+          },
+          {
+            "name": "SVG to DXF & DXF to SVG Vector Translation",
+            "status": true
+          },
+          {
+            "name": "OCR Dimension Text Extraction into Separate Layers",
+            "status": false
+          }
+        ]
+      },
+      {
+        "category": "Mechanisms & Engineering Calculators",
+        "items": [
+          {
+            "name": "Interactive Planetary Gear Kinematics Simulation",
+            "status": true
+          },
+          {
+            "name": "Spur Gear, Rack & Pinion Speed Ratio Calculations",
+            "status": true
+          },
+          {
+            "name": "Belt & Pulley Transmission Speed Verification",
+            "status": true
+          },
+          {
+            "name": "Beam Deflection, Bolt Torque & Shaft Sizing Calculators",
+            "status": true
+          },
+          {
+            "name": "Comprehensive 206-Grade Materials Property Library",
+            "status": true
+          },
+          {
+            "name": "FEA Stress / Non-Linear Structural Simulation (Use Abaqus/Ansys)",
+            "status": false
+          }
+        ]
+      },
+      {
+        "category": "2D/3D CAD Inspection & Cloud Security",
+        "items": [
+          {
+            "name": "Multi-Format 2D/3D WebGL Viewer (STEP, IGES, STL, OBJ, DXF)",
+            "status": true
+          },
+          {
+            "name": "100% Client-Side In-Browser Execution (Zero Server Upload)",
+            "status": true
+          },
+          {
+            "name": "Zero Installation & No Account Registration Required",
+            "status": true
+          },
+          {
+            "name": "History-Tree Parametric Solid Modeling Kernel (Use SolidWorks/Inventor)",
+            "status": false
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "Client-Side JavaScript / WebAssembly & WebGL Canvas",
+      "multicore": "Multi-Threaded Web Workers for Vectorization & Canvas Rendering",
+      "gpu_optimization": "Hardware-Accelerated WebGL 2.0 / Canvas API",
+      "standards": [
+        "DXF (AutoCAD R12/2000+ Vector Standard)",
+        "STEP (ISO 10303-21 AP203/AP214)",
+        "IGES 5.3",
+        "STL (ASCII & Binary)",
+        "W3C SVG 1.1",
+        "JIS/ISO Standard Material Grades"
+      ]
+    },
+    "screenshots": [
+      {
+        "url": "/screenshots/corelinks-dxf-comparison.png",
+        "alt": "Core Links PDF to DXF conversion verification comparing source robot drawing and exported DXF geometry",
+        "caption": "Precision comparison showing identical 50.00 mm hole spacing between source PDF blueprint and exported DXF vector geometry."
+      },
+      {
+        "url": "/screenshots/corelinks-planetary-gear.jpg",
+        "alt": "Core Links interactive planetary gear mechanism visualization with input speed and tooth ratio controls",
+        "caption": "Interactive kinematics calculation for planetary gear sets, simulating sun/planet/ring rotations and output RPM in real time."
+      }
+    ],
+    "external_ratings": [],
+    "industries": [
+      "Mechanical Machinery & Automation Design",
+      "Sheet Metal Fabrication & Laser Cutting",
+      "Precision Tooling & Fixture Engineering",
+      "Robotics & Mechatronics Prototyping",
+      "Academic Engineering & Technical Education"
+    ],
+    "user_scales": [
+      "Mechanical Design Engineers",
+      "CAD Drafters & CNC Programmers",
+      "Engineering Students & Educators",
+      "Hardware Prototyping Teams"
+    ],
+    "score": 0,
+    "expert_verdict": "Core Links Engineering Tools delivers an exceptionally responsive, privacy-conscious suite of browser-based utilities. By keeping all calculations and CAD conversions strictly client-side, it solves immediate drafting and kinematics tasks with zero setup friction.",
+    "pros": [
+      "Runs completely inside the web browser with zero installation, zero plugins, and no mandatory user account or login required.",
+      "Client-side processing guarantees strict confidentiality because proprietary CAD drawings and confidential PDF files never leave the user's local machine.",
+      "High-accuracy PDF to DXF conversion retains drawing scale and hole center distances for seamless import into mechanical CAD software.",
+      "Interactive mechanism kinematics calculators (such as planetary gear trains) provide real-time visual motion verification before manufacturing.",
+      "Extensive built-in engineering reference library includes 206 standard industrial materials and common machine design formulas."
+    ],
+    "cons": [
+      "Extremely large CAD assemblies (>100MB) or highly intricate 3D meshes may encounter browser WebGL memory limitations compared to native desktop applications.",
+      "PDF to DXF vector extraction quality depends on vector layer integrity in the original document; scanned low-res raster blueprints require manual cleaning.",
+      "Does not feature full assembly modeling or parametric sketch constraints found in heavy 3D CAD suites like SolidWorks or Inventor.",
+      "Interactive tool interface is primarily available in English and Japanese, with limited localization for other languages."
+    ],
+    "faqs": [
+      {
+        "q": "Is Core Links Engineering Tools completely free to use?",
+        "a": "Yes. All web utilities—including the PDF-to-DXF converter, mechanism visualizations, 3D CAD viewer, and engineering calculators—are completely free to use with no account or subscription required."
+      },
+      {
+        "q": "Are my CAD drawings and uploaded files kept private?",
+        "a": "Yes. Processing takes place locally in your web browser using client-side JavaScript and WebAssembly. Your drawings, images, and 3D files are never uploaded to Core Links servers."
+      },
+      {
+        "q": "What CAD formats are supported for 2D/3D viewing?",
+        "a": "The Core Links viewer supports standard 2D and 3D exchange formats including STEP (.step, .stp), IGES (.iges, .igs), STL (.stl), OBJ (.obj), 3MF (.3mf), GLTF/GLB, and DXF (.dxf)."
+      },
+      {
+        "q": "How does the PDF to DXF converter handle drawing scale?",
+        "a": "Vector PDF files generated from CAD systems maintain their coordinate scaling and dimensions. For example, a 50.00 mm hole center distance in the PDF is preserved exactly at 50.00 units in the exported DXF."
+      },
+      {
+        "q": "Who develops Core Links Engineering Tools?",
+        "a": "The tools are developed and maintained by Core Links LLC (Core Links 合同会社), a professional mechanical design and engineering services firm based in Kanagawa, Japan."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      },
+      {
+        "label": "ISO Limits & Fits Calculator",
+        "href": "/toolbox/limits-and-fits-calculator"
+      },
+      {
+        "label": "Gear Ratio & Speed Calculator",
+        "href": "/toolbox/gear-ratio-speed-calculator"
+      },
+      {
+        "label": "Beam Deflection Calculator",
+        "href": "/toolbox/beam-deflection-structural-calculator"
+      }
+    ],
+    "alternatives": [
+      "autocad",
+      "freecad",
+      "engineering-on-web",
+      "bricscad"
+    ],
+    "verified": true
   }
 ];

@@ -1472,5 +1472,187 @@ export const c6Tools: Tool[] = [
     ],
     "verified": true,
     "country": "United States"
+  },
+  {
+    "id": "t200",
+    "name": "DipTrace",
+    "slug": "diptrace",
+    "logo_url": "/logos/diptrace.png",
+    "short_desc": "Intuitive, easy-to-learn PCB design software featuring schematic capture, shape-based autorouting, and real-time 3D board preview.",
+    "description": "DipTrace (developed by Novarm) is an intuitive Electronic Design Automation (EDA) software suite celebrated for its gentle learning curve, clean user interface, and efficient PCB design workflow. Comprising four seamlessly integrated modules—Schematic Capture, PCB Layout, Component Editor, and Pattern Editor—DipTrace enables engineers, consultants, and makers to design multi-layer circuit boards quickly. Featuring an advanced shape-based autorouter, high-speed differential pair routing with real-time phase tuning, and interactive 3D board visualization with STEP export, DipTrace delivers commercial PCB capabilities without excessive complexity.",
+    "pricing_tiers": [
+      {
+        "name": "DipTrace Starter / Standard",
+        "price": "Official Store",
+        "period": "perpetual license with free minor updates",
+        "features": [
+          "Schematic Capture & PCB Layout up to 4 Signal Layers",
+          "Advanced Shape-Based Autorouter & Manual Interactive Routing",
+          "Real-Time 3D PCB Visualization with STEP Export",
+          "Comprehensive Standard Component & Pattern Libraries"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "DipTrace Full Enterprise",
+        "price": "Contact Sales",
+        "period": "perpetual license with unlimited pins",
+        "features": [
+          "Unlimited Signal Layers & Unlimited Pin Capacity",
+          "High-Speed Differential Pair & Phase Tuning Rules",
+          "Cross-Platform License Deployment (Windows & macOS)",
+          "Dedicated Priority Support & Custom Library Conversion"
+        ],
+        "is_popular": false
+      }
+    ],
+    "pricing_type": "Perpetual",
+    "starting_price": 495,
+    "price_period": "one-time",
+    "license_types": [
+      "Perpetual",
+      "Commercial",
+      "Educational"
+    ],
+    "official_url": "https://diptrace.com",
+    "trial_url": "https://diptrace.com",
+    "pricing_url": "https://diptrace.com",
+    "support_channels": [
+      "Email",
+      "Knowledge Base",
+      "Documentation",
+      "Community"
+    ],
+    "core_features": [
+      "Intuitive Easy-to-Learn User Interface",
+      "Shape-Based Autorouter & Manual Routing",
+      "Real-Time 3D PCB Preview with STEP Export",
+      "Smart Component & Pattern Management Editors",
+      "High-Speed Differential Pair & Phase Tuning",
+      "Cross-Platform Windows and macOS Support"
+    ],
+    "detailed_features": [
+      {
+        "category": "Interactive Routing & Shape Autorouter",
+        "items": [
+          {
+            "name": "Shape-Based Autorouter routing complex multi-layer boards cleanly with customizable routing grids and diagonal passes",
+            "status": true
+          },
+          {
+            "name": "High-Speed Routing tools managing differential pairs, trace length matching, and meander spacing rules in real time",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "3D Preview & Library Editors",
+        "items": [
+          {
+            "name": "Real-Time 3D PCB Viewer rendering board solder mask, silkscreen, and copper traces with STEP model mechanical export",
+            "status": true
+          },
+          {
+            "name": "Pattern Editor featuring parametric footprint generators for standard IPC-7351 packages and custom lead geometries",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "Novarm DipTrace Geometric Routing Kernel",
+      "multicore": "Multi-threaded shape-based autorouting algorithms utilizing multi-core workstation processors",
+      "gpu_optimization": "Direct3D and OpenGL graphics rendering for real-time 3D board manipulation and copper layer shading",
+      "standards": [
+        "IPC-7351",
+        "IPC-D-356",
+        "GERBER",
+        "EXCELLON",
+        "STEP",
+        "DXF"
+      ]
+    },
+    "file_formats_in": [
+      "DCH",
+      "DIP",
+      "DXF",
+      "STEP",
+      "IGES",
+      "SCH",
+      "BRD"
+    ],
+    "file_formats_out": [
+      "GERBER",
+      "EXCELLON",
+      "STEP",
+      "DXF",
+      "PDF",
+      "IPC-D-356"
+    ],
+    "category_id": "c6",
+    "affiliate_url": null,
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "external_ratings": [],
+    "industries": [
+      "Independent Hardware Consultants",
+      "Industrial Control Boards",
+      "Audio & Acoustic Equipment",
+      "Medical Device Startups",
+      "Aerospace & Defense Subcontractors"
+    ],
+    "user_scales": [
+      "Individual Engineers",
+      "SMB Hardware Teams"
+    ],
+    "score": 4.6,
+    "expert_verdict": "DipTrace is celebrated for having the most intuitive, streamlined workflow in commercial EDA, offering perpetual licensing with powerful 3D STEP mechanical export.",
+    "pros": [
+      "Exceptionally intuitive and logical user interface allows engineers to design boards on day one with virtually zero training overhead.",
+      "Fair perpetual licensing model with generous pin tiers and no forced annual subscription lock-in.",
+      "Effective shape-based autorouter delivers high completion rates on dense digital and analog boards.",
+      "Interactive 3D board preview exports complete STEP assemblies for seamless collision verification in mechanical CAD.",
+      "Broad file import support reading Eagle, Altium, KiCad, and P-CAD schematics and PCB designs cleanly."
+    ],
+    "cons": [
+      "High-speed multi-gigahertz bus tuning (DDR4/5) is less specialized than high-end tools like Allegro or Altium.",
+      "Lacks native integrated cloud collaboration or real-time distributor component inventory tracking.",
+      "Smaller third-party community footprint ecosystem compared to KiCad or Altium.",
+      "macOS build is ported via compatibility layers and may occasionally lag slightly behind the Windows edition."
+    ],
+    "faqs": [
+      {
+        "q": "What licensing model does DipTrace offer?",
+        "a": "DipTrace is sold primarily on a perpetual license model with tiers based on pin count and signal layers, and minor version updates included free of charge."
+      },
+      {
+        "q": "Can DipTrace export 3D models for mechanical CAD?",
+        "a": "Yes. DipTrace can export the entire routed circuit board and its placed components as a standardized 3D STEP file for enclosure checking in SolidWorks, Inventor, or Autodesk Fusion."
+      },
+      {
+        "q": "Can DipTrace import Eagle or Altium designs?",
+        "a": "Yes. DipTrace includes built-in filters to import schematics, libraries, and board layout files from Eagle, Altium Designer, KiCad, and P-CAD."
+      },
+      {
+        "q": "What operating systems are supported by DipTrace?",
+        "a": "DipTrace is officially supported on 64-bit Windows and macOS operating systems."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "CAD File Format Converters",
+        "href": "/convert"
+      }
+    ],
+    "alternatives": [
+      "kicad",
+      "altium-designer",
+      "easyeda",
+      "eagle"
+    ],
+    "verified": true,
+    "country": "Ukraine"
   }
 ];

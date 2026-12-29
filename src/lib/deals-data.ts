@@ -813,6 +813,16 @@ export const activeDeals: Deal[] = [
     "discount": "Free Trial Request",
     "type": "Evergreen",
     "link": "https://www.gemvision.com/matrixgold"
+  },
+  {
+    "id": "d-diptrace-trial",
+    "toolId": "t200",
+    "toolSlug": "diptrace",
+    "title": "DipTrace Free Trial",
+    "description": "Try DipTrace with the official trial for PCB design with schematic capture and layout.",
+    "discount": "Official Free Trial",
+    "type": "Evergreen",
+    "link": "https://diptrace.com/download/download-diptrace/"
   }
 ];
 
