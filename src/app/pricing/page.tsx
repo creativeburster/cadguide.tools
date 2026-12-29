@@ -67,7 +67,7 @@ export default function PricingIndexPage() {
             CAD Software by Pricing Category
           </h1>
           <p className="mt-4 text-lg text-slate-600 leading-relaxed max-w-3xl">
-            Software licensing and ownership structures impact both engineering workflows and corporate margins. Select a pricing tier below to discover professional design platforms matching your exact budget and deployment parameters, ranked by editor score.
+            Software licensing and ownership structures impact both engineering workflows and corporate margins. Select a pricing tier below to discover professional design platforms matching your exact budget and deployment parameters, compiled from official vendor specs and verified third-party reviews.
           </p>
         </header>
 

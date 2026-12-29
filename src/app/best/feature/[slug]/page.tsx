@@ -35,7 +35,7 @@ const FEATURE_CONTENTS: Record<string, FeatureContent> = {
   'ai-assisted': {
     title: `Best AI-Assisted CAD Software in ${YEAR}: Top Tools Compared`,
     description: `Explore the top highly-rated AI-assisted CAD tools for ${YEAR}. Discover key generative design, error validation, and smart-mate technologies.`,
-    intro: `Artificial Intelligence has matured from experimental plugins to the core foundation of product design. Explore the top AI-assisted CAD tools ranked by expert review scores, verified public review volume, and robust feature depth.`,
+    intro: `Artificial Intelligence has matured from experimental plugins to the core foundation of product design. Explore the leading AI-assisted CAD tools compiled from verified public review volume, official platform support, and documented feature depth.`,
     technologiesHeading: 'Key Technologies Driving AI-Assisted CAD',
     technologiesIntro: 'AI integrations are no longer merely marketing buzzwords. In 2027, standard design automation leverages four primary pillars of artificial intelligence:',
     techTable: [
@@ -816,8 +816,6 @@ function whyPickedLine(t: Tool): string {
     const sources = t.external_ratings.map((r) => r.source).join(' / ');
     bits.push(`${totalReviews.toLocaleString()} verified reviews on ${sources}`);
   }
-  if (t.score >= 4.7) bits.push('top-tier expert score');
-  else if (t.score >= 4.5) bits.push('strong expert score');
   if (t.api_sdk?.has_api) bits.push('robust API & SDK');
   if (t.integrations && t.integrations.length >= 4) bits.push('deep ecosystem');
   if (t.deployment_options && t.deployment_options.includes('Cloud'))
@@ -1557,14 +1555,20 @@ export default async function BestFeaturePage(
                       {pricingLabel(tool)} · {tool.platforms.join(' / ')}
                     </span>
                   </div>
-                  <div className="mt-1 flex items-center gap-3 text-sm text-amber-600 font-semibold">
-                    <span>★ {tool.score.toFixed(1)}/5</span>
-                    {totalReviews > 0 && (
-                      <span className="text-slate-500 font-normal">
-                        ({totalReviews.toLocaleString()} customer reviews)
-                      </span>
-                    )}
-                  </div>
+                  {tool.external_ratings && tool.external_ratings.length > 0 && (
+                    <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-amber-800 font-semibold">
+                      {tool.external_ratings.slice(0, 3).map((r) => (
+                        <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70">
+                          ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                        </span>
+                      ))}
+                      {totalReviews > 0 && (
+                        <span className="text-slate-500 font-normal">
+                          ({totalReviews.toLocaleString()} verified reviews)
+                        </span>
+                      )}
+                    </div>
+                  )}
                   <p className="mt-3 text-slate-700 leading-relaxed">
                     {tool.short_desc}
                   </p>

@@ -78,7 +78,7 @@ function pageTitle(p: PlatformPage, count: number): string {
 }
 
 function pageDescription(p: PlatformPage, count: number): string {
-  return `${count} CAD, BIM, CAE, and EDA tools that run on ${p.displayName} — ranked by expert score and customer reviews. Pricing, platforms, and best-for guidance included.`;
+  return `${count} CAD, BIM, CAE, and EDA tools that run on ${p.displayName} — compiled from official platform specs and verified third-party reviews.`;
 }
 
 export async function generateMetadata(

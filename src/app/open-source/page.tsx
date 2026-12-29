@@ -242,7 +242,8 @@ export default function OpenSourceCadPage() {
               of the 2010s. FreeCAD, KiCad, Blender, Bonsai (BlenderBIM), LibreCAD, OpenSCAD, Dune 3D, Mayo, F3D, LibrePCB, MeshLab, OpenFOAM, and SolveSpace are all
               production-grade tools running real commercial work in 2027. Below are
               every open-source CAD, BIM, and EDA tool in our catalog (all under
-              OSI-approved licences), ranked by expert score.
+              OSI-approved licences), organized by verified third-party review
+              coverage and official specification depth.
             </p>
             <p className="mt-3 text-sm text-slate-500">
               Looking at free-as-in-cost (incl. proprietary freemium)?{' '}
@@ -329,7 +330,15 @@ export default function OpenSourceCadPage() {
                       <Link href={`/tools/${t.slug}`} className="text-lg sm:text-xl font-bold text-slate-900 hover:text-blue-600">{t.name}</Link>
                       <span className="text-sm text-slate-500">{pricingLabel(t)} · {t.platforms.join(' / ')}</span>
                     </div>
-                    <div className="mt-1 text-sm text-amber-600 font-semibold">★ {t.score.toFixed(1)}/5</div>
+                    {t.external_ratings && t.external_ratings.length > 0 && (
+                      <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-amber-800 font-semibold">
+                        {t.external_ratings.slice(0, 2).map((r) => (
+                          <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70">
+                            ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                          </span>
+                        ))}
+                      </div>
+                    )}
                     <p className="mt-3 text-slate-700 leading-relaxed">{t.short_desc}</p>
                   </div>
                 </div>

@@ -3,9 +3,9 @@ import type { Metadata } from 'next';
 import { RelatedTools } from '@/components/related-tools';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'About CADGuide.tools — Independent CAD Software Reviews',
+  title: 'About CADGuide.tools — Independent CAD Software Directory & Engineering Toolbox',
   description:
-    'CADGuide.tools is an independent, vendor-neutral directory of CAD, BIM, CAE/CAM, and EDA software. Learn how we evaluate, score, and review tools.',
+    'CADGuide.tools is an independent, vendor-neutral CAD, BIM, CAE/CAM, and EDA directory aggregator and browser-local engineering toolbox. Learn how we verify specs and third-party ratings.',
   path: '/about',
 });
 
@@ -56,7 +56,7 @@ function AboutBody() {
             <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 text-center">
               <div className="text-3xl mb-4 text-blue-600">📊</div>
               <h3 className="font-bold text-slate-900 mb-2">Neutral Data</h3>
-              <p className="text-sm text-slate-600">We don&apos;t accept paid rankings. Our scores are based on technical specs and community feedback.</p>
+              <p className="text-sm text-slate-600">We don&apos;t accept paid rankings or assign proprietary scores. All specs and ratings are sourced from official vendors and third-party review platforms.</p>
             </div>
             <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 text-center">
               <div className="text-3xl mb-4 text-blue-600">🔍</div>
@@ -70,65 +70,35 @@ function AboutBody() {
             </div>
           </div>
 
-          <h2 id="methodology" className="text-3xl font-bold text-slate-900 mb-8 mt-16 scroll-mt-24">Our Scoring & Evaluation Methodology</h2>
+          <h2 id="methodology" className="text-3xl font-bold text-slate-900 mb-8 mt-16 scroll-mt-24">Directory Aggregation &amp; Verification Methodology</h2>
           <p>
-            To eliminate bias and avoid the pay-to-play rankings that plague many review platforms, CADGuide.tools utilizes a strict, multi-dimensional scoring rubric. Every software listed on our platform receives an <strong>Expert Score (from 1.0 to 5.0)</strong>, calculated based on the following weights:
+            To eliminate editorial bias and avoid pay-to-play rankings, <strong>CADGuide.tools does not publish proprietary scores or self-assigned ratings</strong>. Every software profile in our directory aggregates factual data directly from official vendor documentation and authoritative third-party review platforms:
           </p>
           
           <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 my-10 not-prose">
-            <div className="space-y-6">
-              <div>
-                <div className="flex justify-between font-bold text-slate-800 mb-2">
-                  <span>🛠️ Feature Coverage & Ecosystem</span>
-                  <span>40%</span>
-                </div>
-                <div className="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
-                  <div className="bg-blue-600 h-full rounded-full" style={{ width: '40%' }}></div>
-                </div>
-                <span className="text-xs text-slate-500 block mt-1">Native format support (DWG, DXF, STEP, IFC), layout flexibility, and OS compatibility.</span>
+            <div className="grid sm:grid-cols-2 gap-6">
+              <div className="bg-white p-5 rounded-2xl border border-slate-200/80">
+                <div className="font-bold text-slate-900 mb-1.5">🛠️ Official Technical Specifications</div>
+                <p className="text-xs text-slate-600 leading-relaxed">Supported OS platforms, modeling kernels, native import/export file formats (DWG, DXF, STEP, IFC), API/SDK posture, and product definitions sourced directly from official vendor documentation.</p>
               </div>
-              
-              <div>
-                <div className="flex justify-between font-bold text-slate-800 mb-2">
-                  <span>💰 Pricing Transparency & Licensing Value</span>
-                  <span>30%</span>
-                </div>
-                <div className="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
-                  <div className="bg-blue-600 h-full rounded-full" style={{ width: '30%' }}></div>
-                </div>
-                <span className="text-xs text-slate-500 block mt-1">Availability of clear pricing, perpetual licensing options, free trials, and education versions.</span>
+              <div className="bg-white p-5 rounded-2xl border border-slate-200/80">
+                <div className="font-bold text-slate-900 mb-1.5">💰 Direct Vendor Pricing Links</div>
+                <p className="text-xs text-slate-600 leading-relaxed">Because software pricing varies by country, currency, and promotional cycle, we list licensing models and tier capabilities while linking directly to each vendor&apos;s official pricing page rather than hardcoding stale prices.</p>
               </div>
-              
-              <div>
-                <div className="flex justify-between font-bold text-slate-800 mb-2">
-                  <span>⚙️ Performance & Stability</span>
-                  <span>20%</span>
-                </div>
-                <div className="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
-                  <div className="bg-blue-600 h-full rounded-full" style={{ width: '20%' }}></div>
-                </div>
-                <span className="text-xs text-slate-500 block mt-1">GPU/hardware acceleration, post-processor stability, and memory efficiency under heavy models.</span>
+              <div className="bg-white p-5 rounded-2xl border border-slate-200/80">
+                <div className="font-bold text-slate-900 mb-1.5">⭐ Third-Party Review Snapshots</div>
+                <p className="text-xs text-slate-600 leading-relaxed">Where verified, user ratings and review counts are quoted with verification dates and direct links to G2, Capterra, TrustRadius, Gartner Peer Insights, and GetApp.</p>
               </div>
-              
-              <div>
-                <div className="flex justify-between font-bold text-slate-800 mb-2">
-                  <span>💬 Professional User Sentiment</span>
-                  <span>10%</span>
-                </div>
-                <div className="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
-                  <div className="bg-blue-600 h-full rounded-full" style={{ width: '10%' }}></div>
-                </div>
-                <span className="text-xs text-slate-500 block mt-1">Aggregated verified reviews from engineering forums, CAD communities, and industry veterans.</span>
+              <div className="bg-white p-5 rounded-2xl border border-slate-200/80">
+                <div className="font-bold text-slate-900 mb-1.5">📋 Official FAQs &amp; Community Consensus</div>
+                <p className="text-xs text-slate-600 leading-relaxed">FAQs reference vendor documentation and pros/cons summarize recurring themes across verified engineering communities rather than subjective house verdicts.</p>
               </div>
             </div>
           </div>
 
-          <h3 className="text-2xl font-bold text-slate-900 mb-4">Human Editorial Review</h3>
+          <h3 className="text-2xl font-bold text-slate-900 mb-4">Continuous Spec Maintenance</h3>
           <p>
-            While our scoring system is backed by structured technical databases, all narrative reviews, pros &amp; cons, and 
-            industry comparisons are curated, written, and double-checked by <strong>CAD specialists and engineers</strong>. 
-            We actively monitor software updates and coordinate with developer communities to keep file format compatibilities, 
-            API features, and licensing options perfectly up to date.
+            Our directory records are audited in structured batches to verify active official URLs, discontinued product status, file format compatibility, and third-party review links. Dynamic details like current version numbers and regional prices always link directly to the vendor&apos;s live portal.
           </p>
 
           <h2 id="disclosure" className="text-3xl font-bold text-slate-900 mb-8 mt-16 scroll-mt-24">Editorial Independence &amp; Disclosure</h2>
@@ -136,7 +106,7 @@ function AboutBody() {
             <strong>CADGuide.tools</strong> is an independent personal project created and maintained by practicing professionals working in the CAD and engineering software industry. Although our contributors have hands-on professional experience across major CAD ecosystems (including DWG-based drafting platforms and cloud CAD viewers), this website operates entirely as an independent resource and has no corporate affiliation, ownership tie, or commercial sponsorship agreement with any software vendor or employer.
           </p>
           <p>
-            All software scores, benchmark comparisons, and tool recommendations reflect our independent technical evaluation and real-world engineering workflows. We do not sell rankings or accept payment to alter review outcomes.
+            Directory listings, format specifications, and comparison tables are compiled from public official documentation and third-party review platforms. We do not sell rankings or accept payment to alter directory placement.
           </p>
 
           <h2 className="text-3xl font-bold text-slate-900 mb-8 mt-16">Our Philosophy</h2>

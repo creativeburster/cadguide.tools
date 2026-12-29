@@ -6,14 +6,12 @@ import { TOOLBOX_DATA, TOOLBOX_CATEGORIES, ToolboxItem } from '@/lib/toolbox-dat
 
 const PAGE_SIZE = 12;
 
-export default function ToolboxClient({ convertSlugs = [] }: { convertSlugs?: string[] }) {
-  const convertSlugSet = useMemo(() => new Set(convertSlugs), [convertSlugs]);
-  const getToolHref = (slug: string) =>
-    convertSlugSet.has(slug) ? `/convert/${slug}` : `/toolbox/${slug}`;
+export default function ToolboxClient() {
+  const getToolHref = (slug: string) => `/toolbox/${slug}`;
   const [searchTerm, setSearchTerm] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [expandedCats, setExpandedCats] = useState<Set<string>>(
-    new Set(['calculator', 'cheatsheet', 'converter', '3d-converter'])
+    new Set(['calculator', 'cheatsheet', 'converter', 'viewer'])
   );
   const [visibleCounts, setVisibleCounts] = useState<Record<string, number>>({});
 

@@ -1,19 +1,16 @@
 import { pageMetadata, siteBreadcrumbLd } from '@/lib/seo';
 import type { Metadata } from 'next';
 import ToolboxClient from './toolbox-client';
-import { getAllConversionSlugs } from '@/lib/converter-data';
 import Link from 'next/link';
-import { BookOpen, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Free CAD & BIM Utilities Toolbox — Calculators, Cheat Sheets, & Diagnostics',
   description:
-    'Explore a curated toolbox of interactive CAD/BIM utilities. Access local file parsers (DWG, DXF, CTB), engineering calculators, and keyboard shortcuts sheets.',
+    'Explore a curated toolbox of interactive CAD/BIM utilities. Access browser-local file parsers (DWG, DXF, CTB), engineering calculators, viewers, and keyboard shortcuts sheets.',
   path: '/toolbox',
 });
 
 export default function ToolboxPage() {
-  const convertSlugs = getAllConversionSlugs();
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
@@ -44,14 +41,17 @@ export default function ToolboxPage() {
               The Interactive <span className="text-blue-400">CAD Toolbox</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto">
-              A comprehensive library of privacy-first, client-side calculators, parsers, cheat sheets, and diagnostics — plus expert-vetted recommendations for cloud services when heavy server-side processing is required.
+              A comprehensive library of privacy-first, browser-local calculators, file parsers, viewers, cheat sheets, and diagnostics. Looking for CAD format translation workflows? Visit our{' '}
+              <Link href="/convert" className="text-blue-400 underline hover:text-blue-300">
+                CAD Format Conversion Guides
+              </Link>.
             </p>
           </div>
         </section>
 
         {/* Toolbox Main List */}
         <section className="py-16 max-w-[1200px] mx-auto px-6 md:px-12">
-          <ToolboxClient convertSlugs={convertSlugs} />
+          <ToolboxClient />
         </section>
       </main>
     </>

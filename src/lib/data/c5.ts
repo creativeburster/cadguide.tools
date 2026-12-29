@@ -189,8 +189,8 @@ export const c5Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Workstation Spec Builder",
@@ -973,8 +973,8 @@ export const c5Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Workstation Spec Builder",

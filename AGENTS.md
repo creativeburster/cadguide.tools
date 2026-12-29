@@ -110,7 +110,12 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 修改任何 `/toolbox/*` 计算器、换算器、脚本生成器、诊断向导或速查表之前，**必须先读 [`TOOLBOX_STANDARD.md`](file:///F:/cadguide.tools/TOOLBOX_STANDARD.md)**。核心要求：
 
-1. **能复算**：默认值、`toolbox-engineering-specs.json` 算例、E2E 断言三者为同一组数，且可手算验证。
-2. **不编造**：标准号、CAD 别名、软件版本号、注册表键只写能查到官方出处的，查不到就删。
-3. **E2E 必须断言真实数据**：默认值与修改值手算断言、空值不出现 NaN、下载文件内容、数据列表内容，并回归历史批次。
-4. **报告附证据**：每项“已完成”附文件行号或 `git show --stat`；跳过的工具写明原因；全站遗留问题如实标注“另行处理”。
+1. **路线B与真实输入输出硬准入红线（Route-B Hard Admission Gate）**：
+   - 任何进入 `/toolbox/` 目录的页面，**必须具备真实纯前端输入 -> 真实目标输出能力**（数值计算、单位换算、真实格式解析/渲染/校验、脚本/文件生成、标准速查表或排障决策树），并能通过真实输入输出断言。
+   - **严禁**任何只读前几字节/8KB 文件头却宣称在线转换、压缩、查看、修复或加密的假上传空壳页面进入 `/toolbox/` 或 `/convert/`；无纯前端引擎支撑的格式转换需求统一归入 `/convert/[pair]`，明确定位为纯净的格式转换方法指南、推荐导出参数与桌面/云端软件选型页，**不得放置拖拽/文件上传框**。
+   - **严禁**重复页面或 `-2` / `-v2` 重复后缀、`TOOLBOX_DATA` 与 `/convert/[pair]` 的 slug 冲突，以及任何指向 301/410 路径的站内链接。
+   - 每次修改 Toolbox、Convert 或 `_middleware.js` 后，必须运行 `npm run verify:toolbox` 与 `npm run verify:tools` 且全部 0 errors。
+2. **能复算**：默认值、`toolbox-engineering-specs.json` 算例、E2E 断言三者为同一组数，且可手算验证。
+3. **不编造**：标准号、CAD 别名、软件版本号、注册表键只写能查到官方出处的，查不到就删。
+4. **E2E 必须断言真实数据**：默认值与修改值手算断言、空值不出现 NaN、下载文件内容、数据列表内容，并回归历史批次。
+5. **报告附证据**：每项“已完成”附文件行号或 `git show --stat`；跳过的工具写明原因；全站遗留问题如实标注“另行处理”。

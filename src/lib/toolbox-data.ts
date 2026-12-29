@@ -12,7 +12,6 @@ export interface ToolboxItem {
 
 export const TOOLBOX_CATEGORIES = [
   { id: 'all', name: 'All Utilities' },
-  { id: '3d-converter', name: '3D CAD & Mesh Converters' },
   { id: 'cheatsheet', name: 'Cheat Sheets & References' },
   { id: 'calculator', name: 'Engineering Calculators' },
   { id: 'converter', name: 'Parsers & File Converters' },
@@ -496,17 +495,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     ]
   },
   {
-    slug: 'fatal-error-diagnostic-wizard',
-    title: 'AutoCAD Fatal Error & Drawing Recovery Diagnostic Wizard',
-    description: 'Step-by-step AutoCAD drawing recovery checklist using RECOVER, RECOVERALL, AUDIT, PURGE, -PURGE, and DRAWINGRECOVERY.',
-    detailDesc: 'Structured recovery workflows based on documented Autodesk AutoCAD Help commands for auditing damaged drawings, purging unreferenced definitions, and restoring .sv$ and .bak backup snapshots.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-06-04',
-    origin: 'native',
-    keywords: ['autocad fatal error', 'crash diagnostic code', 'e06d7363h crash fix', 'cad access violation']
-  },
-  {
     slug: 'flexlm-error-15-debugger',
     title: 'Network License Connection & TCP Port Diagnostic Script Generator',
     description: 'Generate pure-ASCII Windows PowerShell DNS, environment variable, and TCP port connectivity scripts.',
@@ -736,288 +724,92 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 
   // ==================== THIRD-PARTY (25 External Cloud Tools) ====================
   {
-    slug: 'online-pdf-to-dwg-converter',
-    title: 'Online Vector PDF to CAD DWG Converter Portal',
-    description: 'Objective reviews & direct portal: Losslessly restore vector PDF drawings back to CAD DWG/DXF files with intact layers.',
-    detailDesc: 'When you need to restore vector geometries from structural PDF drawings, converting them to standard DWG is critical. We review the top 5 cloud-based converters, highlighting conversion accuracy, text recognition (OCR) fidelity, and layering outputs.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['pdf to dwg converter', 'vector pdf to dxf', 'online pdf conversion reviews', 'cad tracing tools']
-  },
-  {
-    slug: 'online-dwg-to-pdf-cloud-printer',
-    title: 'CAD Plot DPI Estimator & Local DWG/DXF Preflight',
-    description: 'Inspect local DWG magic headers or DXF entities in-browser, calculate PDF sheet raster pixel budgets, and export AutoCAD -PLOT scripts.',
-    detailDesc: 'Run in-browser header preflight on local DWG (AC1015-AC1032) and ASCII DXF files, size plot raster DPI buffers and real-world model spans, and build pure-ASCII -PLOT (DWG To PDF.pc3) scripts.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['dwg header preflight', 'cad plot dpi calculator', 'autocad -plot script', 'pdfshx ctb settings']
-  },
-  {
-    slug: 'online-dwg-version-downgrader-cloud',
-    title: 'Online DWG Format Version Downgrader',
-    description: 'Objective reviews & direct portal: Quickly save down latest AutoCAD drawings to legacy CAD compatible version formats online.',
-    detailDesc: 'If your local drafting software throws "version unsupported" errors, use these verified cloud conversion pipelines to quickly convert AutoCAD 2027 format DWG files down to legacy AutoCAD 2013 (AC1027) or 2004 (AC1018) compatible formats.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['downgrade dwg version', 'convert cad version online', 'ac1032 to ac1027 converter', 'autocad file converter']
-  },
-  {
-    slug: 'cloud-dwg-to-step-iges-converter',
-    title: 'Online 3D DWG to STEP/IGES CAD Translator',
-    description: 'Objective reviews & direct portal: Translate 3D solid geometries from DWG models to universal manufacturing files (STEP/IGES) for CAM toolpaths.',
-    detailDesc: 'Evaluate commercial cloud CAD translators that take 3D solids inside DWG and export watertight STEP or IGES mesh files suitable for SolidWorks, Rhino, or CNC CAM path planning tools.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['dwg to step converter', '3d dwg to iges translator', 'cad format conversion cloud', 'cnc mesh translation']
-  },
-  {
-    slug: 'cloud-bim-rvt-to-ifc-converter',
-    title: 'Online Revit RVT to openBIM IFC Standard Converter',
-    description: 'Objective reviews & direct portal: Convert proprietary Autodesk Revit (.RVT) models to buildingSmart openBIM IFC formats.',
-    detailDesc: 'BIM model exchange requires open standard compatibility. We benchmark cloud compilation engines that parse Revit families and output clean, compliant buildingSmart IFC models without losing property parameters.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['rvt to ifc cloud', 'revit openbim exporter', 'ifc validation utility', 'bim model translation']
-  },
-  {
-    slug: 'online-dgn-to-dwg-converter',
-    title: 'Online Bentley DGN to AutoCAD DWG Layer Converter',
-    description: 'Objective reviews & direct portal: Convert Bentley MicroStation DGN drawings to standard AutoCAD DWG/DXF formatting.',
-    detailDesc: 'MicroStation and AutoCAD handle geometries differently. We benchmark cloud tools that map DGN levels to DWG layers, maintaining complex custom line styles and shared cell structures without geometric data corruption.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['dgn to dwg online', 'microstation to autocad conversion', 'map dgn levels to layers', 'shared cells mapping']
-  },
-  {
-    slug: 'cloud-dwg-drawing-recovery-service',
-    title: 'Online Damaged DWG Drawing Recovery & Repair Portal',
-    description: 'Objective reviews & direct portal: Repair broken or corrupt DWG files online when local CAD recovery commands fail.',
-    detailDesc: 'When drawings get corrupt and local RECOVER commands fail, cloud recovery services can reconstruct the drawing database. We review portals that repair header metadata and salvage drawing layers.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['repair corrupt dwg', 'drawing file is not valid online', 'recover broken cad drawing', 'dwg header repair cloud']
-  },
-  {
-    slug: 'online-3d-cad-viewer-collaborator',
-    title: 'Cloud 3D CAD/BIM Multi-User Viewer & Mockup Portal',
-    description: 'Objective reviews & direct portal: Collaborative review and viewing of complex 3D CAD assemblies inside any modern web browser.',
-    detailDesc: 'Review the top cloud CAD visualization platforms that let clients interact with complex 3D CAD assemblies (CATIA, NX, Inventor) or Revit models directly in browsers, without active software licenses.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['cloud 3d cad viewer', 'share revit model online', 'mobile bim viewer', 'redline markup tool']
-  },
-  {
-    slug: 'online-point-cloud-to-mesh-converter',
-    title: 'Point Cloud Preflight (LAS/PLY/XYZ) & Binary STL Mesh Budget',
-    description: 'Read local LAS, PLY, or XYZ point counts and bounding extents in-browser, compute volumetric density, and predict Binary STL mesh size.',
-    detailDesc: 'Inspect local point cloud headers and bounding boxes directly in browser memory (0 bytes uploaded), estimate voxel surface triangle counts, and calculate exact Binary STL byte footprints before desktop meshing.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['point cloud preflight', 'las ply xyz reader', 'binary stl mesh budget', 'voxel density calculator']
-  },
-  {
     slug: 'cloud-dxf-to-gcode-laser-converter',
-    title: 'Online DXF to CNC G-Code Path Planner',
-    description: 'Objective reviews & direct portal: Convert 2D DXF profiles into CNC G-Code toolpaths for laser, waterjet, or plasma cutting.',
-    detailDesc: 'For digital fabricators. We evaluate cloud toolpath compilers that take standard 2D DXF contours and generate G-code commands, configuring lead-in, lead-out, and cutting speeds.',
-    category: 'calculator',
+    title: 'Client-Side ASCII DXF to 2D Laser G-Code Generator',
+    description: 'Parse 2D ASCII DXF entities (LINE, CIRCLE, ARC, LWPOLYLINE) locally in your browser into pure-ASCII G0/G1/G2/G3/M3/M5 laser G-code.',
+    detailDesc: '100% browser-local 2D ASCII DXF to G-code generator for laser, waterjet, and plasma cutters. Reads LINE, CIRCLE, ARC, and LWPOLYLINE geometry and outputs pure-ASCII LinuxCNC/GRBL G-code with feed, power, and pass settings.',
+    category: 'generator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['dxf to gcode converter', 'online laser cutter path', 'cnc toolpath generator', 'plasma cutting gcode']
   },
   {
-    slug: 'online-step-to-stl-slicer-helper',
-    title: 'STEP to Sliced STL Mesh Resolution Cloud Helper',
-    description: 'Objective reviews & direct portal: Mesh parametric STEP files to polygonal STL models optimized for 3D printing.',
-    detailDesc: 'Benchmark converters that handle high-fidelity parametric STEP models, converting them to optimized polygonal STL meshes while letting you control chordal deviation and slice limits.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: [
-      'step to stl converter',
-      'mesh resolution optimizer',
-      '3d printing export cloud',
-      'parametric stl slicer',
-      'step to stl converter mesh resolution',
-      '3d printing chordal deviation slicer',
-      'convert step to stl online watertight',
-      'parametric stp to polygonal mesh'
-    ]
-  },
-  {
-    slug: 'online-dwg-to-dxf-batch-converter',
-    title: 'Online Bulk DWG / DXF Format Mutual Converter',
-    description: 'Objective reviews & direct portal: Batch convert DWG drawings to DXF syntax and vice versa without any local CAD tools.',
-    detailDesc: 'We evaluate batch cloud conversion portals that let you upload hundreds of DWG drawings, converting them to DXF formatting and maintaining script execution safety.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['batch dwg to dxf', 'online dxf converter', 'drawing conversion server', 'script safe converters']
-  },
-  {
     slug: 'cloud-cad-telemetry-blocker-wizard',
-    title: 'Enterprise CAD Telemetry Blocker Configuration Portal',
-    description: 'Objective reviews & direct portal: Build custom firewall rules to block background telemetry phone-home requests from CAD software.',
-    detailDesc: 'Evaluate firewall config builders and network scripts that restrict AutoCAD or SolidWorks from making silent outbound telemetry calls, preventing audits and network licensing server timeouts.',
+    title: 'AutoCAD Telemetry & Error-Reporting Privacy Configuration Wizard',
+    description: 'Generate documented AutoCAD desktop privacy, Customer Error Reporting (CER), and Desktop Analytics configuration steps and script templates locally.',
+    detailDesc: 'Interactive CAD privacy configuration wizard for engineering IT administrators. Generates verified opt-out checklists, registry documentation, and system variable settings for AutoCAD Desktop Analytics and CER.',
     category: 'troubleshoot',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['block autodesk telemetry', 'solidworks license check block', 'cad firewall rules builder', 'network license security']
   },
   {
     slug: 'online-lisp-script-compiler-protector',
-    title: 'AutoLISP LSP Script Encryption (FAS/VLX) Online Portal',
-    description: 'Objective reviews & direct portal: Encrypt AutoLISP source code into compiled FAS or VLX bytecode blocks online to protect IP.',
-    detailDesc: 'If you want to protect your custom LISP scripts from plagiarism before distribution, use these online compilation wizards to convert ASCII .lsp scripts into compiled .fas executable blocks.',
-    category: 'troubleshoot',
+    title: 'AutoLISP (.lsp) Static Syntax & Local Variable Linter',
+    description: 'Audit AutoLISP (.lsp) routines locally in your browser for parenthesis balance, unclosed strings, and missing "/" local variable scope before Visual LISP compilation.',
+    detailDesc: 'Client-side AutoLISP (.lsp) static code linter. Detects unbalanced parentheses, unclosed string literals, undeclared global variables in defun headers, and exports diagnostic reports prior to compiling in Autodesk Visual LISP (VLISP).',
+    category: 'validator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['encrypt lisp code', 'compile lsp to fas online', 'autolisp code protector', 'vlx script compiler']
   },
   {
-    slug: 'online-revit-family-checker-audit',
-    title: 'BIM Revit Family File Integrity & Parameter Auditor',
-    description: 'Objective reviews & direct portal: Audit shared parameters, orphan objects, and geometry file weights inside Revit family files (.rfa).',
-    detailDesc: 'Benchmark online BIM auditors that inspect Revit family files for redundant parameters, unpurged objects, and parameter naming compliance, optimizing BIM models performance before ingestion.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['revit family auditor', 'rfa file check online', 'shared parameters compliance', 'bim model optimization']
-  },
-  {
     slug: 'online-ifc-viewer-validator',
-    title: 'Online openBIM IFC Standard File Validator & Viewer',
-    description: 'Objective reviews & direct portal: Inspect and validate openBIM IFC structures against official schema definitions online.',
-    detailDesc: 'Ensure buildingSmart compliance. We review web-based IFC validators that check geometric watertighthness, space relations, and metadata completeness according to IFC 2x3 and IFC 4 standards.',
-    category: 'converter',
+    title: 'Browser IFC-SPF Schema & Spatial Hierarchy Validator',
+    description: 'Validate ISO 10303-21 IFC2x3/IFC4 FILE_SCHEMA headers and spatial hierarchy entities (IFCPROJECT/IFCSITE/IFCBUILDING/IFCBUILDINGSTOREY) locally in your browser.',
+    detailDesc: 'Client-side IFC-SPF text validator that inspects ISO 10303-21 headers, verifies spatial containment hierarchy entities, tallies BIM entity types, and exports audit reports as CSV with zero file uploads.',
+    category: 'validator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['ifc file validator', 'openbim validation online', 'check ifc file structure', 'buildingsmart standard']
   },
   {
     slug: 'online-point-cloud-las-to-dxf-contour',
-    title: 'Online Point Cloud LAS to DXF Terrain Contour Generator',
-    description: 'Objective reviews & direct portal: Extract terrain contours and topographic curves in DXF formats from raw geospatial LAS coordinates.',
-    detailDesc: 'Evaluate online mapping portals that extract ground elevation levels from raw LAS coordinates and generate smooth topograhic contour vectors in DXF formats for road designs.',
-    category: 'converter',
+    title: 'LAS Header Inspector & Elevation-Banded DXF Point Exporter',
+    description: 'Inspect local ASPRS LASF binary headers and bucket ASCII X Y Z point clouds into elevation-banded DXF POINT layers in your browser with zero uploads.',
+    detailDesc: 'Browser-local geospatial point cloud utility. Reads ASPRS LASF 1.x binary header metadata (version, point format, bounds, scale/offset) and converts ASCII XYZ coordinates into elevation-banded DXF POINT layers.',
+    category: 'generator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['point cloud terrain generator', 'las file to contour online', 'dxf contour generator', 'civil mapping tool']
   },
   {
-    slug: 'online-solidworks-e-drawings-cloud-viewer',
-    title: 'Online SolidWorks eDrawings (SLDPRT/SLDASM) Viewer',
-    description: 'Objective reviews & direct portal: View and markup SolidWorks parts and assemblies online in WebGL layers without software licenses.',
-    detailDesc: 'Compare cloud viewers that load SolidWorks SLDPRT or SLDASM files in WebGL layers, letting you inspect model structure, rotate assemblies, and perform cross-section mockups.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['sldprt file viewer online', 'view solidworks assemblies browser', 'web edrawings viewer', 'machining model viewer']
-  },
-  {
     slug: 'online-dwg-compare-diff-viewer',
-    title: 'Cloud DWG Revision Difference & Compare Visualizer',
-    description: 'Objective reviews & direct portal: Compare revision differences between two DWG files visually with red-and-green highlighted overlays.',
-    detailDesc: 'We evaluate cloud tools that parse two dwg files and visually overlay them. Highlight insertions, deletions, and metadata updates in layout files to speed up drafting reviews.',
-    category: 'converter',
+    title: 'DXF Revision Layer & Entity Diff Inspector',
+    description: 'Compare two ASCII DXF revisions locally in your browser to diff LAYER tables, entity type counts, and export CSV change logs without uploading files.',
+    detailDesc: 'Browser-local ASCII DXF revision comparison utility. Diffs layer definitions, entity counts by type, and drawing header metadata between Revision A and Revision B, with downloadable CSV change reports.',
+    category: 'comparator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['dwg comparison online', 'compare drawing versions', 'cad diff tool', 'revision highlighter']
   },
   {
-    slug: 'online-image-jpg-to-dxf-vectorizer',
-    title: 'Local Image Inspector (PNG/JPEG/BMP) & DXF Calibration Builder',
-    description: 'Read local image pixel width, height, and embedded DPI headers in-browser, calibrate mm/px scale, and export 1:1 DXF frames and IMAGEATTACH scripts.',
-    detailDesc: 'Inspect local PNG, JPEG, or BMP pixel dimensions and DPI metadata directly in your browser without uploading, calibrate physical scale from a known segment, and export 1:1 DXF frames plus IMAGEATTACH setup scripts.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['png jpeg dpi inspector', 'raster scale calibration', 'imageattach scr generator', 'dxf calibration frame']
-  },
-  {
-    slug: 'online-step-to-obj-gltf-converter',
-    title: 'Online STEP to glTF/OBJ Rendering Mesh Converter',
-    description: 'Objective reviews & direct portal: Optimize heavy industrial STEP models to lightweight glTF/OBJ mesh assets for web visualization.',
-    detailDesc: 'Benchmark CAD conversion pipelines that polygonize nurbs boundary representations in STEP models, generating texture-mapped glTF mesh outputs for VR, AR, or Three.js environments.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['step to gltf converter', 'convert step to obj online', 'webgl mesh translator', 'step to mesh converter']
-  },
-  {
     slug: 'online-cad-license-audit-shield',
-    title: 'Enterprise CAD Software Anti-Piracy Audit Shield Guide',
-    description: 'Objective reviews & direct portal: Navigate anti-piracy licensing audits, software compliance letters, and mitigation strategies.',
-    detailDesc: 'We review defensive legal checklists, license scanning utilities, and network proxy setups that help enterprise SAM administrators identify and resolve unlicensed software liabilities before audit letters arrive.',
-    category: 'troubleshoot',
+    title: 'CAD Floating License Utilization & Reclamation Calculator',
+    description: 'Model floating concurrent CAD seat utilization, idle timeout reclamation capacity, and peak concurrency headroom locally in your browser.',
+    detailDesc: 'Parametric Software Asset Management (SAM) calculator for floating CAD license pools. Computes average and peak concurrent seat demand, idle-timeout seat reclamation equivalents, and pool utilization percentage with CSV export.',
+    category: 'calculator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['autodesk license audit defense', 'solidworks anti piracy letter', 'cad compliance shield', 'unlicensed software audit help']
   },
   {
-    slug: 'online-dwg-layer-splitter-cloud',
-    title: 'Online DWG Layer Splitter & Batch Drawing Separator',
-    description: 'Objective reviews & direct portal: Batch split multi-layered drawings into separate sub-drawings by layer configuration.',
-    detailDesc: 'Evaluate online scripts that parse multi-layered drawings (e.g. electrical + mechanical Xrefs), slicing them down layer-by-layer into clean, separate sub-drawings.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['split dwg layers online', 'dwg divider cloud', 'batch layer separator', 'cad batch exporting']
-  },
-  {
     slug: 'online-dxf-text-translator-cloud',
-    title: 'Online DXF/DWG Drawing Multi-Language Batch Translator',
-    description: 'Objective reviews & direct portal: Batch translate text and annotations inside DXF drawings across multiple languages.',
-    detailDesc: 'Review localization servers that batch-translate text and block attributes in dxf files without corrupting coordinate parameters, outputting correctly encoded SHX formatting.',
-    category: 'troubleshoot',
+    title: 'Browser DXF TEXT & MTEXT Glossary Batch Translator',
+    description: 'Extract DXF TEXT and MTEXT group-code strings locally in your browser, apply engineering glossary mappings, and export updated ASCII DXF and CSV files.',
+    detailDesc: 'Client-side ASCII DXF annotation extractor and glossary batch translator. Parses TEXT and MTEXT entities in the browser without uploading drawings, applies custom terminology mappings, and exports updated ASCII DXF or CSV glossaries.',
+    category: 'generator',
     status: 'released',
     releasedDate: '2026-06-05',
-    origin: 'third-party',
+    origin: 'native',
     keywords: ['translate cad drawing online', 'translate dxf text', 'dwg multi language localization', 'shx text translation']
-  },
-  {
-    slug: 'online-skp-to-fbx-cloud-converter',
-    title: 'Local SKP/FBX/OBJ Preflight & RGBA8 Texture VRAM Calculator',
-    description: 'Inspect local SKP, FBX binary/ASCII signatures, or OBJ vertex/triangle counts in-browser and calculate GPU geometry and RGBA8 VRAM budgets.',
-    detailDesc: 'Verify local SKP and FBX signatures or count Wavefront OBJ vertices and triangulated faces in-browser (0 bytes uploaded), then compute vertex/index buffer and uncompressed RGBA8 texture memory budgets.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-06-05',
-    origin: 'third-party',
-    keywords: ['skp fbx preflight', 'obj triangle counter', 'rgba8 vram calculator', 'render mesh memory budget']
   },
 
   // ==================== NEW NATIVE CALCULATORS ====================
@@ -1088,17 +880,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['tolerance stackup calculator', 'worst case tolerance', 'rss root sum square', 'dimensional chain analysis', 'tolerance analysis tool', 'assembly tolerance calculation', 'statistical tolerance stackup', 'arithmetic tolerance method']
   },
   {
-    slug: 'injection-clamping-force-calculator',
-    title: 'Injection Molding Clamping Force & Projected Area Calculator',
-    description: 'Calculate the required clamping force for injection molding based on projected area and cavity pressure.',
-    detailDesc: 'Enter projected part area, number of cavities, and cavity pressure factor to calculate the required clamping force (tons). Includes recommended cavity pressures for common materials (PP, PE, ABS, PC, nylon) and safety factor guidance.',
-    category: 'calculator',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-07-09',
-    keywords: ['injection molding clamping force', 'projected area calculator', 'cavity pressure injection', 'mold clamping tonnage', 'injection molding force calculation', 'clamping force formula', 'mold tonnage calculator', 'plastic injection pressure']
-  },
-  {
     slug: 'belt-drive-length-calculator',
     title: 'Belt Drive Length & Center Distance Calculator',
     description: 'Calculate belt length, center distance, and speed ratio for V-belt and timing belt drive systems.',
@@ -1109,8 +890,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-09',
     keywords: ['belt drive length calculator', 'v-belt length formula', 'timing belt center distance', 'pulley speed ratio', 'belt drive calculation', 'center distance calculator', 'belt length formula', 'pulley rpm calculator']
   },
-
-
 
   // ==================== NEW NATIVE CONVERTERS ====================
   {
@@ -1172,116 +951,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
 
   // ==================== NEW THIRD-PARTY REFERRALS ====================
-  {
-    slug: 'online-ifc-to-revit-converter',
-    title: 'Online IFC to Revit RVT Model Converter',
-    description: 'Objective reviews & direct portal: Convert openBIM IFC models back to native Revit RVT families and elements.',
-    detailDesc: 'We evaluate cloud services that parse IFC entities and reconstruct them as native Revit families, preserving parameter data and category assignments. Compare conversion fidelity, element mapping accuracy, and parameter retention.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['ifc to rvt converter', 'ifc to revit online', 'openbim to revit', 'ifc import revit', 'ifc to native revit families']
-  },
-  {
-    slug: 'online-mesh-repair-service',
-    title: 'Online 3D Mesh Repair & Healing Service',
-    description: 'Objective reviews & direct portal: Fix non-manifold edges, holes, and intersections in STL/OBJ meshes for 3D printing.',
-    detailDesc: 'Evaluate cloud mesh repair tools that automatically detect and fix non-manifold edges, fill holes, remove self-intersections, and re-orient normals. Compare repair algorithms, batch processing, and output quality.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['mesh repair online', 'stl fix holes', 'non-manifold mesh fix', '3d print mesh repair', 'mesh healing service', 'fix stl file online']
-  },
-  {
-    slug: 'online-reverse-engineering-service',
-    title: 'Online 3D Scan Reverse Engineering & CAD Reconstruction',
-    description: 'Objective reviews & direct portal: Convert 3D scan point clouds and meshes into parametric CAD models.',
-    detailDesc: 'We review cloud-based reverse engineering platforms that take scan data (point clouds, meshes) and generate parametric CAD surfaces, solid models, and 2D drawings. Compare auto-surfacing, primitive fitting, and export formats.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['reverse engineering online', '3d scan to cad', 'point cloud to solid model', 'mesh to step converter', 'scan to parametric cad', 'reverse engineering software cloud']
-  },
-  {
-    slug: 'online-cad-file-compressor',
-    title: 'Online CAD File Size Compressor & Optimizer',
-    description: 'Objective reviews & direct portal: Reduce DWG, RVT, and STEP file sizes for email sharing and cloud upload.',
-    detailDesc: 'Evaluate cloud file compression services that purge unused elements, compress textures, simplify geometry, and strip metadata from CAD files. Compare compression ratios, quality retention, and supported formats.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['cad file compressor', 'dwg file size reducer', 'rvt file optimization', 'compress step file', 'cad file size reduction', 'optimize dwg for sharing']
-  },
-  {
-    slug: 'online-bim-quantity-estimator',
-    title: 'Online BIM Material Quantity & Cost Estimator',
-    description: 'Objective reviews & direct portal: Extract material quantities, volumes, and cost estimates from IFC and RVT models.',
-    detailDesc: 'We benchmark cloud-based BIM quantity takeoff tools that parse IFC and Revit models to extract material volumes, counts, and areas. Compare accuracy, material classification, and export to cost estimation formats.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['bim quantity takeoff', 'ifc material extraction', 'revit quantity estimation', 'bim cost calculator', 'online quantity surveyor', 'bim material schedule']
-  },
-  {
-    slug: 'online-cnc-nesting-optimizer',
-    title: 'Online CNC Nesting & Sheet Material Optimization',
-    description: 'Objective reviews & direct portal: Optimize part layout on sheet metal, wood, and composite panels to minimize waste.',
-    detailDesc: 'Evaluate cloud nesting engines that arrange 2D DXF/DWG parts on standard sheet sizes to maximize material utilization. Compare nesting algorithms, utilization rates, and support for common sheet sizes.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['cnc nesting online', 'sheet metal nesting', 'dxf nesting optimizer', 'material utilization calculator', 'nesting software cloud', 'sheet cutting optimization']
-  },
-  {
-    slug: 'online-cfd-simulation-platform',
-    title: 'Online Cloud CFD Simulation & Fluid Analysis Platform',
-    description: 'Objective reviews & direct portal: Run computational fluid dynamics simulations in the cloud without local hardware.',
-    detailDesc: 'We review cloud CFD platforms that handle mesh generation, solver execution, and post-processing in browser-based interfaces. Compare solver types (RANS, LES, DNS), mesh capacity, and pricing models.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['cloud cfd simulation', 'online fluid dynamics', 'cfd solver cloud', 'browser cfd analysis', 'cloud airflow simulation', 'online heat transfer simulation']
-  },
-  {
-    slug: 'online-fea-simulation-platform',
-    title: 'Online Cloud FEA Structural Analysis Platform',
-    description: 'Objective reviews & direct portal: Run finite element analysis simulations in the cloud without local software licenses.',
-    detailDesc: 'Evaluate cloud FEA platforms that handle meshing, solving, and post-processing for linear static, modal, and nonlinear analyses. Compare solver performance, material libraries, and CAD import capabilities.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['cloud fea simulation', 'online structural analysis', 'finite element cloud', 'browser fea solver', 'online stress analysis', 'cloud mechanical simulation']
-  },
-  {
-    slug: 'online-injection-mold-flow-analysis',
-    title: 'Online Injection Molding Flow & Mold Analysis Service',
-    description: 'Objective reviews & direct portal: Simulate plastic injection molding fill patterns, cooling, and warpage in the cloud.',
-    detailDesc: 'We review cloud mold flow analysis services that predict fill patterns, air traps, weld lines, cooling time, and part warpage. Compare solver accuracy, material databases, and optimization recommendations.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['injection mold flow analysis', 'moldex3d cloud', 'moldflow online', 'plastic simulation cloud', 'mold filling simulation', 'warpage prediction online']
-  },
-  {
-    slug: 'online-bim-coordination-checker',
-    title: 'Online BIM Clash Detection & Coordination Checker',
-    description: 'Objective reviews & direct portal: Upload IFC and NWD models for automated clash detection and coordination review.',
-    detailDesc: 'Evaluate cloud BIM coordination platforms that perform automated clash detection between disciplines (architecture, structure, MEP). Compare clash detection algorithms, grouping, reporting, and integration with issue trackers.',
-    category: 'troubleshoot',
-    status: 'released',
-    releasedDate: '2026-07-09',
-    origin: 'third-party',
-    keywords: ['bim clash detection online', 'navisworks alternative cloud', 'ifc coordination check', 'bim conflict detection', 'online clash report', 'bim coordination platform']
-  },
   {
     slug: 'bolt-circle-pattern-calculator',
     title: 'Bolt Circle Pattern & Flange Hole Coordinate Calculator',
@@ -1545,17 +1214,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-15',
     origin: 'native',
     keywords: ['turning speeds feeds', 'cnc lathe calculator', 'spindle rpm', 'feed rate turning', 'cutting time', 'mrr turning', 'lathe speeds', 'cutting speed calculator']
-  },
-  {
-    slug: 'milling-mrr-calculator',
-    title: 'Milling MRR & Feed Rate Calculator',
-    description: 'Calculate material removal rate, feed rate, spindle RPM, and cutting time for CNC milling operations.',
-    detailDesc: 'CNC milling calculator: RPM=Vc*1000/(pi*D), feed=RPM*fz*Z, MRR=WOC*DOC*feed/1000. Material-specific cutting speeds and chip loads. Includes power estimation and cutting time.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-15',
-    origin: 'native',
-    keywords: ['milling mrr', 'cnc milling calculator', 'material removal rate', 'feed rate milling', 'chip load', 'flute count', 'spindle rpm milling', 'cutting speed milling']
   },
   {
     slug: 'reynolds-number-calculator',
@@ -1930,17 +1588,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["cam","mechanical","calculator"]
-  },
-  {
-    slug: 'spring-design-calculator',
-    title: 'Spring Design & Rate Calculator',
-    description: 'Calculate spring rate, stress, and deflection for helical compression springs.',
-    detailDesc: 'k=G*d^4/(8*D^3*N), tau=K*8*F*D/(pi*d^3)',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["spring","mechanical","calculator"]
   },
   {
     slug: 'involute-gear-calculator',
@@ -2416,17 +2063,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["welding","manufacturing","calculator"]
   },
   {
-    slug: 'sheet-metal-bend-calculator',
-    title: 'Sheet Metal Bend Allowance Calculator',
-    description: 'Calculate bend allowance, bend deduction, and flat pattern length for sheet metal.',
-    detailDesc: 'BA = (a/360)*2*pi*(R+K*T), BD = 2*(R+T)-BA',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["sheet","manufacturing","calculator"]
-  },
-  {
     slug: 'casting-shrinkage-calculator',
     title: 'Casting Shrinkage Allowance Calculator',
     description: 'Calculate pattern shrinkage allowance for sand casting and investment casting.',
@@ -2658,17 +2294,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["tile","bim","calculator"]
   },
   {
-    slug: 'paint-quantity-calculator',
-    title: 'Paint Quantity Calculator',
-    description: 'Calculate paint liters needed from area, coats, and coverage rate. Free browser-based engineering calculator.',
-    detailDesc: 'L = A * coats / coverage',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["paint","bim","calculator"]
-  },
-  {
     slug: 'drywall-quantity-calculator',
     title: 'Drywall Sheet Quantity Calculator',
     description: 'Calculate drywall sheets needed (with openings deduction and waste), screws, and joint compound.',
@@ -2768,17 +2393,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["excavation","surveying","calculator"]
   },
   {
-    slug: 'steel-weight-calculator',
-    title: 'Steel Section Weight Calculator',
-    description: 'Calculate weight of steel sections (I-beam, channel, angle, tube) from dimensions.',
-    detailDesc: 'W = V * 7850 kg/m3',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["steel","materials","calculator"]
-  },
-  {
     slug: 'hvac-load-room-calculator',
     title: 'HVAC Room Load Calculator',
     description: "Calculate steady-state sensible room thermal load from envelope conduction, ventilation airflow, and internal heat gains.",
@@ -2810,17 +2424,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["stormwater","hydrology","calculator"]
-  },
-  {
-    slug: 'gear-module-calculator-2',
-    title: 'Gear Module, Circular & Diametral Pitch Calculator',
-    description: 'Calculate gear module, circular pitch, diametral pitch, and blank diameters from teeth and pitch diameter.',
-    detailDesc: 'm = d/z, p = pi*m, Pd = 25.4/m, da = d+2*m, df = d-2.5*m, db = d*cos(alpha)',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["gear module","diametral pitch","circular pitch","mechanical","calculator"]
   },
   {
     slug: 'rack-pinion-calculator',
@@ -2909,17 +2512,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["concrete","materials","calculator"]
-  },
-  {
-    slug: 'bolt-circle-calculator',
-    title: 'Bolt Circle Pattern Calculator',
-    description: 'Calculate bolt hole coordinates on a bolt circle pattern for flanges and covers.',
-    detailDesc: 'x = R*cos(2pi*i/n), y = R*sin(2pi*i/n)',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["bolt","mechanical","calculator"]
   },
   {
     slug: 'pipe-flow-rate-calculator',
@@ -3054,17 +2646,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["spindle","manufacturing","calculator"]
   },
   {
-    slug: 'welding-fillet-size-calculator',
-    title: 'Welding Fillet Size Calculator',
-    description: 'Calculate minimum fillet weld size per AWS and ISO standards. Free browser-based engineering calculator.',
-    detailDesc: 'Min leg size = 1/8 * thinner plate, max = 3/4 * thickness',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["welding","manufacturing","calculator"]
-  },
-  {
     slug: 'bending-force-calculator',
     title: 'Press Brake Bending Force Calculator',
     description: 'Calculate press brake tonnage for air bending V-die operations. Free browser-based engineering calculator.',
@@ -3109,17 +2690,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ["gear","manufacturing","calculator"]
   },
   {
-    slug: 'surface-hardness-converter',
-    title: 'Surface Hardness Converter (HV/HRC/HRB/HB)',
-    description: 'Convert between Vickers (HV), Rockwell C/B (HRC/HRB), Brinell (HB), and equivalent steel tensile strength via table interpolation.',
-    detailDesc: 'Piecewise linear interpolation across verified 51-row HB/HV/HRB/HRC/Rm steel lookup table',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["surface","materials","calculator"]
-  },
-  {
     slug: 'coating-thickness-calculator',
     title: 'Coating Thickness & Coverage Calculator',
     description: 'Calculate wet film thickness (WFT), dry film thickness (DFT), theoretical/practical spreading rates, and paint volume from Volume Solids (%).',
@@ -3162,28 +2732,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["heat","manufacturing","calculator"]
-  },
-  {
-    slug: 'cnc-gcode-feed-calculator',
-    title: 'CNC G-code Feed Rate Calculator',
-    description: 'Calculate spindle RPM, feed per revolution (G95), feed per minute (G94), and LinuxCNC G-code F/S blocks.',
-    detailDesc: 'n = Vc*1000/(pi*D), Vf = f_rev*n = z*fz*n, Q = ap*ae*Vf/1000',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["cnc","manufacturing","calculator"]
-  },
-  {
-    slug: 'bending-allowance-table-calculator',
-    title: 'Bend Allowance Table Calculator',
-    description: 'Calculate bend allowance and deduction for standard sheet metal angles and materials.',
-    detailDesc: 'BA = (pi/180)*angle*(R+K*T), BD = 2*(R+T)-BA',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["bend","manufacturing","calculator"]
   },
   {
     slug: 'grinding-wheel-speed-calculator',
@@ -3305,17 +2853,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-07-16',
     origin: 'native',
     keywords: ["fin","thermal","calculator"]
-  },
-  {
-    slug: 'thermal-expansion-pipe-calculator',
-    title: 'Pipe Thermal Expansion Calculator',
-    description: 'Calculate axial pipe thermal expansion, constrained stress, and anchor thrust from annular OD/wall geometry.',
-    detailDesc: 'A = (pi/4)*(OD^2 - (OD-2*t)^2); dL = a*L*dT; stress = E*a*dT; F = stress*A',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-07-16',
-    origin: 'native',
-    keywords: ["pipe","thermal","calculator"]
   },
   {
     slug: 'insulation-thickness-calculator',
@@ -4707,182 +4244,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 
   // ==================== BATCH 1: CAD Format Conversion Third-Party Tools ====================
 
-  {
-    slug: 'cloudconvert-cad-converter',
-    title: 'CloudConvert — Universal CAD File Format Converter',
-    description: 'Convert DWG, DXF, STEP, IGES, STL, OBJ, DGN, and 200+ formats in the cloud with API access.',
-    detailDesc: 'CloudConvert supports over 200 format conversions including CAD-specific formats like DWG→DXF, STEP→STL, DWG→PDF, and IGES→STEP. Offers REST API for batch automation, webhook notifications, and secure cloud processing with automatic file deletion.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['cloudconvert', 'cad format converter', 'dwg to dxf online', 'step to stl converter', 'cloud file conversion api', 'batch cad converter', 'iges to step', 'online cad translator']
-  },
-  {
-    slug: 'autodwg-dwg-to-pdf-converter',
-    title: 'AutoDWG — DWG to PDF & Image Batch Converter',
-    description: 'Batch convert DWG/DXF drawings to high-quality PDF, JPG, PNG, or TIFF without AutoCAD installed.',
-    detailDesc: 'AutoDWG provides standalone desktop and online conversion of DWG/DXF files to PDF with layout preservation, line weight control, and batch processing. Supports AutoCAD R2.5 through 2024 versions. Also exports to raster image formats (JPG, PNG, TIFF, BMP) and DWG↔DXF mutual conversion.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['autodwg', 'dwg to pdf converter', 'dwg to jpg', 'dwg to image', 'batch dwg converter', 'dxf to pdf', 'autocad to pdf without autocad', 'dwg raster export']
-  },
-  {
-    slug: 'anydwg-dwg-converter',
-    title: 'AnyDWG — DWG/DFX to PDF, DOC & Image Converter',
-    description: 'Convert DWG and DXF files to PDF, Word DOC, or image formats with layer and layout preservation.',
-    detailDesc: 'AnyDWG offers DWG→PDF, DWG→DOC (editable Word with vector objects), DWG→Image (JPG/PNG/TIF/GIF/BMP), and DWG↔DXF conversion. Supports batch processing, layout tab preservation, pen width and color mapping, and AutoCAD version downgrading (2024→R14).',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['anydwg', 'dwg to doc converter', 'dwg to pdf', 'dwg to image', 'dxf to word', 'dwg dxf converter', 'autocad to word', 'batch dwg to pdf']
-  },
-  {
-    slug: 'online-dwg-to-svg-converter',
-    title: 'Online DWG to SVG Vector Export Converter',
-    description: 'Convert DWG/DXF drawings to scalable vector graphics (SVG) for web embedding and responsive display.',
-    detailDesc: 'Evaluate cloud-based DWG→SVG converters that preserve vector geometry, layer structure, and text annotations as editable SVG paths. Ideal for web-based CAD viewers, interactive floor plans, and responsive drawing display without rasterization quality loss.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['dwg to svg converter', 'dxf to svg', 'cad to vector web', 'scalable drawing export', 'svg floor plan', 'dwg to svg online', 'autocad to svg', 'responsive cad drawing']
-  },
-  {
-    slug: 'online-step-iges-mutual-converter',
-    title: 'Online STEP ↔ IGES Mutual CAD Translator',
-    description: 'Bidirectional conversion between STEP (ISO 10303) and IGES (Initial Graphics Exchange Specification) formats.',
-    detailDesc: 'Cloud-based translators that convert between STEP (.stp/.step) and IGES (.igs/.iges) parametric CAD formats. Preserves B-rep solids, surface geometry, assembly hierarchy, and PMI annotations. Essential for cross-platform CAD interoperability between CATIA, NX, Creo, SolidWorks, and Inventor.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['step to iges converter', 'iges to step', 'cad format translator', 'iso 10303 converter', 'iges file converter', 'step file converter online', 'parametric cad translation', 'brep converter']
-  },
-  {
-    slug: 'online-sldprt-to-step-converter',
-    title: 'Online SolidWorks SLDPRT/SLDASM to STEP Converter',
-    description: 'Convert proprietary SolidWorks part and assembly files to universal STEP/IGES without SolidWorks license.',
-    detailDesc: 'Cloud services that parse SolidWorks SLDPRT (parts) and SLDASM (assemblies) and export them as STEP AP203/AP214/AP242 files. Preserves parametric features, assembly mates, and configuration data. Enables CAM, FEA, and downstream CAD workflows without a SolidWorks seat.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['sldprt to step', 'solidworks to step converter', 'sldasm to step', 'solidworks file converter online', 'sldprt to iges', 'solidworks export without license', 'solidworks to universal cad']
-  },
-  {
-    slug: 'online-catia-to-step-converter',
-    title: 'Online CATIA V5/V6 to STEP/IGES Converter',
-    description: 'Convert Dassault CATIA CATPart/CATProduct files to neutral STEP or IGES formats in the cloud.',
-    detailDesc: 'Cloud translators that read CATIA V5 (.CATPart, .CATProduct, .CATDrawing) and CATIA V6 (3DXML) files and export them as STEP AP214 or AP242 with full geometric and assembly fidelity. Essential for supply chain collaboration where CATIA licenses are unavailable.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['catia to step converter', 'catpart to step', 'catproduct to step', 'catia v5 to iges', 'catia file converter online', '3dxml to step', 'dassault to universal cad', 'catia export without license']
-  },
-  {
-    slug: 'online-nx-to-step-converter',
-    title: 'Online Siemens NX PRT to STEP/IGES Converter',
-    description: 'Convert Siemens NX part files (.prt) to STEP, IGES, or JT format without NX software.',
-    detailDesc: 'Cloud services that parse Siemens NX .prt files and export neutral STEP AP203/AP214, IGES, or JT (ISO 14306) lightweight visualization format. Preserves feature tree, assembly structure, and PMI data for downstream CAM, CAE, and PLM workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['nx prt to step', 'siemens nx to step converter', 'nx to iges', 'nx file converter online', 'nx to jt converter', 'ug to step', 'siemens nx export without license', 'nx prt translator']
-  },
-  {
-    slug: 'online-inventor-ipt-to-step-converter',
-    title: 'Online Autodesk Inventor IPT/IAM to STEP Converter',
-    description: 'Convert Inventor part (.ipt) and assembly (.iam) files to STEP/IGES without Inventor installed.',
-    detailDesc: 'Cloud translators that read Autodesk Inventor IPT and IAM files and export STEP AP203/AP214 or IGES with parametric geometry, assembly constraints, and iProperties metadata. Enables CAM and FEA workflows for users without Inventor licenses.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['inventor ipt to step', 'inventor iam to step', 'autodesk inventor to step converter', 'ipt to iges', 'inventor file converter online', 'inventor export without license', 'ipt to universal cad']
-  },
-  {
-    slug: 'online-stl-obj-mesh-converter',
-    title: 'Online STL ↔ OBJ ↔ PLY 3D Mesh Format Converter',
-    description: 'Convert between STL, OBJ, PLY, 3MF, and other polygon mesh formats for 3D printing and rendering.',
-    detailDesc: 'Cloud mesh converters that handle STL (binary/ASCII), OBJ (with MTL materials), PLY, 3MF, FBX, and Collada DAE formats. Supports mesh repair (hole filling, normal unification), resolution reduction (decimation), and batch conversion for 3D printing preparation workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['stl to obj converter', 'obj to stl', 'ply to stl', '3mf to stl', 'mesh format converter', '3d printing file converter', 'fbx to stl', 'mesh repair online', 'dae to stl', 'polygon mesh converter']
-  },
-  {
-    slug: 'online-dwg-to-kml-gis-converter',
-    title: 'Online DWG to KML/KMZ GIS Coordinate Converter',
-    description: 'Convert AutoCAD DWG drawings with geospatial data to Google Earth KML/KMZ format.',
-    detailDesc: 'Cloud GIS converters that transform DWG drawings containing coordinate data (latitude/longitude or projected coordinates) into KML/KMZ files for Google Earth visualization. Handles coordinate system transformation, attribute mapping, layer-to-folder conversion, and style mapping for civil and surveying workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['dwg to kml converter', 'dwg to kmz', 'cad to google earth', 'autocad to kml', 'gis coordinate converter', 'dwg to gis', 'civil 3d to kml', 'geospatial cad export']
-  },
-  {
-    slug: 'online-shapefile-to-dwg-converter',
-    title: 'Online Shapefile (SHP) to DWG/DXF GIS Converter',
-    description: 'Convert ESRI Shapefile vector GIS data to AutoCAD DWG or DXF format with attribute preservation.',
-    detailDesc: 'Cloud GIS-to-CAD converters that read ESRI Shapefile (.shp/.shx/.dbf) bundles and export DWG/DXF drawings with layer mapping from GIS attributes. Preserves polyline, polygon, point, and annotation geometries. Supports coordinate system reprojection (WGS84, UTM, State Plane) for civil engineering and surveying workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['shapefile to dwg', 'shp to dxf converter', 'gis to cad converter', 'esri shapefile converter', 'shp to autocad', 'gis vector to dwg', 'shapefile to dxf online', 'arcgis to autocad']
-  },
-  {
-    slug: 'online-dwf-to-dwg-converter',
-    title: 'Online DWF/DWFx to DWG Reverser Converter',
-    description: 'Convert Autodesk DWF and DWFx design web format files back to editable DWG drawings.',
-    detailDesc: 'Cloud converters that reverse-engineer DWF/DWFx (Autodesk Design Web Format) files back into DWG or DXF format. Recovers vector geometry, text, layer structure, and sheet metadata. Useful when original DWG source files are lost but DWF distribution copies remain available.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['dwf to dwg converter', 'dwfx to dwg', 'dwf to dxf', 'autodesk design web format converter', 'dwf reverser', 'dwf to autocad', 'dwf to editable dwg', 'dwf recovery converter']
-  },
-  {
-    slug: 'online-las-to-laz-compressor',
-    title: 'Online LAS to LAZ Point Cloud Compressor',
-    description: 'Compress raw LiDAR LAS files to efficient LAZ format and vice versa for faster cloud transfer.',
-    detailDesc: 'Cloud point cloud compression tools that convert LAS (LiDAR ASCII/binary) to LAZ (lossless compressed) format, reducing file sizes by 70-90% while preserving full point data integrity. Supports batch compression, LAZ→LAS decompression, and metadata preservation for surveying and BIM workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['las to laz converter', 'laz to las', 'lidar file compression', 'point cloud compressor', 'las file compressor online', 'lidar data compression', 'laz decompression', 'point cloud optimization']
-  },
-  {
-    slug: 'online-rvt-to-nwd-navisworks-converter',
-    title: 'Online Revit RVT to Navisworks NWD/NWC Exporter',
-    description: 'Convert Revit models to Navisworks clash detection and project review format in the cloud.',
-    detailDesc: 'Cloud exporters that convert Autodesk Revit (.rvt) models to Navisworks Cache (.nwc) or Navisworks Document (.nwd) format for clash detection, project review, and 4D simulation. Preserves model geometry, material properties, and BIM metadata for multi-disciplinary coordination workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['rvt to nwd converter', 'revit to navisworks', 'rvt to nwc', 'navisworks export online', 'bim clash detection format', 'revit to navisworks converter', 'nwd exporter', 'bim coordination converter']
-  },
-  {
-    slug: 'online-fbx-dae-to-dwg-converter',
-    title: 'Online FBX / Collada DAE to DWG Geometry Converter',
-    description: 'Convert Autodesk FBX and Collada DAE 3D exchange files to DWG/DXF 2D and 3D geometry.',
-    detailDesc: 'Cloud converters that import Autodesk FBX (Filmbox) and Collada DAE (Digital Asset Exchange) 3D animation and exchange files and export them as DWG or DXF geometry. Extracts mesh geometry, texture coordinates, and transform matrices for architectural visualization and game-asset-to-CAD workflows.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['fbx to dwg converter', 'dae to dwg', 'collada to autocad', 'fbx to dxf', 'fbx to cad geometry', 'dae to dxf converter', '3d exchange to dwg', 'fbx geometry extractor']
-  },
 
   // ==================== BATCH 2: Engineering Reference Cheatsheets ====================
 
@@ -5023,14 +4384,14 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 
   {
     slug: 'fusion360-shortcuts-sheet',
-    title: 'Autodesk Fusion 360 Keyboard Shortcuts Cheat Sheet',
-    description: 'Searchable, printable Fusion 360 shortcut reference for sketch, model, surface, and assembly workflows.',
-    detailDesc: 'Default Fusion 360 keyboard shortcuts from Autodesk official documentation. Covers sketch mode (L for line, R for rectangle, C for circle, A for arc), modeling (E for extrude, J for hole, F for fillet), navigation (Shift+M for home, F6 for fit), and assembly (J for joint). Includes S-key customizable shortcut palette and marking menu gestures.',
+    title: 'Autodesk Fusion Keyboard Shortcuts Cheat Sheet',
+    description: 'Searchable, printable Autodesk Fusion shortcut reference for sketch, model, surface, and assembly workflows.',
+    detailDesc: 'Default Autodesk Fusion keyboard shortcuts from Autodesk official documentation. Covers sketch mode (L for line, R for rectangle, C for circle, A for arc), modeling (E for extrude, J for hole, F for fillet), navigation (Shift+M for home, F6 for fit), and assembly (J for joint). Includes S-key customizable shortcut palette and marking menu gestures.',
     category: 'cheatsheet',
     status: 'released',
     releasedDate: '2026-08-09',
     origin: 'native',
-    keywords: ['fusion 360 shortcuts', 'fusion 360 hotkeys', 'autodesk fusion keyboard commands', 'fusion 360 cheat sheet', 'fusion 360 s key', 'fusion 360 marking menu']
+    keywords: ['autodesk fusion shortcuts', 'autodesk fusion hotkeys', 'autodesk fusion keyboard commands', 'autodesk fusion cheat sheet', 'autodesk fusion s key', 'autodesk fusion marking menu']
   },
   {
     slug: 'catia-shortcuts-sheet',
@@ -5182,160 +4543,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   // ==================== BATCH 5: Competitor Research — Additional Converters ====================
 
   {
-    slug: 'scan2cad-image-to-dxf-converter',
-    title: 'Scan2CAD — Image & PDF to DXF/DWG Vector Converter',
-    description: 'Convert raster images (JPG, PNG, TIFF) and PDFs to editable DXF or DWG vector files with OCR text recognition.',
-    detailDesc: 'Scan2CAD is professional-grade raster-to-vector conversion software for Windows and macOS. Converts scanned drawings, floor plans, and PDFs to DXF/DWG with automatic layer separation, text OCR recognition, and object detection (lines, arcs, circles, polylines). Also exports to CNC G-Code for laser, plasma, and waterjet cutting. Offers batch conversion and Python automation API.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['scan2cad', 'image to dxf', 'pdf to dwg vector', 'raster to vector cad', 'jpg to dxf', 'png to dwg', 'ocr cad drawing', 'pdf to gcode', 'cnc conversion', 'vectorization cad']
-  },
-  {
-    slug: 'zamzar-dwg-to-tiff-bmp-gif-converter',
-    title: 'Zamzar — DWG/DXF to TIFF, BMP & GIF Online Converter',
-    description: 'Cloud-based batch conversion of DWG and DXF files to TIFF, BMP, and GIF raster image formats.',
-    detailDesc: 'Zamzar supports DWG and DXF to TIFF (high-resolution, multi-page), BMP (uncompressed raster), and GIF (compressed) conversion entirely in the cloud. Free tier supports files up to 50MB; paid plans remove size limits and extend file retention. Trusted since 2006 with over 510 million files converted. No software installation required.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['zamzar', 'dwg to tiff', 'dwg to bmp', 'dwg to gif', 'dxf to tiff', 'dxf to bmp', 'dxf to gif', 'online cad to image', 'batch dwg converter', 'cloud cad raster export']
-  },
-  {
-    slug: 'cloudconvert-dwg-to-eps-wmf-cgm-converter',
-    title: 'CloudConvert — DWG to EPS, WMF & CGM Vector Export',
-    description: 'Convert DWG files to EPS (Encapsulated PostScript), WMF (Windows Metafile), and CGM (Computer Graphics Metafile) formats.',
-    detailDesc: 'CloudConvert extends DWG conversion to vector print formats: EPS for professional printing workflows, WMF for Windows Office embedding, and CGM for technical illustration standards. Also supports DWG to GIF for animated previews. REST API available for batch automation with webhook callbacks and secure cloud processing.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['cloudconvert', 'dwg to eps', 'dwg to wmf', 'dwg to cgm', 'dwg to gif', 'eps converter cad', 'windows metafile cad', 'computer graphics metafile', 'cad vector print export', 'dwg to encapsulated postscript']
-  },
-  {
-    slug: 'total-cad-converter-plt-hpgl',
-    title: 'Total CAD Converter — PLT, HPGL & CGM to PDF/JPG Batch',
-    description: 'Batch convert PLT, HPGL, CGM, DWFX, and SVG CAD plot files to PDF, JPEG, TIFF, or DXF without AutoCAD.',
-    detailDesc: 'Total CAD Converter by CoolUtils handles legacy and specialty CAD plot formats: PLT (plotter), HPGL/HPGL2 (Hewlett-Packard Graphics Language), CGM (Computer Graphics Metafile), DWFX (DWF compressed), and SVG. Converts to PDF, JPG, TIFF, BMP, WMF, PNG, PS, and SWF. Features batch folder processing, multi-page TIFF/PDF combining, image DPI control, compression settings, watermarking, and command-line interface for automated pipelines.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['total cad converter', 'plt to pdf', 'hpgl to pdf', 'plt to jpg', 'hpgl to dxf', 'cgm to pdf', 'dwfx to pdf', 'cgm to jpg', 'batch plot converter', 'coolutils cad converter']
-  },
-  {
-    slug: 'emachineshop-free-cad-converter',
-    title: 'eMachineShop — Free DXF, IGES, STEP & STL Online Converter',
-    description: 'Free browser-based converter for DXF, IGES, STEP, and STL files with no signup or software download required.',
-    detailDesc: 'eMachineShop offers a free online CAD file converter supporting DXF, IGES, STEP, and STL formats. Works on mobile and desktop (Windows, macOS, Linux, Android, iOS). Converts files from SolidWorks, AutoCAD, Fusion 360, CATIA, Solid Edge, NX, Creo, FreeCAD, TurboCAD, Rhino, and more. Also provides free online CAD file viewers for STEP, DXF, IGES, and STL files.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['emachineshop', 'free cad converter', 'dxf to step', 'iges to stl', 'step to dxf', 'stl to step', 'online cad converter free', 'no signup cad converter', 'mobile cad converter', 'browser cad file conversion']
-  },
-  {
-    slug: 'mygeodata-gis-cad-converter',
-    title: 'MyGeodata — GIS & CAD Full Format Converter with Coordinate Transform',
-    description: 'Convert between 50+ GIS and CAD vector/raster formats with automatic coordinate system transformation.',
-    detailDesc: 'MyGeodata Cloud supports conversion between ESRI Shapefile, KML/KMZ, GeoJSON, GML, GPX, DXF, DWG, DGN, GeoPackage, MapInfo TAB/MIF, CSV, SQLite/Spatialite, TopoJSON, FlatGeobuf, FileGDB, and more. Also handles raster formats: GeoTIFF, JPEG, PNG, JPEG2000, MBTiles, netCDF, HDF, SRTM, and DEM. Performs coordinate system reprojection (WGS84, UTM, State Plane, national grids) during conversion. Cloud-based with no software installation.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['mygeodata', 'gis to cad converter', 'shapefile to geojson', 'kml to dxf', 'geojson to dwg', 'coordinate system transform', 'geotiff converter', 'gis data conversion', 'gpx to dxf', 'mapinfo to autocad', 'geopackage converter']
-  },
-  {
-    slug: 'datakit-crossmanager-cad-converter',
-    title: 'DataKit CrossManager — Professional Native CAD Format Translator',
-    description: 'Standalone desktop software for converting between native CAD formats (CATIA, SolidWorks, NX, Creo, Inventor, Rhino) without CAD licenses.',
-    detailDesc: 'DataKit CrossManager is a professional-grade CAD format converter that reads and writes native CAD formats without requiring the original CAD software. Supports CATIA V4/V5/V6, SolidWorks, Siemens NX, PTC Creo, Autodesk Inventor, Rhino, ACIS, Parasolid, JT, STEP, IGES, and more. Available as standalone software or as plug-ins for SolidWorks and Rhino. Enterprise pricing with annual maintenance. Ideal for supply chain collaboration and OEM data exchange.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['datakit', 'crossmanager', 'catia to solidworks converter', 'native cad format converter', 'cad translation software', 'catia v5 to step', 'nx to catia converter', 'creo to solidworks', 'parasolid converter', 'jt file converter', 'professional cad translator']
-  },
-  {
-    slug: 'nvidia-omniverse-cad-to-usd-converter',
-    title: 'NVIDIA Omniverse — CAD to USD Format Converter',
-    description: 'Convert CAD files (STEP, IGES, JT, OBJ, FBX) to Universal Scene Description (USD) for 3D visualization and digital twins.',
-    detailDesc: 'NVIDIA Omniverse CAD Converter Kit extension converts common CAD file formats to USD (Universal Scene Description) for use in NVIDIA Omniverse 3D collaboration platform. Supports STEP, IGES, JT, OBJ, FBX, and glTF input. Produces USD/USDA/USDC files with material, assembly hierarchy, and transform preservation. Designed for digital twin workflows, real-time visualization, and AI-enhanced 3D simulation pipelines.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['nvidia omniverse', 'cad to usd converter', 'universal scene description', 'step to usd', 'iges to usd', 'jt to usd', 'digital twin cad', '3d visualization converter', 'omniverse cad converter', 'usda usdc converter']
-  },
-  {
-    slug: 'online-creo-to-step-iges-converter',
-    title: 'Online PTC Creo to STEP/IGES Converter',
-    description: 'Convert PTC Creo Parametric part (.prt) and assembly (.asm) files to STEP or IGES without Creo installed.',
-    detailDesc: 'Cloud translators that parse PTC Creo Parametric .prt and .asm files and export neutral STEP AP203/AP214/AP242 or IGES format. Preserves parametric features, assembly structure, and flexible modeling data. Enables downstream CAM, CAE, and PLM workflows for users without PTC Creo licenses. Also supports legacy Pro/ENGINEER file formats.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['creo to step', 'ptc creo to step converter', 'creo prt to step', 'creo asm to step', 'creo to iges', 'pro e to step', 'pro engineer to step', 'creo file converter online', 'creo export without license', 'creo to universal cad']
-  },
-  {
-    slug: 'online-solid-edge-to-step-iges-converter',
-    title: 'Online Siemens Solid Edge to STEP/IGES Converter',
-    description: 'Convert Siemens Solid Edge part (.par) and assembly (.psm) files to STEP or IGES without Solid Edge installed.',
-    detailDesc: 'Cloud translators that read Siemens Solid Edge .par (part) and .psm (assembly) files and export STEP AP203/AP214 or IGES neutral format. Preserves synchronous technology features, assembly relationships, and PMI annotations. Enables CAM, FEA, and cross-platform CAD collaboration for users without Solid Edge licenses.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['solid edge to step', 'siemens solid edge to step converter', 'solid edge par to step', 'solid edge psm to step', 'solid edge to iges', 'solid edge file converter online', 'solid edge export without license', 'solid edge to universal cad']
-  },
-  {
-    slug: 'online-convert-cad-to-dwg-dxf',
-    title: 'Online-Convert — Multi-Format to DWG/DXF Free Converter',
-    description: 'Free online converter transforming images, PDFs, and vector files into DWG or DXF CAD format.',
-    detailDesc: 'Online-Convert.com offers free browser-based conversion to DWG and DXF formats. Accepts various source formats including PDF, SVG, images, and other vector files. Features browser extensions for Chrome, Firefox, and Edge for quick file conversion. No registration required for basic conversions. Supported by a large user base with 300,000+ Chrome extension users.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['online convert', 'free dwg converter', 'convert to dwg online', 'convert to dxf online', 'pdf to dwg free', 'image to dwg', 'svg to dwg', 'browser extension converter', 'free cad file converter', 'online convert cad']
-  },
-  {
-    slug: 'online-dwg-dxf-to-tiff-converter',
-    title: 'Online DWG/DXF to TIFF High-Resolution Batch Converter',
-    description: 'Convert DWG and DXF drawings to high-resolution TIFF images with DPI control and multi-page support.',
-    detailDesc: 'Cloud-based DWG/DXF to TIFF converter that produces high-resolution raster images suitable for archival, printing, and document management. Controls output DPI (72-1200), color depth (monochrome, grayscale, 24-bit color), and compression (LZW, PackBits, CCITT Group 4). Supports multi-page TIFF for drawings with multiple layout tabs. Batch processing for folders of drawings.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['dwg to tiff', 'dxf to tiff', 'cad to tiff converter', 'high resolution dwg export', 'multipage tiff cad', 'tiff dpi control', 'batch dwg to tiff', 'cad raster archival', 'dwg to tiff online', 'dxf to tiff converter']
-  },
-  {
-    slug: 'online-cad-to-gltf-glb-converter',
-    title: 'Online CAD to glTF/GLB Web 3D Format Converter',
-    description: 'Convert STEP, IGES, STL, FBX, and OBJ CAD files to glTF or GLB for web-based 3D visualization and AR/VR.',
-    detailDesc: 'Cloud converters that transform CAD models (STEP, IGES, STL, FBX, OBJ, DAE) to glTF 2.0 (.gltf/.glb) format for web-based 3D rendering with Three.js, Babylon.js, or Apple QuickLook AR. Preserves materials (PBR), textures, animations, and scene hierarchy. Optimizes mesh resolution and file size for web streaming. Ideal for product configurators, AR try-on, and online 3D viewers.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['cad to gltf', 'cad to glb', 'step to gltf', 'stl to gltf', 'fbx to glb', 'obj to gltf', 'web 3d cad', 'ar vr cad converter', 'three.js cad model', 'online 3d viewer format', 'gltf 2.0 converter']
-  },
-  {
-    slug: 'online-rhino-3dm-to-step-iges-converter',
-    title: 'Online Rhino 3DM to STEP/IGES/OBJ Converter',
-    description: 'Convert Rhinoceros 3DM model files to STEP, IGES, OBJ, STL, or DAE without Rhino installed.',
-    detailDesc: 'Cloud translators that read Rhino 3D .3dm files (Rhino 5/6/7/8) and export STEP AP203/AP214, IGES, OBJ (with materials), STL (binary/ASCII), or Collada DAE. Preserves NURBS surfaces, curves, points, and mesh geometry. Enables downstream manufacturing, 3D printing, and rendering workflows for users without Rhino licenses.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['rhino 3dm to step', '3dm to iges', '3dm to obj', 'rhino to step converter', 'rhinoceros file converter online', '3dm to stl', '3dm to dae', 'rhino 3d export without license', '3dm to universal cad', 'nurbs to step converter']
-  },
-  {
     slug: 'svg-to-pdf-converter',
     title: 'SVG to PDF Vector Export Tool',
     description: 'Convert SVG vector files to PDF format entirely in your browser with no upload required.',
@@ -5367,17 +4574,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['dxf info extractor', 'dxf parser online', 'dxf file analyzer', 'dxf layer list', 'dxf entity count', 'dxf bounding box', 'dxf metadata reader', 'dxf geometry statistics', 'dxf audit tool', 'dxf viewer info']
-  },
-  {
-    slug: 'online-dwg-to-wmf-converter',
-    title: 'Online DWG to WMF (Windows Metafile) Converter',
-    description: 'Convert DWG drawings to Windows Metafile (WMF) format for Office document embedding and legacy applications.',
-    detailDesc: 'Cloud-based DWG to WMF converter that exports drawing vector geometry as Windows Metafile format, compatible with Microsoft Office (Word, PowerPoint, Excel) OLE embedding and legacy Windows applications. Preserves vector lines, arcs, text, and layer colors. Supports batch conversion and output scaling. Ideal for embedding CAD drawings in technical reports and presentations.',
-    category: 'converter',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['dwg to wmf', 'dwg to windows metafile', 'cad to wmf converter', 'dwg to office embed', 'dwg to word', 'dwg to powerpoint', 'wmf vector export', 'dwg to wmf online', 'cad to wmf', 'dwg to legacy format']
   },
 
   // ==================== BATCH 6: Competitor Research — Additional Calculators ====================
@@ -5591,39 +4787,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     origin: 'native',
     keywords: ['psychrometric calculator', 'air properties calculator', 'humidity ratio', 'wet bulb temperature', 'dew point calculator', 'enthalpy air', 'psychrometric chart', 'moist air properties', 'hvac psychrometric', 'specific volume air']
   },
-  {
-    slug: 'mitcalc-mechanical-calculator-suite',
-    title: 'MITCalc — Professional Mechanical Engineering Calculation Suite',
-    description: 'Comprehensive Excel-based mechanical calculation library: gears, belts, bearings, springs, shafts, bolts, tolerances, and more.',
-    detailDesc: 'MITCalc is a multi-standard (ANSI, ISO, DIN, BS, CSN, JIS) mechanical engineering calculation suite built on Microsoft Excel. Covers: spur/internal/rack gears, bevel/hypoid gears, worm gears, planetary gearing, timing/V-belt/chain drives, brakes and clutches, rolling/plain bearings, springs (compression/tension/torsion/leaf), beams/buckling/plates/shells, shafts, power/ball screws, flywheels, bolted/shaft/pin connections, force couplings, tolerances and tolerance analysis, welded connections, fluid mechanics, and thermomechanics. Direct 2D/3D CAD output to AutoCAD, Inventor, SolidWorks, CATIA, Creo, and more. Free trial available; paid licenses for full functionality.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['mitcalc', 'mechanical calculation software', 'excel engineering calculator', 'gear design software', 'bearing calculation', 'spring design calculator', 'shaft calculator', 'bolt connection design', 'tolerance analysis software', 'mechanical engineering excel', 'cad integrated calculation']
-  },
-  {
-    slug: 'ptc-mathcad-engineering-calculator',
-    title: 'PTC Mathcad — Engineering Calculation Platform',
-    description: 'Professional engineering calculation software with natural math notation, unit intelligence, and Creo CAD integration.',
-    detailDesc: 'PTC Mathcad Prime is an engineering calculation platform that uses natural math notation with automatic unit tracking and conversion. Features: live mathematical worksheets, symbolic and numeric computation, 2D/3D plotting, programming constructs, data analysis, solve blocks for systems of equations, and CAD integration with PTC Creo (Engineering Notebook). Supports mechanical (stress, dynamics, friction, efficiency), civil/structural (beams, seismic, wind, composite sections), and electrical engineering calculations. Part of PTC ecosystem with Windchill PLM and ThingWorx IoT connectivity. Commercial software with free limited Express version.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['ptc mathcad', 'mathcad prime', 'engineering calculation software', 'mathcad calculator', 'creo mathcad integration', 'engineering notebook', 'unit intelligence calculation', 'mathcad express free', 'windchill integration', 'engineering math software']
-  },
-  {
-    slug: 'calculatoredge-multi-discipline-calculators',
-    title: 'CalculatorEdge — 500+ Free Multi-Discipline Engineering Calculators',
-    description: 'Hundreds of free online engineering calculators across electrical, mechanical, civil, chemical, electronics, and physics disciplines.',
-    detailDesc: 'CalculatorEdge hosts one of the largest collections of free online engineering calculators with hundreds of tools across disciplines: Electrical (Ohms law, power, impedance, transformer, motor), Mechanical (gear, bearing, shaft, beam, stress, fluid), Civil/Structural (beam deflection, column, foundation, concrete), Electronics (RC/RL circuits, filter, oscillator), Chemical (flow, mixing, reaction), Metallurgy (heat treatment, alloy), Oil & Gas (pipe flow, pressure, drilling), Optical (lens, mirror, fiber), Plastics (molding, extrusion), Ceramics, and Physics (kinematics, dynamics, thermodynamics). All calculators are free with no registration.',
-    category: 'calculator',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'third-party',
-    keywords: ['calculatoredge', 'free engineering calculators', 'online calculator electrical', 'mechanical calculator online', 'civil engineering calculator', 'chemical engineering calculator', 'electronics calculator', 'physics calculator', 'multi discipline calculators', 'free online engineering tools']
-  },
 
   // ==================== BATCH 7A: Additional Cheatsheets & References ====================
 
@@ -5683,17 +4846,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     keywords: ['fanuc g code', 'fanuc cnc g code reference', 'fanuc g code chart', 'fanuc g71 g70 g76', 'fanuc canned cycles', 'fanuc turning cycles', 'fanuc milling g codes', 'fanuc g code list', 'fanuc 0i g code', 'fanuc programming reference']
   },
   {
-    slug: 'cnc-feeds-speeds-starting-values-chart',
-    title: 'CNC Feeds & Speeds Starting Values Quick Reference Chart',
-    description: 'Recommended starting RPM, feed rate, and depth of cut for common tool/material combinations in CNC milling and turning.',
-    detailDesc: 'CNC feeds and speeds starting values reference for common scenarios. Organized by material (aluminum 6061, steel 1018, stainless 304, cast iron, brass, copper, titanium, plastic) and tool type (HSS, carbide, coated carbide, ceramic). For each combination provides: recommended surface speed (SFM/SSM), chip load per tooth (FPT), RPM range, feed rate (IPM/mm per min), radial depth of cut (% of diameter), axial depth of cut, and coolant recommendation. Includes adjustment factors for slotting vs profiling, roughing vs finishing, and tool diameter ratios. Based on manufacturer recommendations (Kennametal, Sandvik, Iscar) and CNC Cookbook data.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['cnc feeds and speeds chart', 'starting feeds speeds', 'cnc speed feed reference', 'sfm chart cnc', 'chip load chart', 'carbide feeds speeds', 'aluminum cutting speed', 'steel cutting speed', 'cnc starting parameters', 'material cutting speed chart']
-  },
-  {
     slug: 'sheet-metal-bend-deduction-chart',
     title: 'Sheet Metal Bend Deduction & K-Factor Quick Reference Chart',
     description: 'Bend deduction, bend allowance, and K-factor values for common sheet metal materials and thicknesses.',
@@ -5703,17 +4855,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-08-09',
     origin: 'native',
     keywords: ['bend deduction chart', 'bend allowance chart', 'k factor sheet metal', 'sheet metal bend reference', 'press brake calculation', 'bend deduction table', 'k factor reference', 'sheet metal thickness chart', 'bend radius chart', 'sheet metal fabrication reference']
-  },
-  {
-    slug: '3d-printing-parameters-reference-chart',
-    title: '3D Printing Parameters & Material Reference Chart',
-    description: 'Recommended printing parameters for FDM/FFF 3D printing: nozzle temp, bed temp, speed, layer height, and cooling for common filaments.',
-    detailDesc: '3D printing parameters reference for FDM/FFF printers. Covers common filaments: PLA, PETG, ABS, ASA, TPU (flexible), Nylon (PA6/PA12), PC (polycarbonate), PVA (support), HIPS, PEEK, ULTEM. For each material provides: recommended nozzle temperature (190-420C), bed temperature (0-120C), print speed (20-100 mm/s), layer height range (0.05-0.3mm), cooling fan setting (0-100%), retraction distance (0.5-7mm), bed adhesion method (blue tape, PEI, glass, brim, raft), enclosure requirement, and known issues (warping, stringing, moisture sensitivity). Includes recommended hot end and extruder types per material.',
-    category: 'cheatsheet',
-    status: 'released',
-    releasedDate: '2026-08-09',
-    origin: 'native',
-    keywords: ['3d printing parameters', '3d printing temperature chart', 'pla petg abs settings', 'fdm printing reference', '3d printer material guide', 'nozzle temperature chart', 'bed temperature 3d print', '3d printing speed reference', 'filament settings chart', '3d printing material reference']
   },
   {
     slug: 'wire-gauge-chart-swg-bwg-awg',
@@ -6212,316 +5353,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     origin: 'native',
     keywords: ['cad symbol library', 'cad block library', 'engineering symbols', 'electrical symbols dxf', 'hydraulic symbols svg', 'pneumatic symbols', 'architectural symbols cad', 'iso symbol library', 'iec 60617 symbols', 'cad blocks download']
   },
-  // ==================== 3D CONVERTERS (28 Pairs) ====================
-  {
-    slug: 'step-to-stl',
-    title: 'STEP to STL Converter',
-    description: 'Convert CAD STEP/STP solid models to clean, watertight STL polygonal meshes for 3D printing (Bambu Studio, Cura, PrusaSlicer). Compare cloud & offline tools.',
-    detailDesc: 'Engineers frequently download high-precision STEP models from suppliers or GrabCAD, but modern 3D printer slicers (Bambu Studio, PrusaSlicer, Cura) require triangular meshes. Free public cloud converters often produce rough polygonal facets on circular holes or generate broken, non-manifold edges that crash the slicer.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to stl', 'convert step to stl', 'step-to-stl', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'step-to-3mf',
-    title: 'STEP to 3MF Converter',
-    description: 'Convert STEP CAD assemblies to the modern 3MF format. Preserve multi-body parts, color assignments, and precise units for Bambu Lab and Prusa 3D printers.',
-    detailDesc: 'Traditional STL files flatten multi-part CAD assemblies into a single monolithic mesh, discarding all color definitions and requiring painful manual splitting in the slicer. Converting STEP to 3MF retains separate body hierarchies and material IDs for effortless multi-color 3D printing on Bambu AMS and Prusa MMU setups.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to 3mf', 'convert step to 3mf', 'step-to-3mf', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'sldprt-to-stl',
-    title: 'SolidWorks SLDPRT to STL Converter',
-    description: 'Convert native Dassault SolidWorks SLDPRT part files to watertight STL meshes for 3D printing. No SolidWorks license required.',
-    detailDesc: 'Non-SolidWorks users (makers, machine shop operators, procurement specialists) who receive raw .sldprt files cannot open or slice them without purchasing expensive CAD seat licenses. A reliable conversion workflow transforms proprietary SolidWorks parts into sliced STL meshes in seconds.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['sldprt to stl', 'convert sldprt to stl', 'sldprt-to-stl', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'sldprt-to-3mf',
-    title: 'SolidWorks SLDPRT to 3MF Converter',
-    description: 'Convert SolidWorks SLDPRT parts and multi-body weldments to 3MF for multi-material 3D printing on Bambu Lab, Prusa, and Voron printers.',
-    detailDesc: 'SolidWorks designs often feature multi-body parts (such as co-molded rubber grips, gaskets, or two-tone housings). Exporting to legacy STL collapses these bodies into a single solid, making it impossible to assign different filaments in Bambu Studio. Converting directly to 3MF preserves every body as an individual printable object.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['sldprt to 3mf', 'convert sldprt to 3mf', 'sldprt-to-3mf', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'rhino-3dm-to-stl',
-    title: 'Rhino 3DM to STL Converter',
-    description: 'Convert McNeel Rhino 3DM double-precision NURBS surfaces to ultra-fine watertight STL meshes for jewelry, dental, and high-precision SLA 3D printing.',
-    detailDesc: 'Jewelry designers, dental technicians, and industrial sculptors create organic, double-curved surfaces in Rhino 3D. When transferring .3dm files to casting bureaus or resin 3D printers, raw NURBS geometry must be converted into ultra-dense, 100% closed (watertight) STL meshes without surface tears or open naked edges.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['3dm to stl', 'convert 3dm to stl', 'rhino-3dm-to-stl', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'ipt-to-stl',
-    title: 'Autodesk Inventor IPT to STL Converter',
-    description: 'Convert Autodesk Inventor IPT part files to clean, watertight STL meshes for 3D printing. No Autodesk Inventor license required.',
-    detailDesc: 'Autodesk Inventor users frequently collaborate with external suppliers, prototype makers, and 3D printing operators who do not possess expensive Autodesk Product Design Collection licenses. Converting .ipt parts to high-resolution STL files ensures fast manufacturing handoffs.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['ipt to stl', 'convert ipt to stl', 'ipt-to-stl', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'obj-to-stl',
-    title: 'Wavefront OBJ to STL Converter',
-    description: 'Convert Wavefront OBJ polygonal models to clean, manifold STL meshes for 3D printing slicing. Repair inverted normals, fill holes, and strip textures.',
-    detailDesc: 'Sculpted character models, anime figurines, and architectural mockups downloaded from sites like Thingiverse or Sketchfab are commonly distributed as Wavefront .obj files. Many OBJ files contain quad polygons, detached boundary vertices, and open seams that crash 3D printer slicing engines.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['obj to stl', 'convert obj to stl', 'obj-to-stl', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'obj-to-3mf',
-    title: 'Wavefront OBJ to 3MF Converter',
-    description: 'Convert textured Wavefront OBJ models with MTL sidecars into modern 3MF packages. Retain full-color vertex textures for Bambu Lab AMS and multi-extruder 3D printing.',
-    detailDesc: 'Traditional 3D scans and sculpted models use OBJ + MTL + PNG texture maps. When preparing these models for multi-color 3D printing (Bambu AMS, Prusa MMU, full-color inkjet), converting to 3MF bundles all textures and geometries into a single, self-contained, watertight container ready for slicing.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['obj to 3mf', 'convert obj to 3mf', 'obj-to-3mf', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'sldprt-to-step',
-    title: 'SolidWorks SLDPRT to STEP Converter',
-    description: 'Convert native SolidWorks SLDPRT parts to universal STEP (AP214/AP242) solid B-Rep models for CNC machining, mold design, and cross-CAD collaboration.',
-    detailDesc: 'SolidWorks is the dominant MCAD tool for consumer products and machinery, but CNC machine shops, mold tooling specialists, and automotive Tier 1 suppliers frequently use Mastercam, Siemens NX, or CATIA. Furthermore, newer SolidWorks files cannot be opened in older SolidWorks editions. Converting SLDPRT to universal STEP bridges this gap with 100% geometric fidelity.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['sldprt to step', 'convert sldprt to step', 'sldprt-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'sldprt-to-parasolid-xt',
-    title: 'SolidWorks SLDPRT to Parasolid X_T Converter',
-    description: 'Convert SolidWorks SLDPRT parts to Parasolid X_T text format. Zero translation loss across Siemens NX, Mastercam, Onshape, and Parasolid-based tools.',
-    detailDesc: 'SolidWorks uses the Siemens Parasolid geometric modeling kernel as its core mathematical engine. When transferring data to CAM systems (Mastercam, hyperMILL) or other Parasolid-based CAD systems (Siemens NX, Solid Edge, Onshape), converting to STEP incurs a slight format translation penalty. Exporting directly to Parasolid .x_t provides 100% mathematically identical geometry with zero surface edge drift.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['sldprt to parasolid', 'convert sldprt to parasolid', 'sldprt-to-parasolid-xt', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'catpart-to-step',
-    title: 'CATIA CATPart to STEP Converter',
-    description: 'Convert Dassault CATIA V5/V6 CATPart files to universal STEP solid models. Interoperate with SolidWorks, Siemens NX, Inventor, and Mastercam.',
-    detailDesc: 'Aerospace primes (Boeing, Airbus) and automotive OEMs (Tesla, BYD) mandate CATIA for vehicle body design. However, Tier 2 and Tier 3 machining shops typically run SolidWorks or Mastercam. CATIA licenses cost tens of thousands of dollars per seat. Online conversion from CATPart to STEP unlocks multi-tier manufacturing collaboration at minimal cost.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['catpart to step', 'convert catpart to step', 'catpart-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'catpart-to-parasolid-xt',
-    title: 'CATIA CATPart to Parasolid X_T Converter',
-    description: 'Convert CATIA V5/V6 CATPart files into Parasolid X_T text files for direct import into Mastercam, Siemens NX, SolidWorks, and CAM toolpath generators.',
-    detailDesc: 'Machinists receiving CATIA CATPart files from automotive or aerospace clients frequently program CNC toolpaths in Mastercam or SolidWorks CAM. Mastercam runs on the Siemens Parasolid engine. Converting CATPart to Parasolid .x_t eliminates translation hiccups, producing clean solid bodies ready for 5-axis toolpathing.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['catpart to parasolid', 'convert catpart to parasolid', 'catpart-to-parasolid-xt', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'nx-prt-to-step',
-    title: 'Siemens NX PRT to STEP Converter',
-    description: 'Convert native Siemens NX PRT part files to universal STEP solid models. Interoperate seamlessly with SolidWorks, CATIA, Inventor, and Mastercam.',
-    detailDesc: 'Siemens NX is the backbone of aerospace turbines, automotive powertrains, and high-end manufacturing. However, machine shops and component suppliers frequently use SolidWorks, Inventor, or Mastercam. When an external partner cannot open raw .prt files due to license costs or NX version mismatches, converting to STEP ensures smooth manufacturing workflows.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['nx to step', 'convert nx to step', 'nx-prt-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'creo-prt-to-step',
-    title: 'PTC Creo PRT to STEP Converter',
-    description: 'Convert native PTC Creo and Pro/ENGINEER PRT part models to universal STEP solid B-Rep format. Interoperate with SolidWorks, CATIA, NX, and Inventor.',
-    detailDesc: 'PTC Creo (formerly Pro/ENGINEER) is widely used by consumer electronics and heavy industrial manufacturers. However, when sharing 3D part files with tooling vendors or machining contractors running SolidWorks or Mastercam, raw .prt files fail to open. Converting Creo parts to STEP provides a universal, mathematically exact solid model ready for production.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['creo to step', 'convert creo to step', 'creo-prt-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'ipt-to-step',
-    title: 'Autodesk Inventor IPT to STEP Converter',
-    description: 'Convert Autodesk Inventor IPT part models to universal STEP solid B-Rep format. Interoperate with SolidWorks, CATIA, Siemens NX, and Mastercam.',
-    detailDesc: 'Autodesk Inventor is widely used across industrial equipment and mechanical engineering. However, machine shops programming CNC toolpaths in Mastercam or suppliers designing tooling in SolidWorks cannot directly edit native .ipt files without translation. Converting Inventor parts to universal STEP eliminates software barriers while retaining exact mathematical solid precision.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['ipt to step', 'convert ipt to step', 'ipt-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'iges-to-step',
-    title: 'IGES to STEP Converter',
-    description: 'Convert legacy IGES (.igs) surface models to modern watertight STEP solid B-Rep format. Sew trimmed surfaces, fix edge gaps, and prepare models for CNC CAM.',
-    detailDesc: 'IGES (Initial Graphics Exchange Specification) is a 1980s legacy format that stores 3D models as disconnected trimmed surface sheets rather than solid bodies. When importing vintage IGES files into modern CAD/CAM software (SolidWorks, NX, Mastercam), models frequently open as hollow, broken surface quilts that cannot be modified or machined. Converting IGES to STEP stitches open surface boundaries into a true watertight solid.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['iges to step', 'convert iges to step', 'iges-to-step', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'step-to-iges',
-    title: 'STEP to IGES Converter',
-    description: 'Convert modern STEP solid B-Rep files to IGES surface format for legacy CNC controllers, EDM wire cutting, and older CAM software.',
-    detailDesc: 'While STEP is the modern standard, many legacy wire EDM machines, vintage CMM inspection arms, and older CNC CAM software packages (running on Windows XP/7 or proprietary controllers) cannot parse STEP AP242 files. Converting STEP models to standardized IGES trimmed surfaces ensures 100% toolpath generation on legacy factory hardware.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to iges', 'convert step to iges', 'step-to-iges', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'step-to-glb',
-    title: 'STEP to GLB Converter',
-    description: 'Convert heavy CAD STEP/STP solid models into lightweight, compressed binary GLB files for Three.js, WebGL eCommerce showrooms, and mobile AR viewers.',
-    detailDesc: 'Industrial machinery models in STEP format often exceed 500MB, containing thousands of internal bolts, washers, and micro-fillets. When businesses want to showcase their products on website showrooms, Shopify stores, or mobile AR viewers, loading raw STEP is technically impossible. Converting STEP to lightweight binary GLB with Draco compression slashes file size to under 10MB while delivering photorealistic 60 FPS web rendering.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to glb', 'convert step to glb', 'step-to-glb', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'step-to-gltf',
-    title: 'STEP to glTF Converter',
-    description: 'Convert engineering STEP/STP CAD files to open glTF 2.0 JSON structures. Inspect shaders, mesh buffers, and integrate with Three.js WebGL applications.',
-    detailDesc: 'Web developers building bespoke WebGL / Three.js 3D configurators often need to inspect and programmatically manipulate scene node hierarchies, swap materials dynamically via JavaScript, or stream binary buffers over custom CDNs. Converting STEP to open glTF provides a transparent, developer-friendly JSON format.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to gltf', 'convert step to gltf', 'step-to-gltf', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'step-to-obj',
-    title: 'STEP to OBJ Converter',
-    description: 'Convert engineering STEP/STP solid CAD models to Wavefront OBJ polygonal meshes for photorealistic rendering in 3ds Max, Maya, Blender, and Cinema 4D.',
-    detailDesc: 'Industrial design renderers and CGI animation studios working in 3ds Max, Maya, Cinema 4D, or KeyShot need to import engineering CAD models. However, rendering packages struggle with mathematical NURBS solids. Converting STEP to high-density polygonal OBJ with smooth vertex normal vectors and material groups allows artists to apply photorealistic shaders and lighting.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['step to obj', 'convert step to obj', 'step-to-obj', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'sldprt-to-glb',
-    title: 'SolidWorks SLDPRT to GLB Converter',
-    description: 'Convert native SolidWorks SLDPRT part files to lightweight binary GLB models. Embed interactive 3D mechanical models into websites, Shopify, and mobile AR.',
-    detailDesc: 'Industrial manufacturers want to showcase machinery on web catalogs, interactive spare-part portals, or customer mobile presentations. Raw SolidWorks .sldprt files are heavy and cannot be viewed in web browsers without specialized plugins. Converting SLDPRT directly to binary GLB provides instant, interactive 3D rotation on smartphones and laptops at 60 FPS.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['sldprt to glb', 'convert sldprt to glb', 'sldprt-to-glb', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'skp-to-glb',
-    title: 'Trimble SketchUp SKP to GLB Converter',
-    description: 'Convert Trimble SketchUp SKP architectural models to lightweight binary GLB format for interactive Web3D virtual tours, Three.js, and mobile AR.',
-    detailDesc: 'Architects and interior designers create building concepts in SketchUp to share with clients. However, clients on mobile devices or standard web browsers cannot open heavy .skp files without installing desktop viewers. Converting SketchUp models to compressed binary GLB enables clients to explore 3D architectural spaces on smartphones or laptops with zero software installation.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['skp to glb', 'convert skp to glb', 'skp-to-glb', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'skp-to-obj',
-    title: 'Trimble SketchUp SKP to OBJ Converter',
-    description: 'Convert Trimble SketchUp SKP models to Wavefront OBJ format with material MTL sidecars for rendering in 3ds Max, Maya, V-Ray, Corona, and Blender.',
-    detailDesc: 'Architectural visualizers frequently receive conceptual design models created in SketchUp, but produce final photorealistic renderings in 3ds Max (with V-Ray or Corona) or Cinema 4D. Older rendering suites struggle to import native .skp files cleanly. Converting SketchUp models to structured OBJ files with .mtl material sidecars preserves texture assignments and geometry hierarchy.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['skp to obj', 'convert skp to obj', 'skp-to-obj', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'skp-to-fbx',
-    title: 'Trimble SketchUp SKP to FBX Converter',
-    description: 'Convert Trimble SketchUp SKP models to Autodesk FBX format. Embed textures, preserve scene hierarchies, and import directly into Unreal Engine, Unity, and Lumion.',
-    detailDesc: 'Architects and game environment artists frequently build urban scenes in SketchUp and need to bring them into Unreal Engine 5, Unity, or Twinmotion for interactive virtual reality walkthroughs. Converting SKP to Autodesk FBX embeds all material textures into a single binary file, preserves object hierarchies, and guarantees seamless real-time lighting calculation.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['skp to fbx', 'convert skp to fbx', 'skp-to-fbx', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'revit-to-ifc',
-    title: 'Autodesk Revit to IFC Converter',
-    description: 'Convert Autodesk Revit RVT project files to openBIM IFC (IFC2x3 / IFC4) models. Preserve property sets, classifications, and BIM coordination metadata.',
-    detailDesc: 'Autodesk Revit is the market leader for architectural BIM, but public infrastructure projects, government tenders (such as UK BIM Mandate and Singapore CORENET X), and MEP subcontractors require vendor-neutral IFC files for Solibri clash detection or Archicad federation. Converting RVT to certified IFC enables friction-free openBIM collaboration across the global construction industry.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['rvt to ifc', 'convert rvt to ifc', 'revit-to-ifc', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'ifc-to-dwg',
-    title: 'IFC to AutoCAD DWG Converter',
-    description: 'Convert openBIM IFC models to native AutoCAD DWG drawings. Generate clean 2D floor plans, sections, and 3D vector geometry organized by layer.',
-    detailDesc: 'While general contractors coordinate projects in 3D BIM (IFC), field trade contractors, municipal permitting authorities, and fabrication workshops still operate on 2D AutoCAD DWG blueprints. Generating clean, layered DWG floor plans and elevation slices from 3D IFC models bridges the gap between BIM modeling offices and jobsite drafting teams.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['ifc to dwg', 'convert ifc to dwg', 'ifc-to-dwg', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'slddrw-to-dwg',
-    title: 'SolidWorks SLDDRW to AutoCAD DWG Converter',
-    description: 'Convert SolidWorks SLDDRW drawing blueprints to AutoCAD DWG vector format. Preserve 1:1 sheet scale, GD&T symbols, layers, and title blocks.',
-    detailDesc: 'Manufacturing machine shops, laser cutting operators, and procurement specialists require 2D AutoCAD DWG files to program CNC nesting tables and waterjet cutting paths. However, design engineers draft associative blueprints in SolidWorks (.slddrw). Converting SLDDRW to 1:1 scale DWG ensures shop-floor machinists receive accurate cutting vectors without dimension distortion.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['slddrw to dwg', 'convert slddrw to dwg', 'slddrw-to-dwg', '3d cad converter', 'mesh converter']
-  },
-  {
-    slug: 'slddrw-to-pdf',
-    title: 'SolidWorks SLDDRW to Vector PDF Converter',
-    description: 'Convert SolidWorks SLDDRW drawing blueprints to high-resolution searchable vector PDF documents for manufacturing procurement, QA inspection, and archiving.',
-    detailDesc: 'Purchasing managers, quality assurance inspectors, and shop floor operators need clear manufacturing blueprints on mobile tablets or paper prints. They do not have SolidWorks installed. Converting SLDDRW drawings to high-resolution vector PDF preserves crisp line weights, searchable part numbers, and exact title block details for seamless manufacturing distribution.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-08-28',
-    keywords: ['slddrw to pdf', 'convert slddrw to pdf', 'slddrw-to-pdf', '3d cad converter', 'mesh converter']
-  }
-,
   {
     slug: 'asme-b16-5-flange-dimensions-table',
     title: 'ASME B16.5 Pipe Flange Dimensions & Bolt Specifications Reference Table',
@@ -6778,215 +5609,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     releasedDate: '2026-09-24'
   },
   {
-    slug: 'sldasm-to-step',
-    title: 'SolidWorks SLDASM to STEP Assembly Converter',
-    description: 'Convert SolidWorks SLDASM multi-component assemblies to neutral STEP (AP214/AP242) format. Preserve assembly tree hierarchy, component colors, and mates.',
-    detailDesc: 'Machine designers and machine shops frequently receive complex SolidWorks assemblies without an active SolidWorks license. Converting SLDASM assemblies into self-contained STEP AP214 or AP242 models allows downstream CNC programming, clearance checks, and cross-CAD collaboration across Siemens NX, PTC Creo, and CATIA.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['sldasm to step', 'convert sldasm to step', 'solidworks assembly to step', 'sldasm-to-step', 'step ap242 assembly converter', 'pack and go to step']
-  },
-  {
-    slug: 'catproduct-to-step',
-    title: 'CATIA CATProduct to STEP Assembly Converter',
-    description: 'Convert Dassault CATIA V5/V6 CATProduct assemblies to universal STEP AP242/AP214 solid B-Rep models with carline vehicle coordinate alignments.',
-    detailDesc: 'Aerospace and automotive Tier-1 suppliers regularly receive vehicle and airframe product structures in CATIA V5 CATProduct format. Converting them to high-precision STEP AP242 guarantees accurate solid surface topology transfer into independent CAM, CMM inspection, and tooling design platforms without multi-thousand-dollar CATIA licensing.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['catproduct to step', 'convert catproduct to step', 'catia assembly to step', 'catproduct-to-step', 'catia v5 to step ap242', 'aerospace cad converter']
-  },
-  {
-    slug: 'iam-to-step',
-    title: 'Autodesk Inventor IAM to STEP Assembly Converter',
-    description: 'Convert Autodesk Inventor IAM assemblies to neutral ISO 10303 STEP format. Preserve assembly hierarchies, Content Center parts, and sheet metal bodies.',
-    detailDesc: 'Mechanical automation engineers draft complex tooling and conveyor lines in Autodesk Inventor (.iam). Downstream suppliers working in SolidWorks or Mastercam need neutral STEP models. Converting IAM to STEP AP214/AP242 resolves Content Center standard parts and spatial joint positioning without broken references.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['iam to step', 'convert iam to step', 'inventor assembly to step', 'iam-to-step', 'inventor to step converter', 'content center pack and go']
-  },
-  {
-    slug: 'dwf-to-dwg',
-    title: 'Autodesk DWF/DWFx to Editable AutoCAD DWG Converter',
-    description: 'Convert Autodesk DWF and DWFx publish-only electronic blueprints back to fully editable AutoCAD DWG/DXF drawings with restored layers and lineweights.',
-    detailDesc: 'Autodesk DWF and DWFx files are popular for secure, read-only drawing distribution. However, contractors and consultants frequently need to revise or annotate these sheets in AutoCAD. Converting DWF to DWG reconstructs vector polylines, arcs, dimensions, and functional CAD layers from locked plot files.',
-    category: 'converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['dwf to dwg', 'convert dwf to dwg', 'dwfx to dwg', 'dwf-to-dwg', 'autodwg converter', 'editable cad from dwf', 'dwf vector recovery']
-  },
-  {
-    slug: 'rvt-to-dwg',
-    title: 'Autodesk Revit RVT to AutoCAD DWG Blueprint Converter',
-    description: 'Convert Autodesk Revit RVT BIM models into layered 2D AutoCAD DWG blueprints and 3D solid drawings compliant with AIA and ISO 13567 standards.',
-    detailDesc: 'While architectural designs originate in 3D BIM (Revit), field construction trades, MEP fabricators, and municipal plan reviewers require 2D AutoCAD DWG drawings. Converting RVT models into layered DWG floor plans, elevations, and sections bridges the coordination gap between BIM offices and jobsite drafting teams.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['rvt to dwg', 'convert rvt to dwg', 'revit to dwg converter', 'rvt-to-dwg', 'bim to cad floor plan', 'revit export dwg layers']
-  },
-  {
-    slug: 'image-to-dwg',
-    title: 'Raster Image (JPG/PNG) to AutoCAD DWG Vector Converter',
-    description: 'Convert scanned paper blueprints, construction site photos, and raster JPG/PNG sketches into editable AutoCAD DWG/DXF vector paths with center-line tracing.',
-    detailDesc: 'Digitize legacy hand-drawn architectural plans, scanned civil engineering blueprints, and schematic sketches into editable vector CAD drawings. Center-line optical tracing identifies line segments, arcs, and text, turning flat bitmap pixels into layered AutoCAD DWG entities ready for drafting.',
-    category: 'converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['image to dwg', 'convert image to dwg', 'jpg to dwg', 'png to dwg', 'blueprint to dwg', 'image-to-dwg', 'raster to vector cad', 'autodwg vectorizer']
-  },
-  {
-    slug: 'catpart-to-stl',
-    title: 'Dassault CATIA CATPart to STL 3D Printing Converter',
-    description: 'Convert CATIA CATPart solid models to clean watertight binary STL meshes for Bambu Lab, Cura, and Prusa 3D printing slicers.',
-    detailDesc: 'Aerospace and automotive engineers frequently need to rapid-prototype CATIA components on commercial 3D printers. Converting CATPart solids into manifold, watertight STL meshes with calibrated chordal deviation ensures accurate dimensional fit for functional prototypes.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['catpart to stl', 'convert catpart to stl', 'catia to stl', 'catpart-to-stl', 'catia 3d printing slicer']
-  },
-  {
-    slug: 'nx-prt-to-stl',
-    title: 'Siemens NX PRT to STL 3D Printing Converter',
-    description: 'Convert Siemens NX native PRT solid models to watertight binary STL meshes. Optimize surface facet tolerance for SLA, SLS, and FDM 3D printing.',
-    detailDesc: 'Siemens NX part files (.prt) contain rich Parasolid B-Rep geometry. Shop floor technicians and toolmakers need fast conversion to STL for 3D printed workholding fixtures and molds without tying up expensive NX CAD seats.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['nx prt to stl', 'convert nx prt to stl', 'nx to stl', 'nx-prt-to-stl', 'ug nx 3d print mesh']
-  },
-  {
-    slug: 'creo-prt-to-stl',
-    title: 'PTC Creo PRT to STL 3D Printing Converter',
-    description: 'Convert PTC Creo and Pro/ENGINEER PRT models to binary STL format. Optimize chord height and angle control for additive manufacturing.',
-    detailDesc: 'Consumer product designers drafting in PTC Creo need to export prototypes directly to 3D printers. Converting Creo PRT files to clean, watertight STL eliminates common slicing mesh repair warnings in PrusaSlicer and Bambu Studio.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['creo prt to stl', 'convert creo to stl', 'proe to stl', 'creo-prt-to-stl', 'creo 3d printing']
-  },
-  {
-    slug: 'catpart-to-3mf',
-    title: 'CATIA CATPart to 3MF Multi-Material Slicing Converter',
-    description: 'Convert CATIA CATPart files to modern 3D Manufacturing Format (3MF) containers. Retain component color coding, metadata, and watertight mesh topology.',
-    detailDesc: 'Modern 3D printing has transitioned from single-color STL to feature-rich 3MF format, popularized by Bambu Lab and Prusa. Industrial designers working in CATIA export complex parts directly to 3MF to preserve part colors, materials, and print orientation.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['catpart to 3mf', 'convert catpart to 3mf', 'catia to 3mf', 'catpart-to-3mf', 'bambu lab catia converter']
-  },
-  {
-    slug: 'fbx-to-stl',
-    title: 'Autodesk FBX to STL 3D Printing Converter',
-    description: 'Convert Autodesk FBX 3D models and character assets into watertight STL meshes for 3D printing. Bake skinning poses and eliminate non-manifold faces.',
-    detailDesc: 'Game environment artists, digital sculptors, and miniature enthusiasts regularly download FBX models designed for real-time rendering. Converting FBX to STL bakes the skeletal pose and solidifies mesh shells into printable watertight solids.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['fbx to stl', 'convert fbx to stl', 'fbx-to-stl', 'print fbx model', 'game model to 3d print']
-  },
-  {
-    slug: 'glb-to-stl',
-    title: 'Web3D GLB/glTF to STL 3D Printing Slicer Converter',
-    description: 'Convert Web3D GLB and glTF models to watertight binary STL meshes. Decompress Draco geometry and prepare browser assets for 3D printing.',
-    detailDesc: 'Online 3D repositories, mobile AR captures, and WebGL configurators store assets in binary GLB format. Converting GLB to STL rotates the model from WebGL Y-Up to 3D printer Z-Up and decodes compressed Draco mesh buffers.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['glb to stl', 'convert glb to stl', 'gltf to stl', 'glb-to-stl', 'print web3d model']
-  },
-  {
-    slug: 'obj-to-glb',
-    title: 'Wavefront OBJ to Web3D GLB Converter',
-    description: 'Convert Wavefront OBJ models and MTL textures to compact binary GLB files with Draco compression for Three.js, Shopify 3D, and mobile AR.',
-    detailDesc: 'Wavefront OBJ is an uncompressed ASCII format resulting in large file sizes with loose texture files. For e-commerce 3D product viewers (Shopify, Amazon) and Three.js web apps, converting OBJ to a single self-contained, Draco-compressed GLB file cuts bandwidth by up to 85%.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['obj to glb', 'convert obj to glb', 'obj-to-glb', 'obj to web3d', 'shopify 3d model converter']
-  },
-  {
-    slug: 'fbx-to-glb',
-    title: 'Autodesk FBX to Web3D GLB Converter',
-    description: 'Convert Autodesk FBX 3D models with animations and PBR materials to compact binary GLB files for Three.js, Babylon.js, and web-based AR.',
-    detailDesc: 'Game engines and digital content suites (Maya, 3ds Max) export complex scenes in FBX format. Converting FBX to GLB enables seamless real-time viewing in web applications with full animation and PBR material fidelity.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['fbx to glb', 'convert fbx to glb', 'fbx-to-glb', 'fbx to webgl', 'fbx to threejs']
-  },
-  {
-    slug: 'stl-to-glb',
-    title: '3D Printing STL to Web3D GLB Converter',
-    description: 'Convert 3D printing STL files to web-optimized GLB models. Apply Draco compression, compute smooth surface normals, and assign aesthetic materials.',
-    detailDesc: 'Manufacturers and 3D printing hubs want to display 3D models directly on their websites for online quoting and interactive portfolio reviews. Converting STL to GLB reduces file size by ~80% and applies smooth, attractive metallic or plastic PBR rendering.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['stl to glb', 'convert stl to glb', 'stl-to-glb', 'stl web viewer', 'stl to webgl']
-  },
-  {
-    slug: 'dwg-version-converter',
-    title: 'AutoCAD DWG Version Downgrader & Format Converter',
-    description: 'Convert and save down latest AutoCAD DWG drawings (AutoCAD 2026, 2024, 2021) to legacy formats (2018, 2013, 2010, 2004, R14) without AutoCAD.',
-    detailDesc: 'AutoCAD periodically updates its underlying DWG database schema (AC1032, AC1027). When project partners run older CAD releases, opening newer DWG files triggers the "Drawing file is not valid" error. A version downgrader saves files down to universal legacy formats without requiring AutoCAD.',
-    category: 'converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['dwg version converter', 'downgrade dwg', 'save down autocad version', 'dwg-version-converter', 'autocad drawing file not valid fix']
-  },
-  {
-    slug: 'dwg-to-svg',
-    title: 'AutoCAD DWG to Scalable Vector Graphics (SVG) Web Converter',
-    description: 'Convert AutoCAD DWG blueprints to clean, scalable W3C SVG vector graphics. Retain functional CAD layers, true colors, and crisp zooming for web dashboards.',
-    detailDesc: 'Web developers and facility managers need to embed interactive architectural floor plans and mechanical schematics into modern web dashboards. Converting DWG to SVG delivers crisp, lossless, interactive vector geometry directly in the browser DOM with layer toggle support.',
-    category: 'converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['dwg to svg', 'convert dwg to svg', 'cad to svg', 'dwg-to-svg', 'web cad vector graphics']
-  },
-  {
-    slug: 'dgn-to-step',
-    title: 'Bentley MicroStation DGN to STEP Converter',
-    description: 'Convert Bentley MicroStation DGN 3D civil and structural models to neutral STEP format. Bridge infrastructure engineering with mechanical CAD.',
-    detailDesc: 'Civil infrastructure and bridge designs are created in Bentley MicroStation, but mechanical components (bearings, expansion joints, structural steel embeds) are manufactured in SolidWorks or Inventor. Converting DGN models to neutral STEP files bridges the data exchange between civil contractors and mechanical fabricators.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['dgn to step', 'convert dgn to step', 'microstation to step', 'dgn-to-step', 'civil cad to mcad']
-  },
-  {
-    slug: 'nwd-to-ifc',
-    title: 'Autodesk Navisworks NWD to openBIM IFC Converter',
-    description: 'Convert Autodesk Navisworks NWD federated coordination models to openBIM IFC2x3/IFC4 format for clash detection in Solibri, Archicad, and BIMcollab.',
-    detailDesc: 'General contractors frequently compile master coordination models into Autodesk Navisworks NWD files. However, public infrastructure projects and openBIM mandates require neutral IFC format for validation in Solibri or Archicad. Converting NWD cache files to IFC enables vendor-neutral compliance.',
-    category: '3d-converter',
-    status: 'released',
-    origin: 'native',
-    releasedDate: '2026-10-10',
-    keywords: ['nwd to ifc', 'convert nwd to ifc', 'navisworks to ifc', 'nwd-to-ifc', 'openbim clash detection']
-  },
-  {
   "slug": "cad-open-contour-checker",
   "title": "CAD Open Contour & Micro-Gap Diagnostic Checker",
   "description": "Inspect 2D polylines and curves for tiny microscopic gaps and unclosed loops that cause CNC toolpath and 3D extrusion failures.",
@@ -7205,23 +5827,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
     "step ap203 vs ap214",
     "pmi in step ap242",
     "iso 10303 protocol differences"
-  ]
-},
-  {
-  "slug": "cad-version-feature-matrix",
-  "title": "AutoCAD Releases (2018 to 2026+) Architecture & Feature Comparison",
-  "description": "Comprehensive cross-version matrix comparing AutoCAD releases: DWG format codes (AC1032), DirectX graphics engines, and Apple Silicon support.",
-  "detailDesc": "Determines whether software upgrades are necessary. Details DWG file schema changes, graphics subsystem requirements (DirectX 11 vs 12 vs Metal), cloud drawing history features, and backward-compatibility factors across recent CAD workstation generations.",
-  "category": "comparator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-10",
-  "keywords": [
-    "autocad version comparison",
-    "autocad 2024 vs 2026",
-    "dwg ac1032 versions",
-    "autocad directx 12 requirements",
-    "apple silicon cad comparison"
   ]
 },
   {
@@ -7497,74 +6102,6 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   ]
 },
   {
-  "slug": "dwg-file-size-reducer",
-  "title": "AutoCAD DWG Bloat Analyzer & File Size Reducer",
-  "description": "Diagnose and reduce bloated 50MB+ DWG drawings down to kilobytes by purging DGN orphaned linetypes, Regapps, and annotation scale lists.",
-  "detailDesc": "Solves the #1 drafting bottleneck where simple 2D drawings balloon to tens of megabytes and freeze upon saving. Calculates file size reduction ratios and generates automated -PURGE (Regapps, Zero-length geometry, Orphaned DGN data), SCALELISTEDIT reset, and WBLOCK export routines.",
-  "category": "validator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "dwg file size reducer",
-    "compress dwg file online",
-    "autocad file too large fix",
-    "purge dgn linetypes bloat",
-    "reduce dwg size without losing quality"
-  ]
-},
-  {
-  "slug": "step-file-size-reducer",
-  "title": "STEP / SLDASM Assembly Defeature & File Size Optimizer",
-  "description": "Calculate 3D STEP/IGES file size reduction ratios by stripping internal fasteners, cosmetic threads, small fillets, and hidden sub-assemblies.",
-  "detailDesc": "Mechanical engineers frequently struggle to email or upload 300MB+ STEP AP214/AP242 assemblies. This tool models the byte-size impact of geometric defeaturing (removing internal cavities, knurls, embossed text, and hardware) across SolidWorks, Siemens NX, Inventor, and CATIA while protecting intellectual property.",
-  "category": "calculator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "step file size reducer",
-    "compress step file",
-    "solidworks defeature assembly size",
-    "reduce stp file size for email",
-    "simplify 3d cad model step"
-  ]
-},
-  {
-  "slug": "stl-mesh-decimator-reducer",
-  "title": "3D Printing STL / OBJ Mesh Polygon Decimator & Size Reducer",
-  "description": "Calculate optimal triangle decimation ratios, chordal tolerance deviation, and binary STL file size reduction for 3D printing slicers.",
-  "detailDesc": "High-resolution 3D scans and ZBrush/Blender sculpts often exceed 5 million triangles (250MB+), crashing Bambu Studio, Cura, or PrusaSlicer. Computes exact Binary vs. ASCII STL byte footprints (50 bytes per facet) and recommends target polygon counts that preserve surface curvature below your nozzle resolution.",
-  "category": "calculator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "stl file size reducer",
-    "decimate stl mesh online",
-    "reduce stl triangle count",
-    "compress stl file for 3d printing",
-    "ascii to binary stl size calculator"
-  ]
-},
-  {
-  "slug": "ifc-model-size-optimizer",
-  "title": "BIM Revit to IFC Model Size Optimizer & IFCZIP Compressor",
-  "description": "Optimize bloated BIM IFC2x3/IFC4 exports by tuning Level of Development (LoD) tessellation, stripping custom property sets, and IFCZIP compression.",
-  "detailDesc": "Exporting a 200MB Revit (.rvt) project with high-detail MEP families can unexpectedly produce a 900MB+ uncompressed .ifc text file. Evaluates polygon facet explosions on curved pipes/rebar, optimizes Revit IFC exporter tessellation level settings, and calculates IFCZIP archive compression ratios (up to 85% smaller).",
-  "category": "calculator",
-  "status": "released",
-  "origin": "native",
-  "releasedDate": "2026-10-21",
-  "keywords": [
-    "ifc file size reducer",
-    "revit to ifc file too large",
-    "compress ifc model ifczip",
-    "optimize bim ifc export size",
-    "reduce ifc file size solibri"
-  ]
-},
-  {
   "slug": "cad-subscription-vs-perpetual-roi-calculator",
   "title": "CAD Subscription vs. Perpetual License 5-Year TCO & ROI Calculator",
   "description": "Compare 5-year cumulative software costs between Autodesk/SolidWorks annual subscriptions and one-time perpetual buyout alternatives.",
@@ -7770,12 +6307,12 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
 },
   {
     "slug": "online-dxf-svg-nesting-tool",
-    "title": "2D DXF & SVG Sheet Metal Automatic Nesting Optimizer",
-    "description": "Browser-local 2D sheet metal and laser cutting nesting optimizer. Configure sheet dimensions, kerf spacing, part quantities, and export nested DXF/SVG cut layouts.",
-    "detailDesc": "An interactive, 100% client-side 2D bin-packing and nesting workbench for laser, plasma, waterjet, and CNC router fabrication. Import DXF part profiles or define part dimensions, optimize rotation and kerf spacing, calculate real-time material utilization percentage, and export ready-to-cut DXF and SVG sheets.",
-    "category": "generator",
+    "title": '2D DXF & SVG Sheet Metal Automatic Nesting Optimizer',
+    "description": 'Browser-local 2D sheet metal and laser cutting nesting optimizer. Configure sheet dimensions, kerf spacing, part quantities, and export nested DXF/SVG cut layouts.',
+    "detailDesc": 'Pure client-side 2D rectangular and polygon part nesting engine for laser, plasma, and CNC router sheets. Supports kerf margin, part rotation, sheet utilization metrics, and direct DXF/SVG layout export.',
+    "category": 'generator',
     "status": "released",
-    "origin": "native",
+    "origin": 'native',
     "releasedDate": "2026-11-04",
     "keywords": [
       "online dxf nesting tool",
@@ -7804,12 +6341,12 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     "slug": "online-gcode-viewer-simulator",
-    "title": "Interactive 3D G-Code Toolpath Viewer & CNC Simulator",
-    "description": "Simulate CNC milling, laser cutting, and 3D printing G-code toolpaths locally in your browser with interactive motion scrubbing and cycle time estimation.",
-    "detailDesc": "Client-side 3D isometric and 2D XY G-code backplotter and toolpath simulator. Parses G0 rapid traverses, G1 linear feed moves, and G2/G3 circular arcs, providing an interactive step-by-step scrubber, toolhead coordinate readout, and feed/rapid distance breakdown.",
-    "category": "viewer",
+    "title": 'Interactive 3D G-Code Toolpath Viewer & CNC Simulator',
+    "description": 'Simulate CNC milling, laser cutting, and 3D printing G-code toolpaths locally in your browser with interactive motion scrubbing and cycle time estimation.',
+    "detailDesc": 'Client-side G-code parser and 3D/2D toolpath simulator supporting rapid (G0) and feed (G1/G2/G3) moves, bounding box inspection, motion scrubbing, and estimated cycle time without file uploads.',
+    "category": 'viewer',
     "status": "released",
-    "origin": "native",
+    "origin": 'native',
     "releasedDate": "2026-11-04",
     "keywords": [
       "online gcode viewer 3d",
@@ -7821,12 +6358,12 @@ export const TOOLBOX_DATA: ToolboxItem[] = [
   },
   {
     "slug": "online-gerber-pcb-viewer",
-    "title": "Online PCB Gerber RS-274X & Excellon Drill Viewer & DXF Exporter",
-    "description": "Inspect PCB Gerber fabrication layers and Excellon NC drill files locally in your browser. Verify D-code apertures, drill tool tables, and export PCB outlines/pads to DXF.",
-    "detailDesc": "A 100% browser-local PCB CAM viewer and Gerber-to-DXF converter for electronics engineers using KiCad, Altium Designer, LibrePCB, or Eagle. Parses RS-274X / Gerber X2 copper traces (D01), SMD/THT flashed pads (D03), and Excellon NC drill hits, offering solder-mask theme switching and mechanical DXF export for enclosure alignment.",
-    "category": "viewer",
+    "title": 'Browser PCB Gerber RS-274X & Excellon Drill Viewer & DXF Exporter',
+    "description": 'Inspect PCB Gerber fabrication layers (RS-274X) and Excellon NC drill files locally in your browser, verify D-code apertures, and export PCB outlines/pads to DXF/SVG.',
+    "detailDesc": '100% browser-local PCB Gerber RS-274X and Excellon NC drill parser and canvas viewer. Inspects copper traces, aperture flashes, drill tool tables, board dimensions, and exports vector DXF or SVG.',
+    "category": 'viewer',
     "status": "released",
-    "origin": "native",
+    "origin": 'native',
     "releasedDate": "2026-11-04",
     "keywords": [
       "online gerber viewer",

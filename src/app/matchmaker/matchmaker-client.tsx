@@ -250,7 +250,7 @@ export default function MatchmakerPage({ validCompareSlugs = [] }: { validCompar
           normalize(tool.short_desc).includes(normalizedQuery)
         );
       })
-      // Sort primarily by match strength (percentage), then fall back to Editor Score
+      // Sort primarily by match strength (percentage), then fall back to catalog priority
       .sort((a, b) => b.matchPercentage - a.matchPercentage || b.score - a.score);
   }, [selections, searchQuery]);
 
@@ -586,11 +586,11 @@ export default function MatchmakerPage({ validCompareSlugs = [] }: { validCompar
         <div className="mt-16 pt-16 border-t border-slate-100">
           <div className="text-center mb-12">
             <Badge className="bg-blue-600/10 text-blue-700 border-none px-4 py-1 mb-6 font-bold uppercase tracking-widest text-[10px]">
-              Expert Rankings
+              Category Directories
             </Badge>
             <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4 tracking-tight">Explore Best Lists by Category</h2>
             <p className="text-slate-500 font-medium max-w-2xl mx-auto">
-              Curated rankings of top tools in each CAD category, based on expert scores and real customer reviews.
+              Curated directories of leading tools in each CAD category, compiled from official specifications and verified third-party customer reviews.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

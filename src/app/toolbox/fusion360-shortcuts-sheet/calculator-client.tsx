@@ -88,8 +88,8 @@ const TIPS = [
 export default function AutodeskFusion360Client() {
   return (
     <ShortcutCheatsheetClient
-      title="Autodesk Fusion 360"
-      subtitle="Cloud collaborative design of lightweight 3D solutions. Provided Fusion 360 Sculpted surfaces, 3D extrusions &amp; CAM Manufacturing tool path shortcut code, A4 printing optimization."
+      title="Autodesk Fusion"
+      subtitle="Cloud collaborative 3D CAD, CAM, and CAE keyboard shortcuts reference for Autodesk Fusion sketching, sculpting, modeling, and manufacturing workflows, with A4 print optimization."
       categories={CATEGORIES}
       shortcuts={SHORTCUTS}
       tips={TIPS}

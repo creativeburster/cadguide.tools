@@ -509,11 +509,15 @@ function renderRankings(list: Tool[], style: SectorStyle) {
                     </span>
                   </div>
 
-                  {/* Ratings stars */}
-                  <div className="mt-1 flex items-center gap-2">
-                    <span className="text-sm text-amber-500 font-bold">★ {t.score.toFixed(1)}/5</span>
-                    <span className="text-xs text-slate-400">Expert Rating Score</span>
-                  </div>
+                  {t.external_ratings && t.external_ratings.length > 0 && (
+                    <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-amber-800 font-semibold">
+                      {t.external_ratings.slice(0, 2).map((r) => (
+                        <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70">
+                          ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                        </span>
+                      ))}
+                    </div>
+                  )}
 
                   {/* Short Description */}
                   <p className="mt-4 text-slate-700 leading-relaxed text-sm sm:text-base">

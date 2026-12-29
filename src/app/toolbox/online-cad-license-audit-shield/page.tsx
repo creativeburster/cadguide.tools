@@ -4,8 +4,8 @@ import type { Metadata } from 'next';
 import OnlineCadLicenseAuditShieldClient from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'CAD Floating License Utilization & Header Preflight Calculator | CADGuide.tools',
-  description: 'Model floating concurrent CAD seat utilization, idle timeout reclamation capacity, and inspect local DWG/DXF version signatures in your browser.',
+  title: 'CAD Floating License Utilization & Reclamation Calculator | CADGuide.tools',
+  description: 'Model floating concurrent CAD seat utilization, idle timeout reclamation capacity, and peak concurrency headroom locally in your browser.',
   path: '/toolbox/online-cad-license-audit-shield',
 });
 
@@ -33,10 +33,10 @@ export default function OnlineCadLicenseAuditShieldPage() {
               License Capacity Planning
             </div>
             <h1 className="text-3xl md:text-4xl font-black mb-6 tracking-tight leading-tight">
-              CAD Floating License Utilization &amp; Header Preflight Calculator
+              CAD Floating License Utilization &amp; Reclamation Calculator
             </h1>
             <p className="text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Estimate concurrent floating seat demand, timeout reclamation savings, and inspect local DWG/DXF AC10xx headers.
+              Estimate concurrent floating seat demand, idle timeout reclamation savings, and pool peak utilization.
             </p>
           </div>
         </section>

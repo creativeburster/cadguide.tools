@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     title: `All CAD & BIM Software Directory`,
     description:
-      'Browse professional CAD, BIM, CAE/CAM, and EDA tools. Filter by price, OS, industry vertical, and expert ratings to find the right design software.',
+      'Browse professional CAD, BIM, CAE/CAM, and EDA tools. Filter by licensing model, OS, industry vertical, and verified third-party reviews to find the right design software.',
     path: canonicalPath,
   });
 }

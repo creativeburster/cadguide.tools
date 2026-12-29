@@ -2920,8 +2920,8 @@ export const c6Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online 3D CAD & STEP Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       }
     ],
     "pricing_tiers": [

@@ -1,27 +1,20 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { 
   ArrowRight, 
-  UploadCloud, 
   ShieldAlert, 
   Star, 
   ExternalLink, 
   Copy, 
   Check, 
-  AlertTriangle, 
   HelpCircle, 
   Sliders, 
-  FileCheck2, 
-  Lock, 
   Sparkles,
   ChevronDown,
   Info,
-  CheckCircle2,
-  FileCode,
-  Layers,
-  Printer
+  CheckCircle2
 } from 'lucide-react';
 import { ConversionPair } from '@/lib/converter-data';
 
@@ -32,17 +25,6 @@ interface ConverterDetailClientProps {
 export function ConverterDetailClient({ pair }: ConverterDetailClientProps) {
   const [copiedUrl, setCopiedUrl] = useState<string | null>(null);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-  const [dragActive, setDragActive] = useState(false);
-  const [fileInfo, setFileInfo] = useState<{
-    name: string;
-    size: string;
-    extMatch: boolean;
-    detectedFormat: string;
-    headerSignature: string;
-    detailNote: string;
-  } | null>(null);
-  const [activeParamTab, setActiveParamTab] = useState<number>(0);
-  const fileInputRef = React.useRef<HTMLInputElement | null>(null);
 
   const handleCopy = (url: string) => {
     navigator.clipboard.writeText(url);
@@ -50,216 +32,75 @@ export function ConverterDetailClient({ pair }: ConverterDetailClientProps) {
     setTimeout(() => setCopiedUrl(null), 2000);
   };
 
-  const processFile = async (file: File) => {
-    const sizeStr = file.size > 1024 * 1024
-      ? `${(file.size / (1024 * 1024)).toFixed(2)} MB`
-      : `${(file.size / 1024).toFixed(1)} KB`;
-
-    const ext = (file.name.split('.').pop() || '').toLowerCase();
-    const expectedTokens = `${pair.fromFormat.name} ${pair.fromFormat.ext}`
-      .toLowerCase()
-      .split(/[^a-z0-9]+/)
-      .filter(Boolean);
-    const extMatch = expectedTokens.includes(ext) ||
-      (ext === 'stp' && expectedTokens.includes('step')) ||
-      (ext === 'igs' && expectedTokens.includes('iges')) ||
-      (ext === 'sldasm' && expectedTokens.includes('sldprt')) ||
-      (ext === 'iam' && expectedTokens.includes('ipt')) ||
-      (ext === 'catproduct' && expectedTokens.includes('catpart'));
-
-    try {
-      const slice = file.slice(0, 8192);
-      const buf = await slice.arrayBuffer();
-      const bytes = new Uint8Array(buf);
-      const hex = Array.from(bytes.slice(0, 8))
-        .map((b) => b.toString(16).padStart(2, '0').toUpperCase())
-        .join(' ');
-      const ascii = new TextDecoder('utf-8', { fatal: false })
-        .decode(bytes.slice(0, 1024))
-        .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, ' ');
-
-      let detectedFormat = `${ext.toUpperCase() || 'Binary'} CAD Stream`;
-      let detailNote = `Ready for ${pair.fromFormat.ext} → ${pair.toFormat.ext} translation.`;
-
-      if (ascii.includes('ISO-10303-21')) {
-        const schemaMatch = ascii.match(/FILE_SCHEMA\s*\(\s*\(\s*'([^']+)'/i);
-        const schema = schemaMatch ? schemaMatch[1] : 'STEP / IFC';
-        if (schema.toUpperCase().startsWith('IFC')) {
-          detectedFormat = `ISO 16739 OpenBIM (${schema})`;
-          detailNote = `Detected valid IFC STEP Physical File header (${schema}).`;
-        } else {
-          detectedFormat = `ISO 10303-21 B-Rep (${schema})`;
-          detailNote = `Verified ASCII STEP header; ready for B-Rep or mesh tessellation.`;
-        }
-      } else if (/^AC10[0-9]{2}/.test(ascii)) {
-        const ver = ascii.slice(0, 6);
-        detectedFormat = `AutoCAD Native DWG (${ver})`;
-        detailNote = `Detected DWG binary header signature ${ver}.`;
-      } else if (ascii.includes('0\nSECTION') || ascii.includes('0\r\nSECTION') || ascii.includes('HEADER')) {
-        detectedFormat = 'ASCII Drawing Interchange (DXF)';
-        detailNote = 'Verified ASCII DXF section structure.';
-      } else if (bytes[0] === 0x50 && bytes[1] === 0x4b) {
-        detectedFormat = ext === '3mf' ? '3MF XML/ZIP Container' : 'ZIP-Packaged CAD Container (3MF/F3D/USDZ)';
-        detailNote = 'Detected PKZIP container header (0x504B0304).';
-      } else if (bytes[0] === 0xd0 && bytes[1] === 0xcf && bytes[2] === 0x11 && bytes[3] === 0xe0) {
-        detectedFormat = `OLE2 Compound CAD Database (.${ext.toUpperCase()})`;
-        detailNote = 'Detected Microsoft Compound File Binary (OLE2) container used by RVT/SLDPRT/IPT.';
-      } else if (ext === 'stl' && !ascii.trimStart().startsWith('solid') && file.size >= 84) {
-        const view = new DataView(buf);
-        const triCount = view.getUint32(80, true);
-        detectedFormat = `Binary STL Mesh (${triCount.toLocaleString()} facets)`;
-        detailNote = `Parsed 80-byte binary STL header + uint32 facet count.`;
-      } else if (ascii.trimStart().startsWith('solid')) {
-        detectedFormat = 'ASCII STL Faceted Mesh';
-        detailNote = 'Detected ASCII STL solid block header.';
-      }
-
-      if (!extMatch) {
-        detailNote = `Note: Uploaded .${ext || 'unknown'} differs from expected ${pair.fromFormat.ext}. Verify source file format before converting.`;
-      }
-
-      setFileInfo({
-        name: file.name,
-        size: sizeStr,
-        extMatch,
-        detectedFormat,
-        headerSignature: hex || 'EMPTY',
-        detailNote,
-      });
-    } catch {
-      setFileInfo({
-        name: file.name,
-        size: sizeStr,
-        extMatch,
-        detectedFormat: `${ext.toUpperCase()} File`,
-        headerSignature: 'LOCAL STREAM',
-        detailNote: `Pre-flight check complete for ${pair.fromFormat.ext} → ${pair.toFormat.ext}.`,
-      });
-    }
-  };
-
-  const handleFileDrop = (e: React.DragEvent) => {
-    e.preventDefault();
-    setDragActive(false);
-    if (e.dataTransfer.files && e.dataTransfer.files[0]) {
-      processFile(e.dataTransfer.files[0]);
-    }
-  };
-
   return (
     <div className="space-y-16">
-      {/* 1. Interactive Conversion Studio & Sponsor Dispatcher */}
+      {/* 1. Format Conversion Workflow, Recommended Settings & Tool Dispatch */}
       <section className="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-10 shadow-sm space-y-8">
         <div className="flex flex-col lg:flex-row gap-8 items-start justify-between">
-          {/* Left: Workbench Upload Zone */}
+          {/* Left: Conversion Workflow & Discretization Parameters */}
           <div className="w-full lg:w-7/12 space-y-6">
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Client-Side Evaluation Studio</span>
+                <span>Engineering Format Translation Guide</span>
               </div>
               <h2 className="text-2xl font-black text-slate-900">
-                {pair.title} Studio
+                {pair.title} Workflow &amp; Export Settings
               </h2>
-              <p className="text-xs sm:text-sm text-slate-500">
-                Configure precision tolerances, inspect mathematical boundary attributes, and dispatch to verified offline & cloud conversion engines.
+              <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                CADGuide.tools does not upload or host proprietary CAD files. Use the verified tolerance settings and desktop/cloud software options below to convert {pair.fromFormat.ext} to {pair.toFormat.ext} with preserved units and topology.
               </p>
             </div>
 
-            {/* 隐藏的真实文件选择输入 */}
-            <input
-              type="file"
-              ref={fileInputRef}
-              className="hidden"
-              onChange={(e) => {
-                if (e.target.files && e.target.files[0]) {
-                  processFile(e.target.files[0]);
-                }
-              }}
-            />
-
-            {/* Drag and Drop Zone */}
-            <div
-              onDragOver={(e) => { e.preventDefault(); setDragActive(true); }}
-              onDragLeave={() => setDragActive(false)}
-              onDrop={handleFileDrop}
-              className={`border-2 border-dashed rounded-3xl p-8 sm:p-12 text-center transition-all cursor-pointer ${
-                dragActive 
-                  ? 'border-blue-500 bg-blue-50/50' 
-                  : fileInfo
-                  ? 'border-emerald-400 bg-emerald-50/30'
-                  : 'border-slate-200 bg-slate-50/50 hover:bg-slate-100/50 hover:border-slate-300'
-              }`}
-              onClick={() => fileInputRef.current?.click()}
-            >
-              <div className="max-w-md mx-auto space-y-4">
-                <div className="w-16 h-16 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center mx-auto text-blue-600">
-                  {fileInfo ? <FileCheck2 className="w-8 h-8 text-emerald-600" /> : <UploadCloud className="w-8 h-8" />}
-                </div>
-
-                {fileInfo ? (
-                  <div className="space-y-2.5 text-left">
-                    <p className="text-sm font-bold text-slate-900 flex items-center justify-center gap-2">
-                      {fileInfo.extMatch ? (
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                      ) : (
-                        <AlertTriangle className="w-4 h-4 text-amber-500 shrink-0" />
-                      )}
-                      <span className="truncate">{fileInfo.name} ({fileInfo.size})</span>
-                    </p>
-                    <div className="p-3 bg-white rounded-2xl border border-slate-200 text-xs space-y-1.5 shadow-2xs">
-                      <div className="flex justify-between gap-2">
-                        <span className="text-slate-400 font-bold">Detected Stream:</span>
-                        <span className="font-black text-slate-800 text-right">{fileInfo.detectedFormat}</span>
-                      </div>
-                      <div className="flex justify-between gap-2 font-mono text-[11px]">
-                        <span className="text-slate-400 font-sans font-bold">Magic Bytes:</span>
-                        <span className="text-blue-700 bg-blue-50 px-2 py-0.5 rounded font-bold">{fileInfo.headerSignature}</span>
-                      </div>
-                      <div className={`pt-1 border-t border-slate-100 text-[11px] font-bold ${fileInfo.extMatch ? 'text-emerald-700' : 'text-amber-700'}`}>
-                        {fileInfo.detailNote}
-                      </div>
-                    </div>
-                    <div className="text-center">
-                      <button
-                        onClick={(e) => { e.stopPropagation(); setFileInfo(null); }}
-                        className="text-[11px] font-bold text-red-500 hover:underline pt-1 inline-block"
-                      >
-                        Remove & Inspect Another File
-                      </button>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="space-y-1">
-                    <p className="text-sm font-bold text-slate-900">
-                      Drag and drop your <span className="text-blue-600 font-extrabold">{pair.fromFormat.ext.split(' ')[0]}</span> file here
-                    </p>
-                    <p className="text-xs text-slate-400">
-                      or click to browse local files (Supports up to 500MB)
-                    </p>
-                  </div>
-                )}
-              </div>
-            </div>
-
-            {/* Quick Parameters Adjuster */}
-            <div className="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 space-y-3">
+            {/* Recommended Discretization & Translation Parameters */}
+            <div className="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 space-y-4">
               <div className="flex items-center justify-between text-xs font-bold text-slate-700">
                 <span className="flex items-center gap-1.5">
                   <Sliders className="w-4 h-4 text-blue-600" />
-                  <span>Recommended Discretization Tolerances</span>
+                  <span>Recommended Export &amp; Discretization Parameters</span>
                 </span>
-                <span className="text-[11px] text-slate-600">ISO 10303 Compliant</span>
+                <span className="text-[11px] text-slate-600">Production Checklist</span>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
                 {pair.keyParameters.map((kp, idx) => (
-                  <div key={idx} className="bg-white rounded-xl p-2.5 border border-slate-200 shadow-2xs space-y-1">
-                    <div className="text-[10px] font-semibold text-slate-600 truncate">{kp.label}</div>
-                    <div className="text-xs font-black text-slate-900">{kp.value}</div>
-                    <div className="text-[9px] text-slate-600 line-clamp-1">{kp.hint}</div>
+                  <div key={idx} className="bg-white rounded-xl p-3.5 border border-slate-200 shadow-2xs space-y-1.5">
+                    <div className="text-[11px] font-semibold text-slate-600">{kp.label}</div>
+                    <div className="text-sm font-black text-slate-900">{kp.value}</div>
+                    <div className="text-[11px] text-slate-500 leading-snug">{kp.hint}</div>
                   </div>
                 ))}
               </div>
+            </div>
+
+            {/* Source to Target Format Summary */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="rounded-2xl border border-blue-100 bg-blue-50/40 p-4 space-y-1.5">
+                <div className="text-[11px] font-black uppercase tracking-wider text-blue-700">
+                  Source Format · {pair.fromFormat.ext}
+                </div>
+                <div className="text-sm font-black text-slate-900">{pair.fromFormat.name}</div>
+                <p className="text-xs text-slate-600 leading-relaxed">{pair.fromFormat.nature}</p>
+              </div>
+              <div className="rounded-2xl border border-indigo-100 bg-indigo-50/40 p-4 space-y-1.5">
+                <div className="text-[11px] font-black uppercase tracking-wider text-indigo-700">
+                  Target Format · {pair.toFormat.ext}
+                </div>
+                <div className="text-sm font-black text-slate-900">{pair.toFormat.name}</div>
+                <p className="text-xs text-slate-600 leading-relaxed">{pair.toFormat.nature}</p>
+              </div>
+            </div>
+
+            {/* Pre-Export Quality Checklist */}
+            <div className="rounded-2xl border border-emerald-100 bg-emerald-50/40 p-4 space-y-2">
+              <div className="text-xs font-black text-emerald-900 flex items-center gap-1.5">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                <span>Pre-Conversion Verification Checklist</span>
+              </div>
+              <ul className="space-y-1.5 text-xs text-emerald-950/90 font-medium">
+                <li>• Confirm model units (mm vs inches) before export to avoid 25.4× or 1000× scale shifts.</li>
+                <li>• Inspect target requirements: {pair.toFormat.pmi} · {pair.toFormat.colorMaterial}.</li>
+                <li>• Keep confidential IP offline by using a native desktop exporter or open-source engine such as FreeCAD.</li>
+              </ul>
             </div>
           </div>
 

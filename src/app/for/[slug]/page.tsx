@@ -90,7 +90,7 @@ function pageTitle(p: PersonaPage, count: number): string {
 }
 
 function pageDescription(p: PersonaPage, count: number): string {
-  return `${count} CAD, BIM, CAE, and EDA tools that fit ${p.shortNoun} workflows — ranked by expert score and customer reviews. Pricing, platforms, and best-for guidance included.`;
+  return `${count} CAD, BIM, CAE, and EDA tools that fit ${p.shortNoun} workflows — organized by verified third-party reviews, platform support, and official licensing specs.`;
 }
 
 export async function generateMetadata(

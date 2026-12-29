@@ -104,31 +104,31 @@ function getDynamicEditorialVerdict(a: Tool, b: Tool): string {
   // 1. 2D Drafting & Detailing Category (isC1)
   if (isC1) {
     const higherLisp = checkLisp(higherScoreTool) ? "its mature AutoLISP execution speed and legacy .dwg font weight preservation" : "its lightweight vector geometry engine and standardized 2D drafting accuracy";
-    const lowerCost = checkFree(lowerScoreTool) ? "a zero-cost open-source alternative without subscription overheads" : "a highly cost-effective alternative for teams focused on standard viewport layouts";
+    const lowerCost = checkFree(lowerScoreTool) ? "a zero-cost open-source alternative without subscription overheads" : "a practical alternative for teams focused on standard viewport layouts";
     
-    return `Evaluating the 2D drafting pipelines of ${a.name} and ${b.name} highlights distinct platform alignments. ${higherScoreTool.name} commands a higher rating of ${higherScoreTool.score.toFixed(1)}/5 for ${higherLisp}, whereas ${lowerScoreTool.name} stands out as ${lowerCost}. If your workflow requires deep external reference (XREF) path recovery and robust layout coordination, ${higherScoreTool.name} remains the stronger choice. For lightweight drafting seats and rapid command-line crossover, ${lowerScoreTool.name} offers a smooth transition.`;
+    return `Evaluating the 2D drafting pipelines of ${a.name} and ${b.name} highlights distinct platform alignments. ${higherScoreTool.name} stands out for ${higherLisp}, whereas ${lowerScoreTool.name} offers ${lowerCost}. If your workflow requires deep external reference (XREF) path recovery and robust layout coordination, ${higherScoreTool.name} is a strong fit. For lightweight drafting seats and rapid command-line crossover, ${lowerScoreTool.name} provides a smooth workflow.`;
   }
 
   // 2. BIM & Structural Coordination Category (isBim)
   if (isBim) {
     const higherBim = checkLisp(higherScoreTool) ? "multi-disciplinary Worksharing and IFC4 schema mapping" : "central-to-local model synchronization and rich architectural parametric coordination";
-    return `For multi-disciplinary coordination, comparing the BIM authoring capabilities of ${a.name} and ${b.name} reveals clear architectural tradeoffs. ${higherScoreTool.name} provides class-leading performance in ${higherBim}, rating at ${higherScoreTool.score.toFixed(1)}/5. ${lowerScoreTool.name} provides a highly specialized environment for parametric design, making it an excellent fit for firms looking to streamline LOD 300/400 structural details. Choose ${higherScoreTool.name} if your team runs complex building execution plans requiring multi-user coordination. Opt for ${lowerScoreTool.name} to leverage intuitive modeling layouts on ${lowerScoreTool.platforms.join(' or ')} environments.`;
+    return `For multi-disciplinary coordination, comparing the BIM authoring capabilities of ${a.name} and ${b.name} reveals clear architectural tradeoffs. ${higherScoreTool.name} emphasizes ${higherBim}. ${lowerScoreTool.name} provides a specialized environment for parametric design, well suited for firms streamlining LOD 300/400 structural details. Choose ${higherScoreTool.name} if your team runs complex building execution plans requiring multi-user coordination. Opt for ${lowerScoreTool.name} to leverage intuitive modeling layouts on ${lowerScoreTool.platforms.join(' or ')} environments.`;
   }
 
   // 3. 3D Mechanical parametric modeling Category (isMcad)
   if (isMcad) {
     const higherMcad = checkFree(higherScoreTool) ? "open-source constraint solvers and versatile direct modeling" : "large assembly interference analysis and geometric kernel integrity (delivering solid B-Rep topology)";
     const lowerMcad = checkFree(lowerScoreTool) ? "rapid direct solid editing and parametric workflows" : "sheet metal unfold tolerances and advanced constraint editing";
-    return `Analyzing 3D mechanical modeling pipelines between ${a.name} and ${b.name} reveals distinct parametric assembly workflows. ${higherScoreTool.name} holds the technical edge with an expert score of ${higherScoreTool.score.toFixed(1)}/5, excelling in ${higherMcad}. Meanwhile, ${lowerScoreTool.name} focuses on ${lowerMcad}. For teams requiring strict parametric design history and high-volume constraints calculation, ${higherScoreTool.name} is the industrial choice. If rapid iteration or agile toolpath setups on ${lowerScoreTool.platforms.join(' or ')} are key, ${lowerScoreTool.name} provides a highly capable alternative.`;
+    return `Analyzing 3D mechanical modeling pipelines between ${a.name} and ${b.name} reveals distinct parametric assembly workflows. ${higherScoreTool.name} focuses on ${higherMcad}, while ${lowerScoreTool.name} prioritizes ${lowerMcad}. For teams requiring strict parametric design history and high-volume constraints calculation, ${higherScoreTool.name} is widely adopted. If rapid iteration or agile toolpath setups on ${lowerScoreTool.platforms.join(' or ')} are key, ${lowerScoreTool.name} provides a capable alternative.`;
   }
 
   // 4. Engineering simulation & EDA Category (isCaeEda)
   if (isCaeEda) {
-    return `In high-fidelity engineering simulations and board layouts, the comparison between ${a.name} and ${b.name} emphasizes rigorous solving capacity. ${higherScoreTool.name} represents the industrial standard with a score of ${higherScoreTool.score.toFixed(1)}/5, optimized for complex multi-phase solver iterations and robust trace routing. ${lowerScoreTool.name} remains highly competitive for teams seeking streamlined schematics or rapid dissipation checks. Choose ${higherScoreTool.name} to handle heavy HPC parallel mesh solving and automation. Prefer ${lowerScoreTool.name} for rapid prototyping and layout coordination.`;
+    return `In high-fidelity engineering simulations and board layouts, the comparison between ${a.name} and ${b.name} emphasizes solving capacity and ecosystem coverage. ${higherScoreTool.name} is built for complex multi-phase solver iterations and robust trace routing, while ${lowerScoreTool.name} remains well suited for teams seeking streamlined schematics or rapid checks. Choose ${higherScoreTool.name} for heavy parallel mesh solving and automation, or ${lowerScoreTool.name} for rapid prototyping and layout coordination.`;
   }
 
   // 5. Creative Rendering & Visualizations Category (Default / Creative)
-  return `Comparing the creative visualization capabilities of ${a.name} and ${b.name} highlights clear rendering pipeline differences. ${higherScoreTool.name} scores ${higherScoreTool.score.toFixed(1)}/5, providing top-tier real-time PBR material mapping and GPU-accelerated ray tracing. ${lowerScoreTool.name} focuses on rapid viewport vertex shading and lightweight polygon exports. If your workflow centers on photorealistic VR presentation-ready environments, ${higherScoreTool.name} is unmatched. For rapid concept modeling and high-poly asset exports on ${lowerScoreTool.platforms.join(' or ')}, ${lowerScoreTool.name} remains a highly competitive driver.`;
+  return `Comparing the creative visualization capabilities of ${a.name} and ${b.name} highlights clear rendering pipeline differences. ${higherScoreTool.name} focuses on real-time PBR material mapping and GPU-accelerated ray tracing, while ${lowerScoreTool.name} emphasizes rapid viewport shading and lightweight asset exports. If your workflow centers on photorealistic VR presentation environments, ${higherScoreTool.name} is a leading option. For rapid concept modeling and asset exports on ${lowerScoreTool.platforms.join(' or ')}, ${lowerScoreTool.name} remains a competitive platform.`;
 }
 
 function getCompareLayoutStyle(a: Tool, b: Tool): {
@@ -258,10 +258,12 @@ function decisionText(a: Tool, b: Tool): { pickA: string; pickB: string } {
   const pickAReasons: string[] = [];
   const pickBReasons: string[] = [];
 
-  if (a.score > b.score)
-    pickAReasons.push(`higher expert score (${a.score.toFixed(1)}/5 vs ${b.score.toFixed(1)}/5)`);
-  else if (b.score > a.score)
-    pickBReasons.push(`higher expert score (${b.score.toFixed(1)}/5 vs ${a.score.toFixed(1)}/5)`);
+  const aRevCount = (a.external_ratings ?? []).reduce((s, r) => s + (r.count ?? 0), 0);
+  const bRevCount = (b.external_ratings ?? []).reduce((s, r) => s + (r.count ?? 0), 0);
+  if (aRevCount > 0 && aRevCount > bRevCount * 1.5)
+    pickAReasons.push(`larger verified third-party review base (${aRevCount.toLocaleString()} reviews)`);
+  else if (bRevCount > 0 && bRevCount > aRevCount * 1.5)
+    pickBReasons.push(`larger verified third-party review base (${bRevCount.toLocaleString()} reviews)`);
 
   if (aFree && !bFree) pickAReasons.push('free / open-source');
   if (bFree && !aFree) pickBReasons.push('free / open-source');
@@ -360,7 +362,7 @@ function productCompareLd(a: Tool, b: Tool) {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: `${a.name} vs ${b.name} Comparison`,
-    description: `Side-by-side comparison of ${a.name} and ${b.name} CAD/BIM software properties: licensing models, platforms, features, and expert score ratings.`,
+    description: `Side-by-side comparison of ${a.name} and ${b.name} CAD/BIM software properties: licensing models, platforms, features, and verified third-party ratings.`,
     numberOfItems: 2,
     itemListElement: [
       {
@@ -390,7 +392,7 @@ function faqCompareLd(a: Tool, b: Tool) {
         name: `Is ${a.name} or ${b.name} better?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${a.name} has an expert score of ${a.score.toFixed(1)}/5, while ${b.name} is rated ${b.score.toFixed(1)}/5. Pick ${a.name} if you need: ${decision.pickA}. Pick ${b.name} if you need: ${decision.pickB}.`
+          text: `Pick ${a.name} if you need: ${decision.pickA}. Pick ${b.name} if you need: ${decision.pickB}. Both tools are profiled with official specs and third-party user reviews on CADGuide.tools.`
         }
       },
       {
@@ -419,13 +421,9 @@ interface RowSpec {
 }
 
 const ROWS: RowSpec[] = [
-  { label: 'Expert score', render: (t) => `★ ${t.score.toFixed(1)}/5` },
+  { label: 'Third-party ratings', render: externalReviewLine },
   { label: 'Pricing', render: pricingCell },
   { label: 'Platforms', render: (t) => t.platforms.join(', ') || '—' },
-  {
-    label: 'External reviews',
-    render: externalReviewLine,
-  },
   {
     label: 'Free trial',
     render: (t) =>
@@ -575,8 +573,8 @@ export default async function ComparePairPage(
               </div>
             </div>
           </div>
-          <div className={`text-sm font-bold flex items-center gap-1 ${layout.accentText}`}>
-            ★ {t.score.toFixed(1)}/5 expert score
+          <div className={`text-xs font-bold flex items-center gap-1 ${layout.accentText}`}>
+            {externalReviewLine(t) !== '—' ? externalReviewLine(t) : `${t.platforms.join(' / ')} · ${t.pricing_type}`}
           </div>
           <p className="mt-3 text-xs md:text-sm text-slate-600 leading-relaxed font-medium">{t.short_desc}</p>
         </Link>

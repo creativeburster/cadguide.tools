@@ -188,8 +188,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -398,8 +398,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -591,8 +591,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -768,8 +768,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Workstation Spec Builder",
@@ -949,8 +949,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Workstation Spec Builder",
@@ -1115,8 +1115,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Workstation Spec Builder",
@@ -1290,8 +1290,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Command Cross-Translator",
@@ -1485,8 +1485,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -1666,8 +1666,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -1841,8 +1841,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -2036,8 +2036,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "Area Unit Converter",
@@ -2213,8 +2213,8 @@ export const c4Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Drawing Scale Calculator",
@@ -2271,16 +2271,16 @@ export const c4Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online 3D CAD Viewer & Converter",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
-        "label": "Online STEP to OBJ / glTF Converter",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
-        "label": "Online STEP to STL Slicer Helper",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       }
     ],
     "pricing_tiers": [
@@ -2458,8 +2458,8 @@ export const c4Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "STL Mesh Quality Checker",

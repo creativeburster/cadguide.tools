@@ -127,15 +127,15 @@ export default function Page() {
               </h3>
               <div className="space-y-1">
                 {[
-                  { name: 'DWG Version Checker & Converter', slug: 'dwg-version-checker' },
-                  { name: 'Drawing Lag Performance Cleaner', slug: 'drawing-lag-performance-cleaner' },
-                  { name: 'CTB Plot Style Pen Visualizer', slug: 'ctb-plot-style-pen-visualizer' },
-                  { name: 'Cloud BIM RVT to IFC Exporter', slug: 'cloud-bim-rvt-to-ifc-converter' },
-                  { name: 'FLEXlm Server Socket Debugger', slug: 'flexlm-error-15-debugger' }
+                  { name: 'DWG Version Checker & Header Explorer', href: '/toolbox/dwg-version-checker' },
+                  { name: 'Drawing Lag Performance Cleaner', href: '/toolbox/drawing-lag-performance-cleaner' },
+                  { name: 'CTB Plot Style Pen Visualizer', href: '/toolbox/ctb-plot-style-pen-visualizer' },
+                  { name: 'Revit (.RVT) to IFC Conversion Guide', href: '/convert/revit-to-ifc' },
+                  { name: 'FLEXlm Server Socket Debugger', href: '/toolbox/flexlm-error-15-debugger' }
                 ].map((item) => (
                   <Link
-                    key={item.slug}
-                    href={`/toolbox/${item.slug}`}
+                    key={item.href}
+                    href={item.href}
                     className="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors py-2 px-2.5 hover:bg-slate-50 rounded-xl group"
                   >
                     <span className="truncate">{item.name}</span>

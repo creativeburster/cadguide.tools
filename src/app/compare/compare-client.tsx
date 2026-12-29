@@ -162,7 +162,7 @@ function CompareContent({ initialEditorPicks = [], initialAllPairs = [] }: Compa
   };
 
   const comparisonRows = [
-    { label: 'Expert Score', key: 'score', type: 'rating' },
+    { label: 'Third-Party Ratings', key: 'external_ratings', type: 'external_ratings' },
     { label: 'Origin Country', key: 'country', type: 'text' },
     { label: 'Pricing Model', key: 'pricing_type', type: 'badge' },
     { label: 'Official Pricing', key: 'starting_price', type: 'price' },
@@ -191,7 +191,7 @@ function CompareContent({ initialEditorPicks = [], initialAllPairs = [] }: Compa
         <h1 className="text-5xl md:text-7xl font-black text-slate-900 mb-6 tracking-tight">Technical Comparison</h1>
         <p className="text-slate-500 text-xl max-w-3xl mx-auto leading-relaxed">
           Side-by-side analysis of up to <span className="text-blue-600 font-black">4 tools</span>. 
-          Expert ratings, pricing tiers, and technical specifications.
+          Third-party ratings, licensing models, and official technical specifications.
         </p>
       </div>
 
@@ -312,7 +312,19 @@ function CompareContent({ initialEditorPicks = [], initialAllPairs = [] }: Compa
                         <td key={`${i}-${row.key}`} className="p-6 lg:p-10 text-center border-r border-slate-100 last:border-r-0 shrink-0">
                           {tool ? (
                             <div className="flex flex-col items-center">
-                              {row.type === 'rating' && <span className="text-xl lg:text-2xl font-black text-slate-900">★ {val as number}</span>}
+                              {row.type === 'external_ratings' && (
+                                tool.external_ratings && tool.external_ratings.length > 0 ? (
+                                  <div className="flex flex-col items-center gap-1">
+                                    {tool.external_ratings.slice(0, 2).map((r) => (
+                                      <span key={r.source} className="text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200/70 px-2 py-0.5 rounded-full">
+                                        ★ {r.score.toFixed(1)}/{r.max} {r.source}
+                                      </span>
+                                    ))}
+                                  </div>
+                                ) : (
+                                  <span className="text-xs font-semibold text-slate-400">See official profile</span>
+                                )
+                              )}
                               {row.type === 'price' && (
                                 <span className="text-lg lg:text-xl font-black text-slate-900">
                                   {/* `starting_price` is an internal benchmark, never a

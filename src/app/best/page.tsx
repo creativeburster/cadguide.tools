@@ -72,10 +72,10 @@ export default function BestIndexPage() {
               Best CAD Software in {YEAR}
             </h1>
             <p className="mt-4 text-lg text-slate-600 leading-relaxed max-w-3xl">
-              Curated rankings of the top tools in each CAD category. Each
-              list is rebuilt from our extensive tool catalog using expert scores,
-              real customer review volume from G2/Capterra/TrustRadius, and
-              feature-coverage tiebreakers.
+              Curated software directories for each CAD category. Each list is
+              compiled from our structured catalog using verified third-party
+              ratings and review volume from G2, Capterra, and TrustRadius,
+              alongside official platform and feature coverage.
             </p>
           </header>
 

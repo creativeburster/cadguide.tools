@@ -7,22 +7,11 @@ import {
   Check,
   Copy,
   Download,
-  ExternalLink,
   Info,
   RotateCcw,
   ShieldCheck,
-  Upload,
   Users,
 } from 'lucide-react';
-
-const ACAD_VERSIONS: Record<string, string> = {
-  AC1032: 'AutoCAD 2018-2026 DWG/DXF Format',
-  AC1027: 'AutoCAD 2013-2017 DWG/DXF Format',
-  AC1024: 'AutoCAD 2010-2012 DWG/DXF Format',
-  AC1021: 'AutoCAD 2007-2009 DWG/DXF Format',
-  AC1018: 'AutoCAD 2004-2006 DWG/DXF Format',
-  AC1015: 'AutoCAD 2000-2002 DWG/DXF Format',
-};
 
 interface LicensePreset {
   id: string;
@@ -105,7 +94,6 @@ export default function OnlineCadLicenseAuditShieldClient() {
   const [idleMinutesStr, setIdleMinutesStr] = useState('60');
   const [timeoutMinutesStr, setTimeoutMinutesStr] = useState('15');
   const [peakFactorStr, setPeakFactorStr] = useState('1.2');
-  const [fileCheckMsg, setFileCheckMsg] = useState('No local DWG/DXF inspected (optional client-side header read)');
   const [copied, setCopied] = useState(false);
 
   const applyPreset = (p: LicensePreset) => {
@@ -120,28 +108,6 @@ export default function OnlineCadLicenseAuditShieldClient() {
 
   const resetDefaults = () => {
     applyPreset(PRESETS[0]);
-    setFileCheckMsg('No local DWG/DXF inspected (optional client-side header read)');
-  };
-
-  const handleLocalCadCheck = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const headBytes = new Uint8Array(await file.slice(0, 6).arrayBuffer());
-    const dwgMagic = Array.from(headBytes)
-      .map((b) => (b >= 32 && b <= 126 ? String.fromCharCode(b) : ''))
-      .join('');
-    if (ACAD_VERSIONS[dwgMagic]) {
-      setFileCheckMsg(`${file.name}: DWG ${dwgMagic} (${ACAD_VERSIONS[dwgMagic]}, 0 bytes uploaded)`);
-      return;
-    }
-    const textHead = await file.slice(0, 4096).text();
-    const dxfMatch = textHead.match(/\$ACADVER\s+1\s+(AC\d{4})/i);
-    if (dxfMatch) {
-      const code = dxfMatch[1].toUpperCase();
-      setFileCheckMsg(`${file.name}: ASCII DXF ${code} (${ACAD_VERSIONS[code] || 'AutoCAD Release'}, 0 bytes uploaded)`);
-      return;
-    }
-    setFileCheckMsg(`${file.name}: ${file.size} bytes read locally (no AC10xx signature in first 4 KB)`);
   };
 
   const evalResult = useMemo(() => {
@@ -250,7 +216,7 @@ export default function OnlineCadLicenseAuditShieldClient() {
       <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-start gap-3">
         <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
         <div>
-          <span className="font-black">Local SAM Calculation &amp; Header Check Only:</span> Computes floating concurrent seat utilization and optional client-side `.dwg`/`.dxf` header version reads (`AC1015`–`AC1032`) directly in your browser. It does not inspect network FlexNet daemons or transmit licensing records externally.
+          <span className="font-black">Browser-Local SAM Capacity Calculation:</span> Models floating concurrent seat utilization, idle timeout reclamation, and pool peak headroom directly in your browser. No license server data or files are uploaded.
         </div>
       </div>
 
@@ -358,15 +324,6 @@ export default function OnlineCadLicenseAuditShieldClient() {
             />
           </div>
 
-          <div className="pt-2 border-t border-slate-100 space-y-2">
-            <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer">
-              <Upload className="w-3.5 h-3.5" />
-              Check Local DWG/DXF Header Version
-              <input type="file" accept=".dwg,.dxf" onChange={handleLocalCadCheck} className="hidden" />
-            </label>
-            <div className="text-xs text-slate-500 font-mono break-all">{fileCheckMsg}</div>
-          </div>
-
           <button
             type="button"
             data-testid="btn-reset"
@@ -453,14 +410,6 @@ export default function OnlineCadLicenseAuditShieldClient() {
                   Effective seat hours per engineer per shift = ActiveHours + min(IdleHold, Timeout) / 60. Average concurrent demand = Engineers * EffectiveHours / ShiftHours; Peak demand multiplies average demand by the user-editable Peak Factor.
                 </span>
               </div>
-              <a
-                href="https://en.wikipedia.org/wiki/DWG"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-bold text-blue-600 hover:underline"
-              >
-                DWG Header Version Signatures (AC1015–AC1032) <ExternalLink className="w-3 h-3" />
-              </a>
             </div>
           </div>
 

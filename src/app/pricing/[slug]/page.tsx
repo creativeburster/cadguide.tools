@@ -508,7 +508,7 @@ function DynamicPricingMatrix({ pageContent, list }: { pageContent: PricingPageC
           <thead className="bg-slate-50 text-slate-900 font-bold">
             <tr>
               <th className="px-6 py-4 text-left">CAD Platform</th>
-              <th className="px-6 py-4 text-left">Editor Rating</th>
+              <th className="px-6 py-4 text-left">Third-Party Rating</th>
               {pageContent.matrixColumns.map((col) => (
                 <th key={col.key} className="px-6 py-4 text-left">{col.label}</th>
               ))}
@@ -613,7 +613,11 @@ function DynamicPricingMatrix({ pageContent, list }: { pageContent: PricingPageC
               return (
                 <tr key={t.slug} className="hover:bg-slate-50 transition-colors">
                   <td className="px-6 py-4 whitespace-nowrap font-bold text-slate-900">{t.name}</td>
-                  <td className="px-6 py-4 text-amber-500 font-bold">★ {t.score.toFixed(1)}</td>
+                  <td className="px-6 py-4 text-xs font-semibold text-amber-700">
+                    {t.external_ratings && t.external_ratings.length > 0
+                      ? `★ ${t.external_ratings[0].score.toFixed(1)}/${t.external_ratings[0].max} (${t.external_ratings[0].source})`
+                      : 'See official profile'}
+                  </td>
                   {pageContent.matrixColumns.map((col) => (
                     <td key={col.key} className="px-6 py-4 text-xs font-semibold text-slate-600">
                       {renderValue(col.key)}

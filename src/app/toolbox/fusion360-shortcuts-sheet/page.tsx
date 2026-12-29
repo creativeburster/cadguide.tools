@@ -4,16 +4,16 @@ import type { Metadata } from 'next';
 import AutodeskFusion360Client from './calculator-client';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Autodesk Fusion 360 Keyboard Hotkeys Reference | CADGuide.tools',
-  description: 'Complete reference table for Fusion 360 sculpting, assembly, and CAM path planning keyboard shortcut keys.',
+  title: 'Autodesk Fusion Keyboard Hotkeys Reference | CADGuide.tools',
+  description: 'Complete reference table for Autodesk Fusion sculpting, assembly, and CAM path planning keyboard shortcut keys.',
   path: '/toolbox/fusion360-shortcuts-sheet',
 });
 
-export default function AutodeskFusion360Page() {
+export default function AutodeskFusionPage() {
   const breadcrumbs = siteBreadcrumbLd([
     { name: 'Home', path: '/' },
     { name: 'Toolbox', path: '/toolbox' },
-    { name: 'Autodesk Fusion 360 Shortcuts', path: '/toolbox/fusion360-shortcuts-sheet' },
+    { name: 'Autodesk Fusion Shortcuts', path: '/toolbox/fusion360-shortcuts-sheet' },
   ]);
 
   return (
@@ -33,10 +33,10 @@ export default function AutodeskFusion360Page() {
               Keyboard Shortcuts Cheatsheet
             </div>
             <h1 className="text-4xl md:text-5xl font-black mb-6 tracking-tight leading-tight">
-              Autodesk Fusion 360 <span className="text-blue-400">Keyboard Shortcuts and Commands</span> Cheat Sheet
+              Autodesk Fusion <span className="text-blue-400">Keyboard Shortcuts and Commands</span> Cheat Sheet
             </h1>
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto font-medium">
-              Cloud collaborative design of lightweight 3D solutions. Provided Fusion 360 Sculpted surfaces, 3D extrusions &amp; CAM Manufacturing tool path shortcut code, A4 printing optimization. 
+              Cloud collaborative 3D CAD, CAM, and CAE keyboard shortcuts reference for Autodesk Fusion sketching, sculpting, modeling, and manufacturing workflows, with A4 print optimization.
             </p>
           </div>
         </section>

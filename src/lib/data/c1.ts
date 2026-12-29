@@ -244,8 +244,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/autocad-250-commands-reference"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "AutoCAD 3D Shortcuts",
@@ -655,8 +655,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/autocad-vs-zwcad-shortcuts"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -1007,8 +1007,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -1322,8 +1322,8 @@ export const c1Tools: Tool[] = [
         "href": "/convert/dgn-to-step"
       },
       {
-        "label": "Online DWG to PDF Cloud Printer",
-        "href": "/toolbox/online-dwg-to-pdf-cloud-printer"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -1659,12 +1659,12 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/draftsight-shortcuts-sheet"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
-        "label": "Online DWG to PDF Cloud Printer",
-        "href": "/toolbox/online-dwg-to-pdf-cloud-printer"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -1996,8 +1996,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/autocad-vs-gstarcad-shortcuts"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -2326,8 +2326,8 @@ export const c1Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online DWG to DXF Batch Converter",
-        "href": "/toolbox/online-dwg-to-dxf-batch-converter"
+        "label": "DWG Version Conversion Guide",
+        "href": "/convert/dwg-version-converter"
       },
       {
         "label": "DXF Watermark & Layer Parser",
@@ -2652,12 +2652,12 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/nanocad-shortcuts-sheet"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
-        "label": "Online DWG to PDF Cloud Printer",
-        "href": "/toolbox/online-dwg-to-pdf-cloud-printer"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -2959,16 +2959,16 @@ export const c1Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online PDF to DWG Converter",
-        "href": "/toolbox/online-pdf-to-dwg-converter"
+        "label": "Raster & Blueprint to DWG Guide",
+        "href": "/convert/image-to-dwg"
       },
       {
         "label": "AutoCAD DWG Version Checker",
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -3274,8 +3274,8 @@ export const c1Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online DWG to DXF Batch Converter",
-        "href": "/toolbox/online-dwg-to-dxf-batch-converter"
+        "label": "DWG Version Conversion Guide",
+        "href": "/convert/dwg-version-converter"
       },
       {
         "label": "DXF Watermark & Layer Parser",
@@ -3602,12 +3602,12 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
-        "label": "Online DWG to PDF Cloud Printer",
-        "href": "/toolbox/online-dwg-to-pdf-cloud-printer"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -3862,12 +3862,12 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
-        "label": "Online DWG to PDF Cloud Printer",
-        "href": "/toolbox/online-dwg-to-pdf-cloud-printer"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -4126,8 +4126,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "AutoCAD vs. ZWCAD Shortcuts",
@@ -4404,8 +4404,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",
@@ -4715,8 +4715,8 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/autocad-250-commands-reference"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
         "label": "AutoCAD Fatal Error Wizard",
@@ -4964,12 +4964,12 @@ export const c1Tools: Tool[] = [
         "href": "/toolbox/dwg-version-checker"
       },
       {
-        "label": "DWG File Size Reducer",
-        "href": "/toolbox/dwg-file-size-reducer"
+        "label": "Drawing Lag & DWG Cleaner",
+        "href": "/toolbox/drawing-lag-performance-cleaner"
       },
       {
-        "label": "Online DWG to DXF Batch Converter",
-        "href": "/toolbox/online-dwg-to-dxf-batch-converter"
+        "label": "DWG Version Conversion Guide",
+        "href": "/convert/dwg-version-converter"
       },
       {
         "label": "Cross-Platform CAD Shortcuts",

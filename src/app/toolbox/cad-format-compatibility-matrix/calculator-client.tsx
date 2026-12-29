@@ -114,7 +114,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-dwg',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'DWG',
     canImport: true,
     canExport: true,
@@ -124,7 +124,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-dxf',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'DXF',
     canImport: true,
     canExport: true,
@@ -134,7 +134,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-step',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'STEP',
     canImport: true,
     canExport: true,
@@ -144,7 +144,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-iges',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'IGES',
     canImport: true,
     canExport: true,
@@ -154,7 +154,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-sat',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'SAT',
     canImport: false,
     canExport: true,
@@ -164,7 +164,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-stl',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'STL',
     canImport: true,
     canExport: true,
@@ -174,7 +174,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-obj',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'OBJ',
     canImport: true,
     canExport: true,
@@ -184,7 +184,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-3mf',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: '3MF',
     canImport: true,
     canExport: true,
@@ -194,7 +194,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-fbx',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'FBX',
     canImport: true,
     canExport: true,
@@ -204,7 +204,7 @@ const MATRIX_ROWS: FormatMatrixRow[] = [
   {
     id: 'rhino-pdf',
     software: 'Rhino 8',
-    toolSlug: 'rhino',
+    toolSlug: 'rhino-3d',
     format: 'PDF',
     canImport: true,
     canExport: true,

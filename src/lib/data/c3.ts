@@ -1097,10 +1097,6 @@ export const c3Tools: Tool[] = [
       {
         "label": "CAD File Format Converters",
         "href": "/convert"
-      },
-      {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
       }
     ],
     "pros": [
@@ -3654,11 +3650,7 @@ export const c3Tools: Tool[] = [
         "href": "/toolbox/autocad-shortcuts-sheet"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
-      },
-      {
-        "label": "CAD File Format Converters",
+        "label": "CAD Format Conversion Guides",
         "href": "/convert"
       }
     ],
@@ -3898,11 +3890,7 @@ export const c3Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
-      },
-      {
-        "label": "CAD File Format Converters",
+        "label": "CAD Format Conversion Guides",
         "href": "/convert"
       },
       {
@@ -4177,8 +4165,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -4382,8 +4370,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -4586,8 +4574,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -4781,8 +4769,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -4964,8 +4952,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD Command Cross-Translator",
@@ -5701,8 +5689,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",
@@ -5879,8 +5867,8 @@ export const c3Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Online 3D CAD Viewer",
-        "href": "/toolbox/online-3d-cad-viewer-collaborator"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       },
       {
         "label": "CAD License TCO Calculator",

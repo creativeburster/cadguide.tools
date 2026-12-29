@@ -542,7 +542,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "macOS",
     platformValue: "macOS",
     intro:
-      "macOS has gone from CAD afterthought to a credible primary platform in 2027. Apple Silicon's unified memory and on-die GPU make M-series Macs surprisingly competitive for 3D modeling and architectural visualisation, while native Cocoa CAD apps have matured well beyond the old AutoCAD-for-Mac days. Below are every macOS-compatible CAD, BIM, CAE, and EDA tool in our catalog — sorted by expert score and review weight, with a clear callout for tools that ship a true native Mac build versus those that require Crossover, Parallels, or a Windows VM.",
+      "macOS has gone from CAD afterthought to a credible primary platform in 2027. Apple Silicon's unified memory and on-die GPU make M-series Macs surprisingly competitive for 3D modeling and architectural visualisation, while native Cocoa CAD apps have matured well beyond the old AutoCAD-for-Mac days. Below are every macOS-compatible CAD, BIM, CAE, and EDA tool in our catalog — organized by verified third-party review volume and specification depth, with a clear callout for tools that ship a true native Mac build versus those that require Crossover, Parallels, or a Windows VM.",
     faqs: [
       {
         q: "Is AutoCAD for Mac as full-featured as AutoCAD for Windows?",
@@ -563,7 +563,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Linux",
     platformValue: "Linux",
     intro:
-      "Linux CAD remains a small but high-quality cohort in 2027. The list is dominated by open-source tooling (FreeCAD, LibreCAD, KiCad, Blender) and serious commercial EDA / CAM packages where engineering shops prefer Linux's stability and licensing model. Below are all CAD, BIM, CAE, and EDA tools in our catalog that publish a native Linux build or a fully-supported Wine layer — sorted by expert score.",
+      "Linux CAD remains a small but high-quality cohort in 2027. The list is dominated by open-source tooling (FreeCAD, LibreCAD, KiCad, Blender) and serious commercial EDA / CAM packages where engineering shops prefer Linux's stability and licensing model. Below are all CAD, BIM, CAE, and EDA tools in our catalog that publish a native Linux build or a fully-supported Wine layer — organized by verified third-party reviews and official specification depth.",
     faqs: [
       {
         q: "Which CAD tool is best on Linux?",
@@ -610,7 +610,7 @@ export const PLATFORM_PAGES: Record<string, PlatformPage> = {
     displayName: "Windows",
     platformValue: "Windows",
     intro:
-      "Windows remains the undisputed gold standard and primary development environment for the global CAD and engineering industry in 2027. Virtually 100% of advanced mechanical design, finite element analysis (FEA), computational fluid dynamics (CFD), and deep electronic design automation (EDA) suites are optimized natively for Windows architectures, taking full advantage of DirectX 12, Vulkan, and modern multi-threaded workstation CPUs. Below is the complete catalog of Windows-compatible CAD, BIM, CAE, and EDA software, sorted by expert score and review weight.",
+      "Windows remains the undisputed gold standard and primary development environment for the global CAD and engineering industry in 2027. Virtually 100% of advanced mechanical design, finite element analysis (FEA), computational fluid dynamics (CFD), and deep electronic design automation (EDA) suites are optimized natively for Windows architectures, taking full advantage of DirectX 12, Vulkan, and modern multi-threaded workstation CPUs. Below is the complete catalog of Windows-compatible CAD, BIM, CAE, and EDA software, organized by verified third-party review volume and specification depth.",
     faqs: [
       {
         q: "Why is Windows still the preferred OS for heavy CAD and CAE workloads?",
@@ -1305,7 +1305,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "Construction",
       ]),
     intro:
-      "Architects in 2027 work across a spectrum that runs from 2D detailing all the way through full BIM coordination, real-time visualisation, and parametric facade design. A modern architectural toolchain rarely has just one CAD tool — most firms run a Revit/ArchiCAD/Vectorworks core for authoring, a SketchUp or Rhino layer for concept design, and a Lumion or Twinmotion seat for presentation. Below are every CAD, BIM, and visualisation tool in our catalog tagged for architecture, AEC, interior design, or construction — sorted by expert score and review weight.",
+      "Architects in 2027 work across a spectrum that runs from 2D detailing all the way through full BIM coordination, real-time visualisation, and parametric facade design. A modern architectural toolchain rarely has just one CAD tool — most firms run a Revit/ArchiCAD/Vectorworks core for authoring, a SketchUp or Rhino layer for concept design, and a Lumion or Twinmotion seat for presentation. Below are every CAD, BIM, and visualisation tool in our catalog tagged for architecture, AEC, interior design, or construction — organized by verified third-party review volume and specification depth.",
     faqs: [
       {
         q: "Revit, ArchiCAD, or Vectorworks for a small architecture practice?",
@@ -1331,7 +1331,7 @@ export const PERSONA_PAGES: Record<string, PersonaPage> = {
         "Product Design",
       ]),
     intro:
-      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2027 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Autodesk Fusion, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — sorted by expert score.",
+      "Mechanical engineering CAD is the most mature segment of the market — parametric solid modelling has been a mature discipline since the SolidWorks-vs-Pro/E days of the 1990s. In 2027 the choices are split along three axes: traditional desktop parametric (SolidWorks, Inventor, Creo, Solid Edge) vs cloud-native (Autodesk Fusion, Onshape) vs high-end (NX, CATIA). Below are every mechanical CAD, CAE, and CAM tool in our catalog — organized by verified third-party reviews and official specification depth.",
     faqs: [
       {
         q: "SolidWorks or Autodesk Fusion for mechanical design?",
@@ -1769,7 +1769,7 @@ export const SECTOR_PAGES: Record<string, SectorPage> = {
       (t.core_features ?? []).some(f => ["FEA", "Simulation", "CFD", "Thermal Analysis", "Structural Analysis"].includes(f)) ||
       /cae|fea|finite element|simulation|cfd|multiphysics/i.test(t.name + " " + t.short_desc + " " + t.description)
     ),
-    intro: "Computer-Aided Engineering (CAE) and Finite Element Analysis (FEA) are critical for validating designs before physical prototyping. In 2027, simulation is no longer a late-stage validation step; it is integrated directly into the design process with real-time solvers, generative design, and multiphysics capabilities. From structural mechanics to computational fluid dynamics (CFD) and electromagnetic analysis, these tools help engineers optimize performance, weight, and durability. Below are the top-rated CAE and simulation suites in our database, sorted by expert score and review depth.",
+    intro: "Computer-Aided Engineering (CAE) and Finite Element Analysis (FEA) are critical for validating designs before physical prototyping. In 2027, simulation is no longer a late-stage validation step; it is integrated directly into the design process with real-time solvers, generative design, and multiphysics capabilities. From structural mechanics to computational fluid dynamics (CFD) and electromagnetic analysis, these tools help engineers optimize performance, weight, and durability. Below are the top-rated CAE and simulation suites in our database, organized by verified third-party review coverage and technical specification depth.",
     faqs: [
       {
         q: "What is the difference between FEA and CFD?",
@@ -2192,7 +2192,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     categoryIds: ["c1"],
     title: "Best Free 2D CAD Software in 2027",
     description: "Free and open-source 2D drafting tools — LibreCAD, QCAD, NanoCAD, and more. No trials, no watermarks, no expiry.",
-    intro: "Free 2D CAD has come a long way from the days of buggy DXF importers and missing dimension styles. In 2027, tools like LibreCAD and QCAD handle production drafting with clean DWG/DXF compatibility, proper layer management, and print-ready sheet layouts. Below are every free and freemium 2D CAD tool in our catalog, ranked by expert score.",
+    intro: "Free 2D CAD has come a long way from the days of buggy DXF importers and missing dimension styles. In 2027, tools like LibreCAD and QCAD handle production drafting with clean DWG/DXF compatibility, proper layer management, and print-ready sheet layouts. Below are every free and freemium 2D CAD tool in our catalog, organized by verified third-party reviews and official specification depth.",
     faqs: [
       { q: "Is LibreCAD really free for commercial use?", a: "Yes. LibreCAD is GPL-licensed and has zero commercial restrictions. You can use it for paid drafting work with no license fees." },
       { q: "Can free 2D CAD open and edit DWG files?", a: "Most can. LibreCAD uses DXF natively but imports DWG via the libdxfrw library. NanoCAD Free and DWG FastView both handle DWG directly. Be aware that complex AutoCAD entities (dynamic blocks, annotative objects) may not survive the round-trip perfectly." },
@@ -2205,7 +2205,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     categoryIds: ["c2"],
     title: "Best Free 3D CAD Software in 2027",
     description: "Free and open-source 3D modeling tools — FreeCAD, Blender, OpenSCAD, SolveSpace, and more. Parametric, mesh, and script-based options.",
-    intro: "Free 3D CAD in 2027 is genuinely production-capable. FreeCAD delivers parametric solid modeling with a growing assembly workbench. Blender handles organic mesh modeling, sculpting, and rendering. OpenSCAD lets you build geometry from code. Below are every free and freemium 3D modeling tool in our catalog, sorted by expert score.",
+    intro: "Free 3D CAD in 2027 is genuinely production-capable. FreeCAD delivers parametric solid modeling with a growing assembly workbench. Blender handles organic mesh modeling, sculpting, and rendering. OpenSCAD lets you build geometry from code. Below are every free and freemium 3D modeling tool in our catalog, organized by verified third-party reviews and official specification depth.",
     faqs: [
       { q: "Is FreeCAD good enough for professional mechanical design?", a: "FreeCAD has matured significantly and is now used in professional mechanical design, especially for small studios and startups that cannot justify SolidWorks or Autodesk Fusion subscriptions. The Part Design workbench is stable for parametric modeling, though the assembly workbench is still evolving." },
       { q: "Blender vs FreeCAD for 3D modeling?", a: "They serve different purposes. FreeCAD is a parametric solid modeler (good for engineering, dimensions, constraints). Blender is a polygon mesh modeler (good for organic shapes, animation, rendering). Many users run both." },
@@ -2231,7 +2231,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     categoryIds: ["c6"],
     title: "Best Free PCB Design Software in 2027",
     description: "Free and open-source PCB / EDA tools — KiCad, EasyEDA, LTspice, CircuitMaker, and more. From schematic to Gerber output at zero cost.",
-    intro: "Free PCB design software is arguably the most mature segment of free CAD. KiCad is a production-grade EDA suite used by professional hardware companies. EasyEDA offers one-click fabrication through JLCPCB. LTspice dominates analog simulation. Below are every free and freemium EDA tool in our catalog, ranked by expert score.",
+    intro: "Free PCB design software is arguably the most mature segment of free CAD. KiCad is a production-grade EDA suite used by professional hardware companies. EasyEDA offers one-click fabrication through JLCPCB. LTspice dominates analog simulation. Below are every free and freemium EDA tool in our catalog, organized by verified third-party reviews and official specification depth.",
     faqs: [
       { q: "Is KiCad really good enough for professional PCB design?", a: "Yes. KiCad is used by professional hardware teams at companies like Tesla and SparkFun. It handles multi-layer boards, differential pairs, length matching, and 3D board visualization. The main gap vs Altium is in advanced constraint management and enterprise collaboration features." },
       { q: "KiCad vs EasyEDA — which should I choose?", a: "KiCad for professional desktop-based work with full offline control. EasyEDA for rapid prototyping with integrated PCB fabrication (JLCPCB). KiCad has better library management; EasyEDA has faster order-to-board workflow." },
@@ -2257,7 +2257,7 @@ export const FREE_SUBPAGES: Record<string, FreeSubPage> = {
     categoryIds: ["c7"],
     title: "Best Free CAD Rendering Software in 2027",
     description: "Free rendering and visualization tools for CAD — Blender Cycles, D5 Render Community, and freemium visualization options.",
-    intro: "Free rendering has been transformed by GPU ray tracing and denoising. Blender's Cycles engine delivers photorealistic results on consumer GPUs. D5 Render Community Edition offers real-time architectural visualization. Below are all free and freemium rendering and visualization tools in our catalog, ranked by expert score.",
+    intro: "Free rendering has been transformed by GPU ray tracing and denoising. Blender's Cycles engine delivers photorealistic results on consumer GPUs. D5 Render Community Edition offers real-time architectural visualization. Below are all free and freemium rendering and visualization tools in our catalog, organized by verified third-party reviews and official specification depth.",
     faqs: [
       { q: "Can Blender Cycles match V-Ray or KeyShot for CAD rendering?", a: "For static product renders and architectural visualization, Cycles can produce results indistinguishable from commercial renderers. The main gap is in material library convenience (V-Ray's material library, KeyShot's drag-and-drop materials) and render speed on complex scenes." },
       { q: "Is D5 Render Community Edition really free?", a: "Yes, D5 Render Community is free with no time limit. It includes real-time ray tracing, PBR materials, and commercial use. The paid Pro tier adds higher resolution exports, asset library access, and advanced weather systems." },

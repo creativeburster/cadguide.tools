@@ -184,16 +184,16 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/solidworks-shortcuts-sheet"
       },
       {
-        "label": "SolidWorks SLDPRT to STEP",
-        "href": "/toolbox/online-sldprt-to-step-converter"
+        "label": "SLDPRT to STEP Conversion Guide",
+        "href": "/convert/sldprt-to-step"
       },
       {
         "label": "SolidWorks Crash Diagnostic Wizard",
         "href": "/toolbox/solidworks-crash-diagnostic-wizard"
       },
       {
-        "label": "eDrawings Online Cloud Viewer",
-        "href": "/toolbox/online-solidworks-e-drawings-cloud-viewer"
+        "label": "STEP / IGES Metadata Viewer",
+        "href": "/toolbox/step-iges-metadata-viewer"
       }
     ],
     "pros": [
@@ -515,8 +515,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/sketchup-shortcuts-sheet"
       },
       {
-        "label": "Online SKP to FBX Converter",
-        "href": "/toolbox/online-skp-to-fbx-cloud-converter"
+        "label": "SKP to FBX Conversion Guide",
+        "href": "/convert/skp-to-fbx"
       },
       {
         "label": "SketchUp SKP to GLB Converter",
@@ -860,10 +860,6 @@ export const c2Tools: Tool[] = [
         "href": "/convert/step-to-stl"
       },
       {
-        "label": "STEP Assembly Size Reducer",
-        "href": "/toolbox/step-file-size-reducer"
-      },
-      {
         "label": "Cross-Platform CAD Shortcuts",
         "href": "/toolbox/shortcuts"
       }
@@ -1163,11 +1159,7 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/rhino-shortcuts-sheet"
       },
       {
-        "label": "Rhino 3DM to STEP / IGES",
-        "href": "/toolbox/online-rhino-3dm-to-step-iges-converter"
-      },
-      {
-        "label": "Rhino 3DM to STL Mesh",
+        "label": "Rhino 3DM to STL Conversion Guide",
         "href": "/convert/rhino-3dm-to-stl"
       },
       {
@@ -1475,8 +1467,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/catia-shortcuts-sheet"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
@@ -1753,8 +1745,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/freecad-shortcuts-sheet"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -2061,8 +2053,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/onshape-shortcuts-sheet"
       },
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
         "label": "STEP File Header Parser",
@@ -2356,8 +2348,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/solid-edge-shortcuts-sheet"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STEP File Header Parser",
@@ -2663,12 +2655,12 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/inventor-shortcuts-sheet"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       }
     ],
     "pros": [
@@ -2973,8 +2965,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/creo-shortcuts-sheet"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
@@ -3253,8 +3245,8 @@ export const c2Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -3544,12 +3536,12 @@ export const c2Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -3810,8 +3802,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -4076,12 +4068,12 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STEP File Header Parser",
@@ -4370,8 +4362,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
         "label": "3ds Max Shortcuts Sheet",
@@ -4649,8 +4641,8 @@ export const c2Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
         "label": "3D Print Cost & Time Estimator",
@@ -4938,8 +4930,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/stl-mesh-checker"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STEP File Header Parser",
@@ -5217,8 +5209,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
@@ -5498,12 +5490,12 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/autocad-vs-zwcad-shortcuts"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       }
     ],
     "pros": [
@@ -5781,12 +5773,12 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -6044,12 +6036,12 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       },
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -6315,8 +6307,8 @@ export const c2Tools: Tool[] = [
     ],
     "related_links": [
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -6576,16 +6568,12 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
         "href": "/toolbox/step-file-header-parser"
-      },
-      {
-        "label": "CAD File Format Converters",
-        "href": "/convert"
       }
     ],
     "pros": [
@@ -6872,16 +6860,12 @@ export const c2Tools: Tool[] = [
         "href": "/convert"
       },
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
-      },
-      {
         "label": "STEP File Header Parser",
         "href": "/toolbox/step-file-header-parser"
       },
       {
-        "label": "Online STEP to OBJ & glTF",
-        "href": "/toolbox/online-step-to-obj-gltf-converter"
+        "label": "STEP to glTF Conversion Guide",
+        "href": "/convert/step-to-gltf"
       }
     ],
     "pros": [
@@ -7165,8 +7149,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
+        "label": "CAD Format Conversion Guides",
+        "href": "/convert"
       },
       {
         "label": "STEP File Header Parser",
@@ -7443,8 +7427,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "STL Mesh Diagnostic Checker",
@@ -7987,10 +7971,6 @@ export const c2Tools: Tool[] = [
       {
         "label": "CAD File Format Converters",
         "href": "/convert"
-      },
-      {
-        "label": "Cloud DWG to STEP & IGES",
-        "href": "/toolbox/cloud-dwg-to-step-iges-converter"
       }
     ],
     "pros": [
@@ -8177,8 +8157,8 @@ export const c2Tools: Tool[] = [
     "external_ratings": [],
     "related_links": [
       {
-        "label": "Online STEP to STL Slicer",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       },
       {
         "label": "3D Print Cost & Time Estimator",
@@ -8311,8 +8291,8 @@ export const c2Tools: Tool[] = [
         "href": "/toolbox/parametric-3d-part-generator"
       },
       {
-        "label": "Online STEP to STL Slicer Helper",
-        "href": "/toolbox/online-step-to-stl-slicer-helper"
+        "label": "STEP to STL Conversion Guide",
+        "href": "/convert/step-to-stl"
       }
     ],
     "pricing_tiers": [

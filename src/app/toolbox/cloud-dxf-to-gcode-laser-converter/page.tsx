@@ -34,7 +34,7 @@ export default function CloudDxfToGcodeLaserConverterPage() {
           </div>
           <div className="max-w-[1000px] mx-auto px-6 md:px-12 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-base font-black bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-6 uppercase tracking-[0.15em]">
-              100% Browser-Local ASCII Compiler
+              Browser-Local ASCII DXF Generator
             </div>
             <h1 className="text-3xl md:text-4xl font-black mb-6 tracking-tight leading-tight">
               Client-Side ASCII DXF to 2D Laser G-Code Generator

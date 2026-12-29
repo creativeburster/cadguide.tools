@@ -680,27 +680,27 @@ function FormatQuickToolsHub({ slug, formatName }: { slug: string; formatName: s
 
   if (s === 'ifc' || s === 'rvt') {
     links.push(
-      { title: 'Revit (.RVT) to IFC Converter', badge: 'Top BIM Converter', href: '/convert/revit-to-ifc', desc: 'Convert native Revit projects to ISO 16739 IFC2x3 & IFC4.' },
-      { title: 'BIM IFC Model Size Optimizer', badge: 'Size Reducer', href: '/toolbox/ifc-model-size-optimizer', desc: 'Reduce bloated IFC exports by up to 85% via LoD & IFCZIP.' },
-      { title: 'IFC2x3 vs IFC4 Schema Analyzer', badge: 'Standard Diff', href: '/toolbox/ifc-schema-analyzer', desc: 'Inspect IFC2x3, IFC4 & IFC4.3 schema classes, MVD headers & entity counts.' }
+      { title: 'Revit (.RVT) to IFC Conversion Guide', badge: 'Top BIM Workflow', href: '/convert/revit-to-ifc', desc: 'Convert native Revit projects to ISO 16739 IFC2x3 & IFC4 with verified export settings.' },
+      { title: 'Revit Warnings & Cleanup Wizard', badge: 'Model Health', href: '/toolbox/revit-warnings-cleanup-wizard', desc: 'Diagnose and clean oversized BIM models, duplicate elements, and slow views.' },
+      { title: 'IFC-SPF Schema & Hierarchy Validator', badge: 'Browser Local', href: '/toolbox/online-ifc-viewer-validator', desc: 'Inspect IFC2x3/IFC4 FILE_SCHEMA headers, spatial hierarchy entities & entity counts locally.' }
     );
   } else if (s === '3mf' || s === 'stl' || s === 'obj') {
     links.push(
-      { title: 'STL / 3MF Mesh Polygon Decimator', badge: 'Size Reducer', href: '/toolbox/stl-mesh-decimator-reducer', desc: 'Reduce multi-million triangle meshes without losing print accuracy.' },
-      { title: 'Inventor IPT to STL Converter', badge: '3D Print Ready', href: '/convert/ipt-to-stl', desc: 'Export parametric mechanical parts to watertight 3D print meshes.' },
+      { title: 'STL Mesh Integrity & Slicer Checker', badge: 'Mesh QA', href: '/toolbox/stl-mesh-checker', desc: 'Inspect triangle count, bounding box, watertight closure, and print readiness locally.' },
+      { title: 'Inventor IPT to STL Conversion Guide', badge: '3D Print Ready', href: '/convert/ipt-to-stl', desc: 'Export parametric mechanical parts to watertight 3D print meshes.' },
       { title: 'Non-Manifold Mesh Defect Checker', badge: 'Slicer QA', href: '/toolbox/non-manifold-mesh-checker', desc: 'Verify watertight closure & normal orientation before slicing.' }
     );
   } else if (s === 'step' || s === 'iges' || s === 'sldprt' || s === 'catpart' || s === 'nxprt' || s === 'ipt') {
     links.push(
-      { title: 'SLDPRT / CATPart / NX to STEP', badge: 'B-Rep Exchange', href: s === 'catpart' ? '/convert/catpart-to-step' : s === 'nxprt' ? '/convert/nx-prt-to-step' : '/convert/sldprt-to-step', desc: 'Lossless neutral ISO 10303-21 B-Rep solid assembly conversion.' },
-      { title: 'STEP Assembly Defeature & Reducer', badge: 'Size Optimizer', href: '/toolbox/step-file-size-reducer', desc: 'Strip internal fasteners & threads to shrink 300MB+ STEP files.' },
+      { title: 'SLDPRT / CATPart / NX to STEP Guide', badge: 'B-Rep Exchange', href: s === 'catpart' ? '/convert/catpart-to-step' : s === 'nxprt' ? '/convert/nx-prt-to-step' : '/convert/sldprt-to-step', desc: 'Lossless neutral ISO 10303-21 B-Rep solid assembly conversion settings and tools.' },
+      { title: 'STEP to STL Tessellation Guide', badge: '3D Print Prep', href: '/convert/step-to-stl', desc: 'Configure chordal deviation and angular tolerance for clean B-Rep to mesh export.' },
       { title: 'STEP AP203 / AP214 / AP242 Parser', badge: 'PMI Standard', href: '/toolbox/step-file-header-parser', desc: 'Inspect STEP schemas, authoring CAD kernel origins, and units in-browser.' }
     );
   } else {
     links.push(
-      { title: 'DWG Bloat & File Size Reducer', badge: 'Size Optimizer', href: '/toolbox/dwg-file-size-reducer', desc: 'Purge orphaned DGN linetypes, RegApps & scale lists in seconds.' },
-      { title: 'Online CAD File Compressor', badge: '#1 Popular Utility', href: '/toolbox/online-cad-file-compressor', desc: 'Universal CAD & 3D assembly compression and preflight studio.' },
-      { title: 'AutoCAD DWG Version Checker', badge: 'AC1018–AC1032', href: '/toolbox/dwg-version-checker', desc: 'Verify DWG header versions and down-saving compatibility risks.' }
+      { title: 'Drawing Lag & DWG Database Cleaner', badge: 'DWG Optimizer', href: '/toolbox/drawing-lag-performance-cleaner', desc: 'Purge orphaned DGN linetypes, RegApps & scale lists to shrink bloated DWGs.' },
+      { title: 'CAD Format Conversion Hub', badge: '47 Format Guides', href: '/convert', desc: 'Explore verified desktop and cloud conversion workflows across 47 CAD/BIM format pairs.' },
+      { title: 'AutoCAD DWG Version Checker', badge: 'AC1018–AC1032', href: '/toolbox/dwg-version-checker', desc: 'Verify DWG header versions and down-saving compatibility risks locally.' }
     );
   }
 
@@ -712,11 +712,11 @@ function FormatQuickToolsHub({ slug, formatName }: { slug: string; formatName: s
             Instant {formatName} Engineering Utilities
           </span>
           <h2 className="text-lg font-black text-white">
-            Convert, Compress & Inspect {formatName} Files Online
+            Convert, Validate &amp; Inspect {formatName} Workflows
           </h2>
         </div>
-        <Link href="/toolbox/online-cad-file-compressor" className="text-xs font-bold text-indigo-300 hover:text-white underline">
-          Universal File Compressor →
+        <Link href="/convert" className="text-xs font-bold text-indigo-300 hover:text-white underline">
+          All CAD Conversion Guides →
         </Link>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

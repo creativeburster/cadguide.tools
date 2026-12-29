@@ -73,10 +73,10 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Empirical R/T neutral axis shift and flat pattern blank calculations'
     },
     {
-      label: 'Online CAD File Compressor',
-      href: '/toolbox/online-cad-file-compressor',
-      badge: 'Utility',
-      desc: 'Compress massive assembly STEP/SLDPRT files up to 80%'
+      label: 'CAD Format Conversion Guides',
+      href: '/convert',
+      badge: 'Workflow',
+      desc: 'Verified desktop and cloud workflows for STEP, SLDPRT, IGES, and STL translation'
     }
   ],
   revit: [
@@ -141,10 +141,10 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Detect non-manifold edges, normal flips, and manifold voids'
     },
     {
-      label: 'STL / OBJ Mesh Decimator Calc',
-      href: '/toolbox/stl-mesh-decimator-reducer',
-      badge: 'Size Reducer',
-      desc: 'Calculate polygon reduction and ASCII-to-Binary STL file savings'
+      label: 'STL 3D Mesh Viewer & Inspector',
+      href: '/toolbox/stl-3d-mesh-viewer',
+      badge: '3D Viewer',
+      desc: 'Inspect triangle counts, bounding dimensions, and mesh geometry locally in-browser'
     }
   ],
   nx: [
@@ -175,8 +175,8 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Eliminate TIN surface regen freezes, missing .mms errors, and slow corridor rebuilds'
     },
     {
-      label: 'DWG File Size & RegApp Bloat Reducer',
-      href: '/toolbox/dwg-file-size-reducer',
+      label: 'Drawing Lag & DWG Bloat Cleaner',
+      href: '/toolbox/drawing-lag-performance-cleaner',
       badge: 'DWG Cleaner',
       desc: 'Purge orphaned DGN linetypes, RegApps, and proxy graphics from heavy site DWGs'
     },
@@ -189,16 +189,16 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
   ],
   kicad: [
     {
-      label: 'PCB Trace Width & Current Calculator',
-      href: '/toolbox/ipc-2221-pcb-trace-width-calculator',
-      badge: 'IPC-2221',
-      desc: 'Calculate internal and external copper trace width for target temperature rise'
+      label: 'Wire Gauge & Ampacity Calculator',
+      href: '/toolbox/wire-gauge-awg-calculator',
+      badge: 'Electrical',
+      desc: 'Calculate AWG/mm² conductor sizing and current carrying capacity'
     },
     {
-      label: 'Gerber & Drill File Pre-Flight Viewer',
-      href: '/toolbox/gerber-rs274x-drill-file-checker',
+      label: 'PCB Gerber RS-274X & Drill Viewer',
+      href: '/toolbox/online-gerber-pcb-viewer',
       badge: 'CAM Check',
-      desc: 'Inspect RS-274X Gerber layers, solder mask clearances, and Excellon drill hits'
+      desc: 'Inspect RS-274X Gerber layers, aperture tables, and Excellon drill hits locally'
     },
     {
       label: 'Electrical Schematic Symbols Reference',
@@ -215,10 +215,10 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Convert CATIA V5/3DEXPERIENCE parts and products to neutral STEP AP214/AP242'
     },
     {
-      label: 'STEP Assembly Defeature & Size Reducer',
-      href: '/toolbox/step-file-size-reducer',
-      badge: 'Size Optimizer',
-      desc: 'Shrink 300MB+ automotive & aerospace STEP assemblies for fast supplier exchange'
+      label: 'STEP File Header & Schema Parser',
+      href: '/toolbox/step-file-header-parser',
+      badge: 'B-Rep Audit',
+      desc: 'Inspect STEP AP203/AP214/AP242 schema headers, units, and authoring CAD kernels locally'
     },
     {
       label: 'Cross-CAD Command & Feature Translator',
@@ -241,8 +241,8 @@ const CROSS_DISCOVERY_MAP: Record<string, { label: string; href: string; badge: 
       desc: 'Calculate 5-year team license savings when switching from annual rental to perpetual CAD'
     },
     {
-      label: 'DWG Bloat & File Size Reducer',
-      href: '/toolbox/dwg-file-size-reducer',
+      label: 'Drawing Lag & DWG Bloat Cleaner',
+      href: '/toolbox/drawing-lag-performance-cleaner',
       badge: 'DWG Optimizer',
       desc: 'Clean bloated DWG files for smooth panning and plotting in IntelliCAD / DWG engines'
     }
@@ -351,10 +351,10 @@ export default function ShortcutCheatsheetClient({
     // Fallback general comparisons
     return [
       {
-        label: 'Online CAD File Compressor',
-        href: '/toolbox/online-cad-file-compressor',
-        badge: 'Popular',
-        desc: 'Reduce file sizes of 3D models and drawing databases'
+        label: 'CAD Format Conversion Guides',
+        href: '/convert',
+        badge: '47 Guides',
+        desc: 'Verified desktop and cloud conversion workflows across CAD, BIM, and 3D mesh formats'
       },
       {
         label: 'Cross-CAD Command & Feature Translator',

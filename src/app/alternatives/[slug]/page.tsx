@@ -77,9 +77,10 @@ function whyTryInstead(target: Tool, alt: Tool): string {
   if (newPlats.length > 0) {
     bits.push(`it also runs on ${newPlats.join(' / ')}`);
   }
-  // Score callout
-  if (alt.score >= target.score + 0.2) {
-    bits.push(`its expert score (${alt.score}/5) edges ahead`);
+  // External third-party rating callout (only when verified external ratings exist)
+  if (alt.external_ratings && alt.external_ratings.length > 0) {
+    const topExt = alt.external_ratings[0];
+    bits.push(`it holds ${topExt.score}/${topExt.max} on ${topExt.source} (${topExt.count.toLocaleString()} reviews)`);
   }
   // Strong differentiator from pros
   if (bits.length < 2 && alt.pros && alt.pros.length > 0) {
@@ -444,10 +445,15 @@ function renderAlternativesList(tool: Tool, alts: Tool[], style: AlternativeStyl
                     {pricingLabel(alt)} · {alt.platforms.join(' / ')}
                   </span>
                 </div>
-                <div className="mt-1 flex items-center gap-2">
-                  <span className="text-sm text-amber-500 font-bold">★ {alt.score.toFixed(1)}</span>
-                  <span className="text-xs text-slate-400">/ 5 Editor Rating</span>
-                </div>
+                {alt.external_ratings && alt.external_ratings.length > 0 && (
+                  <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-600">
+                    {alt.external_ratings.slice(0, 2).map((r) => (
+                      <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70 text-amber-800 font-semibold">
+                        ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                      </span>
+                    ))}
+                  </div>
+                )}
                 <p className="mt-3 text-slate-700 leading-relaxed text-sm sm:text-base">
                   {alt.short_desc}
                 </p>
@@ -682,7 +688,10 @@ export default async function AlternativesPage(
                   {tool.name}
                 </Link>
                 <div className="mt-1 text-xs text-slate-500 font-semibold">
-                  {pricingLabel(tool)} · {tool.platforms.join(' / ')} · Editor Score: ★ {tool.score.toFixed(1)}/5
+                  {pricingLabel(tool)} · {tool.platforms.join(' / ')}
+                  {tool.external_ratings && tool.external_ratings.length > 0
+                    ? ` · ${tool.external_ratings[0].source}: ★ ${tool.external_ratings[0].score.toFixed(1)}/${tool.external_ratings[0].max}`
+                    : ''}
                 </div>
               </div>
             </div>

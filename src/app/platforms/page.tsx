@@ -6,7 +6,7 @@ import { pageMetadata, siteBreadcrumbLd } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'CAD Software by Operating System & Platform',
   description:
-    'Find CAD, BIM, CAE, and EDA tools for your operating system. Windows, macOS, Linux, Web, iPad/iOS, and Android CAD options — ranked by score and reviews.',
+    'Find CAD, BIM, CAE, and EDA tools for your operating system. Windows, macOS, Linux, Web, iPad/iOS, and Android CAD options — compiled from official specs and verified third-party reviews.',
   path: '/platforms',
 });
 
@@ -34,7 +34,7 @@ export default function PlatformsIndexPage() {
           <p className="mt-4 text-lg text-slate-600 leading-relaxed">
             Most CAD comparison sites assume Windows. We don&apos;t. Pick your
             platform below to see every tool in our catalog that runs natively
-            on it, ranked by expert score and customer reviews.
+            on it, organized by verified third-party reviews and official specs.
           </p>
         </header>
 

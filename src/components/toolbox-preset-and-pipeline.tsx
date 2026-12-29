@@ -34,7 +34,7 @@ const WORKFLOW_CHAINS: Record<
   sheet_metal: {
     pipelineTitle: 'Sheet Metal Fabrication & Nesting Pipeline',
     upstream: {
-      slug: 'sheet-metal-gauge-chart',
+      slug: 'sheet-metal-gauge-thickness-chart',
       stage: '1. Material & Gauge',
       label: 'Sheet Metal Gauge & Thickness Chart',
       desc: 'Verify standard steel, stainless, and aluminum sheet thickness before bend calculation.',
@@ -93,7 +93,7 @@ const WORKFLOW_CHAINS: Record<
         desc: 'Calculate exact pre-tap drill diameter for 65%–75% thread engagement.',
       },
       {
-        slug: 'bolt-torque-preload-calculator',
+        slug: 'screw-torque-preload-calculator',
         stage: '3. Assembly Preload',
         label: 'Bolt Tightening Torque & Preload Calculator',
         desc: 'Determine assembly wrench torque and clamp load per VDI 2230.',

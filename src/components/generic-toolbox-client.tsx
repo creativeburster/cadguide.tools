@@ -8,18 +8,12 @@ import {
   Check, 
   Copy, 
   Search, 
-  UploadCloud, 
-  CheckCircle2, 
-  AlertTriangle, 
   FileCode, 
-  Sliders, 
   Layers, 
   BookOpen, 
   ShieldCheck, 
-  Zap, 
   Calculator, 
   Wrench,
-  HelpCircle,
   FileCheck2,
   Printer
 } from 'lucide-react';
@@ -983,16 +977,11 @@ const REFERENCE_DATASETS: Record<string, {
 // 精确别名映射字典（严禁使用单段子串模糊匹配，杜绝公差表/钣金表张冠李戴）
 const SLUG_TO_DATASET_MAP: Record<string, string> = {
   'autocad-250-commands-reference': 'autocad-250-commands-reference',
-  'autocad-commands-cheatsheet': 'autocad-250-commands-reference',
   'autocad-3d-shortcuts-cheatsheet': 'autocad-3d-shortcuts-cheatsheet',
   'drawing-standards-comparison-reference': 'drawing-standards-comparison-reference',
   'standard-fasteners-specification-library': 'standard-fasteners-specification-library',
   'autocad-system-variables-reference': 'autocad-system-variables-reference',
-  'autocad-dwg-version-feature-matrix': 'autocad-dwg-version-feature-matrix',
-  'dwg-version-compatibility-matrix': 'autocad-dwg-version-feature-matrix',
-  'cad-version-feature-matrix': 'autocad-dwg-version-feature-matrix',
   'iso-286-tolerance-table': 'iso-286-tolerance-table',
-  'iso-286-limits-fits-calculator': 'iso-286-tolerance-table',
   'sheet-metal-gauge-thickness-chart': 'sheet-metal-gauge-thickness-chart',
   'standard-ball-bearing-library': 'standard-ball-bearing-library',
   'engineering-plastics-properties-table': 'engineering-plastics-properties-table',
@@ -1000,7 +989,6 @@ const SLUG_TO_DATASET_MAP: Record<string, string> = {
   'unc-unf-thread-pitch-tap-drill': 'unc-unf-thread-pitch-tap-drill',
   'ansi-b1-1-unified-screw-threads-library': 'unc-unf-thread-pitch-tap-drill',
   'metric-thread-spec-table': 'metric-thread-spec-table',
-  'iso-metric-thread-table': 'metric-thread-spec-table',
   'step-ap214-vs-step-ap242-comparator': 'step-ap214-vs-step-ap242-comparator',
   'step-ap214-vs-ap242-comparator': 'step-ap214-vs-step-ap242-comparator',
   'solidworks-inventor-nx-kernel-matrix': 'solidworks-inventor-nx-kernel-matrix',
@@ -1010,7 +998,6 @@ const SLUG_TO_DATASET_MAP: Record<string, string> = {
   'fdm-3d-printing-filament-comparison': 'fdm-3d-printing-filament-comparison',
   'fdm-filament-selector-comparator': 'fdm-3d-printing-filament-comparison',
   'fdm-3d-printing-filament-properties-chart': 'fdm-3d-printing-filament-properties-chart',
-  '3d-printing-parameters-reference-chart': 'fdm-3d-printing-filament-properties-chart',
   'iges-vs-step-data-loss-matrix': 'iges-vs-step-data-loss-matrix',
   'iges-vs-step-comparator': 'iges-vs-step-data-loss-matrix',
   'pvc-pipe-schedule-40-80-dimensions-table': 'pvc-pipe-schedule-40-80-dimensions-table',
@@ -1021,7 +1008,6 @@ const SLUG_TO_DATASET_MAP: Record<string, string> = {
   'welding-symbols-cheatsheet': 'welding-symbols-cheatsheet',
   'fastener-strength-grade-reference': 'fastener-strength-grade-reference',
   'cnc-tool-specifications-reference': 'cnc-tool-specifications-reference',
-  'cnc-feeds-speeds-starting-values-chart': 'cnc-tool-specifications-reference',
   'revit-family-formula-reference': 'revit-family-formula-reference',
   'material-properties-database': 'material-properties-database',
   'cad-symbol-block-library': 'cad-symbol-block-library',
@@ -1392,9 +1378,6 @@ const TROUBLESHOOT_DATASETS: Record<string, {
 const INITIAL_PARAMS: Record<string, [number, number, number]> = {
   'thread-engagement-length-checker': [10, 1.5, 1.0],
   'cam-profile-generator': [40, 15, 120],
-  'step-file-size-reducer': [240, 65, 1.0],
-  'stl-mesh-decimator-reducer': [2500, 75, 0.02],
-  'ifc-model-size-optimizer': [450, 70, 1.0],
   'cad-subscription-vs-perpetual-roi-calculator': [10, 2030, 899],
   'cad-floating-license-seat-calculator': [35, 3.0, 2200],
 };
@@ -1402,17 +1385,6 @@ const INITIAL_PARAMS: Record<string, [number, number, number]> = {
 export default function GenericToolboxClient({ tool }: GenericToolboxClientProps) {
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const [searchTerm, setSearchTerm] = useState('');
-  const [activeTab, setActiveTab] = useState<'main' | 'sponsor' | 'kb'>('main');
-
-  // 本地真实文件检测状态（供 Viewer / Validator / Converter 使用）
-  const fileInputRef = React.useRef<HTMLInputElement | null>(null);
-  const [fileDetails, setFileDetails] = useState<{
-    name: string;
-    size: string;
-    type: string;
-    headerPreview?: string;
-    detectedFormat?: string;
-  } | null>(null);
 
   // 纯前端计算器交互状态（供 Calculator / Generator 类使用）
   const initialParams = INITIAL_PARAMS[tool.slug] || [100, 25, 1.5];
@@ -1424,55 +1396,6 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     navigator.clipboard.writeText(text);
     setCopiedKey(key);
     setTimeout(() => setCopiedKey(null), 2000);
-  };
-
-  const processRealFile = (file: File) => {
-    const sizeStr = file.size > 1024 * 1024 
-      ? `${(file.size / (1024 * 1024)).toFixed(2)} MB`
-      : `${(file.size / 1024).toFixed(1)} KB`;
-    
-    const ext = file.name.split('.').pop()?.toUpperCase() || 'CAD';
-    
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      const buffer = e.target?.result as ArrayBuffer;
-      if (buffer) {
-        const bytes = new Uint8Array(buffer.slice(0, 64));
-        let headerStr = '';
-        for (let i = 0; i < Math.min(bytes.length, 32); i++) {
-          const char = String.fromCharCode(bytes[i]);
-          headerStr += (bytes[i] >= 32 && bytes[i] <= 126) ? char : '.';
-        }
-
-        let detected = `${ext} Document`;
-        if (headerStr.startsWith('AC1032')) detected = 'AutoCAD DWG (Release 2018-2025+)';
-        else if (headerStr.startsWith('AC1027')) detected = 'AutoCAD DWG (Release 2013-2017)';
-        else if (headerStr.startsWith('AC1024')) detected = 'AutoCAD DWG (Release 2010-2012)';
-        else if (headerStr.startsWith('AC1021')) detected = 'AutoCAD DWG (Release 2007-2009)';
-        else if (headerStr.startsWith('AC10')) detected = 'AutoCAD DWG Binary Container';
-        else if (headerStr.includes('ISO-10303-21')) detected = 'STEP 3D B-Rep (ISO 10303-21 Standard)';
-        else if (headerStr.includes('SECTION') || headerStr.includes('HEADER')) detected = 'ASCII DXF Database';
-        else if (headerStr.startsWith('solid')) detected = 'ASCII STL Triangulated Mesh';
-        else if (headerStr.startsWith('%PDF')) detected = 'Adobe PDF Vector Container';
-        else if (headerStr.includes('<svg') || headerStr.includes('xml')) detected = 'Scalable Vector Graphics (SVG)';
-
-        setFileDetails({
-          name: file.name,
-          size: sizeStr,
-          type: ext,
-          headerPreview: headerStr.slice(0, 24),
-          detectedFormat: detected
-        });
-      }
-    };
-    reader.readAsArrayBuffer(file.slice(0, 128));
-  };
-
-  const handleFileDrop = (e: React.DragEvent) => {
-    e.preventDefault();
-    if (e.dataTransfer.files && e.dataTransfer.files[0]) {
-      processRealFile(e.dataTransfer.files[0]);
-    }
   };
 
   // 根据当前 slug 精确检索参考数据（杜绝模糊单段匹配穿帮）
@@ -1509,87 +1432,9 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
     );
   }, [referenceData, searchTerm]);
 
-  // 学科分类计算器 Schema（针对全部 19 个动态计算器提供 1 对 1 教科书级精确工程公式，杜绝任何笼统兜底）
+  // 学科分类计算器 Schema（针对动态计算器提供 1 对 1 教科书级精确工程公式，杜绝任何笼统兜底）
   const calcSchema = useMemo(() => {
     const s = tool.slug.toLowerCase();
-
-
-    // A1. STEP / SLDASM 装配体去特征瘦身计算器 (step-file-size-reducer)
-    if (s === 'step-file-size-reducer') {
-      return {
-        labelA: 'Original STEP / Assembly Size (MB)',
-        labelB: 'Defeature Level (% Fasteners & Fillets Stripped, 10–90%)',
-        labelC: 'Compression Mode (1 = Uncompressed .stp, 2 = .stp.Z / 7z)',
-        formula: 'Size_defeatured = S_orig · (1 − 0.78 · η_defeature) • Size_archive = Size_defeatured · (Mode ≥ 2 ? 0.22 : 1.0)',
-        unit: 'MB (Optimized)',
-        secondaryLabel: 'Total Size Reduction & Estimated Email/Upload Readiness',
-        desc: 'Projected STEP File Footprint After Removing Internal Hardware, Threads & Small Fillets',
-        calc: (a: number, b: number, c: number) => {
-          const orig = Math.max(1, a);
-          const stripPct = Math.max(5, Math.min(95, b)) / 100;
-          const isZipped = c >= 1.5;
-          const afterDefeature = orig * (1 - 0.78 * stripPct);
-          const finalMb = isZipped ? afterDefeature * 0.22 : afterDefeature;
-          const savedPct = ((1 - finalMb / orig) * 100).toFixed(1);
-          return {
-            primary: finalMb.toFixed(1),
-            secondary: `-${savedPct}% Saved (${orig.toFixed(0)} MB → ${finalMb.toFixed(1)} MB${isZipped ? ' + ZIP' : ''})`,
-            pass: finalMb <= 50
-          };
-        }
-      };
-    }
-
-    // A2. 3D 打印 STL / OBJ 网格减面与二进制体积换算器 (stl-mesh-decimator-reducer)
-    if (s === 'stl-mesh-decimator-reducer') {
-      return {
-        labelA: 'Original Triangle Count (×1,000 Facets, e.g. 2500 = 2.5M)',
-        labelB: 'Target Decimation Reduction Ratio (%, 10–95%)',
-        labelC: 'Chordal Tolerance Deviation (mm)',
-        formula: 'N_rem = N_orig · (1 − R_dec) • Size_Bin = (N_rem · 50 bytes + 84) / 1024² • Size_ASCII ≈ 5.2 × Size_Bin',
-        unit: 'MB (Binary STL)',
-        secondaryLabel: 'Remaining Triangles & ASCII vs. Binary Savings',
-        desc: 'Exact Binary STL File Size (50 Bytes/Triangle) After Mesh Decimation',
-        calc: (a: number, b: number, c: number) => {
-          const origK = Math.max(1, a);
-          const decRatio = Math.max(0, Math.min(98, b)) / 100;
-          const remTriangles = origK * 1000 * (1 - decRatio);
-          const binMb = (remTriangles * 50 + 84) / (1024 * 1024);
-          const origAsciiMb = (origK * 1000 * 260) / (1024 * 1024);
-          return {
-            primary: binMb.toFixed(2),
-            secondary: `${(remTriangles / 1000).toFixed(0)}k tris (vs ${origAsciiMb.toFixed(0)} MB ASCII) • Tol: ${c.toFixed(3)} mm`,
-            pass: binMb <= 100 && c <= 0.05
-          };
-        }
-      };
-    }
-
-    // A3. BIM Revit to IFC 模型体积优化与 IFCZIP 计算器 (ifc-model-size-optimizer)
-    if (s === 'ifc-model-size-optimizer') {
-      return {
-        labelA: 'Uncompressed .IFC File Size (MB)',
-        labelB: 'Tessellation & Property Strip Factor (%, 20–85%)',
-        labelC: 'Enable IFCZIP Archive Packaging (1 = .ifcZip, 0 = Raw .ifc)',
-        formula: 'S_clean = S_raw · (1 − 0.65 · η_lod) • S_ifczip = S_clean · 0.18 (ISO 10303-21 ZIP Deflate)',
-        unit: 'MB',
-        secondaryLabel: 'Total Reduction Ratio & CDE Upload Status',
-        desc: 'Optimized IFC4 Reference View / IFCZIP Deliverable Footprint',
-        calc: (a: number, b: number, c: number) => {
-          const rawMb = Math.max(1, a);
-          const optRatio = Math.max(0, Math.min(90, b)) / 100;
-          const useZip = c >= 0.5;
-          const cleanedMb = rawMb * (1 - 0.65 * optRatio);
-          const finalMb = useZip ? cleanedMb * 0.18 : cleanedMb;
-          const reduction = ((1 - finalMb / rawMb) * 100).toFixed(1);
-          return {
-            primary: finalMb.toFixed(1),
-            secondary: `-${reduction}% (${rawMb.toFixed(0)} MB → ${finalMb.toFixed(1)} MB ${useZip ? '.ifcZIP' : '.ifc'})`,
-            pass: finalMb <= 150
-          };
-        }
-      };
-    }
 
     // B1. CAD 订阅制 vs 永久买断制 5 年总成本 TCO 计算器 (cad-subscription-vs-perpetual-roi-calculator)
     if (s === 'cad-subscription-vs-perpetual-roi-calculator') {
@@ -2156,169 +2001,6 @@ export default function GenericToolboxClient({ tool }: GenericToolboxClientProps
             primary: qRad.toFixed(1),
             secondary: bal,
             pass: qRad <= 29.0
-          };
-        }
-      };
-    }
-
-    // 20. BIM 构件混凝土方量与钢筋用量估算器 (online-bim-quantity-estimator)
-    if (s === 'online-bim-quantity-estimator') {
-      return {
-        labelA: 'Gross Floor / Slab Area A (m²)',
-        labelB: 'Equivalent Structural Thickness t (cm)',
-        labelC: 'Rebar Density Ratio ρ_s (×100 kg/m³)',
-        formula: 'V_conc = A · (t / 100) · (1 + f_waste) • M_rebar = V_conc · ρ_s (RICS NRM2 / CSI MasterFormat Div 03)',
-        unit: 'm³ Concrete',
-        secondaryLabel: 'Estimated Reinforcing Steel Tonnage M_rebar',
-        desc: 'Net Concrete Volume (incl. 3% waste) & Reinforcing Rebar Mass',
-        calc: (a: number, b: number, c: number) => {
-          const area = Math.max(10, a);
-          const thickM = Math.max(0.08, b / 100);
-          const rebarRate = Math.max(50, c * 95);
-          const vConc = area * thickM * 1.03;
-          const mRebarTons = (vConc * rebarRate) / 1000;
-          return {
-            primary: vConc.toFixed(1),
-            secondary: `${mRebarTons.toFixed(2)} metric tons Rebar (${rebarRate.toFixed(0)} kg/m³)`,
-            pass: thickM >= 0.12
-          };
-        }
-      };
-    }
-
-    // 21. CNC 激光/等离子板材套料排版利用率优化计算器 (online-cnc-nesting-optimizer)
-    if (s === 'online-cnc-nesting-optimizer') {
-      return {
-        labelA: 'Single Part Blank Area A_part (cm²)',
-        labelB: 'Nested Parts per Sheet N_parts',
-        labelC: 'Standard Sheet Size Factor (1.5 = 1500×3000 mm)',
-        formula: 'η_nest = (N_parts · A_part + A_kerf) / A_sheet × 100% • Scrap = 100% - η_nest (ISO 9013 Laser/Plasma Nesting)',
-        unit: '% Yield',
-        secondaryLabel: 'Sheet Scrap Ratio & Utilized Area (m²)',
-        desc: 'True Sheet Metal Nesting Material Utilization Efficiency η_nest',
-        calc: (a: number, b: number, c: number) => {
-          const partM2 = Math.max(0.001, a / 10000);
-          const count = Math.max(1, Math.round(b));
-          const sheetM2 = Math.max(1.0, c * 3.0);
-          const usedM2 = Math.min(sheetM2 * 0.96, partM2 * count);
-          const yieldPct = (usedM2 / sheetM2) * 100;
-          const scrapPct = 100 - yieldPct;
-          return {
-            primary: yieldPct.toFixed(1),
-            secondary: `Scrap = ${scrapPct.toFixed(1)}% (${usedM2.toFixed(2)} / ${sheetM2.toFixed(2)} m²)`,
-            pass: yieldPct >= 72.0
-          };
-        }
-      };
-    }
-
-    // 22. CFD 流体雷诺数与边界层第一层网格 Y+ 厚度计算器 (online-cfd-simulation-platform)
-    if (s === 'online-cfd-simulation-platform') {
-      return {
-        labelA: 'Freestream Flow Velocity U_∞ (m/s)',
-        labelB: 'Characteristic Chord / Pipe Length L (mm)',
-        labelC: 'Target Wall Mesh y⁺ Value (1.0 = k-ω SST)',
-        formula: 'Re = (ρ · U_∞ · L) / μ • C_f = 0.026 / Re^(1/7) • Δy₁ = (y⁺ · μ) / (ρ · u_τ) (Schlichting Boundary Layer Theory)',
-        unit: 'mm (Δy₁)',
-        secondaryLabel: 'Reynolds Number Re & Flow Regime',
-        desc: 'First Prism Layer Wall Mesh Height Δy₁ for Target y⁺',
-        calc: (a: number, b: number, c: number) => {
-          const vel = Math.max(0.1, a / 5);
-          const lenM = Math.max(0.01, b / 100);
-          const yPlus = Math.max(0.5, c);
-          const rho = 1.225;
-          const mu = 1.81e-5;
-          const re = (rho * vel * lenM) / mu;
-          const cf = 0.026 / Math.pow(re, 1 / 7);
-          const tauW = 0.5 * cf * rho * vel * vel;
-          const uTau = Math.sqrt(tauW / rho);
-          const dy1Mm = ((yPlus * mu) / (rho * uTau)) * 1000;
-          return {
-            primary: dy1Mm.toFixed(4),
-            secondary: `Re = ${(re / 1e5).toFixed(2)}×10⁵ (${re > 4000 ? 'Turbulent' : 'Laminar'})`,
-            pass: yPlus <= 5.0 || yPlus >= 30.0
-          };
-        }
-      };
-    }
-
-    // 23. FEA 有限元应力奇异与网格收敛安全系数校核器 (online-fea-simulation-platform)
-    if (s === 'online-fea-simulation-platform') {
-      return {
-        labelA: 'Peak Von Mises Stress σ_vm (MPa)',
-        labelB: 'Material Yield Strength R_p0.2 (×10 MPa)',
-        labelC: 'Stress Concentration / Mesh Factor K_t',
-        formula: 'σ_nom = σ_vm / K_t • FoS_yield = R_p0.2 / σ_vm • η_margin = FoS - 1 (ASME V&V 10 / NAFEMS FEA Standard)',
-        unit: 'FoS (Safety)',
-        secondaryLabel: 'Material Yield Utilization & Nominal Stress',
-        desc: 'Factor of Safety Against Von Mises Yield Criterion (Distortion Energy)',
-        calc: (a: number, b: number, c: number) => {
-          const svm = Math.max(1, a * 1.8);
-          const fy = Math.max(100, b * 14);
-          const kt = Math.max(1.0, c);
-          const fos = fy / svm;
-          const util = (svm / fy) * 100;
-          return {
-            primary: fos.toFixed(2),
-            secondary: `Utilization = ${util.toFixed(1)}% (σ_nom = ${(svm / kt).toFixed(1)} MPa)`,
-            pass: fos >= 1.5
-          };
-        }
-      };
-    }
-
-    // 24. 注塑模具模流锁模力与冷却时间计算器 (online-injection-mold-flow-analysis)
-    if (s === 'online-injection-mold-flow-analysis') {
-      return {
-        labelA: 'Total Projected Cavity Area A_proj (cm²)',
-        labelB: 'Mean Cavity Melt Pressure P_cav (MPa)',
-        labelC: 'Part Nominal Wall Thickness s (mm)',
-        formula: 'F_clamp = (A_proj · P_cav · 1.15) / 98.0665 [Tonnes] • t_cool ≈ (s² / (π² · α_eff)) · ln(4/π · ΔT) (Menges Mold Flow Eq)',
-        unit: 'Metric Tons',
-        secondaryLabel: 'Minimum Holding & Cooling Cycle Time t_cool (s)',
-        desc: 'Required Injection Molding Machine Clamping Tonnage (incl. 15% safety)',
-        calc: (a: number, b: number, c: number) => {
-          const areaCm2 = Math.max(5, a * 2.5);
-          const pCavMpa = Math.max(15, b * 1.6);
-          const wallMm = Math.max(0.8, c * 1.6);
-          // 1 cm² * 1 MPa = 100 N = 0.1 kN
-          const forceKn = areaCm2 * pCavMpa * 0.1 * 1.15;
-          const clampTons = forceKn / 9.80665;
-          const tCool = 2.15 * Math.pow(wallMm, 2);
-          return {
-            primary: clampTons.toFixed(1),
-            secondary: `F = ${forceKn.toFixed(0)} kN • Est. Cooling Time = ${tCool.toFixed(1)} s`,
-            pass: clampTons <= 850
-          };
-        }
-      };
-    }
-
-    // 25-27. 综合机械与多学科设计公式校核工作台 (mitcalc / ptc-mathcad / calculatoredge)
-    if (
-      s === 'mitcalc-mechanical-calculator-suite' ||
-      s === 'ptc-mathcad-engineering-calculator' ||
-      s === 'calculatoredge-multi-discipline-calculators'
-    ) {
-      return {
-        labelA: 'Transmitted Shaft Torque M_t (Nm)',
-        labelB: 'Simultaneous Bending Moment M_b (Nm)',
-        labelC: 'Shaft Diameter Factor (×20 mm)',
-        formula: 'M_eq = √(M_b² + 0.75 · M_t²) • σ_eq = (32 · M_eq) / (π · d³) ≤ σ_allow (ASME B106.1M / DIN 743 Shaft Design)',
-        unit: 'MPa',
-        secondaryLabel: 'Equivalent Moment M_eq & Fatigue Safety Factor',
-        desc: 'Combined Torsion-Bending Von Mises Equivalent Shaft Stress σ_eq',
-        calc: (a: number, b: number, c: number) => {
-          const mt = Math.max(5, a * 2.5);
-          const mb = Math.max(5, b * 6);
-          const diaMm = Math.max(12, c * 22);
-          const mEq = Math.sqrt(mb * mb + 0.75 * mt * mt);
-          const sigmaEq = (32 * mEq * 1000) / (Math.PI * Math.pow(diaMm, 3));
-          const sf = 240 / Math.max(1, sigmaEq);
-          return {
-            primary: sigmaEq.toFixed(1),
-            secondary: `M_eq = ${mEq.toFixed(1)} Nm • SF = ${sf.toFixed(2)} (d = ${diaMm.toFixed(0)} mm)`,
-            pass: sf >= 1.5
           };
         }
       };
@@ -2924,76 +2606,6 @@ EOF`;
     URL.revokeObjectURL(url);
   };
 
-  const isCompressorFamily = [
-    'online-cad-file-compressor',
-    'dwg-file-size-reducer',
-    'step-file-size-reducer',
-    'stl-mesh-decimator-reducer',
-    'ifc-model-size-optimizer'
-  ].includes(tool.slug);
-
-  const primaryThirdPartyVendor = useMemo(() => {
-    const s = tool.slug.toLowerCase();
-    if (s.includes('scan2cad')) {
-      return { name: 'Scan2CAD Official Suite', badge: 'Official Vendor', desc: 'AI-powered raster-to-vector conversion for architectural PDFs, scanned blueprints, and CNC DXF/DWG profiles.', url: 'https://www.scan2cad.com/' };
-    }
-    if (s.includes('cloudconvert')) {
-      return { name: 'CloudConvert CAD Converter', badge: 'Official Cloud API', desc: 'ISO-27001 certified cloud conversion supporting DWG, DXF, EPS, WMF, CGM, SVG, and PDF vector formats.', url: 'https://cloudconvert.com/cad-converter' };
-    }
-    if (s.includes('autodwg')) {
-      return { name: 'AutoDWG Converter Suite', badge: 'Official Vendor', desc: 'Dedicated standalone batch DWG/DXF/DWF to vector PDF and raster image conversion engine (R14–2026).', url: 'https://www.autodwg.com/pdf/' };
-    }
-    if (s.includes('anydwg')) {
-      return { name: 'AnyDWG Software', badge: 'Official Vendor', desc: 'Standalone batch DWG/DXF translator for PDF, Word DOC, SVG, and raster image outputs without AutoCAD.', url: 'https://anydwg.com/' };
-    }
-    if (s.includes('zamzar')) {
-      return { name: 'Zamzar CAD Conversion Portal', badge: 'Official Cloud', desc: 'Browser-based multi-format CAD to TIFF, BMP, GIF, PNG, and PDF document converter.', url: 'https://www.zamzar.com/converters/cad/' };
-    }
-    if (s.includes('total-cad-converter') || s.includes('plt-hpgl')) {
-      return { name: 'CoolUtils Total CAD Converter', badge: 'Official Vendor', desc: 'Batch convert legacy plotter PLT, HPGL, CGM, DWG, and DXF files to PDF/A, TIFF, and JPEG.', url: 'https://www.coolutils.com/TotalCADConverter' };
-    }
-    if (s.includes('emachineshop')) {
-      return { name: 'eMachineShop CAD Converter', badge: 'Official Free Tool', desc: 'Free online mechanical CAD translator for DXF, IGES, STEP, and STL manufacturing files.', url: 'https://www.emachineshop.com/free-online-cad-file-converter/' };
-    }
-    if (s.includes('mygeodata') || s.includes('shapefile') || s.includes('kml-gis')) {
-      return { name: 'MyGeodata Cloud GIS/CAD', badge: 'Official GIS Engine', desc: 'Convert between AutoCAD DWG/DXF, ESRI Shapefile (SHP), GeoJSON, and KML/KMZ with EPSG CRS transformation.', url: 'https://mygeodata.cloud/converter/' };
-    }
-    if (s.includes('datakit') || s.includes('crossmanager')) {
-      return { name: 'DataKit CrossManager', badge: 'Official B-Rep Translator', desc: 'Industrial native CAD translator supporting CATIA V5/V6, NX, Creo, SolidWorks, Inventor, JT, and STEP AP242.', url: 'https://www.datakit.com/en/cross_manager.php' };
-    }
-    if (s.includes('omniverse') || s.includes('cad-to-usd')) {
-      return { name: 'NVIDIA Omniverse CAD Converter', badge: 'Official USD Pipeline', desc: 'Convert industrial B-Rep assemblies (STEP, IGES, SolidWorks, NX, Creo, CATIA) into OpenUSD (.usd/.usdz) scenes.', url: 'https://docs.omniverse.nvidia.com/extensions/latest/ext_cad-converter.html' };
-    }
-    if (s.includes('online-convert')) {
-      return { name: 'Online-Convert CAD Suite', badge: 'Official Cloud', desc: 'Browser-based conversion into AutoCAD DWG, DXF, and SVG vector curves.', url: 'https://cad.online-convert.com/' };
-    }
-    if (s.includes('mitcalc')) {
-      return { name: 'MITCalc Engineering Suite', badge: 'Official Vendor', desc: 'Multi-standard mechanical, gearing, beam, shaft, and bolted joint calculation tables with direct 2D/3D CAD integration.', url: 'https://www.mitcalc.com/' };
-    }
-    if (s.includes('mathcad')) {
-      return { name: 'PTC Mathcad Prime', badge: 'Official Vendor', desc: 'Live mathematical notation, unit-aware engineering worksheets, and parametric Creo CAD integration.', url: 'https://www.mathcad.com/' };
-    }
-    if (s.includes('calculatoredge')) {
-      return { name: 'CalculatorEdge Engineering Portal', badge: 'Official Directory', desc: 'Multi-discipline mechanical, civil, electrical, chemical, and plastics engineering formula calculators.', url: 'https://www.calculatoredge.com/' };
-    }
-    if (s.includes('cfd-simulation') || s.includes('fea-simulation')) {
-      return { name: 'SimScale Cloud CAE Platform', badge: 'Official Cloud CAE', desc: 'Browser-native GPU/CPU cloud simulation for CFD aerodynamics, thermal analysis, and structural FEA.', url: 'https://www.simscale.com/' };
-    }
-    if (s.includes('mold-flow')) {
-      return { name: 'Autodesk Moldflow', badge: 'Official Plastic CAE', desc: 'Industrial plastic injection molding fill, pack, warpage, and cooling channel simulation.', url: 'https://www.autodesk.com/products/moldflow/overview' };
-    }
-    if (s.includes('cnc-nesting')) {
-      return { name: 'Deepnest Open-Source Nesting', badge: 'Official Open Source', desc: 'True-shape vector DXF/SVG sheet metal, laser, and CNC router part nesting optimizer.', url: 'https://deepnest.io/' };
-    }
-    if (s.includes('las-to-laz')) {
-      return { name: 'LAStools (rapidlasso)', badge: 'Official LiDAR Engine', desc: 'Lossless LiDAR point cloud compression between ASCII/Binary LAS and compressed LAZ archives.', url: 'https://rapidlasso.de/lastools/' };
-    }
-    if (s.includes('catia-to-step') || s.includes('nx-to-step') || s.includes('creo-to-step') || s.includes('solid-edge-to-step') || s.includes('sldprt-to-step') || s.includes('inventor-ipt-to-step') || s.includes('rhino-3dm-to-step')) {
-      return { name: 'CAD Exchanger Lab & Cloud', badge: 'Official B-Rep Engine', desc: 'High-precision multi-CAD B-Rep and PMI translation for SolidWorks, CATIA, NX, Creo, Inventor, Rhino, and STEP.', url: 'https://cadexchanger.com/' };
-    }
-    return null;
-  }, [tool.slug]);
-
   const handleDownloadGenerated = () => {
     const blob = new Blob([generatorOutput.code], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
@@ -3010,8 +2622,6 @@ EOF`;
   const useWorkbench = workbenchSupports(tool.slug);
   // Category says "validator", but the task is a calculation — render it as a calculator.
   const isCalcOverride = tool.slug === 'thread-engagement-length-checker';
-  const isViewerOrValidator = !useWorkbench && !isCalcOverride && (tool.category === 'viewer' || tool.category === 'validator');
-  const isConverter = !useWorkbench && tool.category === 'converter';
   const isTroubleshoot = tool.category === 'troubleshoot';
   const isCheatsheetOrLib = tool.category === 'cheatsheet' || tool.category === 'library' || (tool.category === 'comparator' && (!!REFERENCE_DATASETS[tool.slug] || !!SLUG_TO_DATASET_MAP[tool.slug]));
   const isGenerator = tool.category === 'generator';
@@ -3032,7 +2642,7 @@ EOF`;
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-              <span>{isConverter ? 'Local file preflight only — conversion runs in the linked engines' : 'Runs in your browser — no upload'}</span>
+              <span>Runs in your browser — no upload</span>
             </span>
           </div>
 
@@ -3081,270 +2691,6 @@ EOF`;
 
       {/* 模式 W: 真实本地文件工作台（校验器 / 查看器 / 浏览器内转换） */}
       {useWorkbench && <CadFileWorkbench slug={tool.slug} title={tool.title} />}
-      
-      {/* 模式 A: Viewer / 3D Mesh / Validator (带真实本地预检与云端推荐) */}
-      {isViewerOrValidator && (
-        <section className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
-            <div>
-              <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
-                <FileCode className="w-5 h-5 text-blue-600" />
-                <span>Client-Side File Inspection & Verification Studio</span>
-              </h2>
-              <p className="text-xs text-slate-500 font-medium">
-                Load your CAD or mesh files locally to verify header geometry, entity structures, and compliance.
-              </p>
-            </div>
-            <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1.5 rounded-full self-start sm:self-auto">
-              Local header read
-            </span>
-          </div>
-
-          {/* 隐藏的真实文件选择输入 */}
-          <input
-            type="file"
-            ref={fileInputRef}
-            className="hidden"
-            onChange={(e) => {
-              if (e.target.files && e.target.files[0]) {
-                processRealFile(e.target.files[0]);
-              }
-            }}
-          />
-
-          {/* Local Drop Zone */}
-          <div
-            onDragOver={(e) => e.preventDefault()}
-            onDrop={handleFileDrop}
-            onClick={() => fileInputRef.current?.click()}
-            className={`border-2 border-dashed rounded-3xl p-8 sm:p-12 text-center transition-all cursor-pointer ${
-              fileDetails
-                ? 'border-emerald-400 bg-emerald-50/20'
-                : 'border-slate-200 bg-slate-50/60 hover:bg-blue-50/30 hover:border-blue-300'
-            }`}
-          >
-            <div className="max-w-md mx-auto space-y-3">
-              <div className="w-14 h-14 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center mx-auto text-blue-600">
-                {fileDetails ? <FileCheck2 className="w-7 h-7 text-emerald-600" /> : <UploadCloud className="w-7 h-7" />}
-              </div>
-              {fileDetails ? (
-                <div className="space-y-1.5">
-                  <p className="text-sm font-bold text-slate-900 flex items-center justify-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                    <span>{fileDetails.name} ({fileDetails.size})</span>
-                  </p>
-                  <div className="p-3 bg-white border border-emerald-200 rounded-xl text-left text-xs space-y-1">
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Detected Format:</span>
-                      <span className="font-bold text-slate-800">{fileDetails.detectedFormat}</span>
-                    </div>
-                    {fileDetails.headerPreview && (
-                      <div className="flex justify-between font-mono text-[11px]">
-                        <span className="text-slate-400">Header Signature:</span>
-                        <span className="text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">{fileDetails.headerPreview}</span>
-                      </div>
-                    )}
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Verification:</span>
-                      <span className="font-bold text-slate-600">Header read — format identified only (no geometry validation)</span>
-                    </div>
-                  </div>
-                  <button
-                    onClick={(e) => { e.stopPropagation(); setFileDetails(null); }}
-                    className="text-[11px] font-bold text-rose-500 hover:underline pt-2 inline-block"
-                  >
-                    Select Different File
-                  </button>
-                </div>
-              ) : (
-                <div className="space-y-1">
-                  <p className="text-sm font-bold text-slate-900">
-                    Click to browse or drag your CAD / 3D file here
-                  </p>
-                  <p className="text-xs text-slate-400">
-                    Supports DWG, DXF, STL, OBJ, STEP, IGES (Up to 500MB, 100% processed locally)
-                  </p>
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Curated Benchmark Tools */}
-          <div className="pt-4 space-y-4">
-            <h3 className="text-base font-black text-slate-900 flex items-center gap-2">
-              <Check className="w-4 h-4 text-blue-600" />
-              <span>Verified Industrial Engines for {tool.title}</span>
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {[
-                { name: 'DWG FastView Web', type: 'Sponsored', desc: 'Instant zero-lag multi-format CAD viewer with layer isolation and measurement.', url: 'https://en.dwgfastview.com/' },
-                { name: 'Autodesk Viewer', type: 'Enterprise Cloud Engine', desc: 'Free online viewing for 80+ file formats including Revit, Navisworks, and Inventor.', url: 'https://viewer.autodesk.com/' },
-                { name: 'FreeCAD', type: 'Open-Source Desktop App', desc: 'Free, offline desktop CAD for inspecting STEP, IGES, STL and DXF geometry.', url: 'https://www.freecad.org/' }
-              ].map((bench, idx) => (
-                <div key={idx} className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 flex flex-col justify-between space-y-3">
-                  <div>
-                    <div className="flex items-center justify-between mb-1">
-                      <span className="font-black text-slate-900 text-sm">{bench.name}</span>
-                      <span className="text-[10px] font-extrabold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">{bench.type}</span>
-                    </div>
-                    <p className="text-xs text-slate-500 leading-relaxed font-medium">{bench.desc}</p>
-                  </div>
-                  <a
-                    href={bench.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-between text-xs font-bold text-blue-600 hover:text-blue-700 bg-white border border-slate-200 px-3 py-2 rounded-xl transition-all"
-                  >
-                    <span>Launch Engine</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 模式 E: Converter (3D/2D CAD 格式互转与客户端预检工作台) */}
-      {isConverter && (
-        <section className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
-            <div>
-              <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
-                <FileCode className="w-5 h-5 text-blue-600" />
-                <span>Multi-Format CAD Conversion & Dispatch Studio</span>
-              </h2>
-              <p className="text-xs text-slate-500 font-medium">
-                Client-side format preflight verification, unit normalization, and high-fidelity cloud conversion dispatch.
-              </p>
-            </div>
-            <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-3 py-1.5 rounded-full self-start sm:self-auto">
-              Local preflight only
-            </span>
-          </div>
-
-          {/* 隐藏的真实文件选择输入 */}
-          <input
-            type="file"
-            ref={fileInputRef}
-            className="hidden"
-            onChange={(e) => {
-              if (e.target.files && e.target.files[0]) {
-                processRealFile(e.target.files[0]);
-              }
-            }}
-          />
-
-          <div
-            onDragOver={(e) => e.preventDefault()}
-            onDrop={handleFileDrop}
-            onClick={() => fileInputRef.current?.click()}
-            className={`border-2 border-dashed rounded-3xl p-8 sm:p-10 text-center transition-all cursor-pointer ${
-              fileDetails
-                ? 'border-emerald-400 bg-emerald-50/20'
-                : 'border-slate-200 bg-slate-50/60 hover:bg-blue-50/30 hover:border-blue-300'
-            }`}
-          >
-            <div className="max-w-md mx-auto space-y-3">
-              <div className="w-14 h-14 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center mx-auto text-blue-600">
-                {fileDetails ? <FileCheck2 className="w-7 h-7 text-emerald-600" /> : <UploadCloud className="w-7 h-7" />}
-              </div>
-              {fileDetails ? (
-                <div className="space-y-1.5">
-                  <p className="text-sm font-bold text-slate-900 flex items-center justify-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                    <span>{fileDetails.name} ({fileDetails.size})</span>
-                  </p>
-                  <div className="p-3 bg-white border border-emerald-200 rounded-xl text-left text-xs space-y-1">
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Detected Format:</span>
-                      <span className="font-bold text-slate-800">{fileDetails.detectedFormat}</span>
-                    </div>
-                    {fileDetails.headerPreview && (
-                      <div className="flex justify-between font-mono text-[11px]">
-                        <span className="text-slate-400">Header Signature:</span>
-                        <span className="text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">{fileDetails.headerPreview}</span>
-                      </div>
-                    )}
-                    <div className="flex justify-between">
-                      <span className="text-slate-400">Status:</span>
-                      <span className="font-bold text-slate-600">Format identified — use an engine below to convert</span>
-                    </div>
-                  </div>
-                  <button
-                    onClick={(e) => { e.stopPropagation(); setFileDetails(null); }}
-                    className="text-[11px] font-bold text-rose-500 hover:underline pt-2 inline-block"
-                  >
-                    Select Different File
-                  </button>
-                </div>
-              ) : (
-                <div className="space-y-1">
-                  <p className="text-sm font-bold text-slate-900">
-                    Click to select or drag your source CAD / Vector file here
-                  </p>
-                  <p className="text-xs text-slate-400">
-                    Supports DWG, DXF, SVG, STEP, IGES, STL, OBJ, PDF (Local inspection, zero data loss)
-                  </p>
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Settings checklist for the external conversion engine (informational — this page does not convert) */}
-          <div className="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 space-y-3">
-            <h4 className="text-xs font-black text-slate-400 uppercase tracking-widest">
-              Settings to confirm in your conversion engine
-            </h4>
-            <ul className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-700 font-medium">
-              <li><span className="font-bold block">Target version / schema</span>DWG: AC1027 (2013) is the most widely readable. STEP: AP242 keeps PMI/GD&amp;T, AP214 keeps colours and layers.</li>
-              <li><span className="font-bold block">Units</span>Confirm source units before converting — unitless DXF/STL files are the most common cause of 25.4× and 1000× scale errors.</li>
-              <li><span className="font-bold block">Tessellation (mesh outputs)</span>Chordal deviation ≈ 0.01–0.02 mm for 3D printing; 0.1 mm is usually enough for web/visualisation.</li>
-            </ul>
-          </div>
-
-          {/* Curated Conversion Pipelines */}
-          <div className="pt-2 space-y-4">
-            <h3 className="text-base font-black text-slate-900 flex items-center gap-2">
-              <Zap className="w-4 h-4 text-amber-500" />
-              <span>Recommended Industrial Conversion Engines for {tool.title}</span>
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {(primaryThirdPartyVendor
-                ? [
-                    primaryThirdPartyVendor,
-                    { name: 'DWG FastView Cloud Engine', badge: 'Sponsored', desc: 'Direct browser batch conversion between DWG, DXF, DWF, and high-res vector PDF.', url: 'https://en.dwgfastview.com/' },
-                    { name: 'FreeCAD Open Engine', badge: '100% Offline', desc: 'Local open-source B-Rep kernel stitching for STEP, IGES, STL, and DXF files.', url: 'https://www.freecad.org/' }
-                  ]
-                : [
-                    { name: 'DWG FastView Cloud Engine', badge: 'Sponsored', desc: 'Direct browser batch conversion between DWG, DXF, DWF, and high-res vector PDF.', url: 'https://en.dwgfastview.com/' },
-                    { name: 'Autodesk Cloud Translation', badge: 'Official APS', desc: 'Convert 80+ mechanical & BIM formats into lightweight web SVF / glTF / STEP.', url: 'https://viewer.autodesk.com/' },
-                    { name: 'FreeCAD Open Engine', badge: '100% Offline', desc: 'Local open-source B-Rep kernel stitching for STEP, IGES, STL, and DXF files.', url: 'https://www.freecad.org/' }
-                  ]
-              ).map((engine, idx) => (
-                <div key={idx} className="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 flex flex-col justify-between space-y-3">
-                  <div>
-                    <div className="flex items-center justify-between mb-1">
-                      <span className="font-black text-slate-900 text-sm">{engine.name}</span>
-                      <span className="text-[10px] font-extrabold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">{engine.badge}</span>
-                    </div>
-                    <p className="text-xs text-slate-500 leading-relaxed font-medium">{engine.desc}</p>
-                  </div>
-                  <a
-                    href={engine.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-between text-xs font-bold text-blue-600 hover:text-blue-700 bg-white border border-slate-200 px-3 py-2 rounded-xl transition-all shadow-xs"
-                  >
-                    <span>Dispatch to Engine</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* 模式 B: Cheatsheet / Reference Library (高密度权威参数数据表) */}
       {isCheatsheetOrLib && (
@@ -3803,103 +3149,6 @@ EOF`;
               ))}
             </div>
           </div>
-        </section>
-      )}
-
-      {/* Specialized Format Size Reduction Matrix (For Compressor & Reducer Family) */}
-      {isCompressorFamily && (
-        <section className="bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white rounded-3xl p-6 sm:p-8 border border-indigo-500/30 shadow-lg space-y-5 print:hidden">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
-            <div>
-              <span className="text-[11px] font-black uppercase tracking-widest text-indigo-400">
-                Specialized Format Optimization Suite
-              </span>
-              <h3 className="text-lg sm:text-xl font-black tracking-tight mt-0.5">
-                Target Your Exact CAD / 3D File Format for Maximum Size Reduction
-              </h3>
-            </div>
-            <Link
-              href="/toolbox/online-cad-file-compressor"
-              className="text-xs font-bold text-indigo-300 hover:text-white underline shrink-0"
-            >
-              Universal CAD Compressor Hub →
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[
-              {
-                slug: 'dwg-file-size-reducer',
-                badge: '2D/3D DWG',
-                title: 'DWG Bloat & RegApp Reducer',
-                desc: 'Purge orphaned DGN linetypes, RegApps & scale lists (Up to 85% smaller).'
-              },
-              {
-                slug: 'step-file-size-reducer',
-                badge: 'STEP / SLDASM',
-                title: 'STEP Assembly Defeature Calc',
-                desc: 'Strip internal fasteners, threads & fillets for email-ready 3D STEP files.'
-              },
-              {
-                slug: 'stl-mesh-decimator-reducer',
-                badge: 'STL / OBJ Mesh',
-                title: '3D Print Mesh Decimator',
-                desc: 'Calculate polygon reduction & ASCII-to-Binary STL savings (80% smaller).'
-              },
-              {
-                slug: 'ifc-model-size-optimizer',
-                badge: 'Revit / IFC',
-                title: 'BIM IFC & IFCZIP Optimizer',
-                desc: 'Tune LoD facet tessellation & IFCZIP compression for large BIM models.'
-              }
-            ].map((item) => (
-              <Link
-                key={item.slug}
-                href={`/toolbox/${item.slug}`}
-                className={`p-4 rounded-2xl border transition-all flex flex-col justify-between space-y-3 ${
-                  tool.slug === item.slug
-                    ? 'bg-indigo-600/30 border-indigo-400 shadow-md'
-                    : 'bg-white/5 border-white/10 hover:bg-white/10 hover:border-indigo-400/50'
-                }`}
-              >
-                <div className="space-y-1.5">
-                  <span className="inline-block text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-400/30">
-                    {item.badge}
-                  </span>
-                  <h4 className="text-sm font-black text-white">{item.title}</h4>
-                  <p className="text-xs text-slate-300 leading-relaxed">{item.desc}</p>
-                </div>
-                <span className="text-xs font-extrabold text-indigo-300 flex items-center gap-1 pt-1">
-                  <span>{tool.slug === item.slug ? '● Active Tool' : 'Open Optimizer →'}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* Official Third-Party Vendor Access Card (when page evaluates a specific external platform) */}
-      {primaryThirdPartyVendor && !isConverter && (
-        <section className="bg-white border border-blue-200 rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <span className="inline-block text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-100">
-              {primaryThirdPartyVendor.badge} • External Engineering Suite
-            </span>
-            <h3 className="text-lg sm:text-xl font-black text-slate-900">
-              {primaryThirdPartyVendor.name}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              {primaryThirdPartyVendor.desc}
-            </p>
-          </div>
-          <a
-            href={primaryThirdPartyVendor.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="py-3 px-6 bg-slate-900 hover:bg-blue-600 text-white font-extrabold text-xs rounded-xl flex items-center justify-center gap-2 transition-all shrink-0"
-          >
-            <span>Visit {primaryThirdPartyVendor.name}</span>
-            <ExternalLink className="w-3.5 h-3.5" />
-          </a>
         </section>
       )}
 

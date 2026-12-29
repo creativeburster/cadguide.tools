@@ -25,7 +25,7 @@ function pageTitle(category: Category): string {
 }
 
 function pageDescription(category: Category): string {
-  return `${BEST_OF_LIMIT} top ${category.name} tools for ${YEAR}. Ranked by expert score and real reviews. Pricing, platforms, and best-for guidance included.`;
+  return `${BEST_OF_LIMIT} top ${category.name} tools for ${YEAR}. Compiled from verified third-party reviews, platform support, licensing models, and technical specs.`;
 }
 
 export async function generateMetadata(
@@ -70,8 +70,6 @@ function whyPickedLine(t: Tool): string {
     const sources = t.external_ratings.map((r) => r.source).join(' / ');
     bits.push(`${totalReviews.toLocaleString()} verified reviews on ${sources}`);
   }
-  if (t.score >= 4.7) bits.push('top-tier expert score');
-  else if (t.score >= 4.5) bits.push('strong expert score');
   if (t.api_sdk?.has_api) bits.push('robust API & SDK');
   if (t.integrations && t.integrations.length >= 4) bits.push('deep ecosystem');
   if (t.deployment_options && t.deployment_options.includes('Cloud'))
@@ -175,11 +173,10 @@ export default async function BestOfPage(
               {pageTitle(category)}
             </h1>
             <p className="mt-4 text-lg text-slate-600 leading-relaxed">
-              The {BEST_OF_LIMIT} highest-rated {category.name.toLowerCase()}{' '}
-              tools in our catalog as of {YEAR}, ranked by our expert score
-              (weighted with real customer review counts from G2, Capterra,
-              and TrustRadius where available), feature depth, and metadata
-              completeness. Every tool here is also fully profiled in the{' '}
+              The {BEST_OF_LIMIT} leading {category.name.toLowerCase()}{' '}
+              tools in our catalog as of {YEAR}, organized by verified customer
+              review coverage from G2, Capterra, and TrustRadius, official
+              feature depth, and specification completeness. Every tool here is also fully profiled in the{' '}
               <Link
                 href={`/tools?category=${category.id}`}
                 className="text-blue-600 hover:underline"
@@ -202,9 +199,9 @@ export default async function BestOfPage(
             </h2>
             <ul className="text-sm text-slate-700 space-y-2 leading-relaxed">
               <li>
-                <span className="font-semibold">Expert score</span> — our
-                editor rating after hands-on review, pricing audit, and
-                spec-sheet validation.
+                <span className="font-semibold">Official specifications</span> —
+                platform support, native file formats, licensing models, and
+                core features aggregated directly from vendor documentation.
               </li>
               <li>
                 <span className="font-semibold">External reviews</span> —
@@ -258,14 +255,20 @@ export default async function BestOfPage(
                           {pricingLabel(tool)} · {tool.platforms.join(' / ')}
                         </span>
                       </div>
-                      <div className="mt-1 flex items-center gap-3 text-sm text-amber-600 font-semibold">
-                        <span>★ {tool.score.toFixed(1)}/5</span>
-                        {totalReviews > 0 && (
-                          <span className="text-slate-500 font-normal">
-                            ({totalReviews.toLocaleString()} customer reviews)
-                          </span>
-                        )}
-                      </div>
+                      {tool.external_ratings && tool.external_ratings.length > 0 && (
+                        <div className="mt-1 flex flex-wrap items-center gap-2 text-xs font-semibold text-amber-800">
+                          {tool.external_ratings.slice(0, 3).map((r) => (
+                            <span key={r.source} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200/70">
+                              ★ {r.score.toFixed(1)}/{r.max} {r.source} ({r.count.toLocaleString()})
+                            </span>
+                          ))}
+                          {totalReviews > 0 && (
+                            <span className="text-slate-500 font-normal">
+                              ({totalReviews.toLocaleString()} verified reviews)
+                            </span>
+                          )}
+                        </div>
+                      )}
                       <p className="mt-3 text-slate-700 leading-relaxed">
                         {tool.short_desc}
                       </p>

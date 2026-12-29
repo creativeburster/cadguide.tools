@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 // Tools most likely to be the target of an "alternatives" search — top by
-// expert score with an external review presence, capped at 24 for the
+// internal catalog priority with an external review presence, capped at 24 for the
 // landing-page grid. Full list of tools is still in /sitemap.xml.
 function popularSwitchAwayTargets() {
   return [...tools]
