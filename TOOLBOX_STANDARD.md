@@ -217,6 +217,12 @@ flowchart LR
 | 64 | solar-panel-sizing-calculator、solidworks-crash-diagnostic-wizard、sound-transmission-class-calculator、speed-unit-converter、spindle-power-calculator | 5ad5752c～0b8c4aea（待复核，未 push，2026-11-19） |
 | 65 | spot-weld-calculator、spring-design-calculator、spring-force-rate-calculator、stack-height-calculator、stair-design-calculator（跳过 solid-edge-shortcuts-sheet、solidworks-shortcuts-sheet、spaceclaim-shortcuts-sheet） | 6b6314d8（待复核，未 push，2026-11-19） |
 | 66 | steel-beam-load-calculator、steel-grade-selector、steel-section-properties-reference、steel-section-weight-calculator、steel-weight-calculator | b8f4d432～0b8c4aea（待复核，未 push，2026-11-19） |
+| 67–73 | tools #331–#365（step-file-header-parser 至 vertical-curve-calculator，跳过 tekla-shortcuts-sheet、vectorworks-shortcuts-sheet） | 2e303731、b195c684、02d7cb97、7aca73bc、8804798f、0c0d8fe2、10464114（已 push，2026-12-29） |
+| 74 | vibration-isolation-calculator、viewport-scale-factor-converter、viscosity-unit-converter、voltage-drop-calculator、volume-unit-converter | 9cdd26a5（连续5次E2E通过，未 push，2026-12-29） |
+| 75 | von-mises-stress-calculator、wall-finish-quantity-calculator、wall-insulation-u-value-calculator、water-flow-pipe-calculator、water-hammer-calculator | 9cdd26a5（连续5次E2E通过，未 push，2026-12-29） |
+| 76 | water-pipe-sizing-calculator、weir-flow-calculator、web-cad-code-studio、web-cad-parametric、web-cad-sheetmetal-nesting | 9cdd26a5（连续5次E2E通过，未 push，2026-12-29） |
+| 77 | weld-strength-calculator、welding-heat-input-calculator、welding-wire-consumption-calculator、wind-load-calculator、window-floor-ratio-calculator | 9cdd26a5（连续5次E2E通过，未 push，2026-12-29） |
+| 78（终批） | wire-gauge-awg-calculator、wood-beam-calculator、worm-gear-calculator（按第4节规则跳过 zwcad-shortcuts-sheet） | 9cdd26a5（连续5次E2E通过，未 push，2026-12-29） |
 
 ---
 
