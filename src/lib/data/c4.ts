@@ -1234,13 +1234,17 @@ export const c4Tools: Tool[] = [
             "status": true
           },
           {
-            "name": "Standalone Windows 10/11 (x64) Desktop App processing STEP, IGES, and STL locally with no upload",
+            "name": "Standalone Windows 10/11 (x64) Desktop App processing STEP, IGES, and STL locally with no upload (12 UI languages)",
+            "status": true
+          },
+          {
+            "name": "Limited approximate mesh preview for .ifc / .ifczip files (does not read BIM property sets or relationships)",
             "status": true
           }
         ]
       },
       {
-        "category": "Measurement & Sharing",
+        "category": "Measurement, Sharing & Automation",
         "items": [
           {
             "name": "Exact B-Rep solid dimensions, surface area, volume, and material-density weight estimates",
@@ -1248,6 +1252,10 @@ export const c4Tools: Tool[] = [
           },
           {
             "name": "Share links (requires sign-in; password protection available on Pro plans)",
+            "status": true
+          },
+          {
+            "name": "Scoped HTTP/CLI CAD processing (Enterprise pilot) and CADProps Connector for Claude",
             "status": true
           }
         ]
@@ -1276,7 +1284,9 @@ export const c4Tools: Tool[] = [
       "GLB",
       "GLTF",
       "JT",
-      "SAT"
+      "SAT",
+      "IFC",
+      "IFCZIP"
     ],
     "file_formats_out": [
       "GLTF",
@@ -1295,7 +1305,8 @@ export const c4Tools: Tool[] = [
       "Creating share links requires signing in, and password protection is a Pro sharing option rather than a free guest feature.",
       "Web guest workspaces require uploading files to CADProps servers (retained temporarily), whereas local-only processing requires the Windows desktop app.",
       "Read-only viewer: geometry cannot be edited or parametrically modified.",
-      "Polygonal mesh formats (such as STL and OBJ) yield approximate rather than exact B-Rep measurements."
+      "Polygonal mesh formats (such as STL and OBJ) yield approximate rather than exact B-Rep measurements.",
+      "IFC/IFCZIP support is limited to approximate mesh preview only; it does not read BIM property sets or relationships (see https://www.cadprops.com/tools/ifc-viewer/)."
     ],
     "faqs": [
       {
@@ -1313,6 +1324,18 @@ export const c4Tools: Tool[] = [
       {
         "q": "How does CADProps calculate model weight and volume?",
         "a": "For solid formats like STEP and IGES, CADProps calculates exact B-Rep volume and surface area, and estimates mass when a material density is selected."
+      },
+      {
+        "q": "How does CADProps handle IFC and IFCZIP files?",
+        "a": "CADProps provides limited approximate mesh preview for .ifc and .ifczip files. It does not read BIM property sets or relationships. See official limitations at https://www.cadprops.com/tools/ifc-viewer/."
+      },
+      {
+        "q": "Does CADProps offer an API or integrations?",
+        "a": "Yes, within a defined scope: CADProps offers scoped HTTP/CLI CAD processing through its Enterprise & API Pilot (https://www.cadprops.com/enterprise/) and the CADProps Connector for Claude (https://www.cadprops.com/connector/)."
+      },
+      {
+        "q": "Which interface languages does CADProps Desktop support?",
+        "a": "According to https://www.cadprops.com/desktop/, CADProps Desktop supports 12 UI languages (including RTL Arabic): English, Japanese, Korean, German, French, Spanish, Portuguese (Brazil), Italian, Simplified Chinese, Traditional Chinese, Russian, and Arabic."
       }
     ],
     "related_links": [
@@ -1333,7 +1356,35 @@ export const c4Tools: Tool[] = [
       "dwg-fastview"
     ],
     "verified": true,
-    "external_ratings": []
+    "external_ratings": [],
+    "integrations": [
+      "Scoped HTTP/CLI CAD Processing (Enterprise Pilot)",
+      "CADProps Connector for Claude"
+    ],
+    "api_sdk": {
+      "has_api": true,
+      "has_sdk": false,
+      "api_type": "Scoped HTTP/CLI CAD Processing (Enterprise Pilot) & CADProps Connector",
+      "sdk_languages": [
+        "HTTP",
+        "CLI"
+      ],
+      "docs_url": "https://www.cadprops.com/enterprise/"
+    },
+    "languages": [
+      "English",
+      "Japanese",
+      "Korean",
+      "German",
+      "French",
+      "Spanish",
+      "Portuguese (Brazil)",
+      "Italian",
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "Russian",
+      "Arabic"
+    ]
   },
   {
     "id": "t263",

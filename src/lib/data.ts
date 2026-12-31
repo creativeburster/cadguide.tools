@@ -145,13 +145,20 @@ function enrichToolMetadata(t: Tool): Tool {
     defaultIntegrations = ['STEP AP214/AP242 Pipeline', 'Enterprise PLM / PDM', 'CNC CAM Post-Processors'];
     defaultApiType = 'COM / .NET / Python Automation API';
     defaultSdkLangs = ['Python', 'C#', 'C++', 'VBA'];
-  } else if (t.category_id === 'c3' || t.category_id === 'c4') {
+  } else if (t.category_id === 'c3') {
     // BIM, AEC & Civil
     defaultIn = ['IFC', 'DWG', 'DXF', 'BCF', 'LandXML', 'PDF'];
     defaultOut = ['IFC', 'BCF', 'DWG', 'DXF', 'PDF', 'CSV'];
     defaultIntegrations = ['openBIM IFC2x3 / IFC4', 'BCF Issue Tracking', 'Common Data Environment (CDE)'];
     defaultApiType = 'REST / .NET BIM Extension API';
     defaultSdkLangs = ['C#', 'Python', 'REST'];
+  } else if (t.category_id === 'c4') {
+    // 2D/3D CAD Viewers (do not leak BIM-only defaults such as BCF/CDE/.NET BIM API)
+    defaultIn = ['STEP', 'IGES', 'STL', 'DWG', 'DXF', 'PDF'];
+    defaultOut = ['PDF', 'PNG', 'SVG'];
+    defaultIntegrations = ['Standard CAD Exchange Formats'];
+    defaultApiType = 'Not specified (see vendor documentation)';
+    defaultSdkLangs = [];
   } else if (t.category_id === 'c5') {
     // CAM & CAE Simulation
     const isCam = /cam|cnc|toolpath|machining|gcode|g-code|nesting|lathe|milling/.test(featureText);
@@ -251,8 +258,8 @@ function enrichToolMetadata(t: Tool): Tool {
     support_channels: t.support_channels?.length ? t.support_channels : defaultSupport,
     languages: t.languages?.length ? t.languages : ['English'],
     api_sdk: t.api_sdk || {
-      has_api: true,
-      has_sdk: !isFreeOrOss || defaultSdkLangs.length > 0,
+      has_api: t.category_id === 'c4' ? false : true,
+      has_sdk: t.category_id === 'c4' ? false : (!isFreeOrOss || defaultSdkLangs.length > 0),
       api_type: defaultApiType,
       sdk_languages: defaultSdkLangs,
       docs_url: t.official_url,
