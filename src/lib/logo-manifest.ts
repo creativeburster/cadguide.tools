@@ -252,4 +252,5 @@ export const LOGO_MANIFEST: Record<string, string> = {
   "zwcad": "zwcad.ico",
   "step-file-viewer": "step-file-viewer.svg",
   "pocket-cad": "pocket-cad.png",
+  "cadding": "cadding.png",
 };

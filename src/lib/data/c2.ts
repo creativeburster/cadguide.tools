@@ -6724,5 +6724,352 @@ export const c2Tools: Tool[] = [
       "Community"
     ],
     "verified": true
+  },
+  {
+    "id": "t280",
+    "name": "Cadding",
+    "slug": "cadding",
+    "logo_url": "/logos/cadding.png",
+    "short_desc": "Browser-based AI CAD for product design, enclosures, brackets, molds, and 3D printing — with direct B-rep editing and STEP, 3MF, STL, and GLB export.",
+    "description": "Cadding (developed by Cadding Inc.) is a browser-based AI CAD workspace for product businesses, print shops, makers, and engineers designing custom plastic parts, enclosures, brackets, and molds. Users can start from a natural-language text description or reference image, then inspect and refine exact millimeter dimensions using direct editing and parametric operations (sketch, loft, sweep, revolve, extrude, push/pull, fillets, holes, booleans, and patterns) on a live B-rep solid with print-readiness checks and STEP, 3MF, STL, and GLB export. Cadding also provides an authenticated Model Context Protocol (MCP) server, CLI, and API documentation for connecting AI coding or design agents.",
+    "pricing_tiers": [
+      {
+        "name": "Free",
+        "price": "Free",
+        "period": "personal use, no card required",
+        "features": [
+          "Full browser CAD editor and modeling tools",
+          "Monthly AI credit allowance for generating editable 3D models from prompts",
+          "Public projects in the Cadding library (personal use only)",
+          "Full-quality STL, 3MF, and STEP export",
+          "Manual editing and exporting never consume AI credits"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "Pro",
+        "price": "Official Store",
+        "period": "monthly or annual billing (check cadding.io/pricing)",
+        "features": [
+          "Higher monthly AI credit allowance and unlimited private projects",
+          "Commercial rights to sell prints and files created in Cadding",
+          "Image to 3D from a photo or reference sketch",
+          "Assembly PDF guides and showcase video export",
+          "Optional trial available — see current terms on cadding.io/pricing"
+        ],
+        "is_popular": true
+      },
+      {
+        "name": "Max",
+        "price": "Official Store",
+        "period": "monthly or annual billing (check cadding.io/pricing)",
+        "features": [
+          "Everything included in Pro",
+          "Highest monthly AI credit allowance for high-volume part generation",
+          "Unlimited private projects and commercial rights"
+        ],
+        "is_popular": false
+      },
+      {
+        "name": "Teams / Enterprise & Founding Lifetime Pro",
+        "price": "Contact Sales",
+        "period": "custom seats or limited one-time offer",
+        "features": [
+          "Multiple seats, shared libraries, and VAT/invoice billing for print farms and studios",
+          "High-volume commercial licensing options",
+          "Limited Founding Member Lifetime Pro pass (see current availability on cadding.io/pricing)"
+        ],
+        "is_popular": false
+      }
+    ],
+    "category_id": "c2",
+    "pricing_type": "Freemium",
+    "starting_price": 0,
+    "license_types": [
+      "Free",
+      "Subscription",
+      "Commercial"
+    ],
+    "deployment_options": [
+      "Cloud",
+      "Web"
+    ],
+    "official_url": "https://cadding.io/",
+    "trial_url": "https://cadding.io/pricing",
+    "pricing_url": "https://cadding.io/pricing",
+    "release_notes_url": "https://cadding.io/about",
+    "support_channels": [
+      "Email",
+      "Documentation"
+    ],
+    "core_features": [
+      "AI-Assisted Text & Image-to-CAD Modeling",
+      "Direct Millimeter B-rep Solid Editing",
+      "Parametric Sketch, Loft, Sweep & Revolve",
+      "Connectors (Snaps, Hinges, Pins) & Cavity Molds",
+      "Print-Readiness Checks for 3D Printing",
+      "STEP, 3MF, STL & GLB Export",
+      "Authenticated CAD MCP Server & CLI"
+    ],
+    "detailed_features": [
+      {
+        "category": "AI-Assisted Creation & Modeling",
+        "items": [
+          {
+            "name": "AI CAD chat to generate starting 3D assemblies from plain-language descriptions",
+            "status": true
+          },
+          {
+            "name": "Image to 3D from a reference photo or sketch (Pro)",
+            "status": true
+          },
+          {
+            "name": "Direct millimeter move, resize, rotate, scale, and alignment tools on the build plate",
+            "status": true
+          },
+          {
+            "name": "Push/pull face extrusion with live preview, text/logo embossing and engraving",
+            "status": true
+          },
+          {
+            "name": "Parametric operations: sketch, loft, sweep, revolve, holes, fillets, booleans, and patterns",
+            "status": true
+          },
+          {
+            "name": "PCB schematic design or electronic circuit trace routing (use dedicated ECAD instead)",
+            "status": false
+          }
+        ]
+      },
+      {
+        "category": "Functional Parts & 3D Print Prep",
+        "items": [
+          {
+            "name": "Functional connectors including snaps, hinges, pins, and magnet pockets",
+            "status": true
+          },
+          {
+            "name": "Cavity mold generation from any solid part",
+            "status": true
+          },
+          {
+            "name": "Print-readiness checks before slicing (wall clearances and bed preparation)",
+            "status": true
+          },
+          {
+            "name": "STL and 3MF export compatible with Bambu Studio, PrusaSlicer, and Cura",
+            "status": true
+          },
+          {
+            "name": "Solid STEP export for machine shops, injection molders, and desktop CAD handoff",
+            "status": true
+          },
+          {
+            "name": "GLB export for lightweight previews and sharing",
+            "status": true
+          }
+        ]
+      },
+      {
+        "category": "Collaboration, Library & Developer Access",
+        "items": [
+          {
+            "name": "Browser-based workspace with no desktop installation required",
+            "status": true
+          },
+          {
+            "name": "Public community library for inspecting and remixing open assemblies",
+            "status": true
+          },
+          {
+            "name": "Private projects and commercial rights on paid plans (Pro / Max)",
+            "status": true
+          },
+          {
+            "name": "Assembly PDF guides and showcase video export (Pro)",
+            "status": true
+          },
+          {
+            "name": "Authenticated Model Context Protocol (MCP) server at https://cadding.io/mcp",
+            "status": true
+          },
+          {
+            "name": "Cadding CLI and API documentation for AI agent workflows",
+            "status": true
+          }
+        ]
+      }
+    ],
+    "tech_specs": {
+      "engine": "Browser-based B-rep solid modeling workspace with AI CAD generation",
+      "multicore": "Cloud-assisted AI generation paired with interactive in-browser modeling",
+      "gpu_optimization": "Hardware-accelerated browser 3D viewport",
+      "standards": [
+        "STEP (B-rep solid handoff)",
+        "3MF",
+        "STL",
+        "GLB",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    "file_formats_in": [
+      "PNG",
+      "JPG"
+    ],
+    "file_formats_out": [
+      "STEP",
+      "3MF",
+      "STL",
+      "GLB",
+      "PDF"
+    ],
+    "integrations": [
+      "Bambu Studio / PrusaSlicer / Cura (via STL & 3MF export)",
+      "Cadding MCP Server (Claude, Cursor, Codex, ChatGPT & other MCP clients)",
+      "Cadding CLI & Developer API"
+    ],
+    "api_sdk": {
+      "has_api": true,
+      "has_sdk": false,
+      "api_type": "Authenticated MCP Server (https://cadding.io/mcp), CLI & REST API reference",
+      "sdk_languages": [
+        "HTTP",
+        "CLI",
+        "MCP"
+      ],
+      "docs_url": "https://cadding.io/developers"
+    },
+    "languages": [
+      "English",
+      "Chinese",
+      "French",
+      "Portuguese",
+      "German",
+      "Spanish",
+      "Japanese",
+      "Korean",
+      "Italian",
+      "Dutch",
+      "Polish",
+      "Russian",
+      "Arabic",
+      "Turkish",
+      "Hindi",
+      "Indonesian",
+      "Vietnamese",
+      "Urdu"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "industries": [
+      "3D Printing & Prototyping",
+      "Product Design & Consumer Hardware",
+      "Custom Enclosures & Plastic Parts",
+      "Mechanical Engineering & Shop Tooling",
+      "Packaging, Inserts & Mold Design"
+    ],
+    "user_scales": [
+      "Individual",
+      "SMB"
+    ],
+    "score": 0,
+    "expert_verdict": "Cadding targets makers, print shops, and product teams who want to move quickly from a text brief or reference image to an editable B-rep solid in the browser, ready for STEP handoff or STL/3MF slicing. Free access covers personal public projects with full-quality exports, while paid plans add private projects, commercial rights, Image to 3D, and higher AI credit allowances. Dedicated desktop CAD suites or ECAD tools remain necessary for very large multi-year assemblies or circuit board routing.",
+    "pros": [
+      "Runs directly in a web browser with no desktop installation, dongle, or heavy workstation setup required.",
+      "Combines AI-assisted starting generation (text prompt and Pro Image to 3D) with direct millimeter B-rep editing, parametric operations, snaps, hinges, and cavity mold tools.",
+      "Exports clean STEP, 3MF, STL, and GLB files—supporting both 3D printing slicers (Bambu Studio, PrusaSlicer, Cura) and downstream CAD/manufacturing handoffs.",
+      "Manual editing, exporting, and printing never consume AI credits; Free plan includes full editor access and full-quality STL/3MF/STEP exports for personal public projects.",
+      "Provides an authenticated Model Context Protocol (MCP) server (https://cadding.io/mcp), CLI, and API portal for integrating AI agents with CAD projects."
+    ],
+    "cons": [
+      "Free plan projects become public by default once they contain parts, and commercial use requires a paid Pro or Max plan.",
+      "AI generation relies on monthly AI credits, so heavy prompt-based iteration requires upgrading to Pro or Max allowances.",
+      "Designs mechanical geometry and enclosures only—it does not support PCB schematics or electronic circuit trace routing (dedicated ECAD software is required).",
+      "Operates as a cloud/browser-based application requiring an internet connection and account for AI features and MCP access.",
+      "No verified listings or ratings on G2, Capterra, or Trustpilot were found as of Jan 2027 (only directory listings such as launched.tools, realrank.lol, and thehackstack.com)."
+    ],
+    "faqs": [
+      {
+        "q": "What is Cadding?",
+        "a": "Per the official site (https://cadding.io/), Cadding is browser-based AI CAD for commercial 3D printing, product design, and engineering parts. You can design enclosures, brackets, molds, and custom plastic parts in the browser, refine dimensions with direct B-rep controls, and export STEP, 3MF, STL, or GLB with no desktop install required."
+      },
+      {
+        "q": "Do I need CAD experience to use Cadding?",
+        "a": "No. According to the official FAQ, you can start from a text description or reference image, then refine geometry with direct editing and parametric controls in the same tool."
+      },
+      {
+        "q": "What file formats can Cadding export?",
+        "a": "Cadding exports STL, 3MF, STEP, and GLB. STL and 3MF go directly into slicers such as Bambu Studio, PrusaSlicer, and Cura; STEP provides solid B-rep handoffs for machine shops, injection molders, and desktop CAD; GLB works for lightweight previews."
+      },
+      {
+        "q": "Does Cadding design circuit boards or just enclosures?",
+        "a": "Per the official FAQ, Cadding designs mechanical geometry—custom enclosures, plastic casings, standoffs, cutouts, brackets, and mounting parts—not PCB schematics or circuit traces. Use dedicated ECAD software for electronics, then model the housing around the board in Cadding."
+      },
+      {
+        "q": "Are my designs private, and can I sell what I make?",
+        "a": "Free projects are public by default once they contain parts and are licensed for personal use. Private projects and commercial rights to sell prints and files require a paid Pro or Max plan (see https://cadding.io/pricing for current plan details and trial options)."
+      },
+      {
+        "q": "How do AI credits work?",
+        "a": "AI credits pay only for AI generation work (such as turning a prompt into an editable 3D model). Manual editing, exporting, and printing never consume AI credits. Exact monthly allowances and pricing vary by plan—check https://cadding.io/pricing."
+      },
+      {
+        "q": "Does Cadding provide an MCP server, CLI, or API?",
+        "a": "Yes. Cadding offers an authenticated Model Context Protocol (MCP) server at https://cadding.io/mcp, along with Cadding CLI and API documentation at https://cadding.io/developers and https://cadding.io/cad-mcp."
+      }
+    ],
+    "related_links": [
+      {
+        "label": "STEP File Format Guide",
+        "href": "/file-formats/step"
+      },
+      {
+        "label": "3MF File Format Guide",
+        "href": "/file-formats/3mf"
+      },
+      {
+        "label": "STL File Format Guide",
+        "href": "/file-formats/stl"
+      },
+      {
+        "label": "STEP to STL Conversion",
+        "href": "/convert/step-to-stl"
+      },
+      {
+        "label": "STEP to 3MF Conversion",
+        "href": "/convert/step-to-3mf"
+      },
+      {
+        "label": "STL Mesh Checker",
+        "href": "/toolbox/stl-mesh-checker"
+      },
+      {
+        "label": "3D Print Manufacturability Checker",
+        "href": "/toolbox/3d-print-manufacturability-checker"
+      },
+      {
+        "label": "IP Rating Enclosure Chart",
+        "href": "/toolbox/ip-rating-enclosure-chart"
+      }
+    ],
+    "affiliate_url": null,
+    "alternatives": [
+      "onshape",
+      "fusion-360",
+      "freecad"
+    ],
+    "screenshots": [
+      {
+        "url": "/screenshots/cadding-editor.webp",
+        "alt": "Cadding browser-based AI CAD editor showing an AI chat thread alongside an editable phone stand 3D model, millimeter grid, and component tree",
+        "caption": "Browser-based Cadding editor combining AI chat generation with an editable component tree and millimeter grid."
+      },
+      {
+        "url": "/screenshots/cadding-brand.jpg",
+        "alt": "Cadding preview banner showcasing sample 3D-printable parts including gears, enclosures, and containers",
+        "caption": "Overview of Cadding workflows for 3D-printable functional parts, enclosures, and brackets."
+      }
+    ]
   }
 ];

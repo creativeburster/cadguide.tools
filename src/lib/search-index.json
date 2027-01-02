@@ -2311,6 +2311,27 @@
     "country": "United States"
   },
   {
+    "id": "t280",
+    "name": "Cadding",
+    "slug": "cadding",
+    "short_desc": "Browser-based AI CAD for product design, enclosures, brackets, molds, and 3D printing — with direct B-rep editing and STEP, 3MF, STL, and GLB export.",
+    "score": 0,
+    "logo_url": "/logos/cadding.png",
+    "official_url": "https://cadding.io/",
+    "category_id": "c2",
+    "category_name": "3D Modeling",
+    "aliases": [],
+    "industries": [
+      "3D Printing & Prototyping",
+      "Product Design & Consumer Hardware",
+      "Custom Enclosures & Plastic Parts",
+      "Mechanical Engineering & Shop Tooling",
+      "Packaging, Inserts & Mold Design"
+    ],
+    "features": [],
+    "country": ""
+  },
+  {
     "id": "ext-3ds-max",
     "name": "3ds Max",
     "slug": "3ds-max",
